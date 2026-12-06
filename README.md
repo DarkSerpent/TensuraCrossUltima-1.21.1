@@ -1,5 +1,5 @@
 <p>
-  <img src="https://i.imgur.com/zKqDRcA.png" alt="Tensura Cross Ultima" width="640"><br>
+  <img src="https://i.imgur.com/5vlL4CM.png" alt="Tensura Cross Ultima" width="640"><br>
   <img src="https://i.imgur.com/SUgt5u6.png" alt="“Eternity was lost, but diversity grew in color.” — Fuse, Volume 16, Prologue" width="668">
 </p>
 
