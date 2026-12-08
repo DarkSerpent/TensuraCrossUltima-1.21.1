@@ -1490,7 +1490,7 @@
 		disableImmersiveScreensCommandAndOptionsButton = true
 		#Prevent Immersive Screens from changing Tensura and addon screens, including buttons, text, backgrounds, and the Status Menu.
 		excludeTensuraAndAddonScreens = false
-		#Give Curios' and Cosmetic Armor's inventory screens Immersive Screens' Inventory theme (themeInventory), like the vanilla inventory. Other mods' screens stay under Other Mods (themeOtherMods).
+		#Give Curios' and Cosmetic Armor's inventory screens and Apothic Attributes' Attributes panel Immersive Screens' Inventory theme (themeInventory), like the vanilla inventory. Other mods' screens stay under Other Mods (themeOtherMods).
 		themeModInventoriesAsInventory = true
 
 	[modules.tensuraEnhancedBossBars]
@@ -2050,6 +2050,8 @@
 		beyond = true
 		#Show TCU's Adventure Archive (abilities and items) in place of the FoxABlaze wiki's skill and item archive screens. Read by each client; false brings back the wiki's own screens.
 		archive = true
+		#Show TCU's Skill Lock page (the skill list, the selected skill with one Lock or Unlock action, the Soul Lock slots, the Soul Grade and the rules) in place of Slime Throne Extras' Skill Lock Menu. It asks Slime Throne Extras' own rules and sends its own lock and unlock requests, so the server decides as before. Read by each client; false brings back Slime Throne Extras' own screen.
+		skillLock = true
 
 	[modules.arenaDuels]
 		#Duels at the arena of Center of the World, run by Arena Manas (she stands behind the railing over the arena's west gate). A player right-clicks her, picks another player who is in Center of the World and sets a stake for each side (coins, items, Subordination); the challenged player sees both stakes and accepts or declines. An accepted duel is announced, the arena is cleared, both fighters are held for a moment, and the loser's stake goes to the winner. Nobody dies: a fighter who would die loses. When off, Arena Manas still stands there and greets visitors, but right-clicking her opens nothing, and running or waiting duels are called off with nothing paid.
