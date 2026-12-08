@@ -35,7 +35,8 @@ jobs:
           fi
 
           tag="v${VERSION}"
-          archive="TensuraCrossUltima-${VERSION}.zip"
+          # Same asset name on every release, so releases/latest/download/TensuraCrossUltima.zip always works.
+          archive="TensuraCrossUltima.zip"
           git archive --format=zip --output="$RUNNER_TEMP/$archive" "$GITHUB_SHA"
 
           # Fail if any Git LFS file went into the zip as a pointer instead of its real content.
