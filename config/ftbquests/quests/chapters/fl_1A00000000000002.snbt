@@ -1,0 +1,714 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "fl_1A00000000000002"
+	group: "5B307D448551FC61"
+	id: "1A00000000000002"
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1600000000000001"
+			invisible: true
+			rewards: [{
+				id: "2FD144DBBE0DCF0A"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000001"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:lesser_angel"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1600000000000001"
+				"2836C9A14360D4EA"
+			]
+			id: "1600000000000002"
+			rewards: [{
+				id: "536BAAE04BDC976A"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000002"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:greater_angel"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1600000000000001"
+				"2836C9A14360D4EA"
+			]
+			id: "1600000000000006"
+			rewards: [{
+				id: "7FA7856B2A8E3CBC"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000006"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:fallen_lesser_angel"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1600000000000001"
+				"2836C9A14360D4EA"
+			]
+			id: "16CC8DC5DEBB59BD"
+			tasks: [{
+				ability: "tensura:possession"
+				id: "0F6D37CC787C1E49"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1600000000000001"
+				"2836C9A14360D4EA"
+			]
+			dependency_requirement: "one_completed"
+			id: "1600000000000010"
+			rewards: [{
+				id: "0D7CB321324F84B5"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000010"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:phantom"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1600000000000002"]
+			id: "1600000000000003"
+			rewards: [{
+				id: "204B0C57318276EE"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000003"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:arch_angel"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1600000000000006"
+				"1600000000000002"
+			]
+			dependency_requirement: "one_completed"
+			id: "1600000000000007"
+			rewards: [{
+				id: "58EC3F1EF23638BA"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000007"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:fallen_greater_angel"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1600000000000006"]
+			id: "59A9C1B800DC21AA"
+			rewards: [{
+				id: "67133A1AB9C28089"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "66EE81F1C0AF28FE"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:lesser_fallen"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1600000000000010"]
+			id: "1600000000000011"
+			rewards: [{
+				id: "6F3BE4684190DEC2"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000011"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:field_officer"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1600000000000003"
+				"1600000000000002"
+			]
+			dependency_requirement: "one_completed"
+			id: "1600000000000015"
+			rewards: [{
+				id: "73103F38FAA40F21"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000015"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:tengu"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -3.125d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1600000000000003"
+				"2836C9A14360D4EA"
+			]
+			dependency_requirement: "one_completed"
+			id: "1600000000000004"
+			rewards: [{
+				id: "5A20F086FFFC89CC"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000004"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:cherub"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1600000000000003"
+				"1600000000000007"
+			]
+			dependency_requirement: "one_completed"
+			id: "1600000000000008"
+			rewards: [{
+				id: "16DF39D8274CEBEA"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000008"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:fallen_arch_angel"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1600000000000007"
+				"59A9C1B800DC21AA"
+			]
+			dependency_requirement: "one_completed"
+			id: "373744259B4E6ABB"
+			rewards: [{
+				id: "4AD9277A72D745CB"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "372667F3320E4425"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:greater_fallen"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1600000000000011"]
+			id: "1600000000000012"
+			rewards: [{
+				id: "4C8527967E950A1F"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000012"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:general"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1600000000000015"]
+			id: "1600000000000016"
+			rewards: [{
+				id: "6BD9B80147480842"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000016"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:tengu_saint"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -3.125d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1600000000000004"]
+			id: "1600000000000005"
+			rewards: [{
+				count: 50
+				id: "1934A3394F4A8074"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000005"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:seraph"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1600000000000008"
+				"2836C9A14360D4EA"
+			]
+			dependency_requirement: "one_completed"
+			id: "1600000000000009"
+			rewards: [{
+				id: "218C747EC23AADD8"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000009"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:fallen_cherub"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1600000000000008"
+				"373744259B4E6ABB"
+			]
+			dependency_requirement: "one_completed"
+			id: "7F5FF1F5DFBA6C9F"
+			rewards: [{
+				id: "672D57E2FB400B79"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "61022B238B6B7EC7"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:arch_fallen"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1600000000000012"
+				"2836C9A14360D4EA"
+			]
+			dependency_requirement: "one_completed"
+			id: "1600000000000013"
+			rewards: [{
+				id: "688E1D4B9A4BC569"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000013"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:staff_officer"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1600000000000016"]
+			id: "1600000000000017"
+			rewards: [{
+				count: 50
+				id: "2F41C17AA203DEAE"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000017"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:divine_tengu"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -3.125d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1600000000000009"]
+			id: "160000000000000A"
+			rewards: [{
+				id: "4F801842A39084A8"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "200000000000000A"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:fallen_seraph"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"7F5FF1F5DFBA6C9F"
+				"1600000000000009"
+				"2836C9A14360D4EA"
+			]
+			dependency_requirement: "one_completed"
+			id: "11916AF387343DDD"
+			rewards: [{
+				id: "6EE4F0AD9ED95126"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "27225F32B860D53B"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:fallen_lord"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1600000000000013"]
+			id: "1600000000000014"
+			rewards: [{
+				count: 50
+				id: "268ACAAF57B069C3"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2000000000000014"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:mystic_angel"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"11916AF387343DDD"
+				"160000000000000A"
+			]
+			dependency_requirement: "one_completed"
+			id: "212FEA2BD03C64FF"
+			rewards: [{
+				count: 50
+				id: "6ACCEEBF94ABAFD1"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7764153842BB8FE0"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:fallen"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+	]
+}

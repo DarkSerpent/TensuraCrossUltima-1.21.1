@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_trnightmare_body_double"
+	group: "5B307D448551FC61"
+	id: "7A5F4DDC42D270DF"
+	order_index: 40
+	quest_links: [ ]
+	quests: [
+		{
+			id: "638FD6DA79BAC2C0"
+			invisible: true
+			rewards: [{
+				id: "008237C8965D50B5"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "5CE1653C1EEA3CF8"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:body_double"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"638FD6DA79BAC2C0"
+				"22FABDCC57FBFB71"
+			]
+			id: "1F7A9872A53986DE"
+			rewards: [{
+				id: "71DEB6265416B456"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "4B990F6F529217C4"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:parallel_existence"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F7A9872A53986DE"]
+			id: "36D168CAC3CAB896"
+			rewards: [{
+				id: "5B5170AF0D76B4C3"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "22F51983DBBFE625"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:einherjar"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["36D168CAC3CAB896"]
+			id: "688F2A68C5E58D14"
+			rewards: [{
+				count: 50
+				id: "40EBC1DBDF7204CE"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "4F589F14FF0EFA5B"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:manas"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+}

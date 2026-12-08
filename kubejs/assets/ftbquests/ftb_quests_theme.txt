@@ -1,0 +1,259 @@
+[*]
+background: tensuracrossultima:textures/default.png; tint=#CCdedcdc
+quest_view_border: white
+
+
+[2C04AFD8A4D7CF3A]
+background: tensuracrossultima:textures/background_main.png; tint=#CC919191
+
+[2BBC871DFBFF362A]
+background: tensuracrossultima:textures/background_main_2.png; tint=#CC919191
+
+[74DEA9135A46D849]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[1C09D62FA4B93049]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[54EF69944E329DA4]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[138AE138C110958A]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[30F7D2EF2A83E38B]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[48E816F891BBDE3E]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[2EE38870DA1945B2]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[14E5090A01AEC2FA]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[6F9C41A7DCE390E6]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[0C8723B2296CE37A]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[712F61A43FE01479]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[0C9F894912C1E393]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[3CA1011A043B899A]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[18768EDBAFB9A7AA]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[1A00000000000004]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[1A00000000000003]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[1A00000000000001]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[45747C88D8F7018C]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[7FD6B458D4EA3E79]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[1A00000000000002]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[1A00000000000006]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[4CBE4048C2E3ECF6]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[4946C75884CFAC6C]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[1AB6CF1961BD16B4]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[7C62ED741699AF65]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+
+[09FB72D02BEBD3FF]
+background: tensuracrossultima:textures/ancient_city.png; tint=#CC919191
+
+[7009AB611A9B9695]
+background: tensuracrossultima:textures/eternal_starlight.png; tint=#CC919191
+
+[513BB77C7DF728FC]
+background: tensuracrossultima:textures/chrono_dawn.png; tint=#CC919191
+
+[17DCF3A12AFEBE80]
+background: tensuracrossultima:textures/elf.png; tint=#CC919191
+
+[26B4FAB11179804C]
+background: tensuracrossultima:textures/labyrinth.png; tint=#CC919191
+
+[38013966635D626A]
+background: tensuracrossultima:textures/twilight_b.png; tint=#CC919191
+
+[454912A0225B6F7D]
+background: tensuracrossultima:textures/background.png; tint=#CC919191
+
+[1CB35B8669DBFB31]
+background: tensuracrossultima:textures/hell.png; tint=#CC919191
+
+[6D1E113C31F1CFA9]
+background: tensuracrossultima:textures/nature.png; tint=#CC919191
+
+[14BF51BFB46DA4DD]
+background: tensuracrossultima:textures/fdboss.png; tint=#CC919191
+
+[375717A5BF4D8218]
+background: tensuracrossultima:textures/icefire.png; tint=#CC919191
+
+[63D77F4F95DC09D3]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[2683027D36DF5680]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[6A23E206B99A9E46]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[492E5646CDAF17C4]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[2247CAA96E890260]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[7E25CF6B004D20AC]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[60A416580A6A4282]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+// Pixel-art chapter backgrounds (2026-11-27)
+
+[2CCC1E9E4F4983C3]
+background: tensuracrossultima:textures/chapter/tutorials.png; tint=#CC919191
+
+[354AEEAF0EC057C7]
+background: tensuracrossultima:textures/chapter/skill_science.png; tint=#CC919191
+
+[421FD3DF8E542AD7]
+background: tensuracrossultima:textures/chapter/adventurer_guild.png; tint=#CC919191
+
+[285718CB3FF7DCFF]
+background: tensuracrossultima:textures/chapter/dwargon_stall.png; tint=#CC919191
+
+[48AE40164BCB0C62]
+background: tensuracrossultima:textures/chapter/ten_floor_dungeon.png; tint=#CC919191
+
+[1D40A497A625C53B]
+background: tensuracrossultima:textures/chapter/otherworld_adventures.png; tint=#CC919191
+
+[29FF263F541CEA40]
+background: tensuracrossultima:textures/chapter/disaster_commissions.png; tint=#CC919191
+
+[3E1D1380BCF77B3C]
+background: tensuracrossultima:textures/chapter/dawn_of_chaos.png; tint=#CC919191
+
+[1D140D9D2A18ECED]
+background: tensuracrossultima:textures/chapter/gourmet.png; tint=#CC919191
+
+[683C492B98C2B1F8]
+background: tensuracrossultima:textures/chapter/food.png; tint=#CC919191
+
+[07227A033A94E793]
+background: tensuracrossultima:textures/chapter/fishing.png; tint=#CC919191
+
+[525656712386F63B]
+background: tensuracrossultima:textures/chapter/botania.png; tint=#CC919191
+
+[2710BE0BC28D5C9C]
+background: tensuracrossultima:textures/chapter/create.png; tint=#CC919191
+
+[12C20BBD612B9A6F]
+background: tensuracrossultima:textures/chapter/apotheosis.png; tint=#CC919191
+
+[29056B535C4654A3]
+background: tensuracrossultima:textures/chapter/astral_sorcery.png; tint=#CC919191
+
+[0E21FB2EFB41A583]
+background: tensuracrossultima:textures/chapter/minecolonies.png; tint=#CC919191
+
+[4A202DFD428CA135]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[4F5FBFBEC827A6C4]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[402181A0B4755C65]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[197956332DCF8B54]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[2123541123E2F5E9]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[4D2E8BE3726CF4F8]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[23D9764FEF6172F6]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[27B5DF0517A29E30]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[422170F198AD5586]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[11485832CCE7E80C]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[7A5F4DDC42D270DF]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[194F0A5D005FEF83]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[7FFF66EB750C8371]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[591E1A74C6C22EAA]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[783D17D35F4281AB]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[5F93FBD4F85AB7E1]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[3D0904EAC586E612]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[546B99647F3278FB]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[441CDAB785BDC337]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[6D5F3E65B3DD1BDF]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[681722B7D178CBDC]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[45B07B837EB9D4B6]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
+[3EC0EAA2BB08D0DC]
+background: tensuracrossultima:textures/background_post_game.png; tint=#CC919191

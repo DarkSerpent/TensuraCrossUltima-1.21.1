@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_trarcane_lesser_fairy"
+	group: "5B307D448551FC61"
+	id: "27B5DF0517A29E30"
+	order_index: 37
+	quest_links: [ ]
+	quests: [
+		{
+			id: "53610596FC178A3E"
+			invisible: true
+			rewards: [{
+				id: "56D253EEF9957042"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7BB6AA73F8EFE60B"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:lesser_fairy"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"53610596FC178A3E"
+				"59345C1492484216"
+			]
+			id: "4202C43F2219DA64"
+			rewards: [{
+				id: "149701271E42D25A"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "220CA198D34857BD"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:fairy"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4202C43F2219DA64"
+				"59345C1492484216"
+			]
+			dependency_requirement: "one_completed"
+			id: "4D0123F821F6EF96"
+			rewards: [{
+				id: "1FC03D8DD5F7BEFF"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7E9CE99BF0610F32"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:fairy_lord"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4D0123F821F6EF96"]
+			id: "264A41B4306DA05E"
+			rewards: [{
+				count: 50
+				id: "383B34F64E7FC66F"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2CC956ED436AACB0"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:fairy_queen"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+}

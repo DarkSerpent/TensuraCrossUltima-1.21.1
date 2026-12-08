@@ -1,0 +1,40 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_trnightmare_otsutsuki"
+	group: "5B307D448551FC61"
+	id: "6D5F3E65B3DD1BDF"
+	order_index: 49
+	quest_links: [ ]
+	quests: [{
+		id: "3E2ADD4A76EE7D64"
+		invisible: true
+		rewards: [{
+			count: 50
+			id: "03CC3E0650E90551"
+			item: {
+				count: 1
+				id: "tensura:gold_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			checkInterval: 60
+			exactMatch: false
+			id: "7CE48A94B30BEEE6"
+			nbt: {
+				ManasCoreStorage: {
+					manascore_registry_storage: [{
+						manascore_registry_storage_id: "manascore_race:race_storage"
+						race_key: {
+							race: "trnightmare:otsutsuki"
+						}
+					}]
+				}
+			}
+			type: "playernbtftb:player_nbt"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

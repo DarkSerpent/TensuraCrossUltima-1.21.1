@@ -1,0 +1,106 @@
+{
+	icon: {
+		id: "tensura:pouch_d"
+	}
+	id: "6BA2368BB6FDD3D1"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{
+			count: 50
+			id: "2AF732289010B03D"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "389714317AC867C6"
+			item: { count: 1, id: "tensura:silver_coin" }
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "326DEEA6813DF7C4"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "30A070CF092D8BD0"
+			item: {
+				count: 1
+				id: "tensura:cooked_spear_toro_meat"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "6D869BD21FAFF152"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 8
+			id: "7DFE4FF213D11597"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "66CDF6BBB2BDC1E3"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "70F228E654870F2B"
+			item: {
+				count: 1
+				id: "tensura:low_quality_magic_crystal"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "15DB9DD5E169F265"
+			item: {
+				count: 1
+				id: "tensura:magic_ore_shard"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "074F23A2B9A5F7FE"
+			item: {
+				count: 1
+				id: "tensura:low_potion"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 4
+			id: "5A9CC862B709B8C4"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 6.0f
+		}
+	]
+	use_title: true
+}

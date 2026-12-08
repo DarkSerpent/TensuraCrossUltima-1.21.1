@@ -1,0 +1,885 @@
+{
+	autofocus_id: "7ECE504B19A06BA0"
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "post_game"
+	group: "3535525D866EB536"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "3EC0EAA2BB08D0DC"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5DED91157DA1F45C"]
+			hide_until_deps_complete: true
+			id: "7ECE504B19A06BA0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6ABDB27B87280717"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+				{
+					command: "/rtitle grant {p} \"&e[Transcendent]\" desc Reached 5,000,000 existence points and stepped beyond the summit of mortal power."
+					exclude_from_claim_all: true
+					id: "1A13172C8F6D470D"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				existence: "MAX_EP"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/ep.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "168382935F3F9A0C"
+				type: "tensura_ftb:existence_value"
+				value: 5000000L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "524278BA8D2AB540"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70AEE9AF55DC1EF1"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				existence: "MAX_EP"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/ep.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2F9388950563B46B"
+				type: "tensura_ftb:existence_value"
+				value: 10000000L
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["524278BA8D2AB540"]
+			id: "09BB7E0AA0AA0120"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4BE7C93FE49BA9ED"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				existence: "MAX_EP"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/ep.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2F9EA809F8A8802F"
+				type: "tensura_ftb:existence_value"
+				value: 25000000L
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09BB7E0AA0AA0120"]
+			id: "727FAE6A2E606442"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "781448E4B0ECD31F"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				existence: "MAX_EP"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/ep.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4B7B75F860890D93"
+				type: "tensura_ftb:existence_value"
+				value: 35000000L
+			}]
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["727FAE6A2E606442"]
+			id: "3BD1AE1D021BE31F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "46A1E4A1802AFAB2"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+				{
+					command: "/rtitle grant {p} \"&6[Rival of True Dragons]\" desc Reached 50,000,000 existence points, a power to rival the True Dragons."
+					exclude_from_claim_all: true
+					id: "3312814DF578D8ED"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				existence: "MAX_EP"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/ep.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "0050E34F323B0EF9"
+				type: "tensura_ftb:existence_value"
+				value: 50000000L
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BD1AE1D021BE31F"]
+			id: "25FD441190ACC7A9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "224E4B62E47BE022"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				existence: "MAX_EP"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/ep.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "14D57CD8C8F1B0E4"
+				type: "tensura_ftb:existence_value"
+				value: 75000000L
+			}]
+			x: 21.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["25FD441190ACC7A9"]
+			id: "05C338667FC5FB8E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5ABAADB792B043D3"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+				{
+					count: 100
+					id: "0A02EE1D332B333C"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+				{
+					command: "/rtitle grant {p} \"&6[Apotheosized]\" desc Reached 100,000,000 existence points and attained apotheosis."
+					exclude_from_claim_all: true
+					id: "0231C49FFC6AE0E5"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.25d
+			tasks: [{
+				existence: "MAX_EP"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/ep.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6CB026A0EED966B0"
+				type: "tensura_ftb:existence_value"
+				value: 100000000L
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "7E09B04DF52B1617"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 10
+				id: "456303569B6F2B16"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					entity: "trnightmare:fat_albion"
+					icon: {
+						id: "minecraft:fire_charge"
+					}
+					id: "49AF1905435354C1"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "trnightmare:slim_albion"
+					icon: {
+						id: "minecraft:blaze_rod"
+					}
+					id: "18028B4B96F26ACB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.68d
+			y: -2.12d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "62D37777FA50595D"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 10
+				id: "08BDEA73C6D836A7"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:hendrickson"
+				icon: {
+					id: "trnightmare:grey_demon_blood"
+				}
+				id: "10F6D7D3388B6BC5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.55d
+			y: -3.4d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "3990443F0D8FA442"
+			rewards: [{
+				count: 10
+				id: "4E927DEE47AF4800"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "trnightmare:king_of_this_world"
+				criterion: ""
+				icon: {
+					id: "minecraft:golden_helmet"
+				}
+				id: "1D71AF193DF8078A"
+				type: "advancement"
+			}]
+			x: 1.02d
+			y: -4.13d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "14102D797C9A6A91"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 10
+				id: "1DD15CA5BFA4FC06"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:baruja"
+				icon: {
+					id: "trnightmare:demon_heart"
+				}
+				id: "6214C5ACECB24E7E"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.68d
+			y: -4.19d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "2D540CDCD2114DBB"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 10
+				id: "17C45B99D761AE0F"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:derieri"
+				icon: {
+					id: "minecraft:lily_of_the_valley"
+				}
+				id: "7F6E3D992E3904B1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.27d
+			y: -3.59d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "56B21E123D66A0C8"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 10
+				id: "4BA65214AE931132"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:grayroad"
+				icon: {
+					id: "minecraft:clock"
+				}
+				id: "6A5B6CA7F23E31C2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: -2.41d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "2DFDDE951924FB8A"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 10
+				id: "76ACDE9D9FDA995E"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:galand"
+				icon: {
+					id: "trnightmare:galand_halberd"
+				}
+				id: "552CD832E6D3B077"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.16d
+			y: -0.85d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "11804ABFAED4914F"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 10
+				id: "5E5DA213DB2283C5"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:fraudrin"
+				icon: {
+					id: "minecraft:writable_book"
+				}
+				id: "06B5D11FA09CF0FA"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.16d
+			y: 0.85d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "4A24D628D724C015"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "414172F094B3B8C4"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 10
+					id: "03113B883C859B1E"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:drole"
+				icon: {
+					id: "minecraft:pointed_dripstone"
+				}
+				id: "476B3E68A5F5E1CA"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: 2.41d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "692D030846D6A8B2"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "34C01B5F355CA022"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 10
+					id: "477E819B4559F614"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:sentient_boss_frey"
+				icon: {
+					id: "minecraft:phantom_membrane"
+				}
+				id: "71BD63743A46EEA5"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.27d
+			y: 3.59d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "1F11EA0E9340198F"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "156D094F3EC8D3FA"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 10
+					id: "17C7D27FCD063312"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:sentient_boss_agera"
+				icon: {
+					id: "minecraft:netherite_sword"
+				}
+				id: "23C3B3AE685FE4A1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.68d
+			y: 4.19d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "3556227F0C4A5733"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2BD0CFF9625C245A"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 10
+					id: "24DBEB0C4F931287"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "trnightmare:dragon_slayer/dragon_slayer"
+				criterion: ""
+				icon: {
+					id: "trnightmare:fire_slayer_tome"
+				}
+				id: "416A12541CC24875"
+				type: "advancement"
+			}]
+			x: 1.02d
+			y: 4.13d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "66CE134A74C3645C"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "605A68A0A68E2B29"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 10
+					id: "791FE404C5DAA6A8"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:lich_of_gehenna"
+				icon: {
+					id: "minecraft:soul_lantern"
+				}
+				id: "7B59781AF152A822"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.55d
+			y: 3.4d
+		}
+		{
+			dependencies: ["7ECE504B19A06BA0"]
+			id: "4F99FB1EF0B7EB1C"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0CE6C755A16497B3"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 30
+					id: "34E361178FB3ED80"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				entity: "trnightmare:sentient_boss_gii_crimson"
+				icon: {
+					id: "minecraft:crimson_fungus"
+				}
+				id: "578C92281352E546"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.68d
+			y: 2.13d
+		}
+		{
+			dependencies: ["524278BA8D2AB540"]
+			id: "5CF33F7F61EAFDC0"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "35C6580440AB657B"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 50
+					id: "57E1033870CFE7AB"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:sentient_boss_rimuru_demon_lord"
+				icon: {
+					id: "minecraft:slime_ball"
+				}
+				id: "371E3FD45BA41B6F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["524278BA8D2AB540"]
+			id: "362BDFF4BFE79136"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "744FD8F359A22955"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 50
+					id: "7B08BEA3F5EEAD8F"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:void_serpent"
+				icon: {
+					id: "tensura:element_core_space"
+				}
+				id: "7489738AB97474FF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["09BB7E0AA0AA0120"]
+			id: "3F6F09DC13856565"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "35DC6421D3EBF5B5"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 50
+					id: "51E3F09E9EE277E2"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:drago_warden"
+				icon: {
+					id: "trnightmare:elder_essence"
+				}
+				id: "29C0FC039EBF138A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["727FAE6A2E606442"]
+			id: "0145D561D52383F5"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "539A796D25D83606"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 50
+					id: "27C68A80C5E5E60E"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:sentient_boss_veldora"
+				icon: {
+					id: "tensura:element_core_wind"
+				}
+				id: "08145D3B50C482AD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3BD1AE1D021BE31F"]
+			id: "7497250DE620C7E2"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C7D27D9E1C69D94"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 50
+					id: "513D20D4A5FB7CB5"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:sentient_boss_velzard"
+				icon: {
+					id: "tensura:element_core_water"
+				}
+				id: "558FF6B1CB94D518"
+				type: "kill"
+				value: 1L
+			}]
+			x: 18.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3BD1AE1D021BE31F"]
+			id: "39033D022AE0238D"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "42DF82CF057A4BD1"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 50
+					id: "1B40B01EC3182915"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:sentient_boss_velgrynd"
+				icon: {
+					id: "tensura:element_core_fire"
+				}
+				id: "7DDC19B9AD2F6833"
+				type: "kill"
+				value: 1L
+			}]
+			x: 18.0d
+			y: 2.5d
+		}
+	]
+}

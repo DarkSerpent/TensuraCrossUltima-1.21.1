@@ -1,0 +1,165 @@
+[ULTIMATE_SKILLS]
+	#Enable ultimate skill unlock requirements (mastered prerequisites, EP, Awakened). DEFAULT: true
+	requirementsEnabled = true
+
+[CHATEVENTS]
+	#Are chat events enabled? DEFAULT: true
+	chatEvents = false
+	#Players needed on the server to enable this event? Default: 6
+	PlayersNeeded = 6
+	#COMMON Tier Wins Required DEFAULT: 2
+	PlayersWinCommon = 2
+	#UNCOMMON Tier Wins Required DEFAULT: 8
+	PlayersWinUnCommon = 8
+	#RARE Tier Wins Required DEFAULT: 16
+	PlayersWinRARE = 16
+	#EPIC Tier Wins Required DEFAULT: 25
+	PlayersWinEPIC = 25
+	#LEGENDARY Tier Wins Required DEFAULT: 30
+	PlayersWinLEGENDARY = 30
+	#How many Mins before the checks are done?
+	INTERVAL_MINS = 15
+	#Answer timeout in seconds
+	ANSWER_TIMEOUT = 30
+	#QnA questions, one per entry, format 'question|answer' (answer lowercase). DEFAULT: built-in trivia list
+	questions = ["How did Goku defeat Master Carrot?|moon", "What is Goku's biological Mother's name?|gine", "What is the name of Goku's wife?|chi chi", "Which character is Uub a reincarnation of?|buu", "Who is the 7th God of Destruction?|beerus", "Who is God of Destruction in Universe 6?|champa", "What is Vegeta's brother name?|tarble", "What Universe is Jiren in?|11", "Who is Trunk's mother?|bulma", "What is the business Bulma helps develop for?|capsule corp", "What is the name of Goku's father?|bardock", "What planet are Saiyans originally from?|sadala", "What is Gohan's daughter's name?|pan", "Who trained Goku as a child?|roshi", "What is the name of Vegeta's home planet?|vegeta", "Who is the Supreme Kai of Universe 7?|shin", "What transformation comes after Super Saiyan 2?|super saiyan 3", "What is the name of Beerus's angel?|whis", "Who killed Krillin causing Goku to go Super Saiyan?|frieza", "What form does Goku use Ultra Instinct in?|mastered ultra instinct", "What is Rimuru's human name before reincarnation?|satoru mikami", "What is the name of the Great Sage skill Rimuru has?|great sage", "What is the name of Rimuru's unique skill that copies abilities?|predator", "What type of creature does Satoru reincarnate as?|slime", "Who is the Storm Dragon that names Rimuru?|veldora", "What is the name of the nation Rimuru founds?|tempest", "What is the forest called where Rimuru first wakes up?|jura forest", "What is the name of Rimuru's secretary?|shion", "Who is the first goblin Rimuru names?|rigurd", "What race is Benimaru?|ogre", "What title does Rimuru earn after defeating Charybdis?|great demon lord", "What is the name of the demon lord who first recognizes Rimuru?|milim", "What is Milim's unique monster class?|dragonoid", "Which Demon Lord orchestrated a plot to eliminate Rimuru?|clayman", "What skill does Rimuru awaken after becoming a Demon Lord?|raphael", "What is the name of the nation of dwarves?|dwargon", "Who is the king of dwargon?|gazel dwargo", "What is the name of Rimuru's evolved form?|demon lord", "What is the name of the organization of Demon Lords?|octagram", "Who is Veldora's sister?|velzard"]
+
+[TITLESSystem]
+	#Maximum number of title synergies that can be active simultaneously. DEFAULT: 3
+	maxActiveSynergies = 3
+	#Maximum number of titles that can be active simultaneously. DEFAULT: 10
+	maxTitleSlots = 10
+	#Number of resets to gain more slots. DEFAULT: 2
+	resets_per_slot = 2
+	#Number of base slots you have before the Resets Per Slots. DEFAULT: 3
+	base_slots = 3
+
+[BANKING]
+	#Show the Ultimate Banking System popup alert when a mob drops cash. DEFAULT: true
+	mobCashDropAlerts = false
+	#Show the Ultimate Banking System 'Balance' popup on every account gain/loss (auto-pickup makes this per-kill spam). DEFAULT: false
+	balanceChangeAlerts = false
+
+[ENGRAVING]
+	#Enable replacing natural Rare/Epic engraving rolls with Elite Tensura custom engravings. DEFAULT: true
+	enabled = false
+	#Percent chance a natural Rare/Epic engraving roll is replaced by a custom engraving. DEFAULT: 25.0
+	replaceChance = 25.0
+	#Enable the cursed engravings (strong buff + real drawback): both acquisition paths — native curse-roll substitution and forge critical outcomes. DEFAULT: true
+	cursedEnabled = false
+	#Percent of Tensura's native curse rolls substituted with an Elite Tensura cursed engraving. DEFAULT: 50.0
+	cursedSubstituteChance = 50.0
+	#Percent chance a forge craft whose quality roll fired at least one critical upgrade also gains a cursed engraving. DEFAULT: 15.0
+	cursedForgeCritChance = 15.0
+
+[PVP]
+	#Block EP transfer on player-vs-player kills: killer gains no EP, victim loses no EP/soul points. PvE deaths are unaffected. DEFAULT: true
+	blockEpTransfer = false
+
+[DEATHRECAP]
+	#Show a damage recap panel on the death screen: the last few hits taken, with what the damage event chain did to each. DEFAULT: true
+	enabled = false
+	#How many recent damage instances to keep per player. DEFAULT: 8
+	historySize = 8
+
+[BOSS_CONTRIBUTION]
+	#Send the live boss-contribution HUD panel (your damage + share vs the top three) to contributors during calamities, nation raids and finale sieges. DEFAULT: true
+	enabled = false
+	#Ticks between contribution updates, clamped to 1-120 (the client drops the panel 120 ticks after the last update). All three events only check once a second, so the effective cadence is the next multiple of 20 at or above this value. DEFAULT: 40
+	intervalTicks = 40
+
+[CHRONICLE]
+	#Enable the server chronicle feed (Codex Events tab): world-firsts, wars, calamities, awakenings, nation lifecycle, season closes, Walpurgis motions. DEFAULT: true
+	enabled = false
+	#Maximum feed entries kept in the world save; the oldest is evicted past the cap. DEFAULT: 150
+	maxEntries = 150
+
+[PROCLAMATIONS]
+	#Enable /etproclaim — players pay to push a message into the chronicle feed, the Voice banner and Discord. DEFAULT: true
+	enabled = false
+	#Fee in whole dollars, charged from the poster's own bank. 0 = free (and works without Ultimate Banking System installed). DEFAULT: 10000
+	feeDollars = 10000
+	#Hours a player must wait between proclamations (game time — survives restarts). 0 or less = no cooldown. DEFAULT: 6
+	cooldownHours = 6
+	#Maximum message length in characters after formatting codes are stripped. 0 or less = no cap. DEFAULT: 200
+	maxLength = 200
+	#Restrict proclamations to nation sovereigns. DEFAULT: false
+	sovereignsOnly = false
+	#Also announce each proclamation as a Voice of the World banner (still subject to the Voice system's own enableWorldEvents). DEFAULT: true
+	announceVoice = false
+	#Also post each proclamation to the Discord WORLD webhook. DEFAULT: true
+	announceDiscord = false
+
+[AETHERFORGED_PLATE]
+	#Max damage reduction % from wearing the full 4-piece Aetherforged Plate set, scaled by wearer EP up to Refs.ultimateUnlockEPCost (linear ramp, 0% at 0 EP to this value at ultimateUnlockEPCost+). DEFAULT: 25.0
+	maxReductionPercent = 25.0
+
+[CRATES]
+	#Enable crate pity: at most N opens of one crate without a reward at/above pityFloor — the Nth consecutive dry open rolls only from that pool. DEFAULT: true
+	pityEnabled = false
+	#Rarity that counts as a pity hit and forms the forced pool. One of COMMON, UNCOMMON, RARE, EPIC, LEGENDARY. DEFAULT: RARE
+	pityFloor = "RARE"
+	#Per-crate hard pity thresholds as crateId=N pairs. 0 disables pity for that crate. Rare/Elite default off — their natural Rare+ rate (29% / 62%) makes a guarantee meaningless. DEFAULT: common=15,rare=0,elite=0
+	pityThresholds = "common=15,rare=0,elite=0"
+	#Threshold for any crate id not listed in pityThresholds. 0 disables. DEFAULT: 10
+	pityDefaultThreshold = 10
+	#Minimum reward rarity for totem particles + level-up sound at the crate block. DEFAULT: RARE
+	fxFloor = "RARE"
+	#Minimum reward rarity for a firework burst at the crate block. DEFAULT: EPIC
+	fireworkFloor = "EPIC"
+
+[NAMEPLATE]
+	#Master switch for showcase titles (the line above player nameplates and the tab-list suffix). DEFAULT: true
+	enabled = false
+	#Draw each player's showcase title as a line above their nameplate. DEFAULT: true
+	nameplate = false
+	#Append the showcase title after the name in the tab list: Name [Title]. DEFAULT: true
+	tabList = false
+	#Scale of the nameplate title line relative to the name text. DEFAULT: 0.85
+	nameplateScale = 0.85
+
+[SCHEDULES]
+	#Master switch for /etadmin schedule. Off: nothing fires; the list can still be edited. DEFAULT: true
+	enabled = false
+	#Minutes before a scheduled event to announce it. DEFAULT: 10
+	announceLeadMinutes = 10
+	#Announce upcoming scheduled events through the Voice of the World banner. DEFAULT: true
+	announceVoice = false
+	#Announce upcoming scheduled events (and skipped fires) on the Discord WORLD webhook. DEFAULT: true
+	announceDiscord = false
+
+[WORLD_LEDGER]
+	#Master switch for the World Ledger (server-wide lifetime counters with tier rewards). Off: no polling, no Codex Stats group, /etadmin ledger reports disabled. DEFAULT: true
+	enabled = false
+	#Ticks between ledger polls (each poll sums every player's counters). Clamped to >= 200. DEFAULT: 1200
+	pollIntervalTicks = 1200
+	#Minimum Legacy points paid to any contributor with a non-zero count when a tier completes, even if their share rounds to 0. DEFAULT: 1
+	minLegacy = 1
+	#Announce tier completions through the Voice of the World banner. DEFAULT: true
+	announceVoice = false
+	#Announce tier completions on the Discord WORLD webhook. DEFAULT: true
+	announceDiscord = false
+	#Kills tier thresholds. DEFAULT: 10000,100000,1000000
+	killsTiers = "10000,100000,1000000"
+	#Legacy pool split among contributors per kills tier. DEFAULT: 50,150,500
+	killsLegacy = "50,150,500"
+	#Nation-ladder pool split among contributing nations per kills tier (active season only). DEFAULT: 25,75,250
+	killsLadder = "25,75,250"
+	#Calamities-slain tier thresholds. DEFAULT: 10,50,200
+	calamitiesTiers = "10,50,200"
+	#Legacy pool per calamities tier. DEFAULT: 50,150,500
+	calamitiesLegacy = "50,150,500"
+	#Nation-ladder pool per calamities tier. DEFAULT: 25,75,250
+	calamitiesLadder = "25,75,250"
+	#Items-forged tier thresholds. DEFAULT: 500,5000,50000
+	forgeCraftsTiers = "500,5000,50000"
+	#Legacy pool per forge tier. DEFAULT: 50,150,500
+	forgeCraftsLegacy = "50,150,500"
+	#Nation-ladder pool per forge tier. DEFAULT: 25,75,250
+	forgeCraftsLadder = "25,75,250"
+	#Titles-unlocked tier thresholds (sum of every player's earned titles). DEFAULT: 200,1000,5000
+	titlesTiers = "200,1000,5000"
+	#Legacy pool per titles tier. DEFAULT: 50,150,500
+	titlesLegacy = "50,150,500"
+	#Nation-ladder pool per titles tier. DEFAULT: 25,75,250
+	titlesLadder = "25,75,250"

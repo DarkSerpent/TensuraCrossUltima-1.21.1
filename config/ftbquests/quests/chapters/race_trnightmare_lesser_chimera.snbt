@@ -1,0 +1,157 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_trnightmare_lesser_chimera"
+	group: "5B307D448551FC61"
+	id: "591E1A74C6C22EAA"
+	order_index: 43
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1CD6F6AAEEC1E7A7"
+			invisible: true
+			rewards: [{
+				id: "252F3EEE8C071680"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "53FEBF82E446CD47"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:lesser_chimera"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1CD6F6AAEEC1E7A7"
+				"7B14A1F44E3C94C2"
+			]
+			id: "5DCCB1E8089ADD42"
+			rewards: [{
+				id: "71836454CB37E547"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "587E52E68670B24B"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:greater_chimera"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5DCCB1E8089ADD42"
+				"7B14A1F44E3C94C2"
+			]
+			dependency_requirement: "one_completed"
+			id: "428E8D8C4820CA24"
+			rewards: [{
+				id: "5B55B839FFE18D19"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2241BA65DF514B27"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:golden_chimera"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["428E8D8C4820CA24"]
+			id: "61979695BB2BAB38"
+			rewards: [{
+				id: "2DA52E478CD73EA6"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "48DCCBDCA72F061E"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:chimera_lord"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["61979695BB2BAB38"]
+			id: "1B5808CC63129FCA"
+			rewards: [{
+				count: 50
+				id: "79CB637F34DEC76D"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "4C8F4E324494B265"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:divine_chimera"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+	]
+}

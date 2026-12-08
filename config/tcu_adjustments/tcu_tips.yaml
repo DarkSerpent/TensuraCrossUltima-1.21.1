@@ -1,0 +1,52 @@
+# Ultima's Tips! - shown in the bottom-left corner of the world-loading screens.
+#
+# One tip per "- " line under "tips:". Put a tip in double quotes if it contains a colon or a #.
+# Colour and format codes work as in the quest book: &a green, &b aqua, &e yellow, &6 gold, &7 grey, &f white,
+# &l bold, &o italic, &r reset. Write && for a plain ampersand.
+# Each tip is word-wrapped to the panel; about 110 characters fit, and anything longer is cut off with "...".
+# The tips are shuffled for every load and change every 6 seconds. Turn the panel off with ultimaTips = false in
+# tcu_adjustments-common.toml. Edits are picked up the next time a loading screen opens.
+
+tips:
+  # Tensura: Reincarnated
+  - "Press &bB&r to open your Status Menu. It shows your race, EP and skills, and it's where you set your abilities."
+  - "&bZ&r, &bX&r and &bC&r use the abilities in your three slots. Assign them in the Status Menu first!"
+  - "Hold &bLeft Alt&r and press &bZ&r, &bX&r or &bC&r to switch an ability's mode. Some skills do very different things per mode."
+  - "Hold &bCTRL&r and scroll, or press 1-9, to swap between your saved skill hotbars."
+  - "Press &bL&r to use your race's own ability. While riding, it uses your mount's ability instead."
+  - "Your race evolves as you grow stronger. Check the Path of Evolution quest chapters to see what it can become."
+  - "Press &bN&r to name a monster you've tamed or beaten into submission. Named monsters grow far stronger."
+  - "&bShift + N&r lets other players name you: you gain part of their power, but you're bound to them as a subordinate."
+  - "&bMouse 3&r is a combat dodge: a quick leap in any direction to get out of harm's way."
+  - "EP is your Existence Points: a measure of your total strength. Defeating strong foes raises it."
+  - "Gear has EP too. Stronger equipment carries more existence value."
+  - "Great Sage offers you a choice of one Unique Skill from three options at the start. Choose carefully!"
+  - "Spirits can be contracted for their power. Duplicate protection and a pity system make each new spirit count."
+  - "Battlewill is the art of fighting spirit. Train it if magic isn't your path."
+  - "Unique Skills can evolve into Ultimate Skills. Use &b/tcu ultimate progress&r to see which ones you're working towards."
+  - "Your Soul Grade decides how many Ultimate Skills and skill locks you can hold. Check them with &b/tcu slots&r."
+  - "Use &b/tcu soulenergy&r to see your Soul Energy."
+  - "Use &b/tcu awakeningstatus&r to see how close you are to Awakening."
+  - "Skill study books teach skills. Look for them in quests, shops and loot."
+
+  # Tensura Cross Ultima
+  - "Press &bKeypad 3&r to open the Quest Book. Quest progress is your own, even when you're in a team."
+  - "Daily, Weekly and Prestige Quests can be rerolled on a cooldown with &b/tcu reroll&r."
+  - "Prestige lets you start a new life with a head start. Later reincarnations can offer Unique Skill books to choose from."
+  - "Unique Skills lost to prestige aren't wasted: every 3 you didn't lock earn you a bonus Unique Skill study book."
+  - "Eligible Ultimate Skills can wait until you meet their requirements, so a missing requirement doesn't waste them."
+  - "Every &b/tcu&r command also works as &b/tensuracrossultima&r."
+  - "Use your Skill Locks before you prestige: the skills you lock come with you into your next life."
+  - "Use &b/tcu history&r to look back at every Unique Skill you've chosen."
+  - "Missing a title you earned? &b/tcu titles reobtain&r gives back any titles you should have."
+  - "Open the chat and click the scroll at the top right to pick a title to show beside your name."
+  - "Open the chat and click the smiley face at the bottom right for emoji, or the speech bubble for stickers."
+  - "Hold an item and type &e@ITEM&r in chat, or use &b/tcu showitem&r, to show it off to everyone."
+  - "Use &b/tcu welcome&r to read the welcome message again, or turn it on or off for future logins."
+  - "Press &bKeypad 1&r to open your Sophisticated Backpack when you're carrying one."
+  - "Press &bM&r for the world map, &bJ&r to make a waypoint, and &bU&r to see all your waypoints."
+  - "Press &bMouse Button 4&r to ping a spot for your friends with the Ping Wheel."
+  - "Hold &bCaps Lock&r to talk in voice chat. Press &b.&r for its menu and &b'&r to mute your microphone."
+  - "Use &b/whisper&r to send a private message, and &b/block&r to hide a player's chat, voice and stickers."
+  - "Stepping away? Type &b/afk&r so everyone knows you're away."
+  - "Every key can be changed in Options > Controls > Key Binds. The Quest Book has a full keybind guide."

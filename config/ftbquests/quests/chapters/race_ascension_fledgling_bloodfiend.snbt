@@ -1,0 +1,180 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_ascension_fledgling_bloodfiend"
+	group: "5B307D448551FC61"
+	id: "0CC7F2F08BB4673F"
+	order_index: 53
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2DF1A0A882B0502B"
+			invisible: true
+			rewards: [{
+				id: "24E1AF9A6F080D10"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "5F66969891C03D94"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:fledgling_bloodfiend"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2DF1A0A882B0502B"
+				"6A107C8BA6E9F8A7"
+			]
+			id: "79207E975EA14B01"
+			rewards: [{
+				id: "68E4224FB9669709"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "1FF763205621FB47"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:kindred_bloodfiend"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["79207E975EA14B01"]
+			id: "35EA816A654676FD"
+			rewards: [{
+				id: "4AFF91D9BF8C39CE"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "79AD819CD2C551E7"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:blood_noble"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["35EA816A654676FD"]
+			id: "128DA2BA20AEA83C"
+			rewards: [{
+				id: "6A3BE8D2B901CF12"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "300975D4FC793CD7"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:elder_bloodfiend"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["128DA2BA20AEA83C"]
+			id: "23D603A2FF657E7D"
+			rewards: [{
+				id: "61DAF65992D384C7"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "37A0EC58D2BEA9E8"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:progenitor_bloodfiend"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["23D603A2FF657E7D"]
+			id: "69BBCE9D8BF408D4"
+			rewards: [{
+				count: 50
+				id: "66011514B0A1D1DD"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "1F47F3894F8B54D2"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tcu_adjustments:caine"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+	]
+}

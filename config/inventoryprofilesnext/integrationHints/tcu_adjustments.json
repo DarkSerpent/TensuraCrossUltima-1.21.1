@@ -1,0 +1,8 @@
+{
+    "com.tensuracrossultima.adjustments.client.AuctionHouseScreen": {
+        "ignore": true
+    },
+    "com.tensuracrossultima.adjustments.auction.AuctionHouseMenu": {
+        "ignore": true
+    }
+}

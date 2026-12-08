@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {"type": "tide:dimension", "dimensions": ["minecraft:overworld"]},
+    {"type": "tide:fluid", "fluid": "water"},
+    {"type": "tide:above", "y": 40},
+    {"type": "tide:saltwater"},
+    {"type": "tide:found_in", "biomes": ["#minecraft:is_deep_ocean"]}
+  ],
+  "display_data": {"entity": "hybrid_aquatic:hagfish", "roll": -90.0, "x": 0.2, "y": -0.2, "z": 0.08},
+  "fish": "hybrid_aquatic:hagfish",
+  "journal_profile": {
+    "description": "journal.description.hybrid_aquatic.hagfish",
+    "group": "saltwater",
+    "location": "journal.info.location.deep_ocean",
+    "rarity": "uncommon"
+  },
+  "selection_weight": 14.0,
+  "size": {"record_high_cm": 127.0, "typical_high_cm": 55.0, "typical_low_cm": 40.0},
+  "strength": 0.5
+}

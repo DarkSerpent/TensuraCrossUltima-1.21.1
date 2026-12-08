@@ -1,0 +1,350 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_trnightmare_fiend_drake"
+	group: "5B307D448551FC61"
+	id: "194F0A5D005FEF83"
+	order_index: 41
+	quest_links: [ ]
+	quests: [
+		{
+			id: "29F8D12BC4CEE625"
+			invisible: true
+			rewards: [{
+				id: "0D470243C0A26BD5"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "4D79C2F09156D0A2"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:fiend_drake"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"29F8D12BC4CEE625"
+				"6F8AFBC500058CC1"
+			]
+			id: "5D79310EE25AB8CE"
+			rewards: [{
+				id: "42E6B31CFC9BFDDF"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "70C86DCC94570303"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:dread_wyvern"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D79310EE25AB8CE"]
+			id: "14458EB85F405F18"
+			rewards: [{
+				id: "491AF05220C11431"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "553FE45A2656FD3B"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:abyss_scourge"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["14458EB85F405F18"]
+			id: "1F8614B97A2C3D3F"
+			rewards: [{
+				id: "254A8F7D7A54FBCB"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "546886B8CCED85C6"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:abyss_wing"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["14458EB85F405F18"]
+			id: "44F39E2250C78940"
+			rewards: [{
+				id: "73219A9A1F9034D3"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2A490B2609128639"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:shatter_dragon"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["14458EB85F405F18"]
+			id: "4E2453D9C2E3FBD5"
+			rewards: [{
+				id: "5767FE3F873B205E"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "6474C2D98E4603F4"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:lesser_shadow_dragon"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1F8614B97A2C3D3F"]
+			id: "3038C154C884A83B"
+			rewards: [{
+				id: "3A4F674C7E7EF45F"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "27AB5A4C8B527D82"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:infernal_wing"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["44F39E2250C78940"]
+			id: "4A1746D658F2B72A"
+			rewards: [{
+				id: "565E0F02BFCF36C3"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "5F02586AB9249552"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:fracture_dragon"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4E2453D9C2E3FBD5"]
+			id: "2A3D03D7E1FB524D"
+			rewards: [{
+				id: "378E86FAEE05D9C5"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "16E92B09B6A93A55"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:greater_shadow_dragon"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3038C154C884A83B"]
+			id: "1AFF0B3804635E19"
+			rewards: [{
+				count: 50
+				id: "054C63E543EA2222"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "16EDE1304092CA9F"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:burning_emperor_dragon"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4A1746D658F2B72A"]
+			id: "6A54BD434E7CFE64"
+			rewards: [{
+				count: 50
+				id: "7BBB49DB675BAD63"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "555A2248525145C3"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:ruin_dragon"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2A3D03D7E1FB524D"]
+			id: "1D4E941DEDD98B13"
+			rewards: [{
+				count: 50
+				id: "40FA9382344F1B12"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "27934264C0A40794"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:tyrant_shadow_dragon"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+	]
+}

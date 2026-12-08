@@ -1,0 +1,2261 @@
+{
+	autofocus_id: "6AAB6D0E51DB699C"
+	default_hide_dependency_lines: false
+	default_quest_shape: "none"
+	filename: "f"
+	group: "3535525D866EB536"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "354AEEAF0EC057C7"
+	images: [
+		{
+			alpha: 200
+			height: 5.0d
+			image: "tensuracrossultima:textures/ftb/ultimate_skill.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "foxablazeultimate:textures/skill/raphael.png"
+			order: -1
+			rotation: 15.0d
+			width: 1.0d
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			image: "foxablazeultimate:textures/skill/beelzebub.png"
+			order: -1
+			rotation: -15.0d
+			width: 1.0d
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			alpha: 200
+			height: 5.0d
+			image: "tensuracrossultima:textures/ftb/ultimate_skill.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 2.5d
+			y: 19.25d
+		}
+		{
+			height: 1.0d
+			image: "trnightmare:textures/ability/skill/ultimate/uriel_vow.png"
+			order: -1
+			rotation: 15.0d
+			width: 1.0d
+			x: 4.0d
+			y: 18.75d
+		}
+		{
+			height: 1.0d
+			image: "trnightmare:textures/ability/skill/ultimate/mammon.png"
+			order: -1
+			rotation: -15.0d
+			width: 1.0d
+			x: 1.0d
+			y: 18.75d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "27B051980987A3F2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2240D457940CDA34"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			shape: "none"
+			tasks: [{
+				ability: "tensura:thought_acceleration"
+				id: "086CA34EBDE8E20F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.0d
+			y: 0.9107142857142847d
+		}
+		{
+			id: "2B64F0E323A0A8EA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19A88F8D8B7BAF62"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			shape: "none"
+			tasks: [{
+				ability: "tensura:all_seeing_eye"
+				id: "605BB8CE7E9D8DAC"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 0.9107142857142847d
+		}
+		{
+			id: "6AAB6D0E51DB699C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "230F26C025BCC1A8"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			shape: "none"
+			tasks: [{
+				ability: "tensura:magic_sense"
+				id: "0BD1E8126EA35446"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.0d
+			y: 0.9107142857142847d
+		}
+		{
+			id: "4EBF53A4AA4745EE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62877D797C9EF6F0"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				ability: "tensura:strengthen_body"
+				id: "267421BA96958249"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 0.9107142857142847d
+		}
+		{
+			id: "7E1113BE834689B3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61CC668DF06CB619"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				ability: "tensura:water_current_control"
+				id: "2AFBFA8618F45B16"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.0d
+			y: 0.9107142857142847d
+		}
+		{
+			id: "5C9134F3F3AA5C2F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "734855FB6FA90A4C"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				ability: "tensura:gravity_flight"
+				id: "164F8A8F1602D8E2"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 0.9107142857142847d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbfiltersystem:textures/gui/sprites/info.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.7d
+			id: "56E588F1D2BA7A06"
+			shape: "circle"
+			tasks: [{
+				id: "3E8526AA7A0D5260"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			id: "2F5EA5DA32178D88"
+			rewards: [{
+				command: "/rtitle grant {p} \"&9[Sage's Chosen]\" desc Learned the Unique Skill Great Sage."
+				exclude_from_claim_all: true
+				id: "17976935A6F0A25A"
+				permission_level: 4
+				type: "command"
+			}]
+			tasks: [{
+				ability: "tensura:great_sage"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensura:textures/skill/unique/great_sage.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "67FCFC0039B6E85E"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 6.5d
+		}
+		{
+			id: "6190955DF040A782"
+			tasks: [{
+				ability: "tensura:degenerate"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensura:textures/skill/unique/degenerate.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "267AC349E4957A83"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2F5EA5DA32178D88"
+				"6190955DF040A782"
+			]
+			id: "7A20976135887AD4"
+			rewards: [{
+				command: "/rtitle grant {p} \"&6[Raphael's Vessel]\" desc Learned the Ultimate Skill Raphael."
+				exclude_from_claim_all: true
+				id: "0D7E2C3522E44963"
+				permission_level: 4
+				type: "command"
+			}]
+			tasks: [{
+				ability: "foxablazeultimate:raphael"
+				id: "5EDB506C3978415E"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 7.5d
+		}
+		{
+			id: "6DDAA9E2E512CA5C"
+			tasks: [{
+				ability: "tensura:merciless"
+				id: "0366407DAEA52AB1"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 6.5d
+		}
+		{
+			id: "6FDBD38851854574"
+			tasks: [{
+				ability: "tensura:gluttony"
+				id: "428601AC02A9097F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"6DDAA9E2E512CA5C"
+				"6FDBD38851854574"
+			]
+			id: "17D5656DDF929E02"
+			rewards: [{
+				command: "/rtitle grant {p} \"&6[Gluttonous Sovereign]\" desc Learned the Ultimate Skill Beelzebub."
+				exclude_from_claim_all: true
+				id: "79C23B44A60AAB24"
+				permission_level: 4
+				type: "command"
+			}]
+			tasks: [{
+				ability: "foxablazeultimate:beelzebuth"
+				id: "202B22013E892062"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7A20976135887AD4"]
+			id: "611D3F3AB58223FA"
+			tasks: [{
+				ability: "tensura:infinity_prison"
+				id: "6ACC98FE9A246616"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["611D3F3AB58223FA"]
+			id: "413526DA9AF92A22"
+			rewards: [{
+				command: "/rtitle grant {p} \"&6[Lord of Vows]\" desc Learned the Ultimate Skill Uriel, Lord of Vows."
+				exclude_from_claim_all: true
+				id: "52A7997972EDE970"
+				permission_level: 4
+				type: "command"
+			}]
+			tasks: [{
+				ability: "foxablazeultimate:uriel"
+				id: "1029432E17D0205D"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 7.5d
+		}
+		{
+			id: "52618536396B39A0"
+			tasks: [{
+				ability: "tensura_tno:human_form"
+				id: "515C2D137A37C2BB"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7A20976135887AD4"]
+			id: "05966C3C01F23D2A"
+			shape: "diamond"
+			tasks: [{
+				id: "32BC70419875366D"
+				item: { count: 1, id: "foxablazeultimate:wisdom_crystal" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["17D5656DDF929E02"]
+			id: "15009A4C69307199"
+			shape: "diamond"
+			tasks: [{
+				id: "6909C8C7E6817EA4"
+				item: { count: 1, id: "foxablazeultimate:gluttony_crystal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["413526DA9AF92A22"]
+			id: "2515FE33D75FECAB"
+			shape: "diamond"
+			tasks: [{
+				id: "77F2D904A55EB031"
+				item: { count: 1, id: "foxablazeultimate:covenant_crystal" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 8.5d
+		}
+		{
+			id: "01A2A02A26E4E44E"
+			tasks: [{
+				ability: "tensura:wind_domination"
+				id: "6BAF95111082866A"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			id: "182068714BF79ADB"
+			tasks: [{
+				ability: "tensura:wind_manipulation"
+				id: "7C561D6C9B473D39"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"01A2A02A26E4E44E"
+				"182068714BF79ADB"
+			]
+			dependency_requirement: "one_completed"
+			id: "7C0112271677EE1D"
+			rewards: [{
+				command: "/rtitle grant {p} \"&6[Storm Dragon's Vessel]\" desc Learned the Ultimate Skill Veldora, Lord of Storm."
+				exclude_from_claim_all: true
+				id: "1240E42B0E11BDAD"
+				permission_level: 4
+				type: "command"
+			}]
+			tasks: [{
+				ability: "foxablazeultimate:veldora"
+				id: "7907BAE99911B66D"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			id: "033E7759B64F002C"
+			tasks: [{
+				ability: "tensura:sense_heat_source"
+				id: "4A593364851DC032"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.0d
+			y: 0.9107142857142847d
+		}
+		{
+			dependencies: [
+				"6AAB6D0E51DB699C"
+				"7072291CC468F0EA"
+			]
+			id: "58020190DBD3261D"
+			tasks: [{
+				ability: "tensura:sense_soundwave"
+				id: "637D1EC5D4C28F74"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 1.9107142857142847d
+		}
+		{
+			id: "7072291CC468F0EA"
+			tasks: [{
+				ability: "tensura:danger_sense"
+				id: "19855E27A9B692B6"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.0d
+			y: 0.9107142857142847d
+		}
+		{
+			id: "0F4B54C71BF36F07"
+			tasks: [{
+				ability: "tensura:wrath"
+				id: "38E4F53C1518E199"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0F4B54C71BF36F07"]
+			id: "0112B2610FEAE051"
+			rewards: [{
+				command: "/rtitle grant {p} \"&6[Wrathful Sovereign]\" desc Learned the Ultimate Skill Satanael, Lord of Wrath."
+				exclude_from_claim_all: true
+				id: "3CA837FAD9F9C861"
+				permission_level: 4
+				type: "command"
+			}]
+			tasks: [{
+				ability: "foxablazeultimate:satanael"
+				id: "3620FEC676CE28C6"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0112B2610FEAE051"]
+			id: "0500D8F45231086A"
+			shape: "diamond"
+			tasks: [{
+				id: "1DB157F29677B7DA"
+				item: { count: 1, id: "foxablazeultimate:wrath_crystal" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			id: "1185C19C5EE08F61"
+			tasks: [{
+				ability: "tensura:tuner"
+				id: "4967453742FA6756"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1185C19C5EE08F61"]
+			id: "39A1084D05A08CDF"
+			tasks: [{
+				ability: "tensuramoreskills:witch_of_vainglory"
+				id: "1F29D9B29F17F263"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 13.0d
+		}
+		{
+			id: "5F50A81B2A49655D"
+			tasks: [{
+				ability: "tensuramoreskills:authority_of_greed"
+				id: "57D8A4D41686E204"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["5F50A81B2A49655D"]
+			id: "4DE5FDABB2C034D7"
+			tasks: [{
+				ability: "tensuramoreskills:true_authority_of_greed"
+				id: "66BA56D7FCB3DB0F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["1E58DB775CD0CE1E"]
+			id: "03794AB92667475D"
+			tasks: [{
+				ability: "tensuramoreskills:divine_general_mahoraga"
+				id: "6BD04BE6662F872F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 13.0d
+		}
+		{
+			id: "1E58DB775CD0CE1E"
+			tasks: [{
+				ability: "tensuramoreskills:adaptability"
+				id: "578F44064EACC97B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 11.0d
+		}
+		{
+			id: "043E80CA9C59B5FB"
+			tasks: [{
+				ability: "tensuramoreskills:albis_vina"
+				id: "52AF5480E847BE57"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["043E80CA9C59B5FB"]
+			id: "057552A8551732B6"
+			tasks: [{
+				ability: "tensuramoreskills:elfaria_the_hallowed_icemaiden"
+				id: "3D760C7186864300"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3D905AACA9BE52EC"]
+			id: "2ACC936488DB77EF"
+			tasks: [{
+				ability: "tensuramoreskills:ronova"
+				id: "68613E0DC441CCF0"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 7.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3D905AACA9BE52EC"]
+			id: "2407E305A960BE43"
+			tasks: [{
+				ability: "tensuramoreskills:asmoday"
+				id: "7E5E0A0CC80C8342"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 8.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3D905AACA9BE52EC"]
+			id: "55F3BC7CA2C07E54"
+			tasks: [{
+				ability: "tensuramoreskills:naberius"
+				id: "66562E24C0FD39DE"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3D905AACA9BE52EC"]
+			id: "5EC736A858C09533"
+			tasks: [{
+				ability: "tensuramoreskills:istaroth"
+				id: "6CC4D085D607F4CA"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 10.5d
+			y: 13.0d
+		}
+		{
+			id: "14AC04DF8CDFD067"
+			shape: "gear"
+			tasks: [{
+				icon: {
+					id: "netherman:grand_door"
+				}
+				id: "16C7E5BC50AEC6A9"
+				structure: "tensuramoreskills:paths_gate"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["14AC04DF8CDFD067"]
+			id: "3D905AACA9BE52EC"
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 9L
+					id: "3656117035BADC66"
+					item: { count: 1, id: "tensura:pure_magisteel_block" }
+					type: "item"
+				}
+				{
+					id: "065AB7EEA21697DC"
+					item: { count: 1, id: "tensura:mithril_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0A032BF14B496525"]
+			id: "669B57F2D05B7884"
+			tasks: [{
+				ability: "tensuramoreskills:witch_of_envy_satella"
+				id: "28E4033960B4B44C"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 13.0d
+		}
+		{
+			id: "0A032BF14B496525"
+			tasks: [{
+				ability: "tensuramoreskills:satella"
+				id: "4F0AB92CD7B1D45F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["611D3F3AB58223FA"]
+			hide_dependency_lines: true
+			id: "7B060096CAC00AFF"
+			tasks: [{
+				ability: "tensuramoreskills:kronairos_lord_of_the_endless"
+				id: "4B4AC3DDC0442838"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			id: "1AECBCFE5C2CD2C7"
+			tasks: [{
+				ability: "foxablazeultimate:shub_niggurath"
+				id: "59F878047CE9A983"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1AECBCFE5C2CD2C7"]
+			id: "395C303A0B300171"
+			shape: "diamond"
+			tasks: [{
+				id: "7E7635A31BF6082D"
+				item: { count: 1, id: "foxablazeultimate:harvest_crystal" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["7A20976135887AD4"]
+			id: "60C0471AB7032E82"
+			tasks: [{
+				ability: "foxablazeultimate:ciel"
+				id: "33F56FFFC4E8599C"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 7.5d
+		}
+		{
+			id: "139C40496643C9CC"
+			tasks: [{
+				ability: "foxablazeultimate:fortuna"
+				id: "257E5FE8321ABBDA"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["139C40496643C9CC"]
+			id: "04AB969794B55A42"
+			shape: "diamond"
+			tasks: [{
+				id: "7721D4B930180FD8"
+				item: { count: 1, id: "foxablazeultimate:wisdom_crystal" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"033E7759B64F002C"
+				"58020190DBD3261D"
+			]
+			id: "53CF42036E772636"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5491F66E2525B97A"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				ability: "tensura_tno:magic_ore_sense"
+				id: "4CF370D961D40C85"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			id: "54A4F82AB4B24F5F"
+			tasks: [{
+				ability: "tno_tensura_extras:time_traveler"
+				id: "1ED96FAFAF7C8920"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["54A4F82AB4B24F5F"]
+			id: "77DAE84C2DA918B8"
+			tasks: [{
+				ability: "foxablazeultimate:yog_sothoth"
+				id: "73FBF35BBD71B921"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			id: "0E185842079057DA"
+			tasks: [{
+				ability: "tensura:sniper"
+				id: "40415FBEDD1F6B64"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0E185842079057DA"]
+			id: "209E2AD1EE638BBE"
+			tasks: [{
+				ability: "foxablazeultimate:hell_sniper"
+				id: "0D5794B85DD9CD3D"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["77DAE84C2DA918B8"]
+			id: "3B9FAA9A2B1AE6A4"
+			shape: "diamond"
+			tasks: [{
+				id: "365DD5E13F5FC2EC"
+				item: { count: 1, id: "foxablazeultimate:time_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6904FF84D405E471"]
+			id: "5DA44369BFEF3122"
+			tasks: [{
+				ability: "foxablazeultimate:velgrynd"
+				id: "15F1E0F021106E11"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 7.5d
+		}
+		{
+			id: "6904FF84D405E471"
+			tasks: [
+				{
+					ability: "tensura:flame_domination"
+					id: "447BF5EF62B8390E"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "tensura:flame_breath"
+					id: "00B0BC843ADBBE5F"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "tensura:thought_acceleration"
+					id: "11EAD6FFDA9D2AE3"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "tensura:spatial_manipulation"
+					id: "4168C94E7928A182"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5DA44369BFEF3122"]
+			id: "01C15539C13DCD2F"
+			shape: "diamond"
+			tasks: [{
+				id: "000BCC017EC11D34"
+				item: { count: 1, id: "foxablazeultimate:flame_crystal" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["612A9812A7FB9DC8"]
+			id: "69516959ACE8B646"
+			tasks: [{
+				ability: "foxablazeultimate:azathoth"
+				id: "7B6AABA25723FBD9"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["69516959ACE8B646"]
+			id: "40B67AE14F3BEE69"
+			shape: "diamond"
+			tasks: [{
+				id: "1C64B275AD0B3875"
+				item: { count: 1, id: "foxablazeultimate:void_crystal" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 8.5d
+		}
+		{
+			id: "612A9812A7FB9DC8"
+			tasks: [
+				{
+					ability: "foxablazeultimate:raphael"
+					id: "1FDE431DB9CEC270"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "foxablazeultimate:beelzebuth"
+					id: "77588BE149DD6635"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "foxablazeultimate:velgrynd"
+					id: "3FE95C7E4B220C51"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "foxablazeultimate:veldora"
+					id: "24E5B0869B86B79B"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			id: "4E1D017A5E3C19B0"
+			tasks: [{
+				ability: "tensura:lust"
+				id: "5A7D01C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D027A5E3C19B0"
+			tasks: [{
+				ability: "tensura:pride"
+				id: "5A7D02C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D037A5E3C19B0"
+			tasks: [{
+				ability: "tensura:greed"
+				id: "5A7D03C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D047A5E3C19B0"
+			tasks: [{
+				ability: "tensura:wrath"
+				id: "5A7D04C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D057A5E3C19B0"
+			tasks: [{
+				ability: "tensura:envy"
+				id: "5A7D05C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D067A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:cadence"
+				id: "5A7D06C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D077A5E3C19B0"
+			tasks: [{
+				ability: "tensura:sloth"
+				id: "5A7D07C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D087A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:designer"
+				id: "5A7D08C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D097A5E3C19B0"
+			tasks: [{
+				ability: "tensura:infinity_prison"
+				id: "5A7D09C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D0A7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:dominator"
+				id: "5A7D0AC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 7.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D0B7A5E3C19B0"
+			tasks: [{
+				ability: "tensura:unyielding"
+				id: "5A7D0BC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 8.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D0C7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:saint"
+				id: "5A7D0CC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.5d
+			y: 20.5d
+		}
+		{
+			id: "4E1D0D7A5E3C19B0"
+			tasks: [{
+				ability: "tensura:murderer"
+				id: "5A7D0DC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D0E7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:glorious"
+				id: "5A7D0EC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D0F7A5E3C19B0"
+			tasks: [{
+				ability: "tensura:villain"
+				id: "5A7D0FC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D107A5E3C19B0"
+			tasks: [{
+				ability: "tensura:cook"
+				id: "5A7D10C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D117A5E3C19B0"
+			tasks: [{
+				ability: "tensura:shadow_striker"
+				id: "5A7D11C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D127A5E3C19B0"
+			tasks: [{
+				ability: "tensura:godly_craftsman"
+				id: "5A7D12C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D137A5E3C19B0"
+			tasks: [{
+				ability: "tensura:chosen_one"
+				id: "5A7D13C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D157A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:coffin_of_darkness"
+				id: "5A7D15C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D167A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:babylon"
+				id: "5A7D16C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D177A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:investigator"
+				id: "5A7D17C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D187A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:freezing_flame"
+				id: "5A7D18C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 7.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D197A5E3C19B0"
+			tasks: [{
+				ability: "tensura:seeker"
+				id: "5A7D19C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 8.5d
+			y: 24.5d
+		}
+		{
+			dependencies: ["4E1D197A5E3C19B0"]
+			id: "4E1D1A7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:tempter"
+				id: "5A7D1AC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.5d
+			y: 24.5d
+		}
+		{
+			id: "4E1D1B7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:imitator"
+				id: "5A7D1BC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 27.5d
+		}
+		{
+			id: "4E1D1C7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:deal_maker"
+				id: "5A7D1CC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 27.5d
+		}
+		{
+			id: "4E1D1D7A5E3C19B0"
+			tasks: [{
+				ability: "tensura:gourmet"
+				id: "5A7D1DC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 27.5d
+		}
+		{
+			id: "4E1D1E7A5E3C19B0"
+			tasks: [{
+				ability: "tensura:guardian"
+				id: "5A7D1EC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 27.5d
+		}
+		{
+			id: "4E1D1F7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:lemegeton"
+				id: "5A7D1FC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 27.5d
+		}
+		{
+			dependencies: ["4E1D017A5E3C19B0"]
+			id: "4E1D207A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:asmodeus"
+				id: "5A7D20C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D027A5E3C19B0"]
+			id: "4E1D217A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:lucifer"
+				id: "5A7D21C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D217A5E3C19B0"]
+			id: "4E1D227A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:nodens"
+				id: "5A7D22C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D037A5E3C19B0"]
+			id: "4E1D237A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:mammon"
+				id: "5A7D23C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D047A5E3C19B0"]
+			id: "4E1D247A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:satanael"
+				id: "5A7D24C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D057A5E3C19B0"]
+			id: "4E1D257A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:leviathan"
+				id: "5A7D25C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 21.5d
+		}
+		{
+			dependencies: [
+				"4E1D257A5E3C19B0"
+				"4E1D277A5E3C19B0"
+			]
+			id: "4E1D267A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:cthulhu"
+				id: "5A7D26C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D067A5E3C19B0"]
+			id: "4E1D277A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:gabriel"
+				id: "5A7D27C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D077A5E3C19B0"]
+			id: "4E1D287A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:belphegor"
+				id: "5A7D28C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 21.5d
+		}
+		{
+			dependencies: [
+				"4E1D287A5E3C19B0"
+				"4E1D2A7A5E3C19B0"
+			]
+			id: "4E1D297A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:astaroth"
+				id: "5A7D29C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D087A5E3C19B0"]
+			id: "4E1D2A7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:astarte"
+				id: "5A7D2AC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D097A5E3C19B0"]
+			id: "4E1D2B7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:uriel_lord_of_vow"
+				id: "5A7D2BC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D2B7A5E3C19B0"]
+			id: "4E1D2C7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:shub_niggurath"
+				id: "5A7D2CC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 6.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D0A7A5E3C19B0"]
+			id: "4E1D2D7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:michael"
+				id: "5A7D2DC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 7.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D0B7A5E3C19B0"]
+			id: "4E1D2E7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:sariel"
+				id: "5A7D2EC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 8.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D0C7A5E3C19B0"]
+			id: "4E1D2F7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:metatron"
+				id: "5A7D2FC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D2F7A5E3C19B0"]
+			id: "4E1D307A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:surya"
+				id: "5A7D30C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 10.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4E1D207A5E3C19B0"]
+			id: "4E1D317A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:lust_manas"
+				id: "5A7D31C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D217A5E3C19B0"]
+			id: "4E1D327A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:pride_manas"
+				id: "5A7D32C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D237A5E3C19B0"]
+			id: "4E1D337A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:greedy_manas"
+				id: "5A7D33C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D247A5E3C19B0"]
+			id: "4E1D347A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:wrath_manas"
+				id: "5A7D34C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D257A5E3C19B0"]
+			id: "4E1D357A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:envy_manas"
+				id: "5A7D35C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D277A5E3C19B0"]
+			id: "4E1D367A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:patient_manas"
+				id: "5A7D36C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D287A5E3C19B0"]
+			id: "4E1D377A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:sloth_manas"
+				id: "5A7D37C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D2B7A5E3C19B0"]
+			id: "4E1D387A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:paladin_manas"
+				id: "5A7D38C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D2D7A5E3C19B0"]
+			id: "4E1D397A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:justice_manas"
+				id: "5A7D39C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 7.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D2E7A5E3C19B0"]
+			id: "4E1D3A7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:hopeful_manas"
+				id: "5A7D3AC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 8.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D2F7A5E3C19B0"]
+			id: "4E1D3B7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:nun_manas"
+				id: "5A7D3BC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4E1D0D7A5E3C19B0"]
+			id: "4E1D3C7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:sandalphon_judgment"
+				id: "5A7D3CC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D0E7A5E3C19B0"]
+			id: "4E1D3D7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:haniel"
+				id: "5A7D3DC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D0F7A5E3C19B0"]
+			id: "4E1D3E7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:tantalus"
+				id: "5A7D3EC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D107A5E3C19B0"]
+			id: "4E1D3F7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:susanoo"
+				id: "5A7D3FC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D117A5E3C19B0"]
+			id: "4E1D407A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:tsukiyomi"
+				id: "5A7D40C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D127A5E3C19B0"]
+			id: "4E1D417A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:amatsumara"
+				id: "5A7D41C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D137A5E3C19B0"]
+			id: "4E1D427A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:true_hero"
+				id: "5A7D42C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D157A5E3C19B0"]
+			id: "4E1D447A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:balin"
+				id: "5A7D44C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D167A5E3C19B0"]
+			id: "4E1D457A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:gilgamesh_lord_of_treasures"
+				id: "5A7D45C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D457A5E3C19B0"]
+			id: "4E1D467A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:gilgamesh_king_of_uruk"
+				id: "5A7D46C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D467A5E3C19B0"]
+			id: "4E1D477A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:gilgamesh_god_of_myth"
+				id: "5A7D47C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D177A5E3C19B0"]
+			id: "4E1D487A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:faust"
+				id: "5A7D48C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D487A5E3C19B0"]
+			id: "4E1D497A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:nyarlathotep"
+				id: "5A7D49C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 6.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D187A5E3C19B0"]
+			id: "4E1D4A7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:belial"
+				id: "5A7D4AC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 7.5d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"4E1D197A5E3C19B0"
+				"4E1D1A7A5E3C19B0"
+			]
+			id: "4E1D4B7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:azazel"
+				id: "5A7D4BC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4E1D1B7A5E3C19B0"]
+			id: "4E1D4C7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:artist"
+				id: "5A7D4CC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 28.5d
+		}
+		{
+			dependencies: ["4E1D1C7A5E3C19B0"]
+			id: "4E1D4D7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:pazuzu"
+				id: "5A7D4DC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 28.5d
+		}
+		{
+			dependencies: [
+				"4E1D1D7A5E3C19B0"
+				"4E1D1E7A5E3C19B0"
+			]
+			id: "4E1D4E7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:beelzebub"
+				id: "5A7D4EC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["4E1D1F7A5E3C19B0"]
+			id: "4E1D4F7A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:solomon"
+				id: "5A7D4FC4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 28.5d
+		}
+		{
+			id: "4E1D507A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:world_map"
+				id: "5A7D50C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 28.5d
+		}
+		{
+			id: "4E1D517A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:hastur"
+				id: "5A7D51C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 28.5d
+		}
+		{
+			id: "4E1D527A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:king_in_yellow"
+				id: "5A7D52C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 28.5d
+		}
+		{
+			id: "4E1D537A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:necronomicon"
+				id: "5A7D53C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.5d
+			y: 28.5d
+		}
+		{
+			id: "4E1D547A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:grimoire"
+				id: "5A7D54C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 28.5d
+		}
+		{
+			id: "4E1D557A5E3C19B0"
+			tasks: [{
+				ability: "trnightmare:acnologia_lord_of_ancient_times"
+				id: "5A7D55C4E2901F6B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 28.5d
+		}
+		{
+			id: "6B66A1BA2D04E385"
+			tasks: [{
+				ability: "ascension:great_mage"
+				id: "4D904307A2E56463"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 15.5d
+		}
+		{
+			id: "5CB66973296D0FFC"
+			tasks: [{
+				ability: "ascension:eye_of_mind"
+				id: "700B573F9BBFA5D3"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 15.5d
+		}
+		{
+			id: "23CC6EAD2045BC23"
+			tasks: [{
+				ability: "ascension:king_of_curses"
+				id: "21DEE7A3099F5DAB"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 15.5d
+		}
+		{
+			id: "5AB1DE6A928F000B"
+			tasks: [{
+				ability: "ascension:bubble_majin"
+				id: "48818B716808D956"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 15.5d
+		}
+		{
+			id: "5734A7C78F14FCE9"
+			tasks: [{
+				ability: "ascension:sealer"
+				id: "28CFA1353AA8B48C"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 15.5d
+		}
+		{
+			id: "7CAED8ECC035FFB5"
+			tasks: [{
+				ability: "ascension:dragon_slayer"
+				id: "0B812CB9875172C8"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 15.5d
+		}
+		{
+			id: "7AE6AE697B6E8F45"
+			tasks: [{
+				ability: "ascension:imprisoned_jester"
+				id: "2E057E526A7226D9"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 15.5d
+		}
+		{
+			id: "1DF2D8E3040F9495"
+			tasks: [{
+				ability: "ascension:deus_sanguis"
+				id: "5E0AD497B1F874FB"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 15.5d
+		}
+		{
+			id: "683A2E4F0C12A92F"
+			tasks: [{
+				ability: "ascension:trash_gamer"
+				id: "18147758191213F2"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 15.5d
+		}
+		{
+			id: "28E1E50AA9718964"
+			tasks: [{
+				ability: "ascension:the_system"
+				id: "28E523F741B6F590"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["28E1E50AA9718964"]
+			id: "5D6CDDBE73E00528"
+			tasks: [{
+				ability: "ascension:shadow_necromancer"
+				id: "64A3205AE200EE6F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 15.5d
+		}
+		{
+			id: "7EF8C207A0C69143"
+			tasks: [{
+				ability: "ascension:punishing_bird"
+				id: "7B4E945E7AF7C897"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.5d
+			y: 15.5d
+		}
+		{
+			id: "4BFCEC823E53CF18"
+			tasks: [{
+				ability: "ascension:big_bird"
+				id: "1DE383362657802C"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 6.5d
+			y: 15.5d
+		}
+		{
+			id: "36F9BC77C545B32E"
+			tasks: [{
+				ability: "ascension:judgement_bird"
+				id: "545FE576CA23573E"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 7.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["6B66A1BA2D04E385"]
+			id: "5AF1B45E9776D6CA"
+			tasks: [{
+				ability: "ascension:timeless_mage"
+				id: "7CCFF1420849061B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["5CB66973296D0FFC"]
+			id: "39B3400213C8B68D"
+			tasks: [{
+				ability: "ascension:all_seeing_truth"
+				id: "792C894D6BF9C732"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["23CC6EAD2045BC23"]
+			id: "61C9315E52943A07"
+			tasks: [{
+				ability: "ascension:ruler_of_death"
+				id: "5A466A5CE0B6A2D1"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["5AB1DE6A928F000B"]
+			id: "1CA843FBFE8EEE9B"
+			tasks: [{
+				ability: "ascension:evil_majin"
+				id: "4063859AAC405F66"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["5734A7C78F14FCE9"]
+			id: "2EE484AE78C22744"
+			tasks: [{
+				ability: "ascension:one_who_seals"
+				id: "37917D0C8A9E8EF1"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["7CAED8ECC035FFB5"]
+			id: "5DD03FBE77B42FB5"
+			tasks: [{
+				ability: "ascension:slayer_of_dragons"
+				id: "507A48666121DACA"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["7AE6AE697B6E8F45"]
+			id: "74E7521D88A513D9"
+			tasks: [{
+				ability: "ascension:unbound_jester"
+				id: "6D983D71D62C6792"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["1DF2D8E3040F9495"]
+			id: "0805105BBB819027"
+			tasks: [{
+				ability: "ascension:blood_sovereign"
+				id: "3AF152D1B0C7698E"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["683A2E4F0C12A92F"]
+			id: "4D06652E284BF20A"
+			tasks: [{
+				ability: "ascension:god_of_fortune"
+				id: "149B24717073FD22"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["5D6CDDBE73E00528"]
+			id: "1D3B4C9B85F3D8E6"
+			tasks: [{
+				ability: "ascension:shadow_monarch"
+				id: "4FB5FB886E947909"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 4.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"7EF8C207A0C69143"
+				"4BFCEC823E53CF18"
+				"36F9BC77C545B32E"
+			]
+			id: "65258906FCC467E5"
+			tasks: [{
+				ability: "ascension:apocalypse_bird"
+				id: "5DA2293AC3B6D70F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 6.5d
+			y: 17.5d
+		}
+		{
+			icon: {
+				id: "ascension:ultimate_catalyst"
+			}
+			id: "7102B65E55A412C0"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3051B52F2D0F1704"
+					item: { count: 1, id: "ascension:awakening_altar" }
+					type: "item"
+				}
+				{
+					id: "0031B7449D529BE1"
+					item: { count: 1, id: "ascension:ultimate_catalyst" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "4E7646542ADCDDC4"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				ability: "trnightmare:ego_management"
+				id: "44175C673A9C2688"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 12.5d
+			y: 21.5d
+		}
+	]
+}

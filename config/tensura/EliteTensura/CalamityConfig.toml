@@ -1,0 +1,244 @@
+[CalamityCore]
+	#Comma-separated entity IDs eligible to spawn as a calamity boss
+	bossEntityIds = "tensura:orc_lord,tensura:arch_daemon,elitetensura:lich_boss,elitetensura:gravebound_colossus,elitetensura:choir_heart"
+	#Boss max health multiplier
+	hpMultiplier = 3.0
+	#Boss attack damage multiplier
+	damageMultiplier = 2.0
+	#Minimum hours between automatic calamity events
+	minIntervalHours = 2.0
+	#Maximum hours between automatic calamity events
+	maxIntervalHours = 6.0
+	#Minutes before an undefeated calamity recedes
+	maxDurationMinutes = 30
+	#Percent of boss max HP a player must deal to qualify for rewards
+	rewardContributionPercent = 10.0
+	#Grant crate keys to qualifying contributors on calamity defeat
+	crateRewardsEnabled = false
+	#Crate id whose keys qualifying contributors receive
+	contributorCrateId = "rare"
+	#Rare crate keys given to each qualifying contributor
+	contributorRareKeys = 1
+	#Crate id whose keys the top damage dealer receives
+	topContributorCrateId = "elite"
+	#Elite crate keys given to the top damage dealer
+	topContributorEliteKeys = 1
+	#Potential Catalysts given to every player who damaged the calamity
+	damagerPotentialCatalysts = 1
+	#Title awarded to qualifying contributors on calamity defeat
+	eventTitleId = "calamity_slayer"
+	#Radius in blocks within which players see the calamity boss bar
+	bossBarRadius = 96
+	#Max damage a calamity boss can take from a single player hit (0 = no cap)
+	maxDamagePerHit = 50.0
+	#Percent of boss max HP one player may deal in total (0 = no cap)
+	playerShareCapPercent = 25.0
+	#Minimum online players for the share cap to apply
+	shareCapMinPlayers = 4
+	#Minimum online players meeting qualifyingPlayerEP for an automatic calamity to start (0 = no gate). Admin /etadmin calamity start bypasses this.
+	minQualifiedPlayers = 2
+	#Max EP a player must have to count toward minQualifiedPlayers
+	qualifyingPlayerEP = 100000.0
+	#Blocks from 0,0 on both axes where a calamity may not spawn — 125 excludes a 250x250 box centred on origin (0 = no exclusion). Applies in every dimension.
+	spawnExclusionHalfExtent = 125
+	#Spawn mode: TERRITORY (Walpurgis claims, then random player), FIXED (spawnDimension at spawnX/spawnZ), PLAYER (near a random online player), TEAM_BASE (random FTB team claim with a player standing in it)
+	spawnMode = "TERRITORY"
+	#FIXED mode: dimension id, e.g. minecraft:overworld
+	spawnDimension = "minecraft:overworld"
+	#FIXED mode: X block coordinate
+	spawnX = 0
+	#FIXED mode: Z block coordinate
+	spawnZ = 0
+	#Resonance shield master switch (requires 2+ computed breakers to activate)
+	shieldEnabled = false
+	#Required shield breakers = ceil(onlinePlayers / this), clamped to shieldMaxPlayers
+	shieldPlayerDivisor = 2
+	#Upper clamp on required shield breakers
+	shieldMaxPlayers = 5
+	#Seconds within which distinct players must all land a hit to shatter the shield
+	shieldBreakWindowSeconds = 15
+	#Seconds the boss stays vulnerable after a shield shatter
+	vulnerabilitySeconds = 20
+	#Minutes of unbroken shield before the required breaker count drops by 1
+	shieldDecayMinutes = 5
+	#Multiplier on all calamity boss healing (1.0 = unchanged, 0 = no healing)
+	bossHealMultiplier = 0.25
+	#Minutes before instanced victory drops despawn
+	lootDespawnMinutes = 10
+
+[LichBoss]
+	#Max health.
+	maxHealth = 5000.0
+	#Attack damage.
+	attackDamage = 80.0
+	#Armor.
+	armor = 280.0
+	#Base magicule/aura pools (kill EP payout derives from these).
+	maxMagicule = 250000.0
+	maxAura = 250000.0
+	#Damage multiplier while >=1 tethered minion is alive (0.1 = 90% reduction).
+	minionWallDamageMultiplier = 0.1
+	#Fraction of damage dealt returned as healing (phase 1-2).
+	siphonPercent = 0.8
+	#Siphon fraction in phase 3 and during Last Rites.
+	siphonPercentP3 = 0.8
+	#Single-hit damage cap as a fraction of max HP.
+	hitCapPercent = 0.04
+	#Bonus damage multiplier taken from HOLY-element and fire sources.
+	holyFireVulnerability = 1.25
+	#Max HP/s regen from chunk magicule at full saturation (ETMagiculeWorldSystem on).
+	anchorMaxRegenPerSecond = 15.0
+	#Chunk magicule consumed per HP regenerated.
+	anchorMagiculePerHp = 10.0
+	#Flat HP/s regen when the Magicule World system is off.
+	anchorFallbackRegen = 5.0
+	#Minions per wave (min/max).
+	waveSizeMin = 4
+	waveSizeMax = 6
+	#Seconds between minion waves once the previous wave is dead (phase 2+).
+	waveCooldownSeconds = 60
+	#Enable the one-time Last Rites death defiance.
+	lastRitesEnabled = false
+	#Only initiates attacks on targets with at least this max EP.
+	targetEpGate = 10000.0
+
+[GraveboundColossus]
+	#Max health.
+	maxHealth = 8000.0
+	#Attack damage.
+	attackDamage = 60.0
+	#Armor.
+	armor = 200.0
+	#Base magicule/aura pools (kill EP payout derives from these).
+	maxMagicule = 250000.0
+	maxAura = 250000.0
+	#Only initiates attacks on targets with at least this max EP.
+	targetEpGate = 10000.0
+	#Blocks within which the Colossus engages. It never moves, so this is its whole reach.
+	engageRange = 48.0
+	#Health of each of the three Sigils.
+	sigilHealth = 400.0
+	#Fraction of incoming damage the boss takes while any Sigil stands (rest hits the Sigil).
+	sigilBossDamageFraction = 0.2
+	#Seconds the Exposed burn window lasts once all three Sigils break.
+	exposedSeconds = 12
+	#Damage multiplier taken while Exposed.
+	exposedDamageMultiplier = 2.0
+	#Slam Shockwave: seconds between casts.
+	slamCooldownSeconds = 6
+	#Slam Shockwave: max ring radius in blocks.
+	slamRadius = 12.0
+	#Grave Spire: seconds between casts (the answer to ranged attackers).
+	spireCooldownSeconds = 8
+	#Grave Spire: column radius in blocks.
+	spireRadius = 1.5
+	#Grave Spire: damage as a multiple of attack damage.
+	spireDamageMultiplier = 1.5
+	#Gravity Well: seconds between casts (phase 2+).
+	wellCooldownSeconds = 14
+	#Gravity Well: seconds the pull lasts.
+	wellDurationSeconds = 3
+	#Gravity Well: pull radius in blocks.
+	wellRadius = 24.0
+	#Gravity Well: per-tick pull strength.
+	wellPullStrength = 0.08
+	#Sunder Zones: seconds between casts (phase 2+).
+	zoneCooldownSeconds = 10
+	#Sunder Zones: seconds each zone persists.
+	zoneDurationSeconds = 12
+	#Sunder Zones: radius in blocks.
+	zoneRadius = 3.0
+	#Sunder Zones: damage per second as a multiple of attack damage.
+	zoneDamageMultiplier = 0.5
+	#Resistance bypass level stamped on every attack. 1.0 demotes a Nullification to a plain Resistance, 2.0 ignores resistances entirely, 0 disables.
+	resistanceBypassLevel = 1.0
+	#Barrier bypass level stamped on every attack. 0 disables.
+	barrierBypassLevel = 1.0
+	#Seconds with no engaged target before the Colossus starts regenerating.
+	enrageAfterSeconds = 30
+	#Percent of max HP regenerated per second once unengaged.
+	enrageRegenPercent = 2.0
+
+[HollowChoir]
+	#Choir Heart max health.
+	heartMaxHealth = 6000.0
+	#Choir Heart armor.
+	heartArmor = 220.0
+	#Dirge pulse base damage (scaled by the calamity damage multiplier).
+	attackDamage = 45.0
+	#Choir Heart max magicule (drives Tensura EP reward).
+	maxMagicule = 250000.0
+	#Choir Heart max aura (drives Tensura EP reward).
+	maxAura = 250000.0
+	#Voice max health at an unbuffed Heart; scales with the calamity HP multiplier.
+	voiceMaxHealth = 300.0
+	#Voices spawned when phase 1 begins (spawn).
+	voicesPhase1 = 6
+	#Voices respawned at the 66% health re-split.
+	voicesPhase2 = 5
+	#Voices respawned at the 33% health re-split.
+	voicesPhase3 = 4
+	#Orbit radius (blocks) of the Voices around the Heart.
+	voiceOrbitRadius = 5.0
+	#Tensura summon-timer seconds on each Voice — a leak guard inside the event cap.
+	voiceSummonedSeconds = 900
+	#Fraction of damage dealt to a Voice mirrored onto the Heart, credited to the attacker.
+	voiceTransferPercent = 0.35
+	#Living Voices needed for the Choir Ward: below this, the Heart takes full direct damage.
+	wardMinVoices = 3
+	#Fraction of direct damage that still reaches the warded Heart (the rest deflects).
+	wardPassthroughFraction = 0.15
+	#Seconds of Heart damage immunity covering each re-split swap.
+	respawnImmunitySeconds = 2
+	#Song aura radius (blocks); requires line of sight from the Voice.
+	songRadius = 14.0
+	#Seconds of continuous exposure per extra song amplifier step (halved in phase 3).
+	songEscalateSeconds = 8
+	#Maximum song effect amplifier (0-indexed).
+	songAmpCap = 2
+	#Dirge pulse cooldown in seconds (x0.7 in phase 3).
+	dirgeCooldownSeconds = 8
+	#Dirge pulse radius (blocks) around the Heart.
+	dirgeRadius = 8.0
+	#Dirge damage as a multiplier of the Heart's attack damage.
+	dirgeDamageMultiplier = 1.0
+
+[Starfall]
+	#Master switch. Off: no automatic starfalls, scheduler/admin starts refused, any live event is swept. DEFAULT: true
+	enabled = false
+	#Minimum hours between automatic starfalls. DEFAULT: 3.0
+	minIntervalHours = 3.0
+	#Maximum hours between automatic starfalls. DEFAULT: 8.0
+	maxIntervalHours = 8.0
+	#Online players required for an automatic starfall (admin/scheduler starts bypass this). DEFAULT: 3
+	minOnlinePlayers = 3
+	#Where the star lands: SPAWN_RING (ring around world spawn), NEAR_PLAYER (offset from a random overworld player), PLAYER_CENTROID (offset from the players' centre). DEFAULT: NEAR_PLAYER
+	siteMode = "NEAR_PLAYER"
+	#SPAWN_RING: minimum distance from world spawn in blocks. DEFAULT: 300
+	spawnRingMinBlocks = 300
+	#SPAWN_RING: maximum distance from world spawn in blocks. DEFAULT: 800
+	spawnRingMaxBlocks = 800
+	#NEAR_PLAYER / PLAYER_CENTROID: minimum offset in blocks. DEFAULT: 150
+	playerMinBlocks = 150
+	#NEAR_PLAYER / PLAYER_CENTROID: maximum offset in blocks. DEFAULT: 500
+	playerMaxBlocks = 500
+	#Never land within this many blocks of world spawn (square box). DEFAULT: 128
+	spawnExclusionBlocks = 128
+	#Reject sites where any chunk in the 3x3 around the impact is FTB-claimed or a Walpurgis territory. DEFAULT: true
+	avoidClaims = true
+	#Minutes between the Voice foreshadow and the impact. DEFAULT: 5
+	foreshadowMinutes = 5
+	#Seconds the meteor is visible falling before impact. DEFAULT: 8
+	descentSeconds = 8
+	#Ore cluster size: SMALL (3), MEDIUM (6), LARGE (10). DEFAULT: MEDIUM
+	clusterSize = "MEDIUM"
+	#Minutes after impact before unmined Starfall Ore evaporates. DEFAULT: 20
+	oreDespawnMinutes = 20
+	#Players within this many blocks of the impact count as witnesses (title/record counter). DEFAULT: 96
+	witnessRadius = 96
+	#Announce foreshadow and impact through the Voice of the World banner. DEFAULT: true
+	announceVoice = false
+	#Announce foreshadow and impact on the Discord WORLD webhook. DEFAULT: true
+	announceDiscord = false
+	#Send the Starfall foreshadow wedge and post-impact pin to players' FTB maps. DEFAULT: true
+	mapMarkers = false

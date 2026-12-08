@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_ascension_ender_dragonewt"
+	group: "5B307D448551FC61"
+	id: "6E02AC8E8FE656FA"
+	order_index: 54
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5B7023D09413DED7"
+			invisible: true
+			rewards: [{
+				id: "7A779F67CECC32F9"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "56D85A1BE12258BA"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:ender_dragonewt"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5B7023D09413DED7"
+				"1A77A1F0D2FAB0BF"
+			]
+			id: "2472F582BA6A8423"
+			rewards: [{
+				id: "578EF93B7495D6E0"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "6E235E980AEB2DC7"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:void_dragonewt"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2472F582BA6A8423"]
+			id: "3FB8B90BD4ADB522"
+			rewards: [{
+				id: "242C317C34138804"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "035179F2283E7514"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:abyssal_dragonewt"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3FB8B90BD4ADB522"]
+			id: "78FD1F6DD76CD931"
+			rewards: [{
+				count: 50
+				id: "08ABFDD9808E2C63"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7CAF045D63509DF7"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:chaos_dragon"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+}

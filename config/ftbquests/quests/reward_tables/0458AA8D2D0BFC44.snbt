@@ -1,0 +1,99 @@
+{
+	icon: {
+		id: "twilightforest:twilight_oak_chest"
+	}
+	id: "0458AA8D2D0BFC44"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 10
+			id: "76AE4E53057D2EBE"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 11
+			id: "24D912782BEC0D6E"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 12
+			id: "408C0BAAA2C5C4AD"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 13
+			id: "14484DCBE9E43F1B"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 14
+			id: "65377729778C38B0"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 15
+			id: "7A22278E301CB624"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 16
+			id: "487EE25B5A2C5F0E"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 17
+			id: "59D8171E2C084B89"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 18
+			id: "4EE6940B96ABE238"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 19
+			id: "414709FCDD3A9317"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+		{
+			count: 20
+			id: "66F90EFC244D9904"
+			item: {
+				count: 1
+				id: "tensura:bronze_coin"
+			}
+		}
+	]
+	use_title: true
+}

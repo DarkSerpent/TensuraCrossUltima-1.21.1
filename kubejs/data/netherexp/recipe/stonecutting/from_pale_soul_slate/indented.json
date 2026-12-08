@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "netherexp:indented_soul_slate_tiles"
+    }
+  ],
+  "ingredient": {
+    "item": "netherexp:pale_soul_slate"
+  },
+  "result": {
+    "count": 1,
+    "id": "netherexp:indented_soul_slate_tiles"
+  },
+  "type": "minecraft:stonecutting"
+}

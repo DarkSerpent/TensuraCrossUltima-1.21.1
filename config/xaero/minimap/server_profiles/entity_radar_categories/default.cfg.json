@@ -1,0 +1,11 @@
+{
+  "hardInclude": "anything",
+  "includeList": [],
+  "includeListInSuperCategory": true,
+  "excludeMode": "ONLY",
+  "excludeList": [],
+  "name": "gui.xaero_entity_category_root",
+  "protection": true,
+  "settingOverrides": {},
+  "subCategories": []
+}

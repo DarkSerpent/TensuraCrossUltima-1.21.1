@@ -1,0 +1,348 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "fl"
+	group: "5B307D448551FC61"
+	id: "2247CAA96E890260"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6279B9683A2E0F9E"
+			invisible: true
+			rewards: [{
+				id: "2CF242EA837BF688"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "5A26422675DC15C7"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:machine"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6279B9683A2E0F9E"
+				"2A474A0569A908FF"
+			]
+			id: "17A0760E9EC2CD9F"
+			rewards: [{
+				count: 50
+				id: "5CA1D79B6349CFAE"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "46E98656FA443933"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:kampf"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6279B9683A2E0F9E"
+				"2A474A0569A908FF"
+			]
+			id: "44D65B7502BDA932"
+			rewards: [{
+				id: "7E05F83CAEB346CB"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "71DD3C9B26C5A9C0"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:befehler"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6279B9683A2E0F9E"
+				"2A474A0569A908FF"
+			]
+			id: "2F1727A74C358F6C"
+			rewards: [{
+				id: "76811F275D353AD6"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "31F83BAE1D773676"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:pruefer"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6279B9683A2E0F9E"
+				"2A474A0569A908FF"
+			]
+			id: "1594EE53CAACA73A"
+			rewards: [{
+				count: 50
+				id: "3559BB6E4A59EEC0"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "65856E5D87AA53D9"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:zeichen"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6279B9683A2E0F9E"
+				"2A474A0569A908FF"
+			]
+			id: "20678DFB4CE3C3F2"
+			rewards: [{
+				count: 50
+				id: "48211142A631A726"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "0D842CA236481C79"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:seher"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["44D65B7502BDA932"]
+			id: "56F86D781B3AEBB7"
+			rewards: [{
+				id: "2561D02216F34154"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "25913B33E742BFF6"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:einzeig"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["44D65B7502BDA932"]
+			id: "23F39A3649E3B26E"
+			rewards: [{
+				id: "6F53AB85210E548D"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "64949959D2E9B1D7"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:emir_eins"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2F1727A74C358F6C"]
+			id: "2A359338A8462399"
+			rewards: [{
+				id: "68B9B2F81A673F41"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "175E9F8F9B7AE101"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:hubie_dora"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"56F86D781B3AEBB7"
+				"23F39A3649E3B26E"
+				"2A359338A8462399"
+			]
+			dependency_requirement: "one_completed"
+			id: "46A7BAFA33943CFE"
+			rewards: [{
+				count: 50
+				id: "58A9B202175BE5DD"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "50E3304D6AF26AD6"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:horou"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2A359338A8462399"]
+			id: "108A693F79A2096E"
+			rewards: [{
+				count: 50
+				id: "4EE8D8044D452680"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7C5EFAF9E6CDBBEB"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tennogamenolife:puraiya"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+}

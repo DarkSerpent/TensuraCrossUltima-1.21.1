@@ -1,0 +1,72 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_mysticism_dragonoid"
+	group: "5B307D448551FC61"
+	id: "4F5FBFBEC827A6C4"
+	order_index: 31
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2F424DD84D23FC5A"
+			invisible: true
+			rewards: [{
+				id: "69F7F11C1BC9B5A6"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "271598E34042F8AB"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:dragonoid"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2F424DD84D23FC5A"
+				"22A8DE3E7E05BCC6"
+			]
+			id: "68B060F6E1B61049"
+			rewards: [{
+				count: 50
+				id: "27AC742DD8D34025"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7C37C70FE15A07CA"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "mysticism:true_dragonoid"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+}

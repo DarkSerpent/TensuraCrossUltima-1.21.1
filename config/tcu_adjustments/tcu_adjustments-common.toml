@@ -1,0 +1,2443 @@
+[modules]
+	#Disable baked-potato furnace and smoker recipes, and serve finished Wok food that needs no bowl on a plain Kitchen Shovel right-click instead of only while sneaking.
+	bakedPotatoFix = true
+	#Allow multiple players to obtain the same Ultimate Skill. Lifts every global one-owner rule: Tensura's Unique storage (FoxABlaze, Nightmares God-Class, Isekai Evolved), More Skills' exclusive authorities, and Nightmares' True Dragon seeds (every player may eat each seed and keeps their own bond).
+	allowSharedUltimateSkills = true
+	#Log button labels, classes, bounds, and source JARs when screens open.
+	debugLogScreenButtons = false
+	#Remove ManasCore's inventory tab switcher and tab background from the Survival inventory.
+	disableManasCoreInventoryTabSwitcher = true
+	#Replace the Mojang logo on the loading screen with the animated Tensura Cross Ultima pixel logo.
+	replaceMojangLoadingLogo = true
+	#On the title screen, show "Tensura Cross Ultima - <pack version>" (the version from config/ymktn/ymktn-common.toml) in place of Tensura's version text, colour Mojang's copyright line aqua and add the pack's copyright line under it.
+	titleScreenBranding = true
+	#Draw TCU's tidied pixel-art version of Tensura's rune-circle earth background (on the title screen and the other menu screens that show it) in place of Tensura's own picture.
+	tcuMenuBackground = true
+	#Show "Ultima's Tips!" in the bottom-left corner of the world-loading screens (creating, loading, joining or leaving a world): Ultima beside a tip from config/tcu_adjustments/tcu_tips.yaml. The tips are shuffled for each load and change every 6 seconds.
+	ultimaTips = true
+	#Draw TCU's pixel-art backgrounds on the Essential mod's title-screen buttons, with the player's face on the Account button. Needs Essential's "Use vanilla button texture" option (general.experience.use_vanilla_button_texture in essential/config.toml), which the pack turns on.
+	essentialMenuButtonArt = true
+	#Set the doImmediateRespawn gamerule to true whenever a server world loads.
+	doImmediateRespawn = true
+	#Disable Tensura Guild's Free Guild prefix in player names and tab-list names.
+	disableTensuraGuildPrefix = true
+	#Apply spawn-radius behavior for Tensura race home dimensions and use race home spawns for Recall Potions when no valid saved spawn point remains.
+	spawnRadiusTensura = true
+	#Set players to Survival in the Overworld, Nether, End, Elemental Realm, and Demon World, and to Adventure in the Labyrinth Tree and Exoframe boss dimensions.
+	gamemodeValidation = true
+	#Block Tensura abilities in spectator mode, except the ones that put you into spectator and must bring you back: Elemental Contract, and Tensura Nightmares' Divine Wisdom Core and Conceptual Existence.
+	spectatorModeFix = true
+	#Experimental routing for Tensura and TRNightmare custom visual-effect layers through shader-compatible built-in render types. Disabled by default.
+	shaderPackVisualFix = false
+	#Prevent Angel Knights from crashing while removing blocked effects during their entity tick.
+	angelKnightEffectsFix = true
+	#Suppress Music Triggers INFO messages for trigger-state transitions and trigger selection.
+	suppressMusicTriggerLogs = true
+	#Bind Unique and Ultimate Skill Study Books to their owner, prevent dropping or transfer, and preserve them through death.
+	uniqueSkillBookProtection = true
+	#Enable welcome_message.txt delivery on join and after the player's first pending Unique Skill choice. Players can opt out with /tcu welcome off.
+	welcomeMessage = true
+	#Make tagged bosses detect invisible players, and let non-boss mobs target player attackers after three hits and maintain that target within 10 blocks; includes player-attributed skill and projectile damage.
+	nerfInvis = true
+	#Stop Music Triggers for a player during a tagged boss fight when another mod starts a music or record sound; allow the boss victory track to play.
+	suppressMusicTriggersDuringBossMusic = true
+	#Show Lootr's dangerous-break warning once per player every 10 minutes across all Lootr blocks and entities.
+	lootrWarningCooldown = true
+
+	[modules.tcuChatEnhancements]
+		#Add chat channel tabs that filter the local chat display without changing server chat delivery.
+		channelsEnabled = true
+		#Add a TCU tab containing messages from The Voice of the World.
+		voiceOfWorldChannelEnabled = true
+		#Prefix player chat, whispers, and stickers with the receiving client's local 12-hour time.
+		playerMessageTimestamps = true
+		#Allow players to use limited Markdown and legacy ampersand formatting codes in chat.
+		limitedChatFormatting = true
+		#Minecraft player names (case does not matter) who may see and send the stickers of the sticker picker's "Certified Lechuga Moment" tab. The server refuses those stickers from anyone else, by /sticker, the picker or any other path; everyone still sees one a listed player sends. The "Tensura" tab is open to every player.
+		lechugaStickerPlayers = ["Amarulence", "Spo8ks", "BADClVlLlZATlON", "billythekid2525", "Cratos11", "amyazuna", "DukePropheta", "Burr_Aelkertszen", "Weeb_Master", "kazuma38", "TotallyNotKody", "boomnett", "ThatKidBlackStar"]
+
+	[modules.ChunkyAutomation]
+		#Automatically continue saved Chunky generation on dedicated servers, pause it while players are online, and start a square task when no saved task exists.
+		chunkyAutoGeneration = true
+		#Chunky radius, in blocks, for the square pre-generation task started when no saved task exists.
+		# Default: 5000
+		# Range: 1 ~ 100000
+		generationRadius = 15000
+
+	[modules.randomGateways]
+		#Enable randomly spawned Gateways in the Overworld.
+		enabled = true
+		#Number of in-game days between scheduled Gateway spawns, before the random time-of-day offset.
+		# Default: 5
+		# Range: 1 ~ 3650
+		daysBetweenGateways = 5
+		#Give one 30% chance per in-game day for an extra Gateway during each cooldown period.
+		chaosFactor = true
+		#The Gateways a random Gateway is drawn from, with equal odds. Only these can open naturally: the Gateways mod's own gates, Apotheosis' tiered gates and the Awakening Trials never roll unless listed here (the Awakening Trials and endless gates are refused even if listed). An id that does not resolve to a loaded normal Gateway is logged and skipped. Default: the 13 Tensura gates TCU ships.
+		gatewayPool = ["gateways:goblin_gateway", "gateways:slime_gateway", "gateways:dwarf_gateway", "gateways:dwarf_alliance_gateway", "gateways:orc_disaster_gateway", "gateways:otherworlder_gateway", "gateways:rimuru_ogre_fight_gateway", "gateways:hinata_gateway", "gateways:luminous_gateway", "gateways:carrion_gateway", "gateways:lizardman_raid_gateway", "gateways:falmuth_crusade_gateway", "gateways:charybdis_gateway"]
+		#Chance (0 to 1) that a completed random Gateway also drops one random plushie (loot table tcu_adjustments:gameplay/plushies). Gateways opened from a Gate Pearl and the Awakening Trials never drop one.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		plushieChance = 0.1
+
+	[modules.tcuPrestigeChanges]
+		#Limit learned Ultimate Skills by the configured number of slots for each Soul Grade; blocked skill-book uses are not consumed and blocked FTB Quest command rewards remain unclaimed.
+		ultimatesRequirePrestige = true
+		#Every Ultimate Skill a player earns (a mastery evolution, a quest, an item, another mod's grant) becomes available to awaken at an Awakening Altar instead of being learned at once; skill books and operator commands still grant directly. Awakening costs what learning it directly costs: Tensura deducts the skill's acquisition cost from the player's maximum Magicules (scaled by the mpSkillCost game rule), and the Ultimate waits while the player's maximum is not above that cost. A grant that was already free stays free.
+		deferUltimateSkillChoices = true
+		#Require Medium Grade before obtaining these Ultimate Skills:
+		#trevolved:dragon_god_orsted
+		#tensuramoreskills:witch_of_envy_satella
+		#trnightmare:akashic_records
+		#trnightmare:astral_light
+		#trnightmare:mammon
+		#trnightmare:pride_manas
+		#trnightmare:raziel
+		#trnightmare:synthetic_mammon
+		#trnightmare:yog_sothoth
+		#trnightmare:yog-sotohort
+		#foxablazeultimate:raphael
+		#foxablazeultimate:ciel
+		#foxablazeultimate:shub_niggurath
+		restrictUniqueCopyingUltimates = true
+		#Ultimate Skill slots at No Grade. Set to -1 for unlimited slots at this and all higher grades.
+		# Default: 0
+		# Range: -1 ~ 1000
+		noGradeUltimateSlots = 0
+		#Ultimate Skill slots at Low Grade. Set to -1 for unlimited slots at this and all higher grades.
+		# Default: 1
+		# Range: -1 ~ 1000
+		lowGradeUltimateSlots = 1
+		#Ultimate Skill slots at Medium Grade. Set to -1 for unlimited slots at this and all higher grades.
+		# Default: 2
+		# Range: -1 ~ 1000
+		mediumGradeUltimateSlots = 2
+		#Ultimate Skill slots at High Grade. Set to -1 for unlimited slots at this and all higher grades.
+		# Default: 3
+		# Range: -1 ~ 1000
+		highGradeUltimateSlots = 3
+		#Ultimate Skill slots at Greater Grade. Set to -1 for unlimited slots at this and all higher grades.
+		# Default: 4
+		# Range: -1 ~ 1000
+		greaterGradeUltimateSlots = 4
+		#Ultimate Skill slots at Grand Grade. Set to -1 for unlimited slots at this and all higher grades.
+		# Default: 5
+		# Range: -1 ~ 1000
+		grandGradeUltimateSlots = 5
+		#Ultimate Skill slots at Supreme Grade. Set to -1 for unlimited slots at this and all higher grades.
+		# Default: -1
+		# Range: -1 ~ 1000
+		supremeGradeUltimateSlots = -1
+		#Use the configured number of skill lock slots for each Soul Grade.
+		progressiveSoulLocks = true
+		#Skill lock slots for No Grade.
+		# Default: 2
+		# Range: 0 ~ 1000
+		noGradeSkillLocks = 2
+		#Skill lock slots for Low Grade.
+		# Default: 3
+		# Range: 0 ~ 1000
+		lowGradeSkillLocks = 3
+		#Skill lock slots for Medium Grade.
+		# Default: 5
+		# Range: 0 ~ 1000
+		mediumGradeSkillLocks = 5
+		#Skill lock slots for High Grade.
+		# Default: 6
+		# Range: 0 ~ 1000
+		highGradeSkillLocks = 7
+		#Skill lock slots for Greater Grade.
+		# Default: 7
+		# Range: 0 ~ 1000
+		greaterGradeSkillLocks = 9
+		#Skill lock slots for Grand Grade.
+		# Default: 9
+		# Range: 0 ~ 1000
+		grandGradeSkillLocks = 11
+		#Skill lock slots for Supreme Grade.
+		# Default: 10
+		# Range: 0 ~ 1000
+		supremeGradeSkillLocks = 15
+		#Grant a random unique skill study book bonus for every 3 unblacklisted Unique Skills that are lost when a player prestiges due to not locking them.
+		unlockedUniqueBonus = true
+		#Grant one Tensura Battlewill Manual for every 2 Battlewills lost when a player prestiges due to not locking them.
+		unlockedBattlewillBonus = true
+
+	[modules.tensuraMysticism]
+		#Allow players with Mysticism's Restricted skill to learn Unique Skills through TCU's Great Sage choice and Unique or Ultimate Skill Study Books.
+		restrictedUniqueChoiceStudyBooksFix = true
+		#Allow players with Mysticism's Restricted skill to receive Heavenly Eye from Martial Master, including repairing a missing grant on login; Creator-created Martial Master does not grant Heavenly Eye.
+		restrictedMartialMasterEnhancements = true
+		#Restore Crasher's two in-slot passives that Mysticism's 1.21.1 port dropped: Void Infusion (Severance Blade while slotted, level 2 when mastered, and armour damage on physical hits) and Unstable Transmitter (at 10% health or less: absorption equal to 75% of max health and nearby enemies thrown away; 120 s cooldown).
+		crasherPassives = true
+
+	[modules.reawakeningUniqueSkillBook]
+		#Offer a selectable Unique Skill Study Book after reincarnations at prestige counts 2, 4, 6, 8, and 10; closing the selection grants a random unblacklisted Unique Skill Study Book.
+		enabled = true
+
+	[modules.spiritContractPity]
+		#Base duplicate prevention and failure-tier progression on the player's currently contracted spirit levels; replace duplicates with an unowned spirit unless the configured failure chance occurs.
+		enabled = true
+		#Chance for a spirit prayer to fail before all Lesser Spirits have been collected.
+		# Default: 10
+		# Range: 0 ~ 100
+		baseFailureChancePercent = 10
+		#Chance for a spirit prayer to fail after all Lesser Spirits have been collected, until all Medium Spirits are collected.
+		# Default: 20
+		# Range: 0 ~ 100
+		allLesserFailureChancePercent = 20
+		#Chance for a spirit prayer to fail after all Medium Spirits have been collected, until all Greater Spirits are collected.
+		# Default: 40
+		# Range: 0 ~ 100
+		allMediumFailureChancePercent = 40
+		#Chance for a spirit prayer to fail after all Greater Spirits have been collected.
+		# Default: 60
+		# Range: 0 ~ 100
+		allGreaterFailureChancePercent = 60
+
+	[modules.raceBalanceChanges]
+		#Let players whose Tensura race home is the Elemental Realm pass through Labyrinth Barriers without defeating the Colossus.
+		elementalHouseKeys = true
+		#Give Elemental Realm race players the Ring of the Elves in their Ender Chest the first time they travel directly from the Elemental Realm to the Labyrinth.
+		elementalRealmRingGift = true
+		#Set a player's alignment to Holy when they evolve into the base Elemental Lord race.
+		evolutionElementalLordHoly = true
+		#Let races whose home dimension is mysticism:elemental_realm obtain a Hero Egg by praying at the Labyrinth altar with Holy alignment, at least 600,000 maximum EP, and a recorded naming of Ifrit, Undine, Akash, War Gnome, and Sylphide.
+		spiritualRaceHeroEggPath = true
+		#Replace two Curios ring slots with two additional feet slots for Direwolf-line and Baby Spirit Fox-line races.
+		doggoFeetSlots = true
+		#Scale the foundational size of the TNO Slime player model independently of the Size Control skill.
+		# Default: 3.0
+		# Range: 0.1 ~ 10.0
+		slimeModelBaseScale = 2.9
+
+	[modules.tcuAdditionalSkills]
+		#Add the Contract Intrinsic Skill for the Lesser Elemental evolution line.
+		mysticismContractSkill = true
+		#Add BTRUltima's Size Control Extra Skill, granted to Metal Slimes or after mastering Spatial Manipulation and Magic Space Transform.
+		btrultimaSizeControlSkill = true
+		#Enable Physical Manifestation, granted on evolution into Mysticism's Elemental Lord or Majin Lord and TR Nightmare's Manas. If acquired earlier, it can be used throughout TR Nightmare's Body Double/Parallel Existence/Einherjar/Manas line.
+		physicalManifestationSkill = true
+
+	[modules.skillBalanceChanges]
+		#Limit Fungus Infection Amp per effect, select Analyze effects in a GUI, spend current Magicules with a 300-second Analyze cooldown (150 seconds when mastered), and charge 1,500 Magicules for the first stack with each next stack costing 25% more.
+		fungusInfectionNerf = true
+		#Show Enchantment Descriptions mod text in the Godly Craftsman enchantment tab, with the magnifier tooltip icon.
+		godlyCraftsmanEnhancements = true
+		#Fix Domain of Negation's caster Anti-Skill effect and improve its mastered effects, passive damage, and Divine Cancellation cooldown.
+		domainNegationBuffs = true
+		#Grant Thought Acceleration when Boogie Woogie is learned, grant Sage when mastered, and set its active Resistance and Strength buffs to II and III.
+		boogieWoogieFixes = true
+		#Let Great Sage scanners see entities they lock and scan through any invisibility effect; visibility changes only for the scanner.
+		greatSageScanRevealsInvisibleTargets = true
+		#Add Hero's Circumstance to Chosen One, allowing the user to change their current alignment to Holy after confirmation.
+		chosenOneHeroCircumstance = true
+		#Fix provider-based skill and item interactions in TRNightmare.
+		providerFixes = true
+		#Require mastery of Steel Strength and at least 200,000 EP to learn Demonic Power; prevent its alignment change, double its Magicule cost, make it a recastable timed ability (5 minutes unmastered, 10 minutes mastered), and announce activation and deactivation.
+		demonicPowerAdjustments = true
+		#Set Pressure Training's learning cost to 100,000 Aura per use and its active cost to 10,000 Aura per second (5,000 when mastered), increase the training needed for mastery tenfold, and apply its configured self-damage directly to health while granting a learn point to the selected Resistance skill.
+		pressureTrainingFix = true
+		#Fix Divine Wisdom Core and Conceptual Existence Unity return-body tracking, replace Conceptual Existence with Divine Wisdom Core on Manas evolution and repair existing Manas players on login, keep Ego Boost mode available, sever connected Divine Wisdom Core sessions without retaining the prior host, and show remaining Unity hijack time.
+		divineWisdomCoreFixes = true
+		#Prevent lending Ultimate Skills, and limit Divine Wisdom Core loans to one skill plus one additional skill per target Prestige; new loans replace the oldest when the target is at the limit, and a host who dies loses every skill loaned to them.
+		divineWisdomCoreNerf = true
+		#Make the skill-mastery minigame harder, keep separate positive/red orb caps with occasional shifts, spawn red orbs about 15% slower than positive orbs with natural overlap, and give new red orbs a short growth and click-grace period.
+		trnightmaresMasteryMinigameDifficulty = true
+		#Apply a 1,200-second cooldown after Food Chain successfully transfers a skill.
+		foodChainNerf = true
+		#Remove duplicate Ritual Scythes from player inventories while preserving one copy.
+		spiritualistFixes = true
+		#Validate Deal Maker/Pazuzu contracts before acceptance, restrict attribute deals to the fixed player-stat dropdown, apply attribute effects only to accepted contracts, keep each attribute share stable across player lifecycle changes, preserve unrelated and one-time modifiers, transfer maximum Magicules/Aura exactly within current limits, prevent duplicate acceptance, and make transferred Unique Skills free of Mysticism Soul Energy costs.
+		dealMakerFixes = true
+		#Magicules Kumo Desu's Perseverance spends for each point of damage it turns aside when it leaves its holder at 1 health instead of dying (from a full hit's overkill to a whole hit while at 1 health). A holder who cannot pay takes the hit. 0 makes it free.
+		# Default: 10.0
+		# Range: 0.0 ~ 1000000.0
+		perseveranceMagiculesPerPreventedDamage = 10.0
+
+	[modules.realisticEPRegen]
+		#Regenerate Aura over time and while sleeping, replacing Tensura's passive Aura regeneration.
+		aura = true
+		#Regenerate Magicules over time and while sleeping, replacing Tensura's and EPFix's passive Magicule regeneration.
+		magicules = true
+
+	[modules.slimeThroneRepeatableSkillQuests]
+		#Remove the TR Beyond (Beyond Adventures) repeatable skill quests for Shogo, Shinji, Shin, Mark, Mai, Kyoya, Kirara, Folgen, Rimuru, Orc Disaster, Luminous, Hinata, and Carrion, including their rewards.
+		enabled = true
+
+	[modules.trBeyondMissionPoints]
+		#Make TR Beyond's missions pay Mission Points (MXP), which open the four chests on the Missions screen at 15, 30, 45 and 60 MXP. The mod ships no mission that pays any, and its MXP reset is tied to its authors' online gacha banners, so the track never moved. With this on, MXP and the chests reset each time a new TR Beyond week starts: Thursday 00:00 UTC, with the quest book's Weekly Quests (TR Beyond's day is the UTC date in a 42-day cycle of six weeks), and the chests pay Tensura coins (2, 4 and 6 Gold, then 1 Stellar Gold) instead of the gacha coins this pack cannot use.
+		enabled = true
+		#MXP paid by each daily mission (three a day: 21 MXP over a full week).
+		# Default: 2
+		# Range: 0 ~ 60
+		dailyMissionPoints = 2
+		#MXP paid by each weekly mission (three a week: 15 MXP).
+		# Default: 5
+		# Range: 0 ~ 60
+		weeklyMissionPoints = 5
+		#MXP paid by each repeatable mission with a cooldown of at least one TR Beyond day (the boss and material missions). Missions that repeat sooner (the companion missions, every minute) pay none.
+		# Default: 1
+		# Range: 0 ~ 60
+		repeatableMissionPoints = 1
+
+	[modules.questRerolling]
+		#Cooldown in hours between player-initiated rerolls of a single Daily quest.
+		# Default: 24
+		# Range: 0 ~ 87600
+		dailyCooldownHours = 24
+		#Cooldown in hours between player-initiated rerolls of their Weekly quests.
+		# Default: 168
+		# Range: 0 ~ 87600
+		weeklyCooldownHours = 168
+		#Cooldown in hours between player-initiated rerolls of their Required (Prestige) quests.
+		# Default: 72
+		# Range: 0 ~ 87600
+		prestigeCooldownHours = 72
+
+	[modules.prestigeQuestReset]
+		#Reset the listed FTB Quests quests and chapters when a player prestiges, so they can be completed and their rewards claimed again. Advancements checked by their advancement tasks are revoked too, so they don't complete again on their own.
+		enabled = true
+		#FTB Quests quest IDs to reset on prestige. Default: the Main Story EP quests from 200,000 to 2 Million EP.
+		quests = ["2DB4047F56352F3B", "7BD3A28C97D7CA72", "7200F3B7B5FD0B02", "76E9B499018DF134", "35289058F397A21C", "5DED91157DA1F45C"]
+		#FTB Quests chapter IDs whose quests all reset on prestige. Default: Hakuro's Relaxing Fishing Journey (07227A033A94E793) and Post Game (3EC0EAA2BB08D0DC).
+		chapters = ["07227A033A94E793", "3EC0EAA2BB08D0DC"]
+
+	[modules.characterResetScrollPrestigeRequirement]
+		#Require TR Beyond prestige eligibility before a Character Reset Scroll can be completed, and report unmet requirements in chat.
+		enabled = true
+
+	[modules.tensuraTamedReturn]
+		#Return the player's owned tamed and Tensura-named mobs to them when they join, unless those mobs are stored in a skill.
+		enabled = false
+
+	[modules.createFixes]
+		#Skip Create's unbound crushed osmium holder in creative tabs and Chromatic Compound color registration.
+		createCrashFixes = true
+		#Whitelist Create Aeronautics and Offroad simulated contraption blocks in Chloride to prevent their wheels, propellers, bearings, and other rendered parts from being distance-culled.
+		aeronauticsSimulatedContraptionCullingFix = true
+
+	[modules.tcuCustomIcons]
+		#Replace the Aura Shield icon from Tensura (tensura:aura_shield).
+		enableAuraShieldIcon = true
+		#Replace the Dark Cloaked Dimension Slash icon from Tensura Nightmares (trnightmare:dark_cloaked_dimension_slash).
+		enableDarkCloakedDimensionSlashIcon = true
+		#Replace the Bubble Prison icon from Tensura Nightmares (trnightmare:bubble_prison).
+		enableBubblePrisonIcon = true
+		#Replace the Flash icon from Tensura Nightmares (trnightmare:blinding_flash).
+		enableFlashIcon = true
+		#Replace the Air Palm icon from Tensura Nightmares (trnightmare:air_palm).
+		enableAirPalmIcon = true
+		#Replace the Cleaving Slash icon from Tensura Nightmares (trnightmare:cleaving_slash).
+		enableCleavingSlashIcon = true
+		#Replace the Rising Dragon icon from Tensura Nightmares (trnightmare:rising_dragon).
+		enableRisingDragonIcon = true
+		#Replace the Aura Armor icon from Tensura Nightmares (trnightmare:aura_armor).
+		enableAuraArmorIcon = true
+		#Replace the Thousand Cuts icon from Tensura Nightmares (trnightmare:thousand_cuts).
+		enableThousandCutsIcon = true
+		#Replace the Battle Mode icon from Tensura Nightmares (trnightmare:battle_mode).
+		enableBattleModeIcon = true
+		#Replace the Overwhelming Presence icon from Tensura Nightmares (trnightmare:overwhelming_presence).
+		enableOverwhelmingPresenceIcon = true
+		#Replace the Requip icon from Tensura Nightmares (trnightmare:requip).
+		enableRequipIcon = true
+		#Replace the Heaven's Wheel icon from Tensura Nightmares (trnightmare:heavens_wheel).
+		enableHeavensWheelIcon = true
+		#Replace the Venom Dart icon from Tensura Nightmares (trnightmare:venom_dart).
+		enableVenomDartIcon = true
+		#Replace the Orbital Debris icon from Tensura Nightmares (trnightmare:orbital_debris).
+		enableOrbitalDebrisIcon = true
+		#Replace the Prism Beam icon from Tensura Nightmares (trnightmare:prism_beam).
+		enablePrismBeamIcon = true
+		#Replace the Barrage Strike icon from Tensura Nightmares (trnightmare:barrage_strike).
+		enableBarrageStrikeIcon = true
+		#Replace the Bubble Shield icon from Tensura Nightmares (trnightmare:bubble_shield).
+		enableBubbleShieldIcon = true
+		#Replace the Bubble Shot icon from Tensura Nightmares (trnightmare:bubble_shot).
+		enableBubbleShotIcon = true
+		#Replace the Burning Bullet icon from Tensura Nightmares (trnightmare:burning_bullet).
+		enableBurningBulletIcon = true
+		#Replace the Convergence icon from Tensura Nightmares (trnightmare:convergence).
+		enableConvergenceIcon = true
+		#Replace the Creative Expanse icon from Tensura Nightmares (trnightmare:creative_expanse).
+		enableCreativeExpanseIcon = true
+		#Replace the Crystal Pillar icon from Tensura Nightmares (trnightmare:crystal_pillar).
+		enableCrystalPillarIcon = true
+		#Replace the Crystal Shard Storm icon from Tensura Nightmares (trnightmare:crystal_shard_storm).
+		enableCrystalShardStormIcon = true
+		#Replace the Draconic Burst icon from Tensura Nightmares (trnightmare:draconic_burst).
+		enableDraconicBurstIcon = true
+		#Replace the Ego Management icon from Tensura Nightmares (trnightmare:ego_management).
+		enableEgoManagementIcon = true
+		#Replace the Excavation icon from Tensura Nightmares (trnightmare:excavation).
+		enableExcavationIcon = true
+		#Replace the Farming Field icon from Tensura Nightmares (trnightmare:farming_field).
+		enableFarmingFieldIcon = true
+		#Replace the Falling Heaven icon from Tensura Nightmares (trnightmare:falling_heaven).
+		enableFallingHeavenIcon = true
+		#Replace the Fire God Slayer Magic icon from Tensura Nightmares (trnightmare:fire_god_slayer).
+		enableFireGodSlayerMagicIcon = true
+		#Replace the Fire God's Appetite icon from Tensura Nightmares (trnightmare:fire_god_appetite).
+		enableFireGodsAppetiteIcon = true
+		#Replace the Fire God's Bellow icon from Tensura Nightmares (trnightmare:fire_god_bellow).
+		enableFireGodsBellowIcon = true
+		#Replace the Fusion icon from Tensura Nightmares (trnightmare:fusion).
+		enableFusionIcon = true
+		#Replace the Friendship icon from Tensura Nightmares (trnightmare:friendship).
+		enableFriendshipIcon = true
+		#Replace the Frozen Armory icon from Tensura Nightmares (trnightmare:frozen_armory).
+		enableFrozenArmoryIcon = true
+		#Replace the Gravity Press icon from Tensura Nightmares (trnightmare:gravity_press).
+		enableGravityPressIcon = true
+		#Replace the Hateful Shiver icon from Tensura Nightmares (trnightmare:hateful_shiver).
+		enableHatefulShiverIcon = true
+		#Replace the Healing Waters icon from Tensura Nightmares (trnightmare:healing_waters).
+		enableHealingWatersIcon = true
+		#Replace the Holy Cannon icon from Tensura Nightmares (trnightmare:holy_cannon).
+		enableHolyCannonIcon = true
+		#Replace the Holy Lightning icon from Tensura Nightmares (trnightmare:holy_lightning).
+		enableHolyLightningIcon = true
+		#Replace the Inner World icon from Tensura Nightmares (trnightmare:inner_world).
+		enableInnerWorldIcon = true
+		#Replace the Lightning God's Appetite icon from Tensura Nightmares (trnightmare:lightning_god_appetite).
+		enableLightningGodsAppetiteIcon = true
+		#Replace the Lightning God's Bellow icon from Tensura Nightmares (trnightmare:lightning_god_bellow).
+		enableLightningGodsBellowIcon = true
+		#Replace the Lightning God Slayer Magic icon from Tensura Nightmares (trnightmare:lightning_god_slayer).
+		enableLightningGodSlayerMagicIcon = true
+		#Replace the Killing Arts Style icon from Tensura Nightmares (trnightmare:killing_arts_style).
+		enableKillingArtsStyleIcon = true
+		#Replace the Paper Butterflies icon from Tensura Nightmares (trnightmare:paper_butterflies).
+		enablePaperButterfliesIcon = true
+		#Replace the Paper Shuriken icon from Tensura Nightmares (trnightmare:paper_shuriken).
+		enablePaperShurikenIcon = true
+		#Replace the Pazuzu icon from Tensura Nightmares (trnightmare:pazuzu).
+		enablePazuzuIcon = true
+		#Replace the Pop Barrage icon from Tensura Nightmares (trnightmare:pop_barrage).
+		enablePopBarrageIcon = true
+		#Replace the Prayer icon from Tensura Nightmares (trnightmare:prayer).
+		enablePrayerIcon = true
+		#Replace the Replenish icon from TR Arcane (trarcane:replenish).
+		enableReplenishIcon = true
+		#Replace the Rest icon from TR Arcane (trarcane:rest).
+		enableRestIcon = true
+		#Replace the Sand Make: Lance icon from Tensura Nightmares (trnightmare:sand_lance).
+		enableSandMakeLanceIcon = true
+		#Replace the Sea of Foam icon from Tensura Nightmares (trnightmare:sea_of_foam).
+		enableSeaOfFoamIcon = true
+		#Replace the Sky God Slayer Magic icon from Tensura Nightmares (trnightmare:sky_god_slayer).
+		enableSkyGodSlayerMagicIcon = true
+		#Replace the Sky God's Appetite icon from Tensura Nightmares (trnightmare:sky_god_appetite).
+		enableSkyGodsAppetiteIcon = true
+		#Replace the Sky God's Bellow icon from Tensura Nightmares (trnightmare:sky_god_bellow).
+		enableSkyGodsBellowIcon = true
+		#Replace the Smelter icon from Tensura Nightmares (trnightmare:smelter).
+		enableSmelterIcon = true
+		#Replace the Spin icon from Tensura Nightmares (trnightmare:spin).
+		enableSpinIcon = true
+		#Replace the Spiral Penetrator icon from Tensura Nightmares (trnightmare:spiral_penetrator).
+		enableSpiralPenetratorIcon = true
+		#Replace the Swallow Return icon from Tensura Nightmares (trnightmare:swallow_return).
+		enableSwallowReturnIcon = true
+		#Replace the Sky Walk icon from Tensura Nightmares (trnightmare:sky_walk).
+		enableSkyWalkIcon = true
+		#Replace the Take Over: Animal Soul icon from Tensura Nightmares (trnightmare:animal_soul).
+		enableTakeOverAnimalSoulIcon = true
+		#Replace the Temperature Drop icon from Tensura Nightmares (trnightmare:temperature_drop).
+		enableTemperatureDropIcon = true
+		#Replace the Wedding Bell icon from Tensura Nightmares (trnightmare:wedding_bell).
+		enableWeddingBellIcon = true
+		#Replace the Wind Reaping Edge icon from Tensura Nightmares (trnightmare:wind_reaping_edge).
+		enableWindReapingEdgeIcon = true
+		#Replace the World Map icon from Tensura Nightmares (trnightmare:world_map).
+		enableWorldMapIcon = true
+		#Replace the World Tree icon from Tensura Nightmares (trnightmare:world_tree).
+		enableWorldTreeIcon = true
+		#Replace the Vortex Punch icon from Tensura Nightmares (trnightmare:vortex_punch).
+		enableVortexPunchIcon = true
+		#Replace the Crystal Prison icon from Tensura Nightmares (trnightmare:crystal_prison).
+		enableCrystalPrisonIcon = true
+		#Replace the Blood Puppet icon from Tensura Nightmares (trnightmare:blood_puppet).
+		enableBloodPuppetIcon = true
+		#Replace the Piercing Blood icon from Tensura Nightmares (trnightmare:piercing_blood).
+		enablePiercingBloodIcon = true
+		#Replace the Bloody Lava icon from Tensura Nightmares (trnightmare:bloody_lava).
+		enableBloodyLavaIcon = true
+		#Replace the Blood Tithe icon from Tensura Nightmares (trnightmare:blood_tithe).
+		enableBloodTitheIcon = true
+		#Replace the Blood Meteorite icon from Tensura Nightmares (trnightmare:blood_meteorite).
+		enableBloodMeteoriteIcon = true
+		#Replace the Moonless Draw icon from Tensura Nightmares (trnightmare:moonless_draw).
+		enableMoonlessDrawIcon = true
+		#Replace the Physical Manifestation icon (tcu_adjustments:physical_manifestation).
+		enablePhysicalManifestationIcon = true
+		#Replace the Pressure Training icon from Tensura Nightmares (trnightmare:pressure_training).
+		enablePressureTrainingIcon = true
+		#Replace the Annihilation Bloom icon from Tensura Nightmares (trnightmare:annihilation_bloom).
+		enableAnnihilationBloomIcon = true
+		#Replace the Ice Make: Hammer icon from Tensura Nightmares (trnightmare:ice_make_hammer).
+		enableIceMakeHammerIcon = true
+		#Replace the Sand Make: Cannon icon from Tensura Nightmares (trnightmare:sand_make_cannon).
+		enableSandMakeCannonIcon = true
+		#Replace the Seven Star Judgement icon from Tensura Nightmares (trnightmare:seven_star_judgement).
+		enableSevenStarJudgementIcon = true
+		#Replace the Nuclear Flame icon from Tensura Nightmares (trnightmare:nuclear_flame).
+		enableNuclearFlameIcon = true
+		#Replace the Paper Sea icon from Tensura Nightmares (trnightmare:paper_sea).
+		enablePaperSeaIcon = true
+		#Replace the Blood Mark icon from Tensura Nightmares (trnightmare:blood_mark).
+		enableBloodMarkIcon = true
+		#Replace the Shadow Step icon from Tensura Nightmares (trnightmare:shadow_step).
+		enableShadowStepIcon = true
+		#Replace the Stopped World icon from Tensura Nightmares (trnightmare:stopped_world).
+		enableStoppedWorldIcon = true
+		#Replace the Night Strike icon from Tensura Nightmares (trnightmare:night_strike).
+		enableNightStrikeIcon = true
+		#Replace the Tenacity icon from Mysticism (mysticism:tenacity).
+		enableTenacityIcon = true
+		#Replace the Sand Make: Floor icon from Tensura Nightmares (trnightmare:sand_make_floor).
+		enableSandMakeFloorIcon = true
+		#Replace the Gravity Hammer icon from Tensura Nightmares (trnightmare:gravity_hammer).
+		enableGravityHammerIcon = true
+		#Replace the Zombie Breath icon from Tensura Nightmares (trnightmare:zombie_breath).
+		enableZombieBreathIcon = true
+		#Replace the Divine Wisdom Core icon from Tensura Nightmares (trnightmare:divine_wisdom_core).
+		enableDivineWisdomCoreIcon = true
+		#Replace the Assault Mode icon from Tensura Nightmares (trnightmare:assault_mode).
+		enableAssaultModeIcon = true
+		#Replace the Conceptual Existence icon from Tensura Nightmares (trnightmare:conceptual_existence).
+		enableConceptualExistenceIcon = true
+		#Replace the Chronoanastasis icon from Tensura Nightmares (trnightmare:chronoanastasis).
+		enableChronoanastasisIcon = true
+		#Replace the Beast Domination icon from Tensura Nightmares (trnightmare:beast_domination).
+		enableBeastDominateIcon = true
+		#Replace the Beast Unification icon from Tensura Nightmares (trnightmare:beast_unification).
+		enableBeastUnificationIcon = true
+		#Replace the Paper Wings icon from Tensura Nightmares (trnightmare:paper_wings).
+		enablePaperWingsIcon = true
+		#Replace the Manas Host icon from Tensura Nightmares (trnightmare:manas_host).
+		enableManasHostIcon = true
+		#Replace the Maximum Will icon from Tensura Nightmares (trnightmare:maximum_will).
+		enableMaximumWillIcon = true
+		#Replace the Food Chain icon from Tensura Nightmares (trnightmare:food_chain).
+		enableFoodChainIcon = true
+		#Replace the Universal Shapeshift icon from Tensura Nightmares (trnightmare:universal_shapeshift).
+		enableUniversalShapeshiftIcon = true
+		#Replace the Mimicry icon from Tensura Nightmares (trnightmare:mimicry).
+		enableMimicryIcon = true
+		#Replace the Secret of Grace icon from Tensura Nightmares (trnightmare:secret_of_grace).
+		enableSecretOfGraceIcon = true
+		#Replace the Secret of Faith icon from Tensura Nightmares (trnightmare:secret_of_faith).
+		enableSecretOfFaithIcon = true
+		#Replace the Projection Sorcery icon from Tensura Nightmares (trnightmare:projection_sorcery).
+		enableProjectionSorceryIcon = true
+		#Replace the Crimson Lotus icon from Tensura Nightmares (trnightmare:crimson_lotus).
+		enableCrimsonLotusIcon = true
+		#Replace the Summon Subordinate icon from Tensura Nightmares (trnightmare:summon_subordinate).
+		enableSummonSubordinateIcon = true
+		#Replace the Gravity Flux icon from Mysticism (mysticism:gravity_flux).
+		enableGravityFluxIcon = true
+		#Replace the Graviton Bullet icon from Tensura Nightmares (trnightmare:graviton_bullet).
+		enableGravitonBulletIcon = true
+		#Replace the Graviton Crush icon from Tensura Nightmares (trnightmare:graviton_crush).
+		enableGravitonCrushIcon = true
+		#Replace the Gravity Break icon from Tensura Nightmares (trnightmare:gravity_break).
+		enableGravityBreakIcon = true
+		#Replace the Gravity Well icon from Tensura Nightmares (trnightmare:gravity_well).
+		enableGravityWellIcon = true
+		#Replace the Zero Gravity icon from Tensura Nightmares (trnightmare:zero_gravity).
+		enableZeroGravityIcon = true
+		#Replace the Fire Dragon's Appetite icon from Tensura Nightmares (trnightmare:fire_dragon_appetite).
+		enableFireDragonAppetiteIcon = true
+		#Replace the Fire Dragon Slayer icon from Tensura Nightmares (trnightmare:fire_dragon_slayer).
+		enableFireDragonSlayerIcon = true
+		#Replace the Fire Dragon Roar icon from Tensura Nightmares (trnightmare:fire_dragon_roar).
+		enableFireDragonRoarIcon = true
+		#Replace the Iron Dragon's Appetite icon from Tensura Nightmares (trnightmare:iron_dragon_appetite).
+		enableIronDragonAppetiteIcon = true
+		#Replace the Iron Dragon Slayer icon from Tensura Nightmares (trnightmare:iron_dragon_slayer).
+		enableIronDragonSlayerIcon = true
+		#Replace the Iron Dragon Roar icon from Tensura Nightmares (trnightmare:iron_dragon_roar).
+		enableIronDragonRoarIcon = true
+		#Replace the Starless Ray icon from Tensura Nightmares (trnightmare:starless_ray).
+		enableStarlessRayIcon = true
+		#Replace the Void Rift icon from Tensura Nightmares (trnightmare:void_rift).
+		enableVoidRiftIcon = true
+		#Replace the Freezing Breath icon from Tensura Nightmares (trnightmare:true_dragon_freezing_breath).
+		enableFreezingBreathIcon = true
+		#Replace the Sand Make: Hammer icon from Tensura Nightmares (trnightmare:sand_make_hammer).
+		enableSandMakeHammerIcon = true
+		#Replace the Sand Make: Shield icon from Tensura Nightmares (trnightmare:sand_make_shield).
+		enableSandMakeShieldIcon = true
+		#Replace the Over Time icon from Tensura Nightmares (trnightmare:over_time).
+		enableTimeMagicOverTimeIcon = true
+		#Replace the Wooden Titan icon from Tensura Nightmares (trnightmare:wooden_titan).
+		enableWoodenTitanIcon = true
+		#Replace the Steel Make: Lance icon from Tensura Nightmares (trnightmare:steel_make_lance).
+		enableSteelMakeLanceIcon = true
+		#Replace the Steel Make: Shield icon from Tensura Nightmares (trnightmare:steel_make_shield).
+		enableSteelMakeShieldIcon = true
+		#Replace the Steel Make: Hammer icon from Tensura Nightmares (trnightmare:steel_make_hammer).
+		enableSteelMakeHammerIcon = true
+		#Replace the Steel Make: Floor icon from Tensura Nightmares (trnightmare:steel_make_floor).
+		enableSteelMakeFloorIcon = true
+		#Replace the Steel Make: Cannon icon from Tensura Nightmares (trnightmare:steel_make_cannon).
+		enableSteelMakeCannonIcon = true
+		#Replace the Black Star icon from Tensura Nightmares (trnightmare:black_star).
+		enableBlackStarIcon = true
+		#Replace the Chrono Lock icon from Tensura Nightmares (trnightmare:chrono_lock).
+		enableChronoLockIcon = true
+		#Replace the Temporal Echo icon from Tensura Nightmares (trnightmare:temporal_echo).
+		enableTemporalEchoIcon = true
+		#Replace the Dark Melt Slash icon from Tensura Nightmares (trnightmare:dark_melt_slash).
+		enableDarkMeltSlashIcon = true
+		#Replace the Sentient icon from NightmareUtils (nightmareutils:sentient).
+		enableSentientIcon = true
+		#Replace the Command Golem icon from Tensura Nightmares (trnightmare:command_golem).
+		enableCommandGolemIcon = true
+		#Replace the Abaddon, King of Destruction icon from Tensura Nightmares (trnightmare:abaddon).
+		enableAbaddonIcon = true
+		#Replace the Agni, Lord of Blaze icon from Tensura Nightmares (trnightmare:agni).
+		enableAgniIcon = true
+		#Replace the Akashic Records, God of Origin icon from Tensura Nightmares (trnightmare:akashic_records).
+		enableAkashicRecordsIcon = true
+		#Replace the Astaroth, King of Fallen icon from Tensura Nightmares (trnightmare:astaroth).
+		enableAstarothIcon = true
+		#Replace the Astarte, Lord of Heaven icon from Tensura Nightmares (trnightmare:astarte).
+		enableAstarteIcon = true
+		#Replace the Azazel, Lord of Temptation icon from Tensura Nightmares (trnightmare:azazel).
+		enableAzazelIcon = true
+		#Replace the Beelzebub, Lord of Gourmet icon from Tensura Nightmares (trnightmare:beelzebub).
+		enableBeelzebubIcon = true
+		#Replace the Belial, Lord of The Dead icon from Tensura Nightmares (trnightmare:belial).
+		enableBelialIcon = true
+		#Replace the Cthugha, King of Divine Flame icon from Tensura Nightmares (trnightmare:cthugha).
+		enableCthughaIcon = true
+		#Replace the Cthulhu, King of Divine Ice icon from Tensura Nightmares (trnightmare:cthulhu).
+		enableCthulhuIcon = true
+		#Replace the Faust, Lord of Investigation icon from Tensura Nightmares (trnightmare:faust).
+		enableFaustIcon = true
+		#Replace the Gabriel, Lord of Patience icon from Tensura Nightmares (trnightmare:gabriel).
+		enableGabrielIcon = true
+		#Replace the Hastur, Lord of Starwind icon from Tensura Nightmares (trnightmare:hastur).
+		enableHasturIcon = true
+		#Replace the Hive King icon from Tensura Nightmares (trnightmare:hive_king).
+		enableHiveKingIcon = true
+		#Replace the Joyful Manas icon from Tensura Nightmares (trnightmare:joyful_manas).
+		enableJoyfulManasIcon = true
+		#Replace the King in Yellow, Faith of Carcosa icon from Tensura Nightmares (trnightmare:king_in_yellow).
+		enableKingInYellowIcon = true
+		#Replace the Lilith, Lord of Heresy icon from Tensura Nightmares (trnightmare:lilith).
+		enableLilithIcon = true
+		#Replace the Mood Maker, Lord of Psychology icon from Tensura Nightmares (trnightmare:mood_maker).
+		enableMoodMakerIcon = true
+		#Replace the Necronomicon, Book of Magic icon from Tensura Nightmares (trnightmare:necronomicon).
+		enableNecronomiconIcon = true
+		#Replace the Nyarlathotep, King of Chaos icon from Tensura Nightmares (trnightmare:nyarlathotep).
+		enableNyarlathotepIcon = true
+		#Replace the Pride Manas icon from Tensura Nightmares (trnightmare:pride_manas).
+		enablePrideManasIcon = true
+		#Replace the Raguel, Lord of Charity icon from Tensura Nightmares (trnightmare:raguel).
+		enableRaguelIcon = true
+		#Replace the Samael, Lord of Deadly Poison icon from Tensura Nightmares (trnightmare:samael).
+		enableSamaelIcon = true
+		#Replace the Sandalphon, Lord of Judgement icon from Tensura Nightmares (trnightmare:sandalphon_judgment).
+		enableSandalphonJudgmentIcon = true
+		#Replace the Sandalphon, Lord of Punishment icon from Tensura Nightmares (trnightmare:sandalphon_punishment).
+		enableSandalphonPunishmentIcon = true
+		#Replace the Shub-Niggurath, King of Harvest icon from Tensura Nightmares (trnightmare:shub_niggurath).
+		enableShubNiggurathIcon = true
+		#Replace the Solomon, King of the Ars Goetia icon from Tensura Nightmares (trnightmare:solomon).
+		enableSolomonIcon = true
+		#Replace the Tantalous, King of Evil icon from Tensura Nightmares (trnightmare:tantalus).
+		enableTantalusIcon = true
+		#Replace the Tenebrosum, God of Souls icon from Tensura Nightmares (trnightmare:tenebrosum).
+		enableTenebrosumIcon = true
+		#Replace the True Hero, King of Champions icon from Tensura Nightmares (trnightmare:true_hero).
+		enableTrueHeroIcon = true
+		#Replace the Velgaia, Lord of Earth-Star icon from Tensura Nightmares (trnightmare:velgaia_lord_of_earth).
+		enableVelgaiaLordOfEarthIcon = true
+		#Replace the Velgrynd, Lord of Scorch icon from Tensura Nightmares (trnightmare:velgrynd_lord_of_scorch).
+		enableVelgryndLordOfScorchIcon = true
+		#Replace the Yaoyorozu, Shrine Maiden of Guidance icon from Tensura Nightmares (trnightmare:yaoyorozu).
+		enableYaoyorozuIcon = true
+		#Replace the Yog-Sotohort, God of Space-Time icon from Tensura Nightmares (trnightmare:yog-sotohort).
+		enableYogSotohortIcon = true
+		#Replace the Yog-Sothoth, Lord of Space-Time icon from Tensura Nightmares (trnightmare:yog_sothoth).
+		enableYogSothothIcon = true
+		#Replace the Spirit Dragon Haki icon from Tensura Nightmares (trnightmare:axolotl_haki).
+		enableAxolotlHakiIcon = true
+		#Replace the Dragonification icon from Tensura Nightmares (trnightmare:dragonification).
+		enableDragonificationIcon = true
+		#Replace the Fire Dragon Armor icon from Tensura Nightmares (trnightmare:fire_dragon_armor).
+		enableFireDragonArmorIcon = true
+		#Replace the Fire Ki Release icon from Tensura Nightmares (trnightmare:fire_ki_release).
+		enableFireKiReleaseIcon = true
+		#Replace the Poison Dragon Armor icon from Tensura Nightmares (trnightmare:poison_dragon_armor).
+		enablePoisonDragonArmorIcon = true
+		#Replace the Poison Ki Release icon from Tensura Nightmares (trnightmare:poison_ki_release).
+		enablePoisonKiReleaseIcon = true
+		#Replace the Water Dragon Armor icon from Tensura Nightmares (trnightmare:water_dragon_armor).
+		enableWaterDragonArmorIcon = true
+		#Replace the Water Ki Release icon from Tensura Nightmares (trnightmare:water_ki_release).
+		enableWaterKiReleaseIcon = true
+		#Replace the Ice Devil Slayer Magic icon from Tensura Nightmares (trnightmare:ice_devil_slayer).
+		enableIceDevilSlayerIcon = true
+		#Replace the Lightning Dragon Slayer Magic icon from Tensura Nightmares (trnightmare:lightning_dragon_slayer).
+		enableLightningDragonSlayerIcon = true
+		#Replace the Poison Dragon Slayer Magic icon from Tensura Nightmares (trnightmare:poison_dragon_slayer).
+		enablePoisonDragonSlayerIcon = true
+		#Replace the Shadow Dragon Slayer Magic icon from Tensura Nightmares (trnightmare:shadow_dragon_slayer).
+		enableShadowDragonSlayerIcon = true
+		#Replace the Sky Dragon Slayer Magic icon from Tensura Nightmares (trnightmare:sky_dragon_slayer).
+		enableSkyDragonSlayerIcon = true
+		#Replace the White Dragon Slayer Magic icon from Tensura Nightmares (trnightmare:white_dragon_slayer).
+		enableWhiteDragonSlayerIcon = true
+		#Replace the Black Hole icon from Tensura Nightmares (trnightmare:black_hole).
+		enableBlackHoleIcon = true
+		#Replace the Collapsing Darkness: Slashing Realm icon from Tensura Nightmares (trnightmare:collapsing_darkness_slashing_realm).
+		enableCollapsingDarknessSlashingRealmIcon = true
+		#Replace the Dark Cloaked Blade icon from Tensura Nightmares (trnightmare:dark_cloaked_blade).
+		enableDarkCloakedBladeIcon = true
+		#Replace the Abyssal Bubble icon from Tensura Nightmares (trnightmare:abyssal_bubble).
+		enableAbyssalBubbleIcon = true
+		#Replace the Flame Alchemist icon from Tensura Nightmares (trnightmare:flame_alchemist).
+		enableFlameAlchemistIcon = true
+		#Replace the Alchemist icon from Tensura Nightmares (trnightmare:alchemist).
+		enableAlchemistIcon = true
+		#Replace the Arelkos icon from Tensura Nightmares (trnightmare:arelkos).
+		enableArelkosIcon = true
+		#Replace the Spirit Spear Basquias icon from Tensura Nightmares (trnightmare:basquias).
+		enableBasquiasIcon = true
+		#Replace the Breaker icon from Tensura Nightmares (trnightmare:breaker).
+		enableBreakerIcon = true
+		#Replace the Spirit Spear Darrenheart icon from Tensura Nightmares (trnightmare:darrenheart).
+		enableDarrenheartIcon = true
+		#Replace the Deadly Poison icon from Tensura Nightmares (trnightmare:deadly_poison).
+		enableDeadlyPoisonIcon = true
+		#Replace the Divine Lightning icon from Tensura Nightmares (trnightmare:divine_lightning).
+		enableDivineLightningIcon = true
+		#Replace the Domicile icon from Tensura Nightmares (trnightmare:domicile).
+		enableDomicileIcon = true
+		#Replace the Draco icon from Tensura Nightmares (trnightmare:draco).
+		enableDracoIcon = true
+		#Replace the Electromaster icon from Tensura Nightmares (trnightmare:electromaster).
+		enableElectromasterIcon = true
+		#Replace the Endorse icon from Tensura Nightmares (trnightmare:endorse).
+		enableEndorseIcon = true
+		#Replace the Forest Guardian icon from Tensura Nightmares (trnightmare:forest_guardian).
+		enableForestGuardianIcon = true
+		#Replace the Lord of Magewolves icon from Tensura Nightmares (trnightmare:lord_of_magewolves).
+		enableLordOfMagewolvesIcon = true
+		#Replace the Manufacturer icon from Tensura Nightmares (trnightmare:manufacturer).
+		enableManufacturerIcon = true
+		#Replace the Nemesis icon from Tensura Nightmares (trnightmare:nemesis).
+		enableNemesisIcon = true
+		#Replace the Pacifism icon from Tensura Nightmares (trnightmare:pacifism).
+		enablePacifismIcon = true
+		#Replace the Patience icon from Tensura Nightmares (trnightmare:patience).
+		enablePatienceIcon = true
+		#Replace the Ruler icon from Tensura Nightmares (trnightmare:ruler).
+		enableRulerIcon = true
+		#Replace the Sermon of Swords icon from Tensura Nightmares (trnightmare:sermon_of_swords).
+		enableSermonOfSwordsIcon = true
+		#Replace the Stealer icon from Tensura Nightmares (trnightmare:stealer).
+		enableStealerIcon = true
+		#Replace the Summoner icon from Tensura Nightmares (trnightmare:summoner).
+		enableSummonerIcon = true
+		#Replace the Sun Wheel icon from Tensura Nightmares (trnightmare:sun_wheel).
+		enableSunWheelIcon = true
+		#Replace the Tempter icon from Tensura Nightmares (trnightmare:tempter).
+		enableTempterIcon = true
+		#Replace the The Warden icon from Tensura Nightmares (trnightmare:the_warden).
+		enableTheWardenIcon = true
+		#Replace the Tusk icon from Tensura Nightmares (trnightmare:tusk).
+		enableTuskIcon = true
+		#Replace the Vainglory icon from Tensura Nightmares (trnightmare:vainglory).
+		enableVaingloryIcon = true
+		#Replace the Vanity icon from Tensura Nightmares (trnightmare:vanity).
+		enableVanityIcon = true
+		#Replace the Ventriloquist icon from Tensura Nightmares (trnightmare:ventriloquist).
+		enableVentriloquistIcon = true
+		#Replace the Witch's Gluttony icon from Tensura Nightmares (trnightmare:witches_gluttony).
+		enableWitchesGluttonyIcon = true
+		#Replace the Witch's Greed icon from Tensura Nightmares (trnightmare:witches_greed).
+		enableWitchesGreedIcon = true
+		#Replace the Alteration icon from Tensura Nightmares (trnightmare:alteration).
+		enableAlterationIcon = true
+		#Replace the Dragon Bond icon from Tensura Nightmares (trnightmare:dragon_bond).
+		enableDragonBondIcon = true
+		#Replace the Blessing of Faith icon from Tensura Nightmares (trnightmare:faith_blessing).
+		enableFaithBlessingIcon = true
+		#Replace the Forbidden Knowledge icon from Tensura Nightmares (trnightmare:forbidden_knowledge).
+		enableForbiddenKnowledgeIcon = true
+		#Replace the Godspeed Regeneration icon from Tensura Nightmares (trnightmare:godspeed_regeneration).
+		enableGodspeedRegenerationIcon = true
+		#Replace the Golemancer icon from Tensura Nightmares (trnightmare:golemancer).
+		enableGolemancerIcon = true
+		#Replace the Hand of Creation icon from Tensura Nightmares (trnightmare:hand_of_creation).
+		enableHandOfCreationIcon = true
+		#Replace the Hand of Destruction icon from Tensura Nightmares (trnightmare:hand_of_destruction).
+		enableHandOfDestructionIcon = true
+		#Replace the Holy Demonic Inversion icon from Tensura Nightmares (trnightmare:holy_demonic_inversion).
+		enableHolyDemonicInversionIcon = true
+		#Replace the Law Domination icon from Tensura Nightmares (trnightmare:law_domination).
+		enableLawDominationIcon = true
+		#Replace the Leader icon from Tensura Nightmares (trnightmare:leader).
+		enableLeaderIcon = true
+		#Replace the Multidimensional Barrier icon from Tensura Nightmares (trnightmare:multidimensional_barrier).
+		enableMultidimensionalBarrierIcon = true
+		#Replace the Officer icon from Tensura Nightmares (trnightmare:officer).
+		enableOfficerIcon = true
+		#Replace the President icon from Tensura Nightmares (trnightmare:president).
+		enablePresidentIcon = true
+		#Replace the Pseudo Dragon Body icon from Tensura Nightmares (trnightmare:pseudo_dragon_body).
+		enablePseudoDragonBodyIcon = true
+		#Replace the Rebirth icon from Tensura Nightmares (trnightmare:rebirth).
+		enableRebirthIcon = true
+		#Replace the Skill Storage icon from Tensura Nightmares (trnightmare:skill_storage).
+		enableSkillStorageIcon = true
+		#Replace the Spacetime Domination icon from Tensura Nightmares (trnightmare:spacetime_domination).
+		enableSpacetimeDominationIcon = true
+		#Replace the Spacetime Manipulation icon from Tensura Nightmares (trnightmare:spacetime_manipulation).
+		enableSpacetimeManipulationIcon = true
+		#Replace the Title Manager icon from Tensura Nightmares (trnightmare:title_manager).
+		enableTitleManagerIcon = true
+		#Replace the Ultimate Arroganz icon from Tensura Nightmares (trnightmare:ultimate_arroganz).
+		enableUltimateArroganzIcon = true
+		#Replace the Void Resistance icon from Tensura Nightmares (trnightmare:void_resistance).
+		enableVoidResistanceIcon = true
+		#Replace the Forbidden icon from Tensura Nightmares (trnightmare:forbidden).
+		enableForbiddenIcon = true
+		#Replace the Nihilistic Banish icon from Tensura Nightmares (trnightmare:nihilistic_banish).
+		enableNihilisticBanishIcon = true
+		#Replace the Oni Pyre icon from Tensura Nightmares (trnightmare:oni_pyre).
+		enableOniPyreIcon = true
+		#Replace the Black Flame Arms icon from Tensura Nightmares (trnightmare:black_flame_arms).
+		enableBlackFlameArmsIcon = true
+		#Replace the God Slayer's Secret Art: Black Lightning Calamity icon from Tensura Nightmares (trnightmare:black_lightning_calamity).
+		enableBlackLightningCalamityIcon = true
+		#Replace the 120mm Black Lightning Cannon icon from Tensura Nightmares (trnightmare:black_lightning_cannon).
+		enableBlackLightningCannonIcon = true
+		#Replace the Black Thunder Chain icon from Tensura Nightmares (trnightmare:black_thunder_chain).
+		enableBlackThunderChainIcon = true
+		#Replace the Devil Slayer Mode icon from Tensura Nightmares (trnightmare:devil_slayer_mode).
+		enableDevilSlayerModeIcon = true
+		#Replace the Fire God's Divine Aura icon from Tensura Nightmares (trnightmare:fire_god_divine_aura).
+		enableFireGodDivineAuraIcon = true
+		#Replace the Fire God's Kagutsuchi icon from Tensura Nightmares (trnightmare:fire_god_kagutsuchi).
+		enableFireGodKagutsuchiIcon = true
+		#Replace the Fire God's Scythe icon from Tensura Nightmares (trnightmare:fire_god_scythe).
+		enableFireGodScytheIcon = true
+		#Replace the God Slayer's Secret Art: Flames of Exploding Brilliance icon from Tensura Nightmares (trnightmare:flames_of_exploding_brilliance).
+		enableFlamesOfExplodingBrillianceIcon = true
+		#Replace the God Slayer's Secret Art: Heavenly Feather Spiral icon from Tensura Nightmares (trnightmare:heavenly_feather_spiral).
+		enableHeavenlyFeatherSpiralIcon = true
+		#Replace the Ice Devil's Appetite icon from Tensura Nightmares (trnightmare:ice_devil_appetite).
+		enableIceDevilAppetiteIcon = true
+		#Replace the Ice Devil's Rage icon from Tensura Nightmares (trnightmare:ice_devil_rage).
+		enableIceDevilRageIcon = true
+		#Replace the Secret Art: Ice Devil's Zeroth Destruction icon from Tensura Nightmares (trnightmare:ice_devil_zeroth_destruction).
+		enableIceDevilZerothDestructionIcon = true
+		#Replace the Lightning God's Divine Aura icon from Tensura Nightmares (trnightmare:lightning_god_divine_aura).
+		enableLightningGodDivineAuraIcon = true
+		#Replace the Lightning God's Wrath icon from Tensura Nightmares (trnightmare:lightning_god_wrath).
+		enableLightningGodWrathIcon = true
+		#Replace the Sky God's Boreas icon from Tensura Nightmares (trnightmare:sky_god_boreas).
+		enableSkyGodBoreasIcon = true
+		#Replace the Sky God's Dance icon from Tensura Nightmares (trnightmare:sky_god_dance).
+		enableSkyGodDanceIcon = true
+		#Replace the Sky God's Divine Aura icon from Tensura Nightmares (trnightmare:sky_god_divine_aura).
+		enableSkyGodDivineAuraIcon = true
+		#Replace the Sky God's Restoration icon from Tensura Nightmares (trnightmare:sky_god_restoration).
+		enableSkyGodRestorationIcon = true
+		#Replace the Ice Devil's Zeroth Destruction Bow icon from Tensura Nightmares (trnightmare:zeroth_destruction_bow).
+		enableZerothDestructionBowIcon = true
+		#Replace the Ice Devil's Zeroth Ice Wall icon from Tensura Nightmares (trnightmare:zeroth_ice_wall).
+		enableZerothIceWallIcon = true
+		#Replace the Ice Devil's Zeroth Long Sword icon from Tensura Nightmares (trnightmare:zeroth_long_sword).
+		enableZerothLongSwordIcon = true
+		#Replace the Sky Enjoyer icon from Tensura Nightmares (trnightmare:sky_enjoyer).
+		enableSkyEnjoyerIcon = true
+		#Replace the Divine Protection of Time icon from Tensura Nightmares (trnightmare:time_blessing).
+		enableTimeBlessingIcon = true
+		#Replace the Void Gate icon from Tensura Nightmares (trnightmare:void_gate).
+		enableVoidGateIcon = true
+		#Replace the Ice Make: Cannon icon from Tensura Nightmares (trnightmare:ice_make_cannon).
+		enableIceMakeCannonIcon = true
+		#Replace the Ice Make: Floor icon from Tensura Nightmares (trnightmare:ice_make_floor).
+		enableIceMakeFloorIcon = true
+		#Replace the Ice Make: Lance icon from Tensura Nightmares (trnightmare:ice_make_lance).
+		enableIceMakeLanceIcon = true
+		#Replace the Ice Make: Shield icon from Tensura Nightmares (trnightmare:ice_make_shield).
+		enableIceMakeShieldIcon = true
+		#Replace the Ice Molding: Dragon icon from Tensura Nightmares (trnightmare:ice_molding_dragon).
+		enableIceMoldingDragonIcon = true
+		#Replace the Ice Molding: Eagles icon from Tensura Nightmares (trnightmare:ice_molding_eagles).
+		enableIceMoldingEaglesIcon = true
+		#Replace the Ice Molding: Tiger icon from Tensura Nightmares (trnightmare:ice_molding_tiger).
+		enableIceMoldingTigerIcon = true
+		#Replace the Wood Make: Cannon icon from Tensura Nightmares (trnightmare:wood_make_cannon).
+		enableWoodMakeCannonIcon = true
+		#Replace the Wood Make: Floor icon from Tensura Nightmares (trnightmare:wood_make_floor).
+		enableWoodMakeFloorIcon = true
+		#Replace the Wood Make: Hammer icon from Tensura Nightmares (trnightmare:wood_make_hammer).
+		enableWoodMakeHammerIcon = true
+		#Replace the Wood Make: Lance icon from Tensura Nightmares (trnightmare:wood_make_lance).
+		enableWoodMakeLanceIcon = true
+		#Replace the Wood Make: Shield icon from Tensura Nightmares (trnightmare:wood_make_shield).
+		enableWoodMakeShieldIcon = true
+		#Replace the Great Eruption icon from Tensura Nightmares (trnightmare:great_eruption).
+		enableGreatEruptionIcon = true
+		#Replace the Lava Flow icon from Tensura Nightmares (trnightmare:lava_flow).
+		enableLavaFlowIcon = true
+		#Replace the Lava Pool icon from Tensura Nightmares (trnightmare:lava_pool).
+		enableLavaPoolIcon = true
+		#Replace the Magma Armor icon from Tensura Nightmares (trnightmare:magma_armor).
+		enableMagmaArmorIcon = true
+		#Replace the Magma Fist icon from Tensura Nightmares (trnightmare:magma_fist).
+		enableMagmaFistIcon = true
+		#Replace the Meteor Volcano icon from Tensura Nightmares (trnightmare:meteor_volcano).
+		enableMeteorVolcanoIcon = true
+		#Replace the Dragon Factor Haki icon from Tensura Nightmares (trnightmare:dragon_factor_haki).
+		enableDragonFactorHakiIcon = true
+		#Replace the Dragon's Possession icon from Tensura Nightmares (trnightmare:dragon_possession).
+		enableDragonPossessionIcon = true
+		#Replace the Goddess Incarnation icon from Tensura Nightmares (trnightmare:goddess_incarnation).
+		enableGoddessIncarnationIcon = true
+		#Replace the Size Condense icon from Tensura Nightmares (trnightmare:size_condense).
+		enableSizeCondenseIcon = true
+		#Replace the Spatial Sorter icon from Tensura Nightmares (trnightmare:spatial_sorter).
+		enableSpatialSorterIcon = true
+		#Replace the Spatial Vault icon from Tensura Nightmares (trnightmare:spatial_vault).
+		enableSpatialVaultIcon = true
+		#Replace the Grudge Drizzle icon from Tensura Nightmares (trnightmare:acid_rain).
+		enableAcidRainIcon = true
+		#Replace the Hearing Magic icon from Tensura Nightmares (trnightmare:hearing_magic).
+		enableHearingMagicIcon = true
+		#Replace the Miasma Cloud icon from Tensura Nightmares (trnightmare:miasma_cloud).
+		enableMiasmaCloudIcon = true
+		#Replace the Dragon Slayer's Appetite icon from Tensura Nightmares (trnightmare:poison_dragon_appetite).
+		enablePoisonDragonAppetiteIcon = true
+		#Replace the Secret Art: Poison Dragon's Fang Storm icon from Tensura Nightmares (trnightmare:poison_dragon_fang_storm).
+		enablePoisonDragonFangStormIcon = true
+		#Replace the Dragon Force (Poison) icon from Tensura Nightmares (trnightmare:poison_dragon_force).
+		enablePoisonDragonForceIcon = true
+		#Replace the Poison Dragon's Roar icon from Tensura Nightmares (trnightmare:poison_dragon_roar).
+		enablePoisonDragonRoarIcon = true
+		#Replace the Poison Dragon's Scale icon from Tensura Nightmares (trnightmare:poison_dragon_scale).
+		enablePoisonDragonScaleIcon = true
+		#Replace the Poison Dragon's Twin Fang icon from Tensura Nightmares (trnightmare:poison_dragon_twin_fang).
+		enablePoisonDragonTwinFangIcon = true
+		#Replace the Poison Dragon's Wing icon from Tensura Nightmares (trnightmare:poison_dragon_wing).
+		enablePoisonDragonWingIcon = true
+		#Replace the Animate Earth icon from Tensura Nightmares (trnightmare:animate_earth).
+		enableAnimateEarthIcon = true
+		#Replace the Core Overcharge icon from Tensura Nightmares (trnightmare:core_overcharge).
+		enableCoreOverchargeIcon = true
+		#Replace the Doll Creation icon from Tensura Nightmares (trnightmare:doll_creation).
+		enableDollCreationIcon = true
+		#Replace the Golem Creation icon from Tensura Nightmares (trnightmare:golem_creation).
+		enableGolemCreationIcon = true
+		#Replace the Golem Swarm icon from Tensura Nightmares (trnightmare:golem_swarm).
+		enableGolemSwarmIcon = true
+		#Replace the Rebuild icon from Tensura Nightmares (trnightmare:rebuild).
+		enableRebuildIcon = true
+		#Replace the Deep Forest Emergence icon from Tensura Nightmares (trnightmare:deep_forest_emergence).
+		enableDeepForestEmergenceIcon = true
+		#Replace the Root Lance icon from Tensura Nightmares (trnightmare:root_lance).
+		enableRootLanceIcon = true
+		#Replace the Wood Bind icon from Tensura Nightmares (trnightmare:wood_bind).
+		enableWoodBindIcon = true
+		#Replace the Wood Clone icon from Tensura Nightmares (trnightmare:wood_clone).
+		enableWoodCloneIcon = true
+		#Replace the Wood Dragon icon from Tensura Nightmares (trnightmare:wood_dragon).
+		enableWoodDragonIcon = true
+		#Replace the Blast Step icon from Tensura Nightmares (trnightmare:blast_step).
+		enableBlastStepIcon = true
+		#Replace the Chain Reaction icon from Tensura Nightmares (trnightmare:chain_reaction).
+		enableChainReactionIcon = true
+		#Replace the Sticky Charge icon from Tensura Nightmares (trnightmare:sticky_charge).
+		enableStickyChargeIcon = true
+		#Replace the Dragon Slaying Art: Milky Way icon from Tensura Nightmares (trnightmare:milky_way).
+		enableMilkyWayIcon = true
+		#Replace the Sky Dragon's Appetite icon from Tensura Nightmares (trnightmare:sky_dragon_appetite).
+		enableSkyDragonAppetiteIcon = true
+		#Replace the Sky Dragon's Claw icon from Tensura Nightmares (trnightmare:sky_dragon_claw).
+		enableSkyDragonClawIcon = true
+		#Replace the Sky Dragon's Crushing Fang icon from Tensura Nightmares (trnightmare:sky_dragon_crushing_fang).
+		enableSkyDragonCrushingFangIcon = true
+		#Replace the Vernier / Arms / Armor icon from Tensura Nightmares (trnightmare:sky_dragon_enchant).
+		enableSkyDragonEnchantIcon = true
+		#Replace the Dragon Force icon from Tensura Nightmares (trnightmare:sky_dragon_force).
+		enableSkyDragonForceIcon = true
+		#Replace the Sky Dragon's Roar icon from Tensura Nightmares (trnightmare:sky_dragon_roar).
+		enableSkyDragonRoarIcon = true
+		#Replace the Sky Dragon's Wing Attack icon from Tensura Nightmares (trnightmare:sky_dragon_wing_attack).
+		enableSkyDragonWingAttackIcon = true
+		#Replace the Secret Art: Shattering Light: Sky Drill icon from Tensura Nightmares (trnightmare:sky_drill).
+		enableSkyDrillIcon = true
+		#Replace the Troia icon from Tensura Nightmares (trnightmare:troia).
+		enableTroiaIcon = true
+		#Replace the Secret Art: Crimson Lotus: Exploding Flame Blade icon from Tensura Nightmares (trnightmare:crimson_lotus_exploding_flame_blade).
+		enableCrimsonLotusExplodingFlameBladeIcon = true
+		#Replace the Fire Dragon's Brilliant Flame icon from Tensura Nightmares (trnightmare:fire_dragon_brilliant_flame).
+		enableFireDragonBrilliantFlameIcon = true
+		#Replace the Dragon Force icon from Tensura Nightmares (trnightmare:fire_dragon_force).
+		enableFireDragonForceIcon = true
+		#Replace the Fire Dragon's Iron Fist icon from Tensura Nightmares (trnightmare:fire_dragon_iron_fist).
+		enableFireDragonIronFistIcon = true
+		#Replace the Fire Dragon's Sword Horn icon from Tensura Nightmares (trnightmare:fire_dragon_sword_horn).
+		enableFireDragonSwordHornIcon = true
+		#Replace the Fire Dragon's Wing Attack icon from Tensura Nightmares (trnightmare:fire_dragon_wing_attack).
+		enableFireDragonWingAttackIcon = true
+		#Replace the Drill Break icon from Tensura Nightmares (trnightmare:drill_break).
+		enableDrillBreakIcon = true
+		#Replace the Earth Dig icon from Tensura Nightmares (trnightmare:earth_dig).
+		enableEarthDigIcon = true
+		#Replace the Earth Tremour icon from Tensura Nightmares (trnightmare:earth_tremour).
+		enableEarthTremourIcon = true
+		#Replace the Earth Tunnel icon from Tensura Nightmares (trnightmare:earth_tunnel).
+		enableEarthTunnelIcon = true
+		#Replace the Meteor Swarm icon from Tensura Nightmares (trnightmare:meteor_swarm).
+		enableMeteorSwarmIcon = true
+		#Replace the Brilliant Flame icon from Tensura Nightmares (trnightmare:brilliant_flame).
+		enableBrilliantFlameIcon = true
+		#Replace the Napalm Burst icon from Tensura Nightmares (trnightmare:napalm_burst).
+		enableNapalmBurstIcon = true
+		#Replace the Nuclear Cannon icon from Tensura Nightmares (trnightmare:nuclear_cannon).
+		enableNuclearCannonIcon = true
+		#Replace the Blade Rain icon from Tensura Nightmares (trnightmare:blade_rain).
+		enableBladeRainIcon = true
+		#Replace the Iron Dragon's Secret Art: Demon Logs Steel Shards icon from Tensura Nightmares (trnightmare:demon_logs_steel_shards).
+		enableDemonLogsSteelShardsIcon = true
+		#Replace the Iron Dragon's Club icon from Tensura Nightmares (trnightmare:iron_dragon_club).
+		enableIronDragonClubIcon = true
+		#Replace the Dragon Force (Iron) icon from Tensura Nightmares (trnightmare:iron_dragon_force).
+		enableIronDragonForceIcon = true
+		#Replace the Iron Dragon's Scales icon from Tensura Nightmares (trnightmare:iron_dragon_scales).
+		enableIronDragonScalesIcon = true
+		#Replace the Iron Dragon's Sword icon from Tensura Nightmares (trnightmare:iron_dragon_sword).
+		enableIronDragonSwordIcon = true
+		#Replace the Karma Demon: Iron God Sword icon from Tensura Nightmares (trnightmare:iron_god_sword).
+		enableIronGodSwordIcon = true
+		#Replace the Steel Spike Volley icon from Tensura Nightmares (trnightmare:steel_spike_volley).
+		enableSteelSpikeVolleyIcon = true
+		#Replace the Steel Thorn Field icon from Tensura Nightmares (trnightmare:steel_thorn_field).
+		enableSteelThornFieldIcon = true
+		#Replace the Shadow Dragon's Appetite icon from Tensura Nightmares (trnightmare:shadow_dragon_appetite).
+		enableShadowDragonAppetiteIcon = true
+		#Replace the Shadow Dragon's Crash icon from Tensura Nightmares (trnightmare:shadow_dragon_crash).
+		enableShadowDragonCrashIcon = true
+		#Replace the Dragon Force (Shadow) icon from Tensura Nightmares (trnightmare:shadow_dragon_force).
+		enableShadowDragonForceIcon = true
+		#Replace the Shadow Dragon's Roar icon from Tensura Nightmares (trnightmare:shadow_dragon_roar).
+		enableShadowDragonRoarIcon = true
+		#Replace the Secret Art: Shadow Dragon's Sacred Grief icon from Tensura Nightmares (trnightmare:shadow_dragon_sacred_grief).
+		enableShadowDragonSacredGriefIcon = true
+		#Replace the Shadow Dragon's Slash icon from Tensura Nightmares (trnightmare:shadow_dragon_slash).
+		enableShadowDragonSlashIcon = true
+		#Replace the Shadow Dragon's Wing Attack icon from Tensura Nightmares (trnightmare:shadow_dragon_wing_attack).
+		enableShadowDragonWingAttackIcon = true
+		#Replace the Shadow Drive icon from Tensura Nightmares (trnightmare:shadow_drive).
+		enableShadowDriveIcon = true
+		#Replace the Ark icon from Tensura Nightmares (trnightmare:ark).
+		enableArkIcon = true
+		#Replace the Ark: Holy Chest icon from Tensura Nightmares (trnightmare:ark_holy_chest).
+		enableArkHolyChestIcon = true
+		#Replace the Ark: Radiance icon from Tensura Nightmares (trnightmare:ark_radiance).
+		enableArkRadianceIcon = true
+		#Replace the Ark: Saint's Coat icon from Tensura Nightmares (trnightmare:ark_saints_coat).
+		enableArkSaintsCoatIcon = true
+		#Replace the Constellation Mark icon from Tensura Nightmares (trnightmare:constellation_mark).
+		enableConstellationMarkIcon = true
+		#Replace the Starfall Rush icon from Tensura Nightmares (trnightmare:starfall_rush).
+		enableStarfallRushIcon = true
+		#Replace the Starlight Blessing icon from Tensura Nightmares (trnightmare:starlight_blessing).
+		enableStarlightBlessingIcon = true
+		#Replace the Blood Armory icon from Tensura Nightmares (trnightmare:blood_armory).
+		enableBloodArmoryIcon = true
+		#Replace the Coagulate icon from Tensura Nightmares (trnightmare:coagulate).
+		enableCoagulateIcon = true
+		#Replace the Crimson Thorns icon from Tensura Nightmares (trnightmare:crimson_thorns).
+		enableCrimsonThornsIcon = true
+		#Replace the Devour icon from Tensura Nightmares (trnightmare:devour).
+		enableDevourIcon = true
+		#Replace the Flowing Red Scale icon from Tensura Nightmares (trnightmare:flowing_red_scale).
+		enableFlowingRedScaleIcon = true
+		#Replace the Haemal Crown icon from Tensura Nightmares (trnightmare:haemal_crown).
+		enableHaemalCrownIcon = true
+		#Replace the Sanguine Pact icon from Tensura Nightmares (trnightmare:sanguine_pact).
+		enableSanguinePactIcon = true
+		#Replace the Slicing Exorcism icon from Tensura Nightmares (trnightmare:slicing_exorcism).
+		enableSlicingExorcismIcon = true
+		#Replace the Supernova icon from Tensura Nightmares (trnightmare:supernova).
+		enableSupernovaIcon = true
+		#Replace the White Dragon's Appetite icon from Tensura Nightmares (trnightmare:white_dragon_appetite).
+		enableWhiteDragonAppetiteIcon = true
+		#Replace the White Dragon's Claw icon from Tensura Nightmares (trnightmare:white_dragon_claw).
+		enableWhiteDragonClawIcon = true
+		#Replace the Dragon Force (White) icon from Tensura Nightmares (trnightmare:white_dragon_force).
+		enableWhiteDragonForceIcon = true
+		#Replace the White Dragon's Holy Breath icon from Tensura Nightmares (trnightmare:white_dragon_holy_breath).
+		enableWhiteDragonHolyBreathIcon = true
+		#Replace the Holy Nova icon from Tensura Nightmares (trnightmare:white_dragon_holy_nova).
+		enableWhiteDragonHolyNovaIcon = true
+		#Replace the Secret Art: Holy Ray icon from Tensura Nightmares (trnightmare:white_dragon_holy_ray).
+		enableWhiteDragonHolyRayIcon = true
+		#Replace the White Dragon's Roar icon from Tensura Nightmares (trnightmare:white_dragon_roar).
+		enableWhiteDragonRoarIcon = true
+		#Replace the White Drive icon from Tensura Nightmares (trnightmare:white_drive).
+		enableWhiteDriveIcon = true
+		#Replace the Crushing Domain icon from Tensura Nightmares (trnightmare:crushing_domain).
+		enableCrushingDomainIcon = true
+		#Replace the Heaven Drop icon from Tensura Nightmares (trnightmare:heaven_drop).
+		enableHeavenDropIcon = true
+		#Replace the Repulse icon from Tensura Nightmares (trnightmare:repulse).
+		enableRepulseIcon = true
+		#Replace the Weightless Zone icon from Tensura Nightmares (trnightmare:weightless_zone).
+		enableWeightlessZoneIcon = true
+		#Replace the Holy Shadow Dragon Flash Fang icon from Tensura Nightmares (trnightmare:holy_shadow_dragon_flash_fang).
+		enableHolyShadowDragonFlashFangIcon = true
+		#Replace the Iron Shadow Dragon Mode icon from Tensura Nightmares (trnightmare:iron_shadow_dragon_mode).
+		enableIronShadowDragonModeIcon = true
+		#Replace the Lightning Flame Dragon Mode icon from Tensura Nightmares (trnightmare:lightning_flame_dragon_mode).
+		enableLightningFlameDragonModeIcon = true
+		#Replace the Dark Burn icon from Tensura Nightmares (trnightmare:dark_burn).
+		enableDarkBurnIcon = true
+		#Replace the Dark Nebula icon from Tensura Nightmares (trnightmare:dark_nebula).
+		enableDarkNebulaIcon = true
+		#Replace the Dark Snow icon from Tensura Nightmares (trnightmare:dark_snow).
+		enableDarkSnowIcon = true
+		#Replace the Dead End icon from Tensura Nightmares (trnightmare:dead_end).
+		enableDeadEndIcon = true
+		#Replace the Gokuencho icon from Tensura Nightmares (trnightmare:gokuencho).
+		enableGokuenchoIcon = true
+		#Replace the Grey Ray icon from Tensura Nightmares (trnightmare:grey_ray).
+		enableGreyRayIcon = true
+		#Replace the Infernal Breath icon from Tensura Nightmares (trnightmare:infernal_breath).
+		enableInfernalBreathIcon = true
+		#Replace the Kaijinryu icon from Tensura Nightmares (trnightmare:kaijinryu).
+		enableKaijinryuIcon = true
+		#Replace the Void Ray icon from Tensura Nightmares (trnightmare:void_ray).
+		enableVoidRayIcon = true
+		#Replace the Daybreak icon from Tensura Nightmares (trnightmare:daybreak).
+		enableDaybreakIcon = true
+		#Replace the Jewel Rain icon from Tensura Nightmares (trnightmare:jewel_rain).
+		enableJewelRainIcon = true
+		#Replace the Light Sword icon from Tensura Nightmares (trnightmare:light_sword).
+		enableLightSwordIcon = true
+		#Replace the Lightspeed Step icon from Tensura Nightmares (trnightmare:lightspeed_step).
+		enableLightspeedStepIcon = true
+		#Replace the Photon Barrage icon from Tensura Nightmares (trnightmare:photon_barrage).
+		enablePhotonBarrageIcon = true
+		#Replace the Radiant Spear icon from Tensura Nightmares (trnightmare:radiant_spear).
+		enableRadiantSpearIcon = true
+		#Replace the Refraction Veil icon from Tensura Nightmares (trnightmare:refraction_veil).
+		enableRefractionVeilIcon = true
+		#Replace the Holy Ray icon from Tensura Nightmares (trnightmare:holy_ray).
+		enableHolyRayIcon = true
+		#Replace the Isolate icon from Tensura Nightmares (trnightmare:isolate).
+		enableIsolateIcon = true
+		#Replace the Judgement Wall icon from Tensura Nightmares (trnightmare:judgement_wall).
+		enableJudgementWallIcon = true
+		#Replace the Overdrive icon from Tensura Nightmares (trnightmare:overdrive).
+		enableOverdriveIcon = true
+		#Replace the Rejuvenate icon from Tensura Nightmares (trnightmare:rejuvenate).
+		enableRejuvenateIcon = true
+		#Replace the Take Over: Beast Soul icon from Tensura Nightmares (trnightmare:beast_soul).
+		enableBeastSoulIcon = true
+		#Replace the Take Over: Satan Soul icon from Tensura Nightmares (trnightmare:satan_soul).
+		enableSatanSoulIcon = true
+		#Replace the Blumenblatt icon from Tensura Nightmares (trnightmare:blumenblatt).
+		enableBlumenblattIcon = true
+		#Replace the Accelerate icon from Tensura Nightmares (trnightmare:accelerate).
+		enableAccelerateIcon = true
+		#Replace the Entropy icon from Tensura Nightmares (trnightmare:entropy).
+		enableEntropyIcon = true
+		#Replace the Future Glimpse icon from Tensura Nightmares (trnightmare:future_glimpse).
+		enableFutureGlimpseIcon = true
+		#Replace the Chrono Stasis: Grigora icon from Tensura Nightmares (trnightmare:grigora).
+		enableGrigoraIcon = true
+		#Replace the Rewind icon from Tensura Nightmares (trnightmare:rewind).
+		enableRewindIcon = true
+		#Replace the Tempo Field icon from Tensura Nightmares (trnightmare:tempo_field).
+		enableTempoFieldIcon = true
+		#Replace the Time Reserve icon from Tensura Nightmares (trnightmare:time_reserve).
+		enableTimeReserveIcon = true
+		#Replace the Time Steal icon from Tensura Nightmares (trnightmare:time_steal).
+		enableTimeStealIcon = true
+		#Replace the Lightning Body icon from Tensura Nightmares (trnightmare:lightning_body).
+		enableLightningBodyIcon = true
+		#Replace the Lightning Dragon's Appetite icon from Tensura Nightmares (trnightmare:lightning_dragon_appetite).
+		enableLightningDragonAppetiteIcon = true
+		#Replace the Dragon Force icon from Tensura Nightmares (trnightmare:lightning_dragon_force).
+		enableLightningDragonForceIcon = true
+		#Replace the Lightning Dragon's Heavenly Halberd icon from Tensura Nightmares (trnightmare:lightning_dragon_heavenly_halberd).
+		enableLightningDragonHeavenlyHalberdIcon = true
+		#Replace the Lightning Dragon's Jaw icon from Tensura Nightmares (trnightmare:lightning_dragon_jaw).
+		enableLightningDragonJawIcon = true
+		#Replace the Lightning Dragon's Roar icon from Tensura Nightmares (trnightmare:lightning_dragon_roar).
+		enableLightningDragonRoarIcon = true
+		#Replace the Raging Bolt icon from Tensura Nightmares (trnightmare:raging_bolt).
+		enableRagingBoltIcon = true
+		#Replace the Secret Art: Roaring Thunder icon from Tensura Nightmares (trnightmare:roaring_thunder).
+		enableRoaringThunderIcon = true
+		#Replace the Shadow Bind icon from Tensura Nightmares (trnightmare:shadow_bind).
+		enableShadowBindIcon = true
+		#Replace the Shadow Clone icon from Tensura Nightmares (trnightmare:shadow_clone).
+		enableShadowCloneIcon = true
+		#Replace the Shadow Meld icon from Tensura Nightmares (trnightmare:shadow_meld).
+		enableShadowMeldIcon = true
+		#Replace the Shadow Spikes icon from Tensura Nightmares (trnightmare:shadow_spikes).
+		enableShadowSpikesIcon = true
+		#Replace the Umbral Tide icon from Tensura Nightmares (trnightmare:umbral_tide).
+		enableUmbralTideIcon = true
+		#Replace the Death Streak icon from Tensura Nightmares (trnightmare:death_streak).
+		enableDeathStreakIcon = true
+		#Replace the Gravity Collapse icon from Tensura Nightmares (trnightmare:gravity_collapse).
+		enableGravityCollapseIcon = true
+		#Replace the Day-Night Inversion icon from Tensura Nightmares (trnightmare:day_night_inversion).
+		enableDayNightInversionIcon = true
+		#Replace the Satella icon from Tensura More Skills (tensuramoreskills:satella).
+		enableSatellaIcon = true
+		#Replace the Witch of Envy, Satella icon from Tensura More Skills (tensuramoreskills:witch_of_envy_satella).
+		enableWitchOfEnvySatellaIcon = true
+		#Replace the Authority of Greed icon from Tensura More Skills (tensuramoreskills:authority_of_greed).
+		enableAuthorityOfGreedIcon = true
+		#Replace the True Authority of Greed icon from Tensura More Skills (tensuramoreskills:true_authority_of_greed).
+		enableTrueAuthorityOfGreedIcon = true
+		#Replace the Witch of Vainglory icon from Tensura More Skills (tensuramoreskills:witch_of_vainglory).
+		enableWitchOfVaingloryIcon = true
+		#Replace the Ronova icon from Tensura More Skills (tensuramoreskills:ronova).
+		enableRonovaIcon = true
+		#Replace the Asmoday icon from Tensura More Skills (tensuramoreskills:asmoday).
+		enableAsmodayIcon = true
+		#Replace the Naberius icon from Tensura More Skills (tensuramoreskills:naberius).
+		enableNaberiusIcon = true
+		#Replace the Istaroth icon from Tensura More Skills (tensuramoreskills:istaroth).
+		enableIstarothIcon = true
+		#Replace the Albis Vina icon from Tensura More Skills (tensuramoreskills:albis_vina).
+		enableAlbisVinaIcon = true
+		#Replace the Elfaria, the Hallowed Icemaiden icon from Tensura More Skills (tensuramoreskills:elfaria_the_hallowed_icemaiden).
+		enableElfariaIcon = true
+		#Replace the Adaptability icon from Tensura More Skills (tensuramoreskills:adaptability).
+		enableAdaptabilityIcon = true
+		#Replace the Divine General Mahoraga icon from Tensura More Skills (tensuramoreskills:divine_general_mahoraga).
+		enableMahoragaIcon = true
+		#Replace the Kronairos, Lord of the Endless icon from Tensura More Skills (tensuramoreskills:kronairos_lord_of_the_endless).
+		enableKronairosIcon = true
+		#Replace the Caedros, God of Conquest icon from Tensura More Skills (tensuramoreskills:caedros_god_of_conquest).
+		enableCaedrosIcon = true
+		#Replace the Great Mage icon from Tensura Ascensions (ascension:great_mage).
+		enableAscensionGreatMageIcon = true
+		#Replace the Eye of Mind icon from Tensura Ascensions (ascension:eye_of_mind).
+		enableAscensionEyeOfMindIcon = true
+		#Replace the King of Curses icon from Tensura Ascensions (ascension:king_of_curses).
+		enableAscensionKingOfCursesIcon = true
+		#Replace the Bubble Majin icon from Tensura Ascensions (ascension:bubble_majin).
+		enableAscensionBubbleMajinIcon = true
+		#Replace the Sealer icon from Tensura Ascensions (ascension:sealer).
+		enableAscensionSealerIcon = true
+		#Replace the Dragon Slayer icon from Tensura Ascensions (ascension:dragon_slayer).
+		enableAscensionDragonSlayerIcon = true
+		#Replace the Imprisoned Jester icon from Tensura Ascensions (ascension:imprisoned_jester).
+		enableAscensionImprisonedJesterIcon = true
+		#Replace the Deus Sanguis icon from Tensura Ascensions (ascension:deus_sanguis).
+		enableAscensionDeusSanguisIcon = true
+		#Replace the Trash Gamer icon from Tensura Ascensions (ascension:trash_gamer).
+		enableAscensionTrashGamerIcon = true
+		#Replace the Punishing Bird icon from Tensura Ascensions (ascension:punishing_bird).
+		enableAscensionPunishingBirdIcon = true
+		#Replace the Judgement Bird icon from Tensura Ascensions (ascension:judgement_bird).
+		enableAscensionJudgementBirdIcon = true
+		#Replace the Big Bird icon from Tensura Ascensions (ascension:big_bird).
+		enableAscensionBigBirdIcon = true
+		#Replace The System icon from Tensura Ascensions (ascension:the_system).
+		enableAscensionTheSystemIcon = true
+		#Replace the Shadow Necromancer icon from Tensura Ascensions (ascension:shadow_necromancer).
+		enableAscensionShadowNecromancerIcon = true
+		#Replace the Eternal Grimoire of the Frozen Hour, Timeless Mage icon from Tensura Ascensions (ascension:timeless_mage).
+		enableAscensionTimelessMageIcon = true
+		#Replace the Eye Beyond the Veil of Fate, Truth Seeker icon from Tensura Ascensions (ascension:all_seeing_truth).
+		enableAscensionAllSeeingTruthIcon = true
+		#Replace the Requiem of the Heian Era, Cursed King icon from Tensura Ascensions (ascension:ruler_of_death).
+		enableAscensionRulerOfDeathIcon = true
+		#Replace the Sweet Calamity of the Candied Abyss, Evil Majin icon from Tensura Ascensions (ascension:evil_majin).
+		enableAscensionEvilMajinIcon = true
+		#Replace the Warden of the Silent Vault, Sealing One icon from Tensura Ascensions (ascension:one_who_seals).
+		enableAscensionOneWhoSealsIcon = true
+		#Replace the Scourge of the Wyrm Throne, Slayer of Dragons icon from Tensura Ascensions (ascension:slayer_of_dragons).
+		enableAscensionSlayerOfDragonsIcon = true
+		#Replace the Curtain Call of the Endless Carnival, Unbound Jester icon from Tensura Ascensions (ascension:unbound_jester).
+		enableAscensionUnboundJesterIcon = true
+		#Replace the Crimson Crown of the Eternal Night, Blood Sovereign icon from Tensura Ascensions (ascension:blood_sovereign).
+		enableAscensionBloodSovereignIcon = true
+		#Replace the Jackpot of the Thousand Fates, Fortune Gamer icon from Tensura Ascensions (ascension:god_of_fortune).
+		enableAscensionGodOfFortuneIcon = true
+		#Replace the Requiem of the Black Forest, Apocalypse Bird icon from Tensura Ascensions (ascension:apocalypse_bird).
+		enableAscensionApocalypseBirdIcon = true
+		#Replace the Sovereign of the Eternal Legion, Shadow Monarch icon from Tensura Ascensions (ascension:shadow_monarch).
+		enableAscensionShadowMonarchIcon = true
+		#Replace the Kaioken icon from Elite Tensura (elitetensura:kaioken).
+		enableEliteTensuraKaiokenIcon = true
+		#Replace the Kamehameha icon from Elite Tensura (elitetensura:kamehameha).
+		enableEliteTensuraKamehamehaIcon = true
+
+	[modules.individualQuestProgress]
+		#Keep FTB Quests progress individual instead of sharing it with FTB Teams members.
+		enabled = true
+
+	[modules.resistanceTraining]
+		#Award resistance training points using incoming damage before armor and other damage reduction. A hit below a Resistance's damage requirement adds its incoming damage to that Resistance's stored damage points instead, and each hit is counted once.
+		enabled = true
+
+	[modules.epEvolution]
+		#Enable TCU's EP tracking and gear evolution data.
+		enabled = true
+
+	[modules.simplySwordsTensuraTiers]
+		#Replace Simply Swords' Runic weapons with Tensura material tiers: 13 of its 15 weapon types (all but Katana and Scythe, which Tensura has its own of) in Low, High and Pure Magisteel, Mithril, Orichalcum, Adamantite and Hihi'irokane. Enables their Smithing Bench and Kiln recipes and their EP evolutions (Netherite evolves into Low Magisteel; needs modules.epEvolution), and removes the Runic weapon recipes. When false the new weapons stay registered but cannot be obtained, and Runic weapons work as before. Needs a restart.
+		enabled = true
+		#Turn every existing Runic weapon into the Low Magisteel weapon of the same type, keeping its enchantments, name, damage and EP. Checked when a player logs in, opens a container or picks an item up, about once a second in player inventories, and for dropped items.
+		convertRunicWeapons = true
+		#Add TCU's ten Simply Swords weapon schematics (Chakram, Cutlass, Glaive, Greataxe, Greathammer, Halberd, Rapier, Sai, Twinblade, Warglaive) to the chests where Tensura's own weapon schematics are found: a 20% roll in village weaponsmith, toolsmith and armorer chests, CTOV village smithies (ctov:chests/village/village_smith), Hobbit Hill's weapons, armorer and blacksmith chests (lios_outlandish_villages:chests/general/...), pillager outposts and Tensura's dwarf smithy, and a 10% roll in dungeons, mineshafts, woodland mansions and ancient cities. Needs a restart or /reload.
+		schematicLoot = true
+		#Remove Simply Swords' unique weapons and everything that only serves them: all 58 unique weapons (Emberblade, Stormbringer, the Lichblades, the Relics, Sword on a Stick and the rest), the Runic Forge, Runic Tablets, Runefused and Netherfused Gems, and the Empowered, Contained and Tampered Remnants. They lose their recipes and every loot source, leave the creative tabs and EMI, and their advancements are hidden. EXISTING ITEMS ARE DELETED, not converted: in player inventories (at login and about once a second), ender chests, any container a player opens, and dropped items. A Runic Forge can no longer be placed; one already in the world is removed, without a drop, when a player uses or breaks it. When false, the unique weapons, the Runic Forge and Runic Tablets work as in Simply Swords. Needs a restart.
+		removeUniqueWeapons = true
+		#Retire Simply Swords' Katana and Scythe in every tier (Iron, Gold, Diamond, Netherite and Runic) in favour of Tensura's own katanas and scythes. They lose their recipes, loot and EP evolutions and leave the creative tabs and EMI. Existing ones are CONVERTED, not deleted, into Tensura's katana or scythe of the same material (Gold becomes Tensura's Golden, Runic becomes Low Magisteel), keeping enchantments, name, damage and EP, wherever Runic weapons are converted: at login, in opened containers, in player inventories about once a second, and as dropped items. A Gold one loses its EP, because Tensura's golden weapons are not EP gear. When false, Simply Swords' Katana and Scythe work as in Simply Swords and end at Runic; they never get Tensura material tiers. Needs a restart.
+		retireKatanaAndScythe = true
+
+	[modules.greatSageIntro]
+		#Offer three weighted subtype choices for Lesser Elemental and Insect during Great Sage's intro.
+		rollThreePickOne = true
+		#Choose a random race if the Great Sage race selector is dismissed without submitting.
+		randomRaceOnSelectionClose = true
+
+	[modules.tensuraLuckyBlocks]
+		#Enable TCU's Lucky Blocks, called the Awakening Flame Block.
+		enabled = true
+
+	[modules.playerAnimations]
+		#Enable TCU's player movement, pose, cape, and elytra animations (requires Player Animation Library).
+		enabled = false
+
+	[modules.guardVillagersTensura]
+		#Enable Tensura Guard Villager upgrades, a fixed 5% movement-speed increase, village return and replenishment, and anti-regeneration wounds.
+		enabled = true
+		#Fraction of normal healing received by hostile mobs recently wounded by a Guard Villager.
+		# Default: 0.3
+		# Range: 0.0 ~ 1.0
+		woundHealingMultiplier = 0.3
+		#Duration in ticks of the anti-regeneration wound applied by Guard Villager attacks.
+		# Default: 100
+		# Range: 1 ~ 1200
+		woundDurationTicks = 100
+
+	[modules.pillagersTensura]
+		#Enable Tensura skills, EP targets 10% below Guard Villagers, Elite variants, and movement speed fixed to 5% above vanilla for Pillager-type enemies.
+		enabled = true
+
+	[modules.additionalMobSkills]
+		#Add suggested Tensura skills to selected vanilla mobs and provide additional compatibility for Friends & Foes, Mowzie's Mobs, and Bosses' Rise.
+		enabled = true
+
+	[modules.ironGolemPhysicalAttackResistance]
+		#Give Iron Golems the Tensura Physical Attack Resistance skill and keep movement speed 5% above vanilla.
+		enabled = true
+
+	[modules.apotheosisTensura]
+		#Enable TCU's Apotheosis compatibility, remove the Eterna cap penalty, increase shelf Eterna and Max Eterna by 30%, and scale enchanting Eterna to 0.6 levels per point.
+		enabled = true
+		#Double Apotheosis boss and miniboss health and reduce damage they take from all sources, including Tensura skills, by 50%.
+		tankyApothicMobs = true
+		#Prevent Tensura's Possession skill from possessing Apotheosis bosses and minibosses.
+		apothicAura = true
+
+	[modules.iceAndFireTensura]
+		#Make Ice and Fire elemental dragons neutral to players below the configured EP threshold.
+		enabled = true
+		#Players at or above this EP remain hostile targets for Ice and Fire elemental dragons.
+		# Default: 60000
+		# Range: > 0
+		epThreshold = 60000
+
+	[modules.emeraldToSilverCoinTrades]
+		#Replace emeralds used or given in vanilla Villager, Tensura Dwarf, and Lizardman trades with Silver Coins.
+		enabled = true
+
+	[modules.villageSmithingSchematics]
+		#Add Tensura's smithing schematics (20% each, as in vanilla village chests) to the village chests this pack's villages actually place: CTOV's smithy chest (Great Sword, Shield, Long Sword) and Hobbit Hill Village's weapons (Great Sword), armorer (Shield), blacksmith (Long Sword), butcher (Hunting Knife), leatherworker (Short Sword) and arrows (Basic Bows) chests. Read when loot tables load: takes effect after /reload or a restart.
+		enabled = true
+
+	[modules.essentialSyncDiagnostics]
+		#Log EssentialPatcher cosmetics-sync status and compare session fingerprints reported by connected clients. Fingerprints are hashes, not session keys.
+		enabled = true
+
+	[modules.magiculePoisonWarning]
+		#Warn players only after they are exposed to magicule poisoning and take magicule poison damage.
+		enabled = true
+
+	[modules.deathCatchUpProtection]
+		#Grant temporary keep-inventory protection after repeated deaths to players who have never prestiged.
+		enabled = true
+
+	[modules.epFoodRewards]
+		#Enable one-time EP rewards for eating foods from An Appetite Which Surpasses Ultima.
+		enabled = true
+		#Reset food EP reward tracking after prestige so previously rewarded foods can grant EP again.
+		resetOnPrestige = true
+
+	[modules.isekaiEvolved]
+		#Enable TCU's compatibility adjustments for Tensura: Isekai Evolved Addon.
+		enabled = true
+		#Blacklist the four Konosuba Unique Skills and four Konosuba Ultimate Skills.
+		disableKonosubaSkills = true
+		#Prevent Lesser Demon-Dragon and every race in its evolution chain from being selected or evolved into.
+		disableDemonDragonHybrid = true
+		#Remove character aliases from Isekai Evolved Ultimate God skill names.
+		simplifyUltimateGodNames = true
+		#Add Isekai Evolved's enabled Unique Skills to TCU's Great Sage rollThreePickOne pool.
+		addUniqueSkillsToGreatSage = true
+		#Isekai Evolved Unique Skills to include in Great Sage's three-choice pool.
+		greatSageUniqueSkills = ["trevolved:quagmire", "trevolved:dragon_king", "trevolved:manipulator", "trevolved:originator", "trevolved:demonic_soul", "trevolved:trickster", "trevolved:fencer", "trevolved:undead", "trevolved:golden_shell", "trevolved:water_saint"]
+		#Rename Isekai Evolved's Flight Magic to Parabolic Flight.
+		renameFlightSkill = true
+
+	[modules.tensuraNightmares]
+		#Enable TCU's compatibility adjustments for Tensura Reincarnated Nightmares.
+		enabled = true
+		#Make Tensura Possession work for Body Double, Parallel Existence, Einherjar, and Manas by preserving a return body and preventing Divine Wisdom Core from forcing spiritual form during an active possession.
+		manasPossessionFix = true
+		#Prevent Tensura Nightmares' trnightmare:sentient_boss_milim_wrath world boss from spawning.
+		disableMilimWorldBoss = true
+		#Prevent Tensura Nightmares' trnightmare:sentient_boss_yuuki_desire world boss from spawning.
+		disableYuukiWorldBoss = true
+		#The Friendship skill treats the pack's Milim (foxboss:milim) and Yuuki (tensura_guild:yuuki_kagurazaka) as Tensura Nightmares' Milim and Yuuki: the same requests, names and stat limits, with each Nightmares-only effect done through the pack entity's own taming, orders, aggro and skills. Milim's Spar and Yuuki's Grow Thou Greed are left out for them (the pack's Milim has no friendly spar, and the pack's Yuuki always has Greed). Read at startup; keep it the same on the server and on every client.
+		friendshipPackMilimAndYuuki = true
+		#Race IDs to prevent from being assigned or evolved into. Remove an ID to enable that race; Body Double/Manas races and the Demon Clan (trnightmare:lower_class_demon and its evolutions) are not included. The race menu hides these races; keep the list the same on the server and on every client.
+		disableSevenDeadlySinsRaces = ["trnightmare:scholar", "trnightmare:axolotl", "trnightmare:lesser_dragon", "trnightmare:lesser_fairy", "trnightmare:higher_fairy", "trnightmare:dark_fairy", "trnightmare:slayer_fairy", "trnightmare:lost_fairy", "trnightmare:fairy_prince", "trnightmare:sacred_tree_child", "trnightmare:true_fairy_king", "trnightmare:fairy_druid", "trnightmare:fairy_princess", "trnightmare:guardian_of_the_tree", "trnightmare:lesser_giant", "trnightmare:giant_warrior", "trnightmare:giant_dancer", "trnightmare:mutant_giant", "trnightmare:one_eyed_god", "trnightmare:god_of_earth", "trnightmare:big_cutie", "trnightmare:earthshaker_dancer", "trnightmare:giant_queen", "trnightmare:giant_elder", "trnightmare:giant_king", "trnightmare:fang_of_earth", "trnightmare:lesser_goddess", "trnightmare:medium_class_goddess", "trnightmare:higher_class_goddess", "trnightmare:wingless_goddess", "trnightmare:nameless_goddess", "trnightmare:brother_of_chaos", "trnightmare:princess_of_goddess", "trnightmare:daughter_of_light", "trnightmare:accursed_goddess", "trnightmare:lance_corporal", "trnightmare:divine_soldier", "trnightmare:archangel"]
+		#Disable these duplicate Tensura Nightmares skills: Raphael Knowledge (trnightmare:raphael_knowledge), Raphael Wisdom (trnightmare:raphael_wisdom), Beelzebuth (trnightmare:beelzebuth), Veldora Lord of Storms (trnightmare:veldora_lord_of_storms), Samael (trnightmare:samael), and Witch's Envy (trnightmare:witches_envy). Applies to learning, grants, and prerequisite-based unlocks.
+		disableDuplicateUltimateSkills = true
+		#Ten Commandment bosses appear only as a rare replacement for demons: each natural Red Demon (trnightmare:red_demon) or Grey Demon (trnightmare:grey_demon) spawn in the Nether (minecraft:the_nether) or Hell (tensura:hell) can instead become one random Commandment - Truth (Galand), Pacifism (Grayroad), Purity (Derieri), Patience (Drole) or Selflessness (Fraudrin). Tensura Nightmares' own natural Commandment spawns are switched off in every dimension. Spawners, spawn eggs, commands and summons are not affected. Set to false to leave Commandment spawning entirely to Tensura Nightmares' own rules.
+		rareTenCommandmentBossSpawns = true
+		#Chance denominator for the demon replacement: 500 means 1 in every 500 natural Red Demon or Grey Demon spawns in the Nether or Hell becomes a Ten Commandment boss. Smaller values make them more common. The demon spawns as usual if another Commandment is within the boss's spawnSpacing from config/nightmare/mob (256 blocks) or the boss does not fit at the spot.
+		# Default: 500
+		# Range: 1 ~ 1000000
+		tenCommandmentBossSpawnRarity = 500
+		#Remove the Great Sage ego from Tensura Nightmares' Ego Management menu and existing player ego data on join, without removing the normal Great Sage skill.
+		disableGreatSageEgo = true
+		#Disable Tensura Nightmares' trnightmare:day_night_inversion skill and remove it from players when they join.
+		disableDayNightInversion = true
+		#Disable Tensura Nightmares' Spellcraft skill, its unlock messages, custom spell access, and existing learned skills.
+		disableSpellcraft = true
+		#Disable Tensura Nightmares Soul Types and Soul Traits, clear existing soul data and soul bonuses on join while preserving Spiritual Magic supported by a matching spirit contract, the player's matching Transform skill, or current-race intrinsic skills.
+		disableSoulTypesAndTraits = true
+		#Allow players with Mysticism's Restricted skill to learn Tensura Nightmares battlewills, regardless of race.
+		allowRestrictedBattlewills = true
+		#Allow players with Mysticism's Restricted skill to learn and receive Tensura Nightmares' trnightmare:friendship Extra Skill, paying its acquisition cost with Aura instead of Magicules.
+		allowRestrictedFriendship = true
+		#Scale the relative weight of Tensura Nightmares Magic Tome chest drops; 0 disables them, 5 preserves current rates, and 10 doubles their weight.
+		# Default: 5
+		# Range: 0 ~ 10
+		magicTomeLootScale = 1
+		#Scale the relative weight of Tensura Nightmares Unbound Tome chest drops; 0 disables them, 5 preserves current rates, and 10 doubles their weight.
+		# Default: 5
+		# Range: 0 ~ 10
+		unboundTomeLootScale = 1
+		#Disable Tensura Nightmares' Ultimate Skill slot limit.
+		disableUltimateSlots = true
+		#Prevent Tensura Nightmares from giving its guide book to players when they join.
+		disableJoinGuideBook = true
+		#Disable the Title Manager Extra Skill and Tensura Nightmares' title tracking, acquisition, and active title benefits.
+		disableTitleManagerAndTracking = true
+		#Switch Tensura Nightmares' nations off completely: its commands, Nation Book, menus and nation block interactions, plus using or placing any nation item (the Nation Book, the nation and defense blocks, the siege items and the Mason's Ledger). Off by default since 1.0.687: nations are on, with TCU's fixes and land rules.
+		disableNationSystem = false
+		#Disable the Tensura Nightmares cosmetics menu and its keybind, while leaving cosmetic actions available.
+		disableCosmeticsMenu = true
+		#Disable the Tensura Nightmares racial progression menu, its keybind, and progression purchases.
+		disableRacialProgressionMenu = true
+		#Scale Tensura Nightmares Slayer Magic tome chest drops; 0 disables them, 1 gives each tome entry a 20% roll chance with at most 1 tome per chest, 2-9 progressively increase the chance and cap, 10 preserves the default behavior, and 11-20 increase relative weight up to double.
+		# Default: 1
+		# Range: 0 ~ 20
+		slayerTomeLootScale = 1
+		#Disable the Tensura Nightmares Ultimate Evolution Menu and its keybind; automatically grant eligible Ultimate evolutions when their prerequisites are met.
+		disableUltimateEvolutionMenu = true
+
+	[modules.tcuEnchantmentsEncore]
+		#Disable all Enchantments Encore advancements and their triggers.
+		disableAdvancements = true
+		#Disable generation of the Enchantments Encore Rise structure.
+		disableStructure = true
+		#Enchantments Encore IDs to disable, including their Enchantment Book variants in EMI Enchanting; remove them from existing items and Godly Craftsman enchantment data when loaded.
+		disabledEnchantments = ["enchantencore:growth", "enchantencore:shrinkage", "enchantencore:pickpocket", "enchantencore:invisibility_cloak", "enchantencore:magma_walker", "enchantencore:path_speed", "enchantencore:poison_aspect", "enchantencore:swift_slash", "enchantencore:wither_aspect", "enchantencore:scholar_of_blocks", "enchantencore:yoink"]
+
+	[modules.tensuraEntityFeatures]
+		#Skip OBE's unscoped EMF rest-pose integration to prevent loading-screen compatibility issues.
+		oebLoadingFix = true
+		#Let EMF apply a resource pack's player model (player.jem / player_slim.jem, e.g. Detailed Animations) only to players. Mobs built on the player model (Goblins, Dwarves, Otherworlders, colony citizens and others) keep their vanilla model, so their overlay layers stay in place and they do not move like players.
+		playerModelAnimationsOnlyOnPlayers = true
+		#Restrict ETF and EMF to CEM models and supported texture assets found in the selected OpenLoader resource packs. Non-whitelisted EMF model layers return their vanilla model before EMF processes them.
+		enableWhitelist = false
+		#OpenLoader pack filenames in config/openloader/packs whose CEM models and ETF texture assets may be used.
+		openLoaderResourcePacks = []
+
+	[modules.tcuImmersiveScreens]
+		#Disable Immersive Screens' themed title-screen background while keeping its themed buttons and other screens.
+		disableImmersiveScreensTitleBackground = true
+		#Disable Immersive Screens' client command and remove its button from the Options screen.
+		disableImmersiveScreensCommandAndOptionsButton = true
+		#Prevent Immersive Screens from changing Tensura and addon screens, including buttons, text, backgrounds, and the Status Menu.
+		excludeTensuraAndAddonScreens = false
+		#Give Curios' and Cosmetic Armor's inventory screens Immersive Screens' Inventory theme (themeInventory), like the vanilla inventory. Other mods' screens stay under Other Mods (themeOtherMods).
+		themeModInventoriesAsInventory = true
+
+	[modules.tensuraEnhancedBossBars]
+		#Show readable Gateway names and Gateway wave status with Enhanced Boss Bars.
+		enabled = true
+
+	[modules.afkTracking]
+		#Broadcast when players become or stop being AFK and mark AFK players in the player list.
+		enabled = true
+		#Minutes without movement or activity before a player is marked AFK.
+		# Default: 3
+		# Range: 1 ~ 1440
+		idleMinutes = 3
+
+	[modules.fancyPlayerlist]
+		#Allow the player list to be opened in singleplayer.
+		alwaysAvailable = true
+		#Use the TCU-styled player list with player titles, TPS, and ping.
+		customizationsEnabled = true
+
+	[modules.ftbUltimine]
+		#FTB Ultimine works only through the Vein Miner Common Skill (offered from 20,000 EP): the skill must be learned and toggled on. Each vein-mine costs 2000 Aura or Magicules per block, 1000 once Vein Miner is mastered, from whichever maximum is higher. False: FTB Ultimine works for everyone at no cost, and Vein Miner is no longer offered.
+		enabled = true
+
+	[modules.armorKeep]
+		#Disable broken armor instead of destroying it, then let players restore it by channeling 300,000 Magicules or Aura while holding it.
+		enabled = true
+
+	[modules.tensuraCompass]
+		#Charge Magicules to start biome/structure searches and drain them while holding an actively tracking compass. Aura is used only when useAuraIfHigher is enabled.
+		enabled = true
+		#When useAuraIfHigher is disabled, use Aura instead of Magicules for compass costs when the player has the Restricted Unique Skill.
+		restrictedFix = true
+		#Change the default compass cost resource from Magicules to whichever is higher between the player's maximum Aura and maximum Magicules. This takes priority over restrictedFix and does not fall back to the other resource when empty.
+		useAuraIfHigher = true
+
+	[modules.emojiPicker]
+		#Show the Allure-style emoji picker in chat and convert supported :shortcodes: when sending messages.
+		enabled = true
+
+	[modules.tensuraMoreSkills]
+		#Ultimate Skill IDs from Tensura More Skills that cannot be learned. The default list disables every registered Ultimate except the eleven pack-approved skills.
+		disabledUltimateSkills = ["tensuramoreskills:michael_angel_of_locks", "tensuramoreskills:arthur_once_and_future_king", "tensuramoreskills:avalon_god_of_eternal_kingdom", "tensuramoreskills:abhoth_lord_of_pestilence", "tensuramoreskills:pain_lord_of_six_paths", "tensuramoreskills:schwi_ex_machina", "tensuramoreskills:axiom_lord_of_reflected_judgment", "tensuramoreskills:mammon_casino", "tensuramoreskills:phainon"]
+		#Tensura More Skills hands cooldowns written in ticks to ManasCore, which counts cooldowns in seconds, so they last 20 times longer than its config says. When true, TCU converts them (ticks / 20, rounded up, never below 1 second) for the skills whose config documents ticks. Skills whose numbers are already seconds are never touched.
+		fixTickCooldowns = true
+		#Skill IDs left out of fixTickCooldowns: their cooldowns keep running as More Skills passes them, 20 times longer than written.
+		tickCooldownFixExcludedSkills = ["tensuramoreskills:morph", "tensuramoreskills:albis_vina", "tensuramoreskills:adaptability", "tensuramoreskills:divine_general_mahoraga", "tensuramoreskills:elfaria_the_hallowed_icemaiden", "tensuramoreskills:witch_of_vainglory", "tensuramoreskills:ronova", "tensuramoreskills:asmoday", "tensuramoreskills:domain_of_negation"]
+
+		[modules.tensuraMoreSkills.kronairos]
+			#Run TCU's corrected Kronairos, Lord of the Endless (tensuramoreskills:kronairos_lord_of_the_endless) instead of the mod's own code. Costs, cooldowns, ranges, durations and damage are then read from [kronairos_lord_of_the_endless.*] in tensuramoreskills-grand.toml, which the mod itself ignores. When false the mod's own code runs unchanged, bugs included.
+			reworkEnabled = true
+			#Multiplier on the EP (maximum Aura and Magicules) a user gains from a kill while Kronairos is toggled on. It goes through Tensura's own EP gain, so the maxMpGain and maxApGain game rules still cap each kill. Current Aura and Magicules are never touched.
+			# Default: 2.0
+			# Range: 1.0 ~ 100.0
+			epGainMultiplier = 2.0
+			#Multiplier on every mode's Magicule cost once Kronairos is mastered. 0.75 = 25 percent cheaper.
+			# Default: 0.75
+			# Range: 0.0 ~ 10.0
+			masteredCostMultiplier = 0.75
+			#Multiplier on every mode's cooldown once Kronairos is mastered. 0.75 = 25 percent shorter.
+			# Default: 0.75
+			# Range: 0.0 ~ 10.0
+			masteredCooldownMultiplier = 0.75
+			#Multiplier on Divine Lifesteal and Taker's Will damage once Kronairos is mastered. 1.2 = 20 percent more.
+			# Default: 1.2
+			# Range: 0.0 ~ 100.0
+			masteredDamageMultiplier = 1.2
+			#Multiplier on the duration of Infinite Imprisonment and Anti-Skill from Kronairos on entities in the c:bosses tag. 0.5 = half as long, 0 = immune.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			bossLockDurationMultiplier = 0.5
+			#After a hit imprisons a target, no hit from any Kronairos user imprisons that target again for this long. 300 = 15 seconds.
+			# Default: 300
+			# Range: 0 ~ 72000
+			onHitImprisonmentTargetCooldownTicks = 300
+			#Magicules the user pays each time a hit imprisons a target. A user who cannot pay does not imprison. 0 = free.
+			# Default: 2500.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			onHitImprisonmentMagiculeCost = 2500.0
+			#How long the target's Abnormal Condition and Magic Resistance or Nullification stay switched off after a hit imprisons it. They switch back on by themselves afterwards. 200 = 10 seconds. Room uses its own lock duration.
+			# Default: 200
+			# Range: 1 ~ 72000
+			onHitResistanceSuppressionTicks = 200
+			#How long Isolation keeps the victim's toggled skills switched off. They switch back on by themselves afterwards. 600 = 30 seconds.
+			# Default: 600
+			# Range: 1 ~ 72000
+			isolationSkillSuppressionTicks = 600
+			#Most damage one Taker's Will interval may deal, before the mastery bonus. Its damage is a share of the target's maximum health, which has no ceiling on bosses. 0 = no cap.
+			# Default: 400.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			takersWillMaxDamagePerInterval = 400.0
+			#Multiplier on Taker's Will damage against entities in the c:bosses tag.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			takersWillBossDamageMultiplier = 0.5
+
+		[modules.tensuraMoreSkills.caedros]
+			#Run TCU's corrected Caedros, God of Conquest (tensuramoreskills:caedros_god_of_conquest). Its numbers stay in [caedros_god_of_conquest.*] of tensuramoreskills-grand.toml. When false the mod's own code runs unchanged, bugs included: it deletes the held item, mints unowned halberds, forces players into Spectator mode and teleports every online player. Only switch this off together with adding the skill to disabledUltimateSkills.
+			reworkEnabled = true
+			#Multiplier on every mode's Magicule cost once Caedros is mastered. 0.75 = 25 percent cheaper. Guilt costs are not changed.
+			# Default: 0.75
+			# Range: 0.0 ~ 10.0
+			masteredCostMultiplier = 0.75
+			#Multiplier on every mode's cooldown once Caedros is mastered. 0.75 = 25 percent shorter.
+			# Default: 0.75
+			# Range: 0.0 ~ 10.0
+			masteredCooldownMultiplier = 0.75
+			#Multiplier on the damage of every mode and sword spirit once Caedros is mastered. 1.2 = 20 percent more. Applied after finalDamageMultiplierCap.
+			# Default: 1.2
+			# Range: 0.0 ~ 100.0
+			masteredDamageMultiplier = 1.2
+			#Highest damage multiplier Caedros can get from the Fear levels of nearby enemies (fearDamagePerStack in the mod's config). 1.25 = at most 25 percent more.
+			# Default: 1.25
+			# Range: 1.0 ~ 100.0
+			fearDamageMultiplierCap = 1.25
+			#Highest damage multiplier the DEATH aspect can get from the user's soul points.
+			# Default: 1.25
+			# Range: 1.0 ~ 100.0
+			deathSoulDamageMultiplierCap = 1.25
+			#Highest combined damage multiplier from Guilt, Fear and the active aspect, before the mastery bonus.
+			# Default: 2.0
+			# Range: 1.0 ~ 100.0
+			finalDamageMultiplierCap = 2.0
+			#Most damage a single Caedros hit may deal, whatever the mod's config says (its Total War Bang defaults to the largest number a float can hold).
+			# Default: 20000.0
+			# Range: 1.0 ~ 1.0E9
+			maxHitDamage = 20000.0
+			#Most Guilt a user can hold. The tenth tier needs 100,000 with the pack's values.
+			# Default: 150000.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			guiltCap = 150000.0
+			#Attack damage of a summoned Ashen Halberd of Conquest (the mod's item has 800,000,000). A Hihiirokane weapon is about 80. Halberds that were not summoned (creative tab, /give) always have 90, and are removed from any player who did not summon them.
+			# Default: 90
+			# Range: 5 ~ 100000
+			halberdAttackDamage = 90
+			#Magicules to summon the Ashen Halberd with Conquest.
+			# Default: 10000.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			halberdSummonMagiculeCost = 10000.0
+			#Magicules for Conquest's line attack (once per summon). The sweep and its charged release cost conquestCost from the mod's config; releasing a charge early is free.
+			# Default: 30000.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			miniBangMagiculeCost = 30000.0
+			#A Conquest charge gives one mastery point every this many ticks. The mod gives one every tick, 100 per charge.
+			# Default: 5
+			# Range: 1 ~ 1200
+			conquestMasteryIntervalTicks = 5
+			#Bang digs its tunnel over several server ticks instead of in one. This is the most blocks all running tunnels together may break in one tick; 100 times as many positions may be looked at. Lower it if a Bang makes the server stutter. A normal Bang clears about 90,000 block positions, the largest Total War Bang about 1,300,000. Unbreakable blocks, protected chunks and Tensura's skill-grief rules are never broken, whatever this is set to.
+			# Default: 4000
+			# Range: 100 ~ 50000
+			bangTerrainBlocksPerTick = 4000
+			#How far an active aspect (CONTROL, FAMINE, WAR) reaches from the user, in blocks. Aspects act only on the user's opponents inside it (enemy players and hostile mobs), and only while the skill is toggled on.
+			# Default: 24.0
+			# Range: 1.0 ~ 64.0
+			aspectRadius = 24.0
+			#Magicules an active aspect costs each second while the skill is toggled on. An aspect that cannot be paid for does nothing.
+			# Default: 1000.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			aspectUpkeepMagiculePerSecond = 1000.0
+			#After choosing an aspect, another one cannot be chosen for this long. Switching the aspect off is always allowed. 600 = 30 seconds.
+			# Default: 600
+			# Range: 0 ~ 72000
+			aspectSwitchCooldownTicks = 600
+			#How long Fang and Serpent and the FAMINE aspect keep a victim's Unique or Ultimate skill switched off. It switches back on by itself. 160 = 8 seconds.
+			# Default: 160
+			# Range: 1 ~ 72000
+			skillSuppressionTicks = 160
+			#After a FAMINE hit switches off a skill of a target, no FAMINE hit does so to that target again for this long. 200 = 10 seconds.
+			# Default: 200
+			# Range: 0 ~ 72000
+			famineSuppressionTargetCooldownTicks = 200
+			#Time between two revives of the DEATH aspect. 6000 = 5 minutes.
+			# Default: 6000
+			# Range: 0 ~ 1728000
+			deathReviveCooldownTicks = 6000
+
+	[modules.unifiedXaerosFTB]
+		#Restrict Unified Xaero World Map sharing to members of the same FTB Teams party. Allies do not count as team members.
+		enabled = true
+
+	[modules.worldPrompt]
+		#Enable the /wp (WorldPrompt) commands: select a region, describe a build, and WorldPrompt Core, a separate program running on the same machine as the server, plans it and this mod places it. Nothing happens until someone runs /wp. Changing this needs a server restart.
+		enabled = true
+		#Permission level needed for every /wp command. 0 = everyone, 2 = operators (and the server console), 4 = server owners only.
+		# Default: 2
+		# Range: 0 ~ 4
+		requiredPermissionLevel = 2
+		#URL of WorldPrompt Core, for example http://127.0.0.1:8768. Leave empty to use the URL in Core's connection file. Read at server start.
+		serviceUrl = ""
+		#Path of the connection.json that WorldPrompt Core writes when it starts. Leave empty to use the WORLDPROMPT_CONNECTION_FILE environment variable, or else Core's default location (%LOCALAPPDATA%/WorldPrompt/connection.json on Windows, ~/.local/share/worldprompt/connection.json on Linux). Read at server start.
+		connectionFile = ""
+		#Path of a file holding Core's access token, for a setup without a connection file. When set, the connection file is not used and serviceUrl (or http://127.0.0.1:8768 when that is empty) is contacted with this token. Never put the token itself in this config. Read at server start.
+		tokenFile = ""
+		#Largest region, in blocks, that /wp may select, build in or save. Core has its own limit as well.
+		# Default: 2000000
+		# Range: 1 ~ 4000000
+		maxSelectionBlocks = 2000000
+		#How many blocks are read or placed per server tick while a region is captured or a build is replayed.
+		# Default: 4096
+		# Range: 1 ~ 65536
+		blocksPerTick = 4096
+		#Milliseconds between status checks with Core while a job runs. Core drops a job that is not checked for 120 seconds.
+		# Default: 1000
+		# Range: 250 ~ 10000
+		pollMilliseconds = 1000
+		#Most particles drawn along one edge of the outline shown around a selection or a running build.
+		# Default: 96
+		# Range: 1 ~ 256
+		maxParticleSegments = 96
+		#Edge length, in blocks, of the cube that /wp select puts around the block the player looks at.
+		# Default: 30
+		# Range: 1 ~ 512
+		selectionCubeSize = 30
+		#How many finished builds each player (and the console) can still undo or rebuild. Kept in memory until the server stops.
+		# Default: 16
+		# Range: 1 ~ 256
+		maxUndoEdits = 16
+		#Give the player a written book with the prompt and the model's summary after each finished build.
+		summaryBook = true
+
+	[modules.spawnDimension]
+		#Center of the World (dimension tcu_adjustments:tcu_spawn), the pack's spawn dimension. When on, new players and players who die are sent there, the race home teleport waits until the player jumps into the void, every player gets the Spawn skill, and the leaderboard runs. The protection rules inside the dimension (no block changes, no damage outside the arena, blocked skills and items) always apply, whatever this is set to.
+		enabled = true
+		#Send a player who has not picked a race yet (a new player, or one who is reincarnating) to the spawn point in Center of the World.
+		newPlayersStartAtSpawn = true
+		#Respawn every player at the spawn point in Center of the World after a death, whatever their race. A bed, respawn anchor or other saved spawn point is kept and is where the void jump then takes them.
+		respawnAtSpawn = true
+		#Hold back the teleport to a race's home dimension (Tensura, ManasCore and the spawnRadiusTensura module) when a race is picked or the player respawns, for a player who is in Center of the World or is being sent there (newPlayersStartAtSpawn). The void jump out of Center of the World sends the player there instead. A race picked anywhere else with newPlayersStartAtSpawn off still teleports to the race home at once.
+		holdRaceHomeTeleport = true
+		#A player in Center of the World who falls below this Y level is sent to their saved spawn point (bed, respawn anchor) if they have one, and otherwise to their race's home dimension within the spawnRadius game rule.
+		# Default: 0
+		# Range: -64 ~ 319
+		voidExitY = 0
+		#Place the spawn islands that ship inside the mod when the dimension is first created (once per world, at server start). Run '/tcuspawn place' to place them again.
+		placeBuild = true
+		#Enable the arena. Inside it every skill works and PvP and PvE are on, but nothing changes blocks. A player (or an owned mob) who would die there is healed to full, loses only the temporary harmful effects their opponents gave them during the fight, and is moved to the spectator stands. The winner gains nothing. When off, the arena is protected like the rest of the dimension.
+		arenaEnabled = true
+		#Give every player the Extra Skill 'Spawn' once their race is chosen (and again after a prestige). Channel it for castSeconds and release to return to Center of the World.
+		spawnSkill = true
+		#Seconds the Spawn skill must be channeled. Chant Annulment, Thought Acceleration, chant speed and other cast-time reductions do not shorten it.
+		# Default: 10
+		# Range: 0 ~ 600
+		spawnSkillCastSeconds = 10
+		#Cooldown of the Spawn skill after it teleports the player, in seconds.
+		# Default: 300
+		# Range: 0 ~ 86400
+		spawnSkillCooldownSeconds = 300
+		#Show the strongest-player leaderboard in Center of the World: prestige count first, then total EP, offline players included. Right-click it to read your own rank.
+		leaderboard = true
+		#Seconds each leaderboard page (ten ranks) is shown before the next one.
+		# Default: 10
+		# Range: 2 ~ 600
+		leaderboardPageSeconds = 10
+		#Most pages the leaderboard cycles through. Players ranked below the last page still get their rank by right-clicking the board.
+		# Default: 10
+		# Range: 1 ~ 100
+		leaderboardMaxPages = 10
+		#Work out which skills are combat or destructive from their code when the server starts (skills that deal damage, cause explosions, change blocks or create projectiles), and block those outside the arena.
+		classifySkillsByCode = true
+		#When a skill that was not blocked tries something the dimension refuses (damage, a harmful effect on someone else, a block change, an explosion, a projectile), block that skill outside the arena from then on. The list is saved with the world.
+		learnBlockedSkills = true
+		#Switch off a player's blocked toggle skills while they are in Center of the World outside the arena, and switch them back on when they enter the arena or leave the dimension.
+		suspendActiveSkills = true
+		#Skill IDs that can never be used in Center of the World outside the arena, in addition to the ones found automatically. Example: "tensura:black_flame".
+		blockedSkills = []
+		#Skill IDs that are never blocked, even when the automatic checks would block them. The dimension still refuses any damage, block change or harmful effect they attempt.
+		allowedSkills = ["tcu_adjustments:auction_manas", "tcu_adjustments:spawn_manas", "tcu_adjustments:arena_manas"]
+		#Item IDs, or item tags written as #namespace:tag, that cannot be used (right-clicked) in Center of the World outside the arena, in addition to the built-in classes (blocks, buckets, projectiles and throwables, bows, spawn eggs, fire starters, bone meal, boats, minecarts, armor stands, item frames and so on).
+		blockedItems = []
+		#Entity type IDs that may exist in Center of the World outside the arena although they are not living creatures. Everything else that is not a mob, item, experience orb or display (projectiles, skill effects, barriers, vehicles, falling blocks, TNT) is removed there.
+		allowedEntities = []
+		#Seconds the action-bar notice that explains a refused action stays on top of other action-bar text.
+		# Default: 3
+		# Range: 1 ~ 30
+		noticeSeconds = 3
+		#Keep a player's hunger as it is in Center of the World outside the arena: food and saturation never go down there (no exhaustion, no drain, no starving) and nothing is added for free; eating still raises them. In the arena hunger works as usual.
+		freezeHungerAtSpawn = true
+
+	[modules.bossRework]
+
+		[modules.bossRework.dragon]
+			#The Sealed Void Dragon: the reworked End fight for the vanilla Ender Dragon (minecraft:ender_dragon) that belongs to the End's dragon fight. Three phases by health, announced in chat and on the boss bar. Dragons summoned any other way are not changed. Its Existence Points and passive skills are data: kubejs/data/minecraft/entity_existence/ender_dragon.json.
+			enabled = true
+			#Maximum health of the fight's dragon (vanilla 200). A dragon that already exists keeps the same share of its health.
+			# Default: 800.0
+			# Range: 1.0 ~ 1000000.0
+			maxHealth = 800.0
+			#Phase 2 (Storm) starts when the dragon's health falls below this share of its maximum. A phase never goes back, even if the dragon heals.
+			# Default: 0.6
+			# Range: 0.0 ~ 1.0
+			phaseTwoHealthFraction = 0.6
+			#Phase 3 (True Dragon's Resolve) starts when the dragon's health falls below this share of its maximum. Phase 2's attacks continue in phase 3.
+			# Default: 0.3
+			# Range: 0.0 ~ 1.0
+			phaseThreeHealthFraction = 0.3
+			#Crystal barrier: while at least one End Crystal stands within 64 blocks of the portal, the dragon takes this share of every hit. Damage tagged tensura:bypass_barrier (which includes tensura:bypass_multidimensional_barrier, spiritual and mental damage) is not reduced.
+			# Default: 0.25
+			# Range: 0.0 ~ 1.0
+			crystalBarrierDamageMultiplier = 0.25
+			#Magicule burst: a destroyed End Crystal gives Magicule Poison (tensura:magicule_poison, 10 seconds, level 2) to every player within this many blocks. 0 turns it off.
+			# Default: 8
+			# Range: 0 ~ 64
+			magiculeBurstRadius = 8
+			#Dragon's Aura: every 2 seconds each player within fearRadius of the portal whose maximum EP is below this share of the dragon's current EP gets Fear (tensura:fear) for 3 seconds. Players with Haki, Demon Lord's Haki, Hero's Haki or Sacred Haki are skipped, and Tensura's own immunities (Spiritual Attack Nullification) refuse the effect. 0 turns it off.
+			# Default: 0.5
+			# Range: 0.0 ~ 100.0
+			fearEpRatio = 0.5
+			#Horizontal distance from the portal, in blocks, that the Dragon's Aura reaches.
+			# Default: 96
+			# Range: 1 ~ 512
+			fearRadius = 96
+			#Amplifier of the Dragon's Aura Fear (0 = level 1). Tensura's Fear does nothing at amplifier 0 (no slow, no damage); from amplifier 1 it slows movement by 5% per level: amplifier 1 by 10%, 2 (the default, Fear III) by 15%, 3 by 20%. Amplifier 4 and up would also deal damage, so the range stops at 3.
+			# Default: 2
+			# Range: 0 ~ 3
+			fearAmplifier = 2
+			#Phase 2 magic-jamming field: horizontal distance from the portal, in blocks, in which skill, magic and race flight is shut off (Tensura's Magic Interference effect plus a forced landing). Elytra gliding, Creative and Spectator are not affected.
+			# Default: 128
+			# Range: 1 ~ 512
+			jammingRadius = 128
+			#Phase 2 Black Lightning: seconds between volleys of 3 strikes near players. Each strike shows a ring for 1.5 seconds first.
+			# Default: 6
+			# Range: 1 ~ 600
+			blackLightningIntervalSeconds = 6
+			#Phase 2 Black Lightning: tensura:black_lightning damage to everything within 2 blocks of a strike.
+			# Default: 12.0
+			# Range: 0.0 ~ 100000.0
+			blackLightningDamage = 12.0
+			#Phase 2 spatial displacement: seconds between teleports of one random player 8 to 16 blocks away, onto solid ground.
+			# Default: 15
+			# Range: 1 ~ 600
+			displacementIntervalSeconds = 15
+			#Phase 2 void rifts: seconds between rifts. A rift opens at the island's edge and lasts 10 seconds.
+			# Default: 20
+			# Range: 11 ~ 600
+			riftIntervalSeconds = 20
+			#Phase 2 void rifts: players within this many blocks are pulled toward the rift. Spatial Attack Resistance halves the pull; Spatial Attack Nullification cancels it.
+			# Default: 10
+			# Range: 1 ~ 64
+			riftPullRadius = 10
+			#Phase 2 void familiars: at most this many Endermen within 48 blocks of the portal turn on the players, with Strength I. 0 turns it off.
+			# Default: 6
+			# Range: 0 ~ 64
+			maxVoidFamiliars = 6
+			#Phase 3 ultraspeed regeneration: percent of maximum health the dragon heals every second.
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			regenPercentPerSecond = 1.0
+			#Phase 3 ultraspeed regeneration stops while the dragon's Spiritual Health is below this share of its maximum.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			regenSpiritualHealthThreshold = 0.5
+			#Phase 3 Storm Breath: seconds between breaths. Each breath shows its 6-block-wide path for 3 seconds first.
+			# Default: 25
+			# Range: 5 ~ 600
+			stormBreathIntervalSeconds = 25
+			#Phase 3 Storm Breath: tensura:space_elemental damage to players in the path. Solid blocks between a player and the dragon's head block it, and Tensura barriers absorb it.
+			# Default: 40.0
+			# Range: 0.0 ~ 100000.0
+			stormBreathDamage = 40.0
+			#The fight's dragon takes no damage from bed and respawn anchor explosions (minecraft:bad_respawn_point).
+			blockBedExplosions = true
+
+		[modules.bossRework.wither]
+			#The Calamity of Decay: the reworked fight for the vanilla Wither (minecraft:wither), added on top of the Wither's Wrath datapack. Its Existence Points and passive skills are data: kubejs/data/minecraft/entity_existence/wither.json. Its 600 health comes from Wither's Wrath.
+			enabled = true
+			#Breaking a head: each hit counts against the head nearest to where it came from, and a head breaks after taking this share of the Wither's maximum health. A broken head stops firing skulls and smokes.
+			# Default: 0.2
+			# Range: 0.01 ~ 1.0
+			headBreakHealthFraction = 0.2
+			#Breaking a head removes this share of the Wither's maximum health (never the last point of health).
+			# Default: 0.1
+			# Range: 0.0 ~ 1.0
+			headBreakDamageFraction = 0.1
+			#Decay Aura: every second each player within this many blocks loses decayAuraDrainPercent of their current Magicules and Aura. 0 turns it off.
+			# Default: 12
+			# Range: 0 ~ 128
+			decayAuraRadius = 12
+			#Decay Aura: percent of current Magicules and Aura drained every second. Corrosion Resistance halves it; Corrosion Nullification or Sacred Haki stops it.
+			# Default: 2.0
+			# Range: 0.0 ~ 100.0
+			decayAuraDrainPercent = 2.0
+			#Decay Aura: percent of its maximum health the Wither heals every second for each player it drains.
+			# Default: 0.5
+			# Range: 0.0 ~ 100.0
+			decayAuraHealPercent = 0.5
+			#Soul Devour: an undead mob that dies within this many blocks of the Wither heals it and gives it one stack. 0 turns it off.
+			# Default: 16
+			# Range: 0 ~ 128
+			soulDevourRadius = 16
+			#Soul Devour: percent of its maximum health the Wither heals for each undead that dies nearby.
+			# Default: 3.0
+			# Range: 0.0 ~ 100.0
+			soulDevourHealPercent = 3.0
+			#Soul Devour: extra damage the Wither deals for each stack (0.05 = +5%).
+			# Default: 0.05
+			# Range: 0.0 ~ 10.0
+			soulDevourDamagePerStack = 0.05
+			#Soul Devour: the most stacks the Wither can hold.
+			# Default: 10
+			# Range: 0 ~ 1000
+			soulDevourMaxStacks = 10
+			#Holy weakness: holy damage (tensura:holy_damage and anything else Tensura counts as holy) is multiplied by this against the Wither. Tensura's own x3 for holy and light damage against undead still applies on top.
+			# Default: 1.5
+			# Range: 0.0 ~ 100.0
+			holyDamageMultiplier = 1.5
+			#Armor phase: while the Wither is at or below half health (its armor is up), damage that is neither holy nor spiritual (tensura:is_spiritual and anything else Tensura counts as spiritual) is multiplied by this. Vanilla's arrow immunity stays.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			armorPhaseDamageMultiplier = 0.5
+			#Lingering Curse: radius of the Corrosion cloud left where the Wither dies. 0 turns it off.
+			# Default: 6
+			# Range: 0 ~ 64
+			lingeringCurseRadius = 6
+			#Lingering Curse: seconds the Corrosion cloud lasts.
+			# Default: 20
+			# Range: 1 ~ 600
+			lingeringCurseSeconds = 20
+			#Lingering Curse: skulls each unbroken head fires when the Wither dies. 0 turns it off.
+			# Default: 5
+			# Range: 0 ~ 64
+			finalVolleySkulls = 5
+
+	[modules.copiedUniqueSkills]
+		#Unique Skills copied, stolen or plundered by an Ultimate Skill are Temporary Skills below the permanent prestige: no Magicule or Soul Energy cost, no Mastery, no Skill Lock, limited in number by prestige, removable with Release in the skill menu, and lost when the Ultimate that copied them is lost or the player prestiges. Learning the same Unique Skill another way makes it permanent. When false, copies are permanent and unlimited as the skill mods make them.
+		enabled = true
+		#How many copied Unique Skills a player may hold at once, by number of prestiges: the first entry is for 0 prestiges, the second for 1, and so on. A prestige count past the end of the list uses the last entry.
+		copiesByPrestige = [0, 0, 2, 3, 4, 5, 6, 7, 8, 9]
+		#From this many prestiges on, copied Unique Skills are permanent and unlimited, with Mastery and Skill Lock as for any other skill. Set to -1 to never make copies permanent.
+		# Default: 10
+		# Range: -1 ~ 100000
+		permanentCopiesFromPrestige = 10
+
+	[modules.auctionHouse]
+		#The Auction House, run by Auction Manas at her desk in the Shop hall of Center of the World. Players list items for Tensura coins, buy other players' listings and collect what they earned or got back. Prices are counted in bronze: a silver coin is 100 bronze, a gold coin 100 silver and a Stellar Gold coin 30 gold. When off, Auction Manas still stands at her desk and greets visitors, but right-clicking her does not open the Auction House; listings and holdings are kept.
+		enabled = true
+		#Listing fee in experience points (not levels) for each 24 hours a listing runs: 24h costs this, 48h twice this and 72h three times this. The fee is not refunded when a listing sells, times out or is cancelled.
+		# Default: 50
+		# Range: 0 ~ 1000000
+		feePointsPer24Hours = 50
+		#Item slots each player has in the Auction House, so it cannot be used as a bank. Every running listing takes one slot, and so does every item stack waiting in the player's Collect (unsold, cancelled, or bought with a full inventory); coins waiting in Collect take none. A player with every slot in use cannot list until they collect or cancel something. Purchases are never refused because of this: a bought item that does not fit the inventory still waits in Collect, even past the limit.
+		# Default: 10
+		# Range: 1 ~ 1000
+		itemSlotsPerPlayer = 10
+		#Items that cannot be listed: item IDs, item tags written as #namespace:tag, or whole mods written as @modid. Items a skill made (Tensura's dummy items) and Unique or Ultimate Skill Study Books (bound to their owner) can never be listed, and neither can a container holding any refused item.
+		blacklist = ["minecraft:barrier", "minecraft:command_block", "minecraft:chain_command_block", "minecraft:repeating_command_block", "minecraft:command_block_minecart", "minecraft:structure_block", "minecraft:structure_void", "minecraft:jigsaw", "minecraft:light", "minecraft:debug_stick", "minecraft:knowledge_book", "ftbquests:book"]
+		#How close, in blocks, a player must stay to Auction Manas to use the Auction House. The screen closes when they move further away, and the server refuses anything sent from further away.
+		# Default: 8.0
+		# Range: 2.0 ~ 64.0
+		useRange = 8.0
+		#A player who comes within this many blocks of Auction Manas is greeted with one line in chat that only they see.
+		# Default: 4.0
+		# Range: 1.0 ~ 32.0
+		talkRadius = 4.0
+		#A greeted player must go further than this many blocks from Auction Manas before she greets them again when they come back. Keep it larger than talkRadius, so walking along the edge does not repeat the greeting.
+		# Default: 5.5
+		# Range: 1.0 ~ 48.0
+		leaveRadius = 5.5
+		#Auction Manas turns her head and body to face the nearest player within this many blocks.
+		# Default: 8.0
+		# Range: 1.0 ~ 32.0
+		lookRange = 8.0
+		#How often, in seconds, the server moves timed-out listings to their sellers' holdings. Listings also time out whenever someone opens the Auction House. Durations are real hours, so a listing also ends while the server is off.
+		# Default: 30
+		# Range: 1 ~ 3600
+		expiryCheckSeconds = 30
+
+	[modules.hardcoreMode]
+		#Hardcore Mode: a permadeath option on the Race Selection screen. A player at Prestige 0 who turns it on and then picks a race is in Hardcore Mode, and stays in it through prestiges. When they really die (after totems and every skill that prevents death), everything they have is destroyed and reset as for a new player, and they are banned for banMinutes. A singleplayer host is not banned: the reset happens and they are sent to the title screen. When off, the button is not shown, the flag is kept but does nothing, and deaths are normal.
+		enabled = true
+		#How many minutes a Hardcore player is banned after their death. The ban is a normal timed entry in the server's ban list, so it survives a restart and lifts itself; /pardon or /tcu hardcore unban lifts it early. 0 kicks them without a ban.
+		# Default: 15
+		# Range: 0 ~ 525600
+		banMinutes = 15
+
+	[modules.voidRescue]
+		#A mob (any non-player creature) below the bottom of its world is moved to the nearest safe ground: a solid block with two free blocks above it, not lava, fire or water, in loaded chunks, searched outward from where it fell. With no such ground within searchRadius blocks it is removed, which also takes its boss bar off every player's screen. Players and mobs ridden by players are never moved. Center of the World keeps its own void handling (followers go back to their owner).
+		enabled = true
+		#How far, in blocks, to look for ground around a fallen mob before removing it.
+		# Default: 64
+		# Range: 0 ~ 256
+		searchRadius = 64
+
+	[modules.spawnManasLines]
+		#Spawn Manas, beside the respawn platform of Center of the World, speaks to players: on their first arrival (after their first Unique Skill), when they log back in within 32 blocks of her (a greeting, 2 s after the login; not on a first login or a Hardcore return), when they attack her, when they right-click her or return to the spawn on purpose (lore), when they come back after a Hardcore death, and after each death (a line for the cause, the boss or the dimension). Each line goes to that player alone, in chat and, once installed, as a voice take. Off: she says nothing.
+		enabled = true
+		#The shortest wait, in seconds, after one of her lines before a right-click on her starts another. The real wait is the longer of this and the voice take of the line she is speaking (a line with no take installed counts as this long), so her lines never overlap. A line from a death, a return or a first arrival also blocks right-click lines until its take ends; a login greeting blocks them for the longer of its take and this. While an attack line plays, further attacks give no new line for the same time, but an attack line always cuts off any other line.
+		# Default: 5
+		# Range: 1 ~ 300
+		talkCooldownSeconds = 5
+		#The shortest time, in seconds, between two of her attack lines to one player (a hit also sends a swing; one hit gives one line). Attack lines also wait for the previous attack line, as described under talkCooldownSeconds.
+		# Default: 3
+		# Range: 0 ~ 300
+		attackCooldownSeconds = 3
+		#A death to the same boss within this many minutes of the death that played that boss's own line plays one of her five "same boss again" lines instead. Repeat deaths do not extend the time; a death to a different boss starts a new memory.
+		# Default: 30
+		# Range: 1 ~ 1440
+		bossRepeatMinutes = 30
+
+	[modules.ascensionSkills]
+		#Tensura Ascensions' Imprisoned Jester, Chaos Spades: the share of the caster's max Magicules it costs per second of holding (0.02 = 2%, like Eye of Mind's Ray of Death). The mod charged nothing.
+		# Default: 0.02
+		# Range: 0.0 ~ 1.0
+		chaosSpadesMagiculeCost = 0.02
+		#Imprisoned Jester, Chaos Spades: the longest it can be held at once, in seconds. Letting go, or reaching this, starts the skill's own cooldown (chaosCooldownSeconds in config/tensura/ascension-skills.toml), which the mod never started.
+		# Default: 5
+		# Range: 1 ~ 600
+		chaosSpadesMaxHoldSeconds = 5
+
+	[modules.awakeningAltar]
+		#Every Ultimate Skill is awakened at Tensura Ascensions' Awakening Altar, where the player picks one of the Ultimates available to them. Each awakening costs one Ultimate Catalyst from the player's inventory, taken only once the Ultimate is learned (a cancelled awakening keeps it).
+		requireCatalyst = true
+		#Minutes a player must wait after awakening an Ultimate Skill at the Awakening Altar before awakening another, for every Ultimate whichever mod it comes from (Tensura Ascensions' own pairs included; this replaces Ascension's awakeningCooldownMinutes). Only altar awakenings start or check it: Skill Study Books, operator commands and quest or race grants never do. Stored in the player NBT ascension:last_awakening_tick, in game time. 0 turns it off.
+		# Default: 120
+		# Range: 0 ~ 10080
+		awakeningCooldownMinutes = 120
+
+	[modules.nightmaresScreens]
+		#Show TCU's Friendship screen in place of Tensura Nightmares' Friendship and Dragon Bond screens. It sends the same requests to the server as Nightmares' screen. Read by each client; false brings back Nightmares' own screens.
+		friendship = true
+		#Show TCU's Host Management screens in place of Tensura Nightmares' Conceptual Existence and Divine Wisdom Core boards, their Study minigame, Ego Boost and Skill Loaning. They send the same actions to the server as Nightmares' screens. Read by each client; false brings back Nightmares' own screens.
+		hostManagement = true
+		#Show TCU's Ego Archive in place of Tensura Nightmares' Ego Management screen (the ego list, Study, Boost and Blacklist pickers, Converse and Evolution). It sends the same actions to the server as Nightmares' screen. Read by each client; false brings back Nightmares' own screen.
+		ego = true
+		#Show TCU's Nation Records and Nation Hall in place of Tensura Nightmares' Nation Book and the panels of its nation blocks. They send the same actions to the server as Nightmares' screens. Read by each client; false brings back Nightmares' own screens.
+		nation = true
+
+	[modules.voidSerpentSummon]
+		#Minutes between Void Serpent summons, for the whole world (not per player, so friends or alts cannot chain summons). It starts when Tensura Nightmares' Space Elemental Shard ritual begins, or when a Void Dragon Core summons the Serpent; while it runs, a shard on the ritual's bedrock or a charged Void Dragon Core is refused before anything is used, with the time left. Operator commands and spawn eggs stay free. Kept in the overworld's saved data, in game time. 0 turns it off.
+		# Default: 30
+		# Range: 0 ~ 10080
+		voidSerpentSummonCooldownMinutes = 30
+
+	[modules.dailyRewards]
+		#TCU's Daily Rewards: the 30-day calendar behind the Rewards card of the TR Beyond menu (renamed Tensura Cross Ultima). Each claim pays the calendar's next day: a roll of dailyRewardTable, a roll of treasuryRewardTable on days 7, 14, 21 and 28, and a random Unique Skill Study Book on day 30 (the same pool and records as the quest reward; a treasury roll when no Unique is left). One claim per day: the day changes at midnight UTC (real time), when the quest book's Daily Quests (Commissions) reset, and TR Beyond's daily missions with them. A missed day waits, and after day 30 the calendar starts again at day 1. Checked on the server; false stops claims and hides the calendar's claim.
+		enabled = true
+		#The FTB Quests reward table rolled on ordinary days: its 16-digit id (the file in config/ftbquests/quests/reward_tables/). The pack's Daily Pouch.
+		dailyRewardTable = "6BA2368BB6FDD3D1"
+		#The FTB Quests reward table rolled on days 7, 14, 21 and 28 (and on day 30 when no Unique Skill is left for the player): its 16-digit id. The pack's Tempest Treasury.
+		treasuryRewardTable = "40479EE1924D40EA"
+
+	[modules.questClaims]
+		#Slime Throne Extras' Prestige quests keep their rewards until the player claims them: a finished quest still completes as before (its message, chains, Race Prestige), but its items, skills, XP, Reincarnation Essence and commands (and a subordinate's part) wait in the Status menu's Prestige page, on the quest's Claim button or Claim All. Waiting rewards never expire; a quest finished again while its reward waits adds another. Every waiting reward is paid automatically before a Prestige or a race or character reset. Kept in the overworld's saved data (tcu_quest_claims). false pays at completion again (rewards already waiting stay claimable).
+		prestigeQuestsNeedClaim = true
+		#TR Beyond's missions and Mission Point chests keep their rewards until the player claims them, on the mission's Claim button, Claim All or the chest in the Status menu's Missions page. Mission Points are still paid at completion (they open the chests). Waiting rewards never expire: they outlive the daily and weekly reset. false pays at completion again (rewards already waiting stay claimable).
+		beyondMissionsNeedClaim = true
+
+	[modules.statusScreens]
+		#Show TCU's Status page and Quests menu in place of Tensura's status screen (the main menu). It sends the same requests to the server as Tensura's screen. Read by each client; false brings back Tensura's own screen.
+		status = true
+		#Show TCU's Skills page (Skills, Magic and Battlewill, with the Loadout) in place of Tensura's ability category and ability selection screens. It sends the same requests as Tensura's screens. Read by each client; false brings back Tensura's own screens.
+		skills = true
+		#Show TCU's Evolution page (the list and Race Evolution Path's race tree) in place of Tensura's evolution screen. It sends the same requests as Tensura's screen. Read by each client; false brings back Tensura's own screen.
+		evolution = true
+		#Show TCU's Prestige Menu in place of Slime Throne Extras' prestige screen. Quests, rerolls and rewards stay with the server as before. Read by each client; false brings back Slime Throne Extras' own screen.
+		prestige = true
+		#Show TCU's TR Beyond hub and Missions page in place of Beyond Adventures' TR Beyond menu and Missions screen. Contracts, Rewards and the character pages keep Beyond's own screens. Read by each client; false brings back Beyond's own screens.
+		beyond = true
+		#Show TCU's Adventure Archive (abilities and items) in place of the FoxABlaze wiki's skill and item archive screens. Read by each client; false brings back the wiki's own screens.
+		archive = true
+
+	[modules.arenaDuels]
+		#Duels at the arena of Center of the World, run by Arena Manas (she stands behind the railing over the arena's west gate). A player right-clicks her, picks another player who is in Center of the World and sets a stake for each side (coins, items, Subordination); the challenged player sees both stakes and accepts or declines. An accepted duel is announced, the arena is cleared, both fighters are held for a moment, and the loser's stake goes to the winner. Nobody dies: a fighter who would die loses. When off, Arena Manas still stands there and greets visitors, but right-clicking her opens nothing, and running or waiting duels are called off with nothing paid.
+		enabled = true
+		#How long, in seconds, a challenge waits for an answer before it expires.
+		# Default: 60
+		# Range: 10 ~ 600
+		requestSeconds = 60
+		#Seconds between Arena Manas's announcement of an accepted duel and its start. When it ends, everyone else on the arena floor is moved to the stands and the two fighters are placed on opposite sides. Her announcement says "ten seconds"; keep this at 10 unless her line is changed.
+		# Default: 10
+		# Range: 0 ~ 120
+		countdownSeconds = 10
+		#Seconds both fighters are held in place (and cannot be hurt) after they are placed, before Arena Manas calls the start. Her line says "twenty seconds"; keep this at 20 unless her line is changed.
+		# Default: 20
+		# Range: 0 ~ 120
+		prepareSeconds = 20
+		#How long a duel may last, in minutes, counted from Arena Manas's start call. When the time is up the duel is a draw and each side keeps its own stake.
+		# Default: 10
+		# Range: 1 ~ 120
+		timeLimitMinutes = 10
+		#How close, in blocks, a player must be to Arena Manas to send a challenge. Answering a challenge and looking at the duel list work anywhere in Center of the World (/tcuduel).
+		# Default: 8.0
+		# Range: 2.0 ~ 64.0
+		useRange = 8.0
+		#How many item slots one side's stake has, besides coins and Subordination. The Arena screen shows 9.
+		# Default: 9
+		# Range: 0 ~ 9
+		maxStakeItems = 9
+		#How far from the arena's centre, in blocks, each fighter is placed (one to the west, one to the east, facing each other).
+		# Default: 15.0
+		# Range: 2.0 ~ 19.0
+		startDistance = 15.0
+		#Skills a fighter cannot use during a duel, because they send someone to another dimension or straight out of the arena. An entry is a skill ID (every mode), or a skill ID, a # and a mode number counted from 0 (that mode only), e.g. "tensura:traveler#1". The fighter gets an action bar message. Whatever is not listed is still caught: a fighter cannot change dimension during a duel, and any teleport that would land outside the arena ends at the nearest point inside it (the skill still goes on its cooldown).
+		blockedSkills = ["tensura:spatial_motion#1", "tensura:traveler#1", "tensura:suppressor#2", "tensura:warp_portal", "tensura:gate", "tensura:escape", "tensura:unyielding#1", "trnightmare:belial#0", "trnightmare:samael#2", "trnightmare:astaroth#3", "trnightmare:tempter#1", "trnightmare:tempter#2", "trnightmare:azazel#1", "trnightmare:azazel#3", "trnightmare:abaddon#1", "trnightmare:lilith#1", "trnightmare:livyatan#0", "trnightmare:king_in_yellow#0", "trnightmare:azathoth#0", "trnightmare:draco#2", "trnightmare:inner_world#0", "trnightmare:domicile", "trnightmare:the_warden", "trnightmare:pazuzu#5", "trnightmare:sariel#0", "trnightmare:soul_determination#1", "trnightmare:deluge#0", "trnightmare:summoner#1", "trnightmare:world_map#1", "trnightmare:world_map#5", "trnightmare:divine_wisdom_core#3", "trnightmare:divine_wisdom_core#5", "trnightmare:manas_host#0", "mysticism:phaser#1", "mysticism:crasher#1", "tensuramoreskills:asmoday#3", "tensuramoreskills:caedros_god_of_conquest#3", "tensuramoreskills:witch_of_vainglory#3", "tensuramoreskills:avalon_god_of_eternal_kingdom#1", "tensuramoreskills:istaroth#7", "ascension:hell_passage", "ascension:hyperbolic_passage", "trevolved:man_god_hitogami#2", "trevolved:man_god_hitogami#6", "foxablazeultimate:yog_sothoth#7", "tennogamenolife:heavenly_shift#1", "tno_tensura_extras:time_traveler", "tcu_adjustments:spawn", "tcu_adjustments:auction_manas#0", "tcu_adjustments:spawn_manas"]
+		#Commands a fighter cannot run during a duel (the first word, without the slash): the pack's teleport and home commands.
+		blockedCommands = ["home", "homes", "back", "spawn", "rtp", "tpa", "tpahere", "tpaccept", "warp", "tp", "teleport", "tpx", "tpl", "waystones", "wild", "leave"]
+
+	[modules.eliteTensura]
+		#Elite Tensura's Kamehameha can be learned only by a player whose current race is a stage of the Saiyan line (Lesser, Medium, High or Divine Saiyan), by every path: the magic menu, Spellbinding, scrolls, study books, copies and gifts. Operator commands still grant it. A player who leaves the Saiyan line keeps a Kamehameha already learned. false leaves Elite Tensura's own requirement (50,000 EP and a mastered Thunder Lance) for every race.
+		kamehamehaSaiyanOnly = true
+		#Ki Flight: every stage of the Saiyan line (Lesser, Medium, High and Divine Saiyan) toggles flight on and off with the Race Ability key, as the pack's other flying races (Lesser Daemon, Lower Class Demon, Flügel) do: no cost, no cooldown, no time limit. It ends when the race stops being a Saiyan, and Tensura's resets, Magic Interference and a respawn end it as they end every race-key flight. false: the key does nothing for Saiyans, and Ki flight in use ends within a second.
+		saiyanKiFlight = true
+
+	[modules.manasContracts]
+		#Manas Contracts: a player contracts one of the three Manas at Center of the World (Auction, Spawn or Arena Manas) on the Contracts page of the Tensura Cross Ultima hub. Doing what she likes raises her Affection (0-100%, then Bond), which switches on five tiers of boons and, at 100%, offers her Unique Skill, received in person. Off: no Affection, no boons, the contract skills are taken away by the next check; every record is kept.
+		enabled = true
+		#The most Affection points (10 points = 1%) a player can gain in one day (UTC, the pack's daily clock), whatever they do and whichever Manas they are with.
+		# Default: 50
+		# Range: 1 ~ 1000
+		dailyAffectionCap = 50
+		#Points after 100% that fill her Bond; a full Bond masters her Unique Skill.
+		# Default: 500
+		# Range: 1 ~ 100000
+		bondPoints = 500
+		#The points (of 1000) at which her five boon tiers are reached, ascending. The last one should be 1000 (100%).
+		tierThresholds = [50, 200, 400, 700, 1000]
+		#Real hours a player must wait after forming or switching a Contract before switching again. Counted from the change on the wall clock, so it runs while the server is off.
+		# Default: 24
+		# Range: 0 ~ 720
+		switchHours = 24
+		#How many times a player must have Prestiged (Tensura's reset counter, the count the Prestige menu shows) before they can form a first Contract. Until then the Contracts page and each Manas's panel still open, but Form a Contract is greyed out and says why. A player who already holds a Contract keeps it, and can still switch, whatever their count. Operator debug commands are not gated. 0 = no lock.
+		# Default: 1
+		# Range: 0 ~ 1000
+		prestigesToFormContract = 1
+		#A target is "comparable" when its EP is at least this share of the player's (Tensura's Haki line, 0.5); "equal or stronger" at 1.0 or more; weaker targets give no Affection. The player's EP is the highest max EP of this life.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		comparableEpRatio = 0.5
+		#Against mobs and bosses (not players) the player's EP counts as at most this much, so bosses stay worth fighting at any EP. 5,000,000 is the Awakening Altar's bar.
+		# Default: 5000000.0
+		# Range: 0.0 ~ 1.0E12
+		mobEpCeiling = 5000000.0
+		#The share of a boss's max health a player must have dealt for its defeat to count for them, and they must be within bossKillRange blocks when it dies.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		bossDamageShare = 0.1
+		#How close, in blocks, a player must stand to the Manas at Center of the World to receive her Unique Skill at 100%.
+		# Default: 8.0
+		# Range: 1.0 ~ 64.0
+		receiveRange = 8.0
+
+			#Spawn Manas: hard bosses (tag tcu_adjustments:radar_bosses) and the main story.
+			[modules.manasContracts.affection.spawn]
+				#Defeating a hard boss whose EP is equal to or above yours. The same boss type again the same day gives half, then a quarter, then nothing.
+				# Default: 30
+				# Range: 0 ~ 1000
+				hardBossStronger = 30
+				#Defeating a hard boss whose EP is comparable to yours (same halving).
+				# Default: 20
+				# Range: 0 ~ 1000
+				hardBossComparable = 20
+				#Completing one of storySpineQuests.
+				# Default: 15
+				# Range: 0 ~ 1000
+				storySpineQuest = 15
+				#Completing any other quest of storyChapters.
+				# Default: 5
+				# Range: 0 ~ 1000
+				storyQuest = 5
+				#Completing a quest of postGameChapters.
+				# Default: 10
+				# Range: 0 ~ 1000
+				postGameQuest = 10
+				#How close, in blocks, a player must be when a boss dies for its defeat to count for them.
+				# Default: 64
+				# Range: 1 ~ 512
+				bossKillRange = 64
+				#FTB Quests chapter ids of the main story. Default: 【Main Story】 Tales of Another World.
+				storyChapters = ["2C04AFD8A4D7CF3A"]
+				#FTB Quests quest ids of the main story's spine (the 【Main Story】 quests and The Labyrinth Portal).
+				storySpineQuests = ["3B5B1BFC34011F6C", "101F636AC88EA48C", "0BC3C85CABC897FD", "0E40614E1212A8E7", "4A6D37AACDB09FA2", "5EE843E435DF40B8", "2DB4047F56352F3B", "7BD3A28C97D7CA72", "7200F3B7B5FD0B02", "76E9B499018DF134", "35289058F397A21C", "5DED91157DA1F45C", "21D64A9C2520E210"]
+				#FTB Quests chapter ids of the post game. Default: 【Post Game】 Apotheosized Legacy.
+				postGameChapters = ["3EC0EAA2BB08D0DC"]
+
+			#Auction Manas: the Auction House, merchants and coins.
+			[modules.manasContracts.affection.auction]
+				#An Auction House sale completes: the buyer and the seller each gain this if contracted with her (the seller also while offline). With the same other player only the first sale of the day counts, at most auctionSaleWeeklyPerPartner a week.
+				# Default: 12
+				# Range: 0 ~ 1000
+				auctionSale = 12
+				#The lowest sale price, in bronze, that counts (100 = 1 silver).
+				# Default: 100
+				# Range: > 0
+				auctionSaleMinBronze = 100
+				#Counted sales with one other player per week.
+				# Default: 3
+				# Range: 0 ~ 100
+				auctionSaleWeeklyPerPartner = 3
+				#A merchant trade (villager, wandering trader, Tensura's dwarves, goblins and lizardmen) that swaps goods for coins either way. Coin-for-coin exchanges give nothing.
+				# Default: 2
+				# Range: 0 ~ 1000
+				merchantTrade = 2
+				#The most points merchant trades and the Trade chapter's small Recycle quests give in one day, together.
+				# Default: 30
+				# Range: 0 ~ 1000
+				merchantDailyLimit = 30
+				#Completing a quest whose rewards include at least paidQuestMinBronze worth of coins (Trade chapter quests use their own values below).
+				# Default: 5
+				# Range: 0 ~ 1000
+				paidQuest = 5
+				#The coin value, in bronze, a quest must pay to count (100 = 1 silver).
+				# Default: 100
+				# Range: > 0
+				paidQuestMinBronze = 100
+				#Completing one of gambleQuests (【Gamble】 Unique Skills).
+				# Default: 15
+				# Range: 0 ~ 1000
+				gambleQuest = 15
+				#Completing one of recycleUniqueQuests (【Recycle】 Unique Skills).
+				# Default: 10
+				# Range: 0 ~ 1000
+				recycleUniqueQuest = 10
+				#Completing one of recycleQuests (the other Recycle quests); counts toward merchantDailyLimit.
+				# Default: 2
+				# Range: 0 ~ 1000
+				recycleQuest = 2
+				gambleQuests = ["3DE59F19B491EDC7"]
+				recycleUniqueQuests = ["313C7B20500ED01E"]
+				recycleQuests = ["31179AE571AD06FD", "52BB3788E78BDEC5", "561045977B27EDC9", "6477051F3EB3AC02"]
+				#Quests that only swap coins for coins (Exchange, Cash-In): they give nothing.
+				coinLoopQuests = ["425E43992F71D6D5", "5EFF4A72949C3078", "60D95C7631E5B5A6"]
+
+			#Arena Manas: duels, player fights and humanoid foes (tag tcu_adjustments:contract/humanoid_foes).
+			[modules.manasContracts.affection.arena]
+				#Winning an arena duel against an opponent of equal or higher EP (EP read when the duel starts). Per opponent: the first win of the day, at most opponentWeeklyLimit a week.
+				# Default: 30
+				# Range: 0 ~ 1000
+				duelStronger = 30
+				#Winning an arena duel against a comparable opponent.
+				# Default: 20
+				# Range: 0 ~ 1000
+				duelComparable = 20
+				#A win by yield or by the opponent leaving counts only after this many seconds of the fight.
+				# Default: 60
+				# Range: 0 ~ 3600
+				duelMinFightSeconds = 60
+				#Killing a player of equal or higher EP outside Center of the World, who hurt you within fightBackSeconds. Shares the per-opponent limits with duels.
+				# Default: 20
+				# Range: 0 ~ 1000
+				playerKillStronger = 20
+				#Killing a comparable player outside Center of the World (same rules).
+				# Default: 12
+				# Range: 0 ~ 1000
+				playerKillComparable = 12
+				#The victim must have hurt the killer within this many seconds.
+				# Default: 30
+				# Range: 1 ~ 3600
+				fightBackSeconds = 30
+				#Counted wins against one opponent per week (duels and kills together).
+				# Default: 3
+				# Range: 0 ~ 100
+				opponentWeeklyLimit = 3
+				#Defeating a humanoid boss (in both humanoid_foes and radar_bosses) of equal or higher EP; halving per type per day as Spawn Manas's bosses.
+				# Default: 25
+				# Range: 0 ~ 1000
+				humanoidBossStronger = 25
+				#Defeating a comparable humanoid boss.
+				# Default: 15
+				# Range: 0 ~ 1000
+				humanoidBossComparable = 15
+				#Killing a humanoid foe (not a boss) of comparable or higher EP with your own blow.
+				# Default: 2
+				# Range: 0 ~ 1000
+				humanoidFoe = 2
+				#The most points humanoid foes give in one day.
+				# Default: 25
+				# Range: 0 ~ 1000
+				humanoidFoeDailyLimit = 25
+
+		#Boons per tier: each list gives the value at tiers 1 to 5 (totals, not additions).
+		[modules.manasContracts.boons]
+			#Auction Manas: chance in percent that a hostile mob you kill drops coins.
+			coinDropChance = [10.0, 12.0, 15.0, 18.0, 20.0]
+			#Auction Manas: the most coin-drop value per day, in gold.
+			coinDropDailyGold = [2, 4, 6, 9, 12]
+			#Auction Manas: one coin drop is worth this many bronze times the square root of the mob's EP (10: a 10,000-EP mob drops 10 silver).
+			# Default: 10.0
+			# Range: 0.0 ~ 10000.0
+			coinDropValueFactor = 10.0
+			#Auction Manas: a radar boss always drops coins, worth this many times a normal drop.
+			# Default: 5
+			# Range: 0 ~ 1000
+			coinDropBossMultiplier = 5
+			#Auction Manas: Auction House item slots (replaces [modules.auctionHouse] itemSlotsPerPlayer when larger).
+			auctionSlots = [10, 12, 14, 17, 20]
+			#Auction Manas: percent off what you pay merchants (at least 1 of each cost item).
+			merchantDiscount = [0.0, 0.0, 5.0, 10.0, 15.0]
+			#Spawn Manas: percent of your XP points given back at respawn (not for Hardcore players).
+			xpKept = [20.0, 35.0, 50.0, 65.0, 80.0]
+			#Spawn Manas: chance in percent that each stackable loot-table stack from a mob you kill gets one more item.
+			betterDrops = [0.0, 5.0, 10.0, 15.0, 20.0]
+			#Spawn Manas: percent more EP from kills.
+			killEpBonus = [0.0, 0.0, 3.0, 6.0, 10.0]
+			#Spawn Manas: percent of max EP lost at a death not caused by a player (Tensura's epDeathPenalty is 5). Only lowers the loss, never raises it.
+			deathEpLoss = [5.0, 5.0, 5.0, 4.5, 4.0]
+			#Spawn Manas: from this tier, the items in both hands stay with you at death.
+			# Default: 3
+			# Range: 1 ~ 6
+			keepHandsTier = 3
+			#Spawn Manas: from this tier, worn armour also stays.
+			# Default: 4
+			# Range: 1 ~ 6
+			keepArmourTier = 4
+			#Spawn Manas: from this tier, the hotbar also stays.
+			# Default: 5
+			# Range: 1 ~ 6
+			keepHotbarTier = 5
+			#Arena Manas: percent more damage to humanoid foes (outside arena duels).
+			foeDamage = [2.0, 4.0, 6.0, 8.0, 10.0]
+			#Arena Manas: percent more damage to players (outside arena duels).
+			playerDamage = [1.0, 2.0, 3.0, 4.0, 5.0]
+			#Arena Manas: percent less damage from humanoid foes.
+			foeDefence = [0.0, 2.0, 4.0, 6.0, 8.0]
+			#Arena Manas: percent less damage from players (outside arena duels).
+			playerDefence = [0.0, 1.0, 2.0, 3.0, 4.0]
+			#Arena Manas: percent off the cost of Naming.
+			namingDiscount = [5.0, 10.0, 15.0, 20.0, 25.0]
+			#Arena Manas: a Naming target submits at or below this percent of its health (Tensura's lowHPToName is 25).
+			namingSubmitHealth = [25.0, 30.0, 35.0, 40.0, 50.0]
+			#Arena Manas: Evolve/Endow's chance of also costing max EP is multiplied by this.
+			namingMaxLossFactor = [1.0, 1.0, 1.0, 0.75, 0.5]
+			#Arena Manas: percent fewer items a MineColonies tavern visitor asks to be recruited (never below 1).
+			recruitDiscount = [0.0, 0.0, 15.0, 25.0, 35.0]
+
+		#The three Unique Skills (auction_manas, spawn_manas, arena_manas).
+		[modules.manasContracts.skills]
+			#Auction Manas, Remote Counter: magicules to open the Auction House from anywhere (free when mastered).
+			# Default: 1000.0
+			# Range: 0.0 ~ 1.0E9
+			auctionRemoteCost = 1000.0
+			#Auction Manas, Remote Counter: refused for this many seconds after taking damage.
+			# Default: 10
+			# Range: 0 ~ 600
+			auctionRemoteCombatSeconds = 10
+			#Auction Manas, Dividend: percent of carried coins paid once a day.
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			auctionDividendPercent = 1.0
+			# Default: 1.5
+			# Range: 0.0 ~ 100.0
+			auctionDividendMasteredPercent = 1.5
+			#Auction Manas, Dividend: the most it pays a day, in gold.
+			# Default: 20
+			# Range: 0 ~ 100000
+			auctionDividendCapGold = 20
+			# Default: 30
+			# Range: 0 ~ 100000
+			auctionDividendMasteredCapGold = 30
+			#Auction Manas, Golden Ledger: gold added to the coin-drop daily cap while she holds the skill.
+			# Default: 6
+			# Range: 0 ~ 100000
+			auctionCoinCapBonusGold = 6
+			#Spawn Manas, Summon Gateway: real hours between Manas Trials (started when the gate opens).
+			# Default: 20
+			# Range: 0 ~ 720
+			spawnGateCooldownHours = 20
+			# Default: 16
+			# Range: 0 ~ 720
+			spawnGateMasteredCooldownHours = 16
+			#Spawn Manas, Summon Gateway: magicules by tier (Rising, Veteran, Elite, Calamity).
+			spawnGateCost = [2000.0, 10000.0, 50000.0, 200000.0]
+			#Spawn Manas, Retrieve Grave: real hours between retrievals.
+			# Default: 12
+			# Range: 0 ~ 720
+			spawnGraveCooldownHours = 12
+			# Default: 8
+			# Range: 0 ~ 720
+			spawnGraveMasteredCooldownHours = 8
+			#Dimensions where Summon Gateway is refused (Center of the World and the Labyrinth always are).
+			spawnGateBlockedDimensions = []
+			#Summon Gateway is refused within this many blocks of another Gateway.
+			# Default: 64
+			# Range: 0 ~ 1024
+			spawnGateOtherGateDistance = 64
+			#Arena Manas, Challenger's Sense: how far it finds comparable or stronger players, in blocks (same dimension).
+			# Default: 1000
+			# Range: 16 ~ 100000
+			arenaSenseRadius = 1000
+			#Arena Manas, Challenger's Sense: seconds between scans.
+			# Default: 5
+			# Range: 1 ~ 600
+			arenaSenseIntervalSeconds = 5
+			#Arena Manas, Challenger's Sense: a sensed player is told at most once per this many minutes per holder.
+			# Default: 10
+			# Range: 0 ~ 1440
+			arenaSenseNoticeMinutes = 10
+			#Arena Manas, Conscription: conscripts alive at once.
+			# Default: 3
+			# Range: 0 ~ 100
+			arenaConscripts = 3
+			# Default: 5
+			# Range: 0 ~ 100
+			arenaConscriptsMastered = 5
+			#Arena Manas, Conscription: a conscript's EP may be at most this share of yours.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			arenaConscriptEpRatio = 0.5
+
+		#The Extra Skill Manas Contract's Summon: your Manas rises out of a magic circle and talks with you.
+		[modules.manasContracts.summon]
+			enabled = true
+			#How far away, in blocks, the circle can be placed (the block looked at).
+			# Default: 16
+			# Range: 1 ~ 64
+			range = 16
+			#Magicules a summon costs.
+			# Default: 0.0
+			# Range: 0.0 ~ 1.0E9
+			magiculeCost = 0.0
+			#Seconds after she leaves before she can be summoned again.
+			# Default: 30
+			# Range: 0 ~ 86400
+			cooldownSeconds = 30
+			#Seconds without a right-click (or See Off) before she says goodbye and leaves.
+			# Default: 300
+			# Range: 5 ~ 3600
+			idleSeconds = 300
+			#The shortest wait, in seconds, between two of her comments (the real wait is the longer of this and the voice take).
+			# Default: 3
+			# Range: 0 ~ 300
+			talkSeconds = 3
+			#She leaves at once when her summoner is farther than this, in blocks.
+			# Default: 32
+			# Range: 4 ~ 256
+			leaveDistance = 32
+			#Comment topics: how far a boss may be, in blocks.
+			# Default: 64
+			# Range: 0 ~ 512
+			bossRange = 64
+			#Comment topics: how far a structure's own mob may be (it must also be in sight).
+			# Default: 24
+			# Range: 0 ~ 512
+			structureMobRange = 24
+			#Comment topics: a structure counts when the player is inside it or within this many blocks of it.
+			# Default: 48
+			# Range: 0 ~ 512
+			structureRange = 48
+			#Comment topics: how far an iconic mob may be.
+			# Default: 24
+			# Range: 0 ~ 512
+			iconicMobRange = 24
+
+[jade]
+	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
+	forceMobSkillPrivacy = true
+
+	[integrations.ymktn]
+		#Keep YMKTN's firstRun flag enabled so its welcome notice is shown on every launch.
+		preserveFirstRun = true
+		#Play the dedicated Music Triggers event while YMKTN's welcome screen is open.
+		enableYmkWelcomeMusicTrigger = true

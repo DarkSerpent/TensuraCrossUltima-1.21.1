@@ -1,0 +1,40 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_trnightmare_origin_dragon"
+	group: "5B307D448551FC61"
+	id: "441CDAB785BDC337"
+	order_index: 48
+	quest_links: [ ]
+	quests: [{
+		id: "6D68C6799E6A60BD"
+		invisible: true
+		rewards: [{
+			count: 50
+			id: "27F9937EA055EB1D"
+			item: {
+				count: 1
+				id: "tensura:gold_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			checkInterval: 60
+			exactMatch: false
+			id: "766D5E0FC60CDA63"
+			nbt: {
+				ManasCoreStorage: {
+					manascore_registry_storage: [{
+						manascore_registry_storage_id: "manascore_race:race_storage"
+						race_key: {
+							race: "trnightmare:origin_dragon"
+						}
+					}]
+				}
+			}
+			type: "playernbtftb:player_nbt"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

@@ -1514,62 +1514,6 @@
       ]
     },
     {
-      "id": "mob_hunt_beyond_gacha_c_souka_10",
-      "title": "&a[Souka Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "beyond_gacha_c:souka"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_beyond_gacha_c_souka_50",
-      "title": "&9[Souka Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "beyond_gacha_c:souka"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_beyond_gacha_c_souka_100",
-      "title": "&e[Souka Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "beyond_gacha_c:souka"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_beyond_gacha_c_souka_boss_boss_5",
-      "title": "&6[Subjugator of Souka]",
-      "description": "Defeated this boss 5 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 5,
-          "entity": "beyond_gacha_c:souka_boss"
-        }
-      ]
-    },
-    {
       "id": "mob_hunt_beyond_gacha_c_touka_10",
       "title": "&a[Touka Hunter]",
       "description": "Defeated this creature 10 times.",
@@ -1697,7 +1641,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_crossbow_pirate_10",
-      "title": "&9[Crossbow Pirate Hunter]",
+      "title": "&a[Crossbow Pirate Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -1711,7 +1655,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_crossbow_pirate_50",
-      "title": "&e[Crossbow Pirate Slayer]",
+      "title": "&9[Crossbow Pirate Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -1725,7 +1669,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_crossbow_pirate_100",
-      "title": "&6[Crossbow Pirate Exterminator]",
+      "title": "&e[Crossbow Pirate Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -1739,7 +1683,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_dragon_guard_sword_10",
-      "title": "&9[Ashlord Guard Hunter]",
+      "title": "&a[Ashlord Guard Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -1753,7 +1697,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_dragon_guard_sword_50",
-      "title": "&e[Ashlord Guard Slayer]",
+      "title": "&9[Ashlord Guard Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -1767,7 +1711,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_dragon_guard_sword_100",
-      "title": "&6[Ashlord Guard Exterminator]",
+      "title": "&e[Ashlord Guard Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -1781,7 +1725,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_flaming_skeleton_guard_sword_10",
-      "title": "&9[Flaming Ashlord Guard Hunter]",
+      "title": "&a[Flaming Ashlord Guard Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -1795,7 +1739,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_flaming_skeleton_guard_sword_50",
-      "title": "&e[Flaming Ashlord Guard Slayer]",
+      "title": "&9[Flaming Ashlord Guard Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -1809,7 +1753,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_flaming_skeleton_guard_sword_100",
-      "title": "&6[Flaming Ashlord Guard Exterminator]",
+      "title": "&e[Flaming Ashlord Guard Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -1823,7 +1767,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_frozen_skeleton_10",
-      "title": "&9[Frozen Skeleton Hunter]",
+      "title": "&a[Frozen Skeleton Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -1837,7 +1781,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_frozen_skeleton_50",
-      "title": "&e[Frozen Skeleton Slayer]",
+      "title": "&9[Frozen Skeleton Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -1851,7 +1795,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_frozen_skeleton_100",
-      "title": "&6[Frozen Skeleton Exterminator]",
+      "title": "&e[Frozen Skeleton Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -1893,7 +1837,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_pile_of_bones_10",
-      "title": "&9[Pile Of Bones Hunter]",
+      "title": "&a[Pile Of Bones Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -1907,7 +1851,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_pile_of_bones_50",
-      "title": "&e[Pile Of Bones Slayer]",
+      "title": "&9[Pile Of Bones Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -1921,7 +1865,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_pile_of_bones_100",
-      "title": "&6[Pile Of Bones Exterminator]",
+      "title": "&e[Pile Of Bones Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -1949,7 +1893,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_pirate_rook_10",
-      "title": "&9[Pirate Rook Hunter]",
+      "title": "&a[Pirate Rook Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -1963,7 +1907,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_pirate_rook_50",
-      "title": "&e[Pirate Rook Slayer]",
+      "title": "&9[Pirate Rook Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -1977,7 +1921,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_pirate_rook_100",
-      "title": "&6[Pirate Rook Exterminator]",
+      "title": "&e[Pirate Rook Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -2019,7 +1963,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_soul_knight_wither_skeleton_10",
-      "title": "&9[Wither Knight Hunter]",
+      "title": "&a[Wither Knight Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -2033,7 +1977,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_soul_knight_wither_skeleton_50",
-      "title": "&e[Wither Knight Slayer]",
+      "title": "&9[Wither Knight Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -2047,7 +1991,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_soul_knight_wither_skeleton_100",
-      "title": "&6[Wither Knight Exterminator]",
+      "title": "&e[Wither Knight Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -2061,7 +2005,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_soul_skeleton_10",
-      "title": "&9[Soul Skeleton Hunter]",
+      "title": "&a[Soul Skeleton Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -2075,7 +2019,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_soul_skeleton_50",
-      "title": "&e[Soul Skeleton Slayer]",
+      "title": "&9[Soul Skeleton Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -2089,7 +2033,7 @@
     },
     {
       "id": "mob_hunt_block_factorys_bosses_soul_skeleton_100",
-      "title": "&6[Soul Skeleton Exterminator]",
+      "title": "&e[Soul Skeleton Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -2462,20 +2406,6 @@
           "type": "kill_mob",
           "count": 100,
           "entity": "cataclysm:amethyst_crab"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_ancient_ancient_remnant_boss_5",
-      "title": "&6[Subjugator of the Ancient Ancient Remnant]",
-      "description": "Defeated this boss 5 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 5,
-          "entity": "cataclysm:ancient_ancient_remnant"
         }
       ]
     },
@@ -2873,7 +2803,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_10",
-      "title": "&9[Deepling Hunter]",
+      "title": "&a[Deepling Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -2887,7 +2817,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_50",
-      "title": "&e[Deepling Slayer]",
+      "title": "&9[Deepling Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -2901,7 +2831,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_100",
-      "title": "&6[Deepling Exterminator]",
+      "title": "&e[Deepling Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -2915,7 +2845,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_angler_10",
-      "title": "&9[Deepling Angler Hunter]",
+      "title": "&a[Deepling Angler Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -2929,7 +2859,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_angler_50",
-      "title": "&e[Deepling Angler Slayer]",
+      "title": "&9[Deepling Angler Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -2943,7 +2873,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_angler_100",
-      "title": "&6[Deepling Angler Exterminator]",
+      "title": "&e[Deepling Angler Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -2957,7 +2887,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_brute_10",
-      "title": "&9[Deepling Brute Hunter]",
+      "title": "&a[Deepling Brute Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -2971,7 +2901,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_brute_50",
-      "title": "&e[Deepling Brute Slayer]",
+      "title": "&9[Deepling Brute Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -2985,7 +2915,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_brute_100",
-      "title": "&6[Deepling Brute Exterminator]",
+      "title": "&e[Deepling Brute Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -2999,7 +2929,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_priest_10",
-      "title": "&9[Deepling Priest Hunter]",
+      "title": "&a[Deepling Priest Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3013,7 +2943,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_priest_50",
-      "title": "&e[Deepling Priest Slayer]",
+      "title": "&9[Deepling Priest Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3027,7 +2957,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_priest_100",
-      "title": "&6[Deepling Priest Exterminator]",
+      "title": "&e[Deepling Priest Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3041,7 +2971,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_warlock_10",
-      "title": "&9[Deepling Warlock Hunter]",
+      "title": "&a[Deepling Warlock Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3055,7 +2985,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_warlock_50",
-      "title": "&e[Deepling Warlock Slayer]",
+      "title": "&9[Deepling Warlock Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3069,7 +2999,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_deepling_warlock_100",
-      "title": "&6[Deepling Warlock Exterminator]",
+      "title": "&e[Deepling Warlock Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3125,7 +3055,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_draugr_10",
-      "title": "&9[Draugr Hunter]",
+      "title": "&a[Draugr Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3139,7 +3069,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_draugr_50",
-      "title": "&e[Draugr Slayer]",
+      "title": "&9[Draugr Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3153,7 +3083,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_draugr_100",
-      "title": "&6[Draugr Exterminator]",
+      "title": "&e[Draugr Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3167,7 +3097,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_drowned_host_10",
-      "title": "&9[Drowned Host Hunter]",
+      "title": "&a[Drowned Host Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3181,7 +3111,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_drowned_host_50",
-      "title": "&e[Drowned Host Slayer]",
+      "title": "&9[Drowned Host Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3195,7 +3125,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_drowned_host_100",
-      "title": "&6[Drowned Host Exterminator]",
+      "title": "&e[Drowned Host Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3209,7 +3139,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_elite_draugr_10",
-      "title": "&9[Elite Draugr Hunter]",
+      "title": "&a[Elite Draugr Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3223,7 +3153,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_elite_draugr_50",
-      "title": "&e[Elite Draugr Slayer]",
+      "title": "&9[Elite Draugr Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3237,7 +3167,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_elite_draugr_100",
-      "title": "&6[Elite Draugr Exterminator]",
+      "title": "&e[Elite Draugr Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3279,7 +3209,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_endermaptera_10",
-      "title": "&9[Endermaptera Hunter]",
+      "title": "&a[Endermaptera Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3293,7 +3223,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_endermaptera_50",
-      "title": "&e[Endermaptera Slayer]",
+      "title": "&9[Endermaptera Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3307,7 +3237,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_endermaptera_100",
-      "title": "&6[Endermaptera Exterminator]",
+      "title": "&e[Endermaptera Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3363,7 +3293,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_hippocamtus_10",
-      "title": "&9[Hippocamtus Hunter]",
+      "title": "&a[Hippocamtus Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3377,7 +3307,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_hippocamtus_50",
-      "title": "&e[Hippocamtus Slayer]",
+      "title": "&9[Hippocamtus Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3391,7 +3321,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_hippocamtus_100",
-      "title": "&6[Hippocamtus Exterminator]",
+      "title": "&e[Hippocamtus Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3545,7 +3475,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_koboleton_10",
-      "title": "&9[Koboleton Hunter]",
+      "title": "&a[Koboleton Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3559,7 +3489,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_koboleton_50",
-      "title": "&e[Koboleton Slayer]",
+      "title": "&9[Koboleton Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3573,7 +3503,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_koboleton_100",
-      "title": "&6[Koboleton Exterminator]",
+      "title": "&e[Koboleton Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3629,7 +3559,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_lionfish_10",
-      "title": "&9[Lionfish Hunter]",
+      "title": "&a[Lionfish Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -3643,7 +3573,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_lionfish_50",
-      "title": "&e[Lionfish Slayer]",
+      "title": "&9[Lionfish Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -3657,7 +3587,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_lionfish_100",
-      "title": "&6[Lionfish Exterminator]",
+      "title": "&e[Lionfish Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -3722,48 +3652,6 @@
           "type": "kill_mob",
           "count": 100,
           "entity": "cataclysm:modern_remnant"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_nameless_sorcerer_10",
-      "title": "&9[Nameless Sorcerer(W.I.P) Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "cataclysm:nameless_sorcerer"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_nameless_sorcerer_50",
-      "title": "&e[Nameless Sorcerer(W.I.P) Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "cataclysm:nameless_sorcerer"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_nameless_sorcerer_100",
-      "title": "&6[Nameless Sorcerer(W.I.P) Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "cataclysm:nameless_sorcerer"
         }
       ]
     },
@@ -3866,90 +3754,6 @@
       ]
     },
     {
-      "id": "mob_hunt_cataclysm_old_netherite_monstrosity_10",
-      "title": "&9[Old Netherite Monstrosity Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "cataclysm:old_netherite_monstrosity"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_old_netherite_monstrosity_50",
-      "title": "&e[Old Netherite Monstrosity Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "cataclysm:old_netherite_monstrosity"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_old_netherite_monstrosity_100",
-      "title": "&6[Old Netherite Monstrosity Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "cataclysm:old_netherite_monstrosity"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_onyx_10",
-      "title": "&9[Onyx Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "cataclysm:onyx"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_onyx_50",
-      "title": "&e[Onyx Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "cataclysm:onyx"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_onyx_100",
-      "title": "&6[Onyx Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "cataclysm:onyx"
-        }
-      ]
-    },
-    {
       "id": "mob_hunt_cataclysm_phantom_halberd_10",
       "title": "&9[Phantom Halberd Hunter]",
       "description": "Defeated this creature 10 times.",
@@ -3993,7 +3797,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_royal_draugr_10",
-      "title": "&9[Royal Draugr Hunter]",
+      "title": "&a[Royal Draugr Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -4007,7 +3811,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_royal_draugr_50",
-      "title": "&e[Royal Draugr Slayer]",
+      "title": "&9[Royal Draugr Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -4021,7 +3825,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_royal_draugr_100",
-      "title": "&6[Royal Draugr Exterminator]",
+      "title": "&e[Royal Draugr Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -4133,7 +3937,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_symbiocto_10",
-      "title": "&9[Symbiocto Hunter]",
+      "title": "&a[Symbiocto Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -4147,7 +3951,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_symbiocto_50",
-      "title": "&e[Symbiocto Slayer]",
+      "title": "&9[Symbiocto Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -4161,7 +3965,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_symbiocto_100",
-      "title": "&6[Symbiocto Exterminator]",
+      "title": "&e[Symbiocto Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -4240,48 +4044,6 @@
           "type": "kill_mob",
           "count": 5,
           "entity": "cataclysm:the_leviathan"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_the_leviathan_immune_10",
-      "title": "&9[The Leviathan is invincible outside of water! Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "cataclysm:the_leviathan_immune"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_the_leviathan_immune_50",
-      "title": "&e[The Leviathan is invincible outside of water! Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "cataclysm:the_leviathan_immune"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_the_leviathan_immune_100",
-      "title": "&6[The Leviathan is invincible outside of water! Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "cataclysm:the_leviathan_immune"
         }
       ]
     },
@@ -4413,7 +4175,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_urchinkin_10",
-      "title": "&9[Urchinkin Hunter]",
+      "title": "&a[Urchinkin Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -4427,7 +4189,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_urchinkin_50",
-      "title": "&e[Urchinkin Slayer]",
+      "title": "&9[Urchinkin Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -4441,7 +4203,7 @@
     },
     {
       "id": "mob_hunt_cataclysm_urchinkin_100",
-      "title": "&6[Urchinkin Exterminator]",
+      "title": "&e[Urchinkin Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -4622,48 +4384,6 @@
       ]
     },
     {
-      "id": "mob_hunt_cataclysm_you_cant_escape_10",
-      "title": "&9[You can't escape Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "cataclysm:you_cant_escape"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_you_cant_escape_50",
-      "title": "&e[You can't escape Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "cataclysm:you_cant_escape"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_cataclysm_you_cant_escape_100",
-      "title": "&6[You can't escape Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "cataclysm:you_cant_escape"
-        }
-      ]
-    },
-    {
       "id": "mob_hunt_chronodawn_chronal_leech_10",
       "title": "&a[Chronal Leech Hunter]",
       "description": "Defeated this creature 10 times.",
@@ -4707,7 +4427,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_chrono_bovine_10",
-      "title": "&a[Chrono Bovine Hunter]",
+      "title": "&7[Chrono Bovine Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -4721,7 +4441,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_chrono_bovine_50",
-      "title": "&9[Chrono Bovine Slayer]",
+      "title": "&a[Chrono Bovine Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -4735,7 +4455,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_chrono_bovine_100",
-      "title": "&e[Chrono Bovine Exterminator]",
+      "title": "&9[Chrono Bovine Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -4749,7 +4469,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_chrono_turtle_10",
-      "title": "&a[Chrono Turtle Hunter]",
+      "title": "&7[Chrono Turtle Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -4763,7 +4483,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_chrono_turtle_50",
-      "title": "&9[Chrono Turtle Slayer]",
+      "title": "&a[Chrono Turtle Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -4777,7 +4497,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_chrono_turtle_100",
-      "title": "&e[Chrono Turtle Exterminator]",
+      "title": "&9[Chrono Turtle Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -5127,7 +4847,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_glide_fish_10",
-      "title": "&a[Glide Fish Hunter]",
+      "title": "&7[Glide Fish Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -5141,7 +4861,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_glide_fish_50",
-      "title": "&9[Glide Fish Slayer]",
+      "title": "&a[Glide Fish Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -5155,7 +4875,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_glide_fish_100",
-      "title": "&e[Glide Fish Exterminator]",
+      "title": "&9[Glide Fish Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -5295,7 +5015,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_pulse_hog_10",
-      "title": "&a[Pulse Hog Hunter]",
+      "title": "&7[Pulse Hog Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -5309,7 +5029,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_pulse_hog_50",
-      "title": "&9[Pulse Hog Slayer]",
+      "title": "&a[Pulse Hog Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -5323,7 +5043,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_pulse_hog_100",
-      "title": "&e[Pulse Hog Exterminator]",
+      "title": "&9[Pulse Hog Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -5379,7 +5099,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_secondwing_fowl_10",
-      "title": "&a[Secondwing Fowl Hunter]",
+      "title": "&7[Secondwing Fowl Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -5393,7 +5113,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_secondwing_fowl_50",
-      "title": "&9[Secondwing Fowl Slayer]",
+      "title": "&a[Secondwing Fowl Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -5407,7 +5127,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_secondwing_fowl_100",
-      "title": "&e[Secondwing Fowl Exterminator]",
+      "title": "&9[Secondwing Fowl Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -5421,7 +5141,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_temporal_caprid_10",
-      "title": "&a[Temporal Caprid Hunter]",
+      "title": "&7[Temporal Caprid Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -5435,7 +5155,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_temporal_caprid_50",
-      "title": "&9[Temporal Caprid Slayer]",
+      "title": "&a[Temporal Caprid Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -5449,7 +5169,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_temporal_caprid_100",
-      "title": "&e[Temporal Caprid Exterminator]",
+      "title": "&9[Temporal Caprid Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -5547,7 +5267,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_ticking_sheep_10",
-      "title": "&a[Ticking Sheep Hunter]",
+      "title": "&7[Ticking Sheep Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -5561,7 +5281,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_ticking_sheep_50",
-      "title": "&9[Ticking Sheep Slayer]",
+      "title": "&a[Ticking Sheep Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -5575,7 +5295,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_ticking_sheep_100",
-      "title": "&e[Ticking Sheep Exterminator]",
+      "title": "&9[Ticking Sheep Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -5715,7 +5435,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_timebound_rabbit_10",
-      "title": "&a[Timebound Rabbit Hunter]",
+      "title": "&7[Timebound Rabbit Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -5729,7 +5449,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_timebound_rabbit_50",
-      "title": "&9[Timebound Rabbit Slayer]",
+      "title": "&a[Timebound Rabbit Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -5743,7 +5463,7 @@
     },
     {
       "id": "mob_hunt_chronodawn_timebound_rabbit_100",
-      "title": "&e[Timebound Rabbit Exterminator]",
+      "title": "&9[Timebound Rabbit Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -5967,7 +5687,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_aurora_deer_10",
-      "title": "&a[Aurora Deer Hunter]",
+      "title": "&7[Aurora Deer Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -5981,7 +5701,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_aurora_deer_50",
-      "title": "&9[Aurora Deer Slayer]",
+      "title": "&a[Aurora Deer Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -5995,7 +5715,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_aurora_deer_100",
-      "title": "&e[Aurora Deer Exterminator]",
+      "title": "&9[Aurora Deer Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -6219,7 +5939,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_crystallized_moth_10",
-      "title": "&a[Crystallized Moth Hunter]",
+      "title": "&7[Crystallized Moth Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -6233,7 +5953,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_crystallized_moth_50",
-      "title": "&9[Crystallized Moth Slayer]",
+      "title": "&a[Crystallized Moth Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -6247,7 +5967,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_crystallized_moth_100",
-      "title": "&e[Crystallized Moth Exterminator]",
+      "title": "&9[Crystallized Moth Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -6723,7 +6443,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_luminofish_10",
-      "title": "&a[Luminofish Hunter]",
+      "title": "&7[Luminofish Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -6737,7 +6457,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_luminofish_50",
-      "title": "&9[Luminofish Slayer]",
+      "title": "&a[Luminofish Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -6751,7 +6471,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_luminofish_100",
-      "title": "&e[Luminofish Exterminator]",
+      "title": "&9[Luminofish Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -7031,7 +6751,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_rookfish_10",
-      "title": "&a[Rookfish Hunter]",
+      "title": "&7[Rookfish Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -7045,7 +6765,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_rookfish_50",
-      "title": "&9[Rookfish Slayer]",
+      "title": "&a[Rookfish Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -7059,7 +6779,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_rookfish_100",
-      "title": "&e[Rookfish Exterminator]",
+      "title": "&9[Rookfish Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -7157,7 +6877,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_shimmer_lacewing_10",
-      "title": "&a[Shimmer Lacewing Hunter]",
+      "title": "&7[Shimmer Lacewing Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -7171,7 +6891,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_shimmer_lacewing_50",
-      "title": "&9[Shimmer Lacewing Slayer]",
+      "title": "&a[Shimmer Lacewing Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -7185,7 +6905,7 @@
     },
     {
       "id": "mob_hunt_eternal_starlight_shimmer_lacewing_100",
-      "title": "&e[Shimmer Lacewing Exterminator]",
+      "title": "&9[Shimmer Lacewing Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -8710,48 +8430,6 @@
       ]
     },
     {
-      "id": "mob_hunt_iceandfire_black_frost_dragon_10",
-      "title": "&a[Black Frost Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "iceandfire:black_frost_dragon"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_iceandfire_black_frost_dragon_50",
-      "title": "&9[Black Frost Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "iceandfire:black_frost_dragon"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_iceandfire_black_frost_dragon_100",
-      "title": "&e[Black Frost Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "iceandfire:black_frost_dragon"
-        }
-      ]
-    },
-    {
       "id": "mob_hunt_iceandfire_chain_tie_10",
       "title": "&a[Chain Hunter]",
       "description": "Defeated this creature 10 times.",
@@ -9392,48 +9070,6 @@
           "type": "kill_mob",
           "count": 100,
           "entity": "iceandfire:dread_lich_skull"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_iceandfire_dread_queen_10",
-      "title": "&a[Dread Queen Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "iceandfire:dread_queen"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_iceandfire_dread_queen_50",
-      "title": "&9[Dread Queen Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "iceandfire:dread_queen"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_iceandfire_dread_queen_100",
-      "title": "&e[Dread Queen Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "iceandfire:dread_queen"
         }
       ]
     },
@@ -10120,48 +9756,6 @@
           "type": "kill_mob",
           "count": 100,
           "entity": "iceandfire:pixie_charge"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_iceandfire_player_10",
-      "title": "&a[Player Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "iceandfire:player"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_iceandfire_player_50",
-      "title": "&9[Player Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "iceandfire:player"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_iceandfire_player_100",
-      "title": "&e[Player Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "iceandfire:player"
         }
       ]
     },
@@ -11483,7 +11077,7 @@
     },
     {
       "id": "mob_hunt_minecraft_breeze_10",
-      "title": "&7[Breeze Hunter]",
+      "title": "&a[Breeze Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -11497,7 +11091,7 @@
     },
     {
       "id": "mob_hunt_minecraft_breeze_50",
-      "title": "&a[Breeze Slayer]",
+      "title": "&9[Breeze Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -11511,7 +11105,7 @@
     },
     {
       "id": "mob_hunt_minecraft_breeze_100",
-      "title": "&9[Breeze Exterminator]",
+      "title": "&e[Breeze Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -12085,7 +11679,7 @@
     },
     {
       "id": "mob_hunt_minecraft_evoker_10",
-      "title": "&9[Evoker Hunter]",
+      "title": "&a[Evoker Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -12099,7 +11693,7 @@
     },
     {
       "id": "mob_hunt_minecraft_evoker_50",
-      "title": "&e[Evoker Slayer]",
+      "title": "&9[Evoker Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -12113,7 +11707,7 @@
     },
     {
       "id": "mob_hunt_minecraft_evoker_100",
-      "title": "&6[Evoker Exterminator]",
+      "title": "&e[Evoker Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -12925,7 +12519,7 @@
     },
     {
       "id": "mob_hunt_minecraft_piglin_brute_10",
-      "title": "&9[Piglin Brute Hunter]",
+      "title": "&a[Piglin Brute Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -12939,7 +12533,7 @@
     },
     {
       "id": "mob_hunt_minecraft_piglin_brute_50",
-      "title": "&e[Piglin Brute Slayer]",
+      "title": "&9[Piglin Brute Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -12953,7 +12547,7 @@
     },
     {
       "id": "mob_hunt_minecraft_piglin_brute_100",
-      "title": "&6[Piglin Brute Exterminator]",
+      "title": "&e[Piglin Brute Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -13135,7 +12729,7 @@
     },
     {
       "id": "mob_hunt_minecraft_ravager_10",
-      "title": "&9[Ravager Hunter]",
+      "title": "&a[Ravager Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -13149,7 +12743,7 @@
     },
     {
       "id": "mob_hunt_minecraft_ravager_50",
-      "title": "&e[Ravager Slayer]",
+      "title": "&9[Ravager Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -13163,7 +12757,7 @@
     },
     {
       "id": "mob_hunt_minecraft_ravager_100",
-      "title": "&6[Ravager Exterminator]",
+      "title": "&e[Ravager Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -13261,7 +12855,7 @@
     },
     {
       "id": "mob_hunt_minecraft_shulker_10",
-      "title": "&9[Shulker Hunter]",
+      "title": "&a[Shulker Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -13275,7 +12869,7 @@
     },
     {
       "id": "mob_hunt_minecraft_shulker_50",
-      "title": "&e[Shulker Slayer]",
+      "title": "&9[Shulker Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -13289,7 +12883,7 @@
     },
     {
       "id": "mob_hunt_minecraft_shulker_100",
-      "title": "&6[Shulker Exterminator]",
+      "title": "&e[Shulker Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -14450,90 +14044,6 @@
       ]
     },
     {
-      "id": "mob_hunt_moreskills_beretta_10",
-      "title": "&a[Beretta, Chaos Doll Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "moreskills:beretta"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_moreskills_beretta_50",
-      "title": "&9[Beretta, Chaos Doll Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "moreskills:beretta"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_moreskills_beretta_100",
-      "title": "&e[Beretta, Chaos Doll Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "moreskills:beretta"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_moreskills_feldway_10",
-      "title": "&a[Feldway Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "moreskills:feldway"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_moreskills_feldway_50",
-      "title": "&9[Feldway Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "moreskills:feldway"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_moreskills_feldway_100",
-      "title": "&e[Feldway Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "moreskills:feldway"
-        }
-      ]
-    },
-    {
       "id": "mob_hunt_mortal_cultivation_azure_moss_qilin_10",
       "title": "&a[Azure Moss Qilin Hunter]",
       "description": "Defeated this creature 10 times.",
@@ -15034,48 +14544,6 @@
           "type": "kill_mob",
           "count": 100,
           "entity": "mowziesmobs:bluff"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_mowziesmobs_boulder_10",
-      "title": "&a[Boulder Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "mowziesmobs:boulder"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_mowziesmobs_boulder_50",
-      "title": "&9[Boulder Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "mowziesmobs:boulder"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_mowziesmobs_boulder_100",
-      "title": "&e[Boulder Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "mowziesmobs:boulder"
         }
       ]
     },
@@ -16396,48 +15864,6 @@
       ]
     },
     {
-      "id": "mob_hunt_netherexp_false_carcass_10",
-      "title": "&a[False Carcass Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "netherexp:false_carcass"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_netherexp_false_carcass_50",
-      "title": "&9[False Carcass Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "netherexp:false_carcass"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_netherexp_false_carcass_100",
-      "title": "&e[False Carcass Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "netherexp:false_carcass"
-        }
-      ]
-    },
-    {
       "id": "mob_hunt_netherexp_phasmo_pellet_10",
       "title": "&a[Phasmo Pellet Hunter]",
       "description": "Defeated this creature 10 times.",
@@ -16602,48 +16028,6 @@
           "type": "kill_mob",
           "count": 100,
           "entity": "netherexp:vessel"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_netherexp_warphopper_10",
-      "title": "&a[Warphopper Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "netherexp:warphopper"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_netherexp_warphopper_50",
-      "title": "&9[Warphopper Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "netherexp:warphopper"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_netherexp_warphopper_100",
-      "title": "&e[Warphopper Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "netherexp:warphopper"
         }
       ]
     },
@@ -18749,7 +18133,7 @@
     },
     {
       "id": "mob_hunt_tensura_cattledeer_10",
-      "title": "&a[Cattledeer Hunter]",
+      "title": "&7[Cattledeer Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -18763,7 +18147,7 @@
     },
     {
       "id": "mob_hunt_tensura_cattledeer_50",
-      "title": "&9[Cattledeer Slayer]",
+      "title": "&a[Cattledeer Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -18777,7 +18161,7 @@
     },
     {
       "id": "mob_hunt_tensura_cattledeer_100",
-      "title": "&e[Cattledeer Exterminator]",
+      "title": "&9[Cattledeer Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -19673,7 +19057,7 @@
     },
     {
       "id": "mob_hunt_tensura_giant_cod_10",
-      "title": "&a[Giant Cod Hunter]",
+      "title": "&7[Giant Cod Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -19687,7 +19071,7 @@
     },
     {
       "id": "mob_hunt_tensura_giant_cod_50",
-      "title": "&9[Giant Cod Slayer]",
+      "title": "&a[Giant Cod Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -19701,7 +19085,7 @@
     },
     {
       "id": "mob_hunt_tensura_giant_cod_100",
-      "title": "&e[Giant Cod Exterminator]",
+      "title": "&9[Giant Cod Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -19715,7 +19099,7 @@
     },
     {
       "id": "mob_hunt_tensura_giant_salmon_10",
-      "title": "&a[Giant Salmon Hunter]",
+      "title": "&7[Giant Salmon Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -19729,7 +19113,7 @@
     },
     {
       "id": "mob_hunt_tensura_giant_salmon_50",
-      "title": "&9[Giant Salmon Slayer]",
+      "title": "&a[Giant Salmon Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -19743,7 +19127,7 @@
     },
     {
       "id": "mob_hunt_tensura_giant_salmon_100",
-      "title": "&e[Giant Salmon Exterminator]",
+      "title": "&9[Giant Salmon Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -22459,7 +21843,7 @@
     },
     {
       "id": "mob_hunt_tensura_winged_cat_10",
-      "title": "&a[Winged Cat Hunter]",
+      "title": "&7[Winged Cat Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -22473,7 +21857,7 @@
     },
     {
       "id": "mob_hunt_tensura_winged_cat_50",
-      "title": "&9[Winged Cat Slayer]",
+      "title": "&a[Winged Cat Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -22487,7 +21871,7 @@
     },
     {
       "id": "mob_hunt_tensura_winged_cat_100",
-      "title": "&e[Winged Cat Exterminator]",
+      "title": "&9[Winged Cat Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -23928,48 +23312,6 @@
       ]
     },
     {
-      "id": "mob_hunt_tno_tensura_extras_rising_cargo_10",
-      "title": "&a[Rising Cargo Hunter]",
-      "description": "Defeated this creature 10 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 10,
-          "entity": "tno_tensura_extras:rising_cargo"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_tno_tensura_extras_rising_cargo_50",
-      "title": "&9[Rising Cargo Slayer]",
-      "description": "Defeated this creature 50 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 50,
-          "entity": "tno_tensura_extras:rising_cargo"
-        }
-      ]
-    },
-    {
-      "id": "mob_hunt_tno_tensura_extras_rising_cargo_100",
-      "title": "&e[Rising Cargo Exterminator]",
-      "description": "Defeated this creature 100 times.",
-      "unique": false,
-      "mode": "all_of",
-      "conditions": [
-        {
-          "type": "kill_mob",
-          "count": 100,
-          "entity": "tno_tensura_extras:rising_cargo"
-        }
-      ]
-    },
-    {
       "id": "mob_hunt_twilightforest_adherent_10",
       "title": "&a[Adherent Hunter]",
       "description": "Defeated this creature 10 times.",
@@ -24069,7 +23411,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_bighorn_sheep_10",
-      "title": "&a[Bighorn Sheep Hunter]",
+      "title": "&7[Bighorn Sheep Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -24083,7 +23425,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_bighorn_sheep_50",
-      "title": "&9[Bighorn Sheep Slayer]",
+      "title": "&a[Bighorn Sheep Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -24097,7 +23439,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_bighorn_sheep_100",
-      "title": "&e[Bighorn Sheep Exterminator]",
+      "title": "&9[Bighorn Sheep Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -24153,7 +23495,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_boar_10",
-      "title": "&a[Boar Hunter]",
+      "title": "&7[Boar Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -24167,7 +23509,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_boar_50",
-      "title": "&9[Boar Slayer]",
+      "title": "&a[Boar Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -24181,7 +23523,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_boar_100",
-      "title": "&e[Boar Exterminator]",
+      "title": "&9[Boar Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -24489,7 +23831,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_deer_10",
-      "title": "&a[Deer Hunter]",
+      "title": "&7[Deer Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -24503,7 +23845,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_deer_50",
-      "title": "&9[Deer Slayer]",
+      "title": "&a[Deer Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -24517,7 +23859,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_deer_100",
-      "title": "&e[Deer Exterminator]",
+      "title": "&9[Deer Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -24531,7 +23873,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_dwarf_rabbit_10",
-      "title": "&a[Dwarf Rabbit Hunter]",
+      "title": "&7[Dwarf Rabbit Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -24545,7 +23887,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_dwarf_rabbit_50",
-      "title": "&9[Dwarf Rabbit Slayer]",
+      "title": "&a[Dwarf Rabbit Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -24559,7 +23901,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_dwarf_rabbit_100",
-      "title": "&e[Dwarf Rabbit Exterminator]",
+      "title": "&9[Dwarf Rabbit Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -24615,7 +23957,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_giant_miner_10",
-      "title": "&9[Giant Miner Hunter]",
+      "title": "&a[Giant Miner Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -24629,7 +23971,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_giant_miner_50",
-      "title": "&e[Giant Miner Slayer]",
+      "title": "&9[Giant Miner Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -24643,7 +23985,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_giant_miner_100",
-      "title": "&6[Giant Miner Exterminator]",
+      "title": "&e[Giant Miner Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -25441,7 +24783,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_penguin_10",
-      "title": "&a[Penguin Hunter]",
+      "title": "&7[Penguin Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -25455,7 +24797,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_penguin_50",
-      "title": "&9[Penguin Slayer]",
+      "title": "&a[Penguin Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -25469,7 +24811,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_penguin_100",
-      "title": "&e[Penguin Exterminator]",
+      "title": "&9[Penguin Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -25609,7 +24951,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_raven_10",
-      "title": "&a[Raven Hunter]",
+      "title": "&7[Raven Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -25623,7 +24965,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_raven_50",
-      "title": "&9[Raven Slayer]",
+      "title": "&a[Raven Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -25637,7 +24979,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_raven_100",
-      "title": "&e[Raven Exterminator]",
+      "title": "&9[Raven Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -26043,7 +25385,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_squirrel_10",
-      "title": "&a[Squirrel Hunter]",
+      "title": "&7[Squirrel Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -26057,7 +25399,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_squirrel_50",
-      "title": "&9[Squirrel Slayer]",
+      "title": "&a[Squirrel Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -26071,7 +25413,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_squirrel_100",
-      "title": "&e[Squirrel Exterminator]",
+      "title": "&9[Squirrel Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -26169,7 +25511,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_tiny_bird_10",
-      "title": "&a[Tiny Bird Hunter]",
+      "title": "&7[Tiny Bird Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -26183,7 +25525,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_tiny_bird_50",
-      "title": "&9[Tiny Bird Slayer]",
+      "title": "&a[Tiny Bird Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -26197,7 +25539,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_tiny_bird_100",
-      "title": "&e[Tiny Bird Exterminator]",
+      "title": "&9[Tiny Bird Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",
@@ -26211,7 +25553,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_towerwood_borer_10",
-      "title": "&9[Towerwood Borer Hunter]",
+      "title": "&a[Towerwood Borer Hunter]",
       "description": "Defeated this creature 10 times.",
       "unique": false,
       "mode": "all_of",
@@ -26225,7 +25567,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_towerwood_borer_50",
-      "title": "&e[Towerwood Borer Slayer]",
+      "title": "&9[Towerwood Borer Slayer]",
       "description": "Defeated this creature 50 times.",
       "unique": false,
       "mode": "all_of",
@@ -26239,7 +25581,7 @@
     },
     {
       "id": "mob_hunt_twilightforest_towerwood_borer_100",
-      "title": "&6[Towerwood Borer Exterminator]",
+      "title": "&e[Towerwood Borer Exterminator]",
       "description": "Defeated this creature 100 times.",
       "unique": false,
       "mode": "all_of",

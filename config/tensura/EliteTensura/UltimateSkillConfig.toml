@@ -1,0 +1,433 @@
+[RaphealSkill]
+	#Is this Skill Enabled?
+	IsEnabled = false
+	#The chant speed multiplier when toggled.
+	chantSpeed = 4.0
+	#The bonus number of learning point to gain when toggled.
+	learningPoint = 16.0
+	#The bonus number of mastery point to gain when toggled.
+	masteryPoint = 16.0
+	#The Analysis Level when activated.
+	analysisLevel = 18
+	#The Analysis Level when activated with Mastery.
+	analysisLevelMastered = 32
+	#The Analysis Radius when activated.
+	analysisRadius = 25
+	#The Analysis Radius when activated with Mastery.
+	analysisRadiusMastered = 64
+	#The range in block of Analyze / Reverse-Engineer targeting on mobs.
+	copyRange = 20.0
+	#The range in block of Reverse-Engineer on magic projectiles.
+	copyRangeMagic = 32.0
+	#The cooldown in second when the user successfully copied a skill from targets.
+	copyCooldownSuccess = 10
+	#The cooldown in second when the user failed to copy a skill from targets.
+	copyCooldownFail = 5
+	#How long (seconds) a target stays analyzed after Analyze marks it.
+	analysisDurationSeconds = 300
+	#Maximum number of simultaneously analyzed targets.
+	maxAnalyzedTargets = 16
+	#Magicule cost of Analyze (mode 0).
+	analyzeMagiculeCost = 500.0
+	#Observation channel length (seconds) for Reverse-Engineer.
+	reverseEngineerChannelSeconds = 5
+	#Magicule cost to start a Reverse-Engineer channel (mode 1).
+	reverseEngineerMagiculeCost = 5000.0
+	#Seconds between Prediction hit-negations against analyzed attackers.
+	predictionNegateCooldownSeconds = 30
+	#Magicule cost per Prediction hit-negation.
+	predictionNegateMagiculeCost = 2000.0
+	#Damage multiplier of Prediction's computed strike against analyzed targets.
+	predictionCritMultiplier = 1.5
+	#Seconds between Prediction computed strikes.
+	predictionCritCooldownSeconds = 10
+	#Multilayer Barrier damage reduction (0-1) against unanalyzed attackers.
+	barrierDamageReduction = 0.25
+	#Multilayer Barrier damage reduction (0-1) against analyzed attackers.
+	barrierDamageReductionAnalyzed = 0.5
+	#Magicule upkeep per second while Multilayer Barrier is active (charged as 5× this once per 5 s skill tick).
+	barrierUpkeepMagiculePerSecond = 100.0
+	#Enable Independent Counsel proposals.
+	counselEnabled = false
+	#Seconds a Counsel proposal stays pending before it expires.
+	counselProposalExpirySeconds = 10
+	#Per-trigger cooldown (seconds) between Counsel proposals.
+	counselTriggerCooldownSeconds = 60
+	#Health fraction (0-1) below which Counsel proposes the barrier.
+	counselLowHealthPercent = 0.35
+	#Enable autonomous Emergency Defense against lethal hits.
+	emergencyDefenseEnabled = false
+	#Cooldown (seconds) between Emergency Defense activations.
+	emergencyDefenseCooldownSeconds = 300
+	#Magicule cost of an Emergency Defense activation.
+	emergencyDefenseMagiculeCost = 20000.0
+	#If true, Ars Magna benefits (instant cast, chant annulment, half MP) require a computed situation (live analysis / Prediction / Barrier). If false, plain toggle is enough.
+	arsMagnaRequiresAnalysis = true
+	#How many levels that Rapheal can go above the maximum level of an enchantment.
+	maxBonusLevel = 4
+	#Lists of enchantments that Godly Craftsman cannot learn or add.
+	enchantmentBlacklist = ["tensura:dead_end_rainbow", "tensura:tsukumogami"]
+	#Lists of enchantments that Godly Craftsman cannot learn or add above the enchantment's maximum level.
+	maxBonusBlacklist = ["tensura:dead_end_rainbow", "tensura:holy_coat", "tensura:magic_interference", "tensura:tsukumogami", "tensura:barrier_piercing", "tensura:breathing_support", "tensura:crushing", "tensura:energy_steal", "tensura:elemental_boost", "tensura:elemental_resistance", "tensura:energy_protection", "tensura:holy_weapon", "tensura:intangibility", "tensura:magic_weapon", "tensura:magicule_absorption", "tensura:magic_capacity", "tensura:magic_protection", "tensura:severance", "tensura:slotting", "tensura:soul_eater", "tensura:spiritual_protection", "tensura:severance_protection", "tensura:sturdy", "tensura:swift", "tensura:enervation", "tensura:lethargy", "tensura:sealing", "tensura:stagnation", "tensura:ruination", "tensura:vitality", "tensura:vigor", "tensura:transcendence", "tensura:growth", "tensura:restoration"]
+	#The percentage chance to obtain a Curse Engraving per Engraving on the item.
+	curseChance = 0.03
+	#Spatial storage slots (Tensura: Great Sage 20, Researcher 45, Predator 63). Shrinking on a live world silently drops items in the removed slots.
+	storageSlots = 54
+	#Max stack size per spatial storage slot (Tensura: 128).
+	storageStackSize = 256
+
+[OuroborosSkill]
+	#Is this Skill Enabled?
+	IsEnabled = false
+	#Fraction of dealt damage returned as healing while toggled.
+	renewalHealFraction = 0.15
+	#Fraction of dealt damage returned as spiritual health while toggled (0 disables).
+	renewalShpHealFraction = 0.15
+	#Fraction of dealt damage returned as magicule while toggled.
+	renewalMagiculeFraction = 0.1
+	#Outgoing damage penalty while toggled. Keeps returned value below sacrificed value (the loop leaks).
+	renewalDamagePenalty = 0.2
+	#Magicule cost to prime the fangs.
+	fangsCost = 3000.0
+	#Ticks the prime lasts waiting for a hit.
+	fangsPrimeTicks = 100
+	#Bonus per successive echo (echo 1 = 1x+bonus, echo 2 = 1x+2xbonus).
+	fangsEchoBonusPerStep = 0.25
+	#Ticks between the strikes (hit, +delay, +2xdelay).
+	fangsEchoDelayTicks = 20
+	#Cooldown in seconds of Timeless Fangs.
+	fangsCooldown = 8
+	#Magicule cost per harmful effect shed.
+	moltCostPerDebuff = 2000.0
+	#Base absorption granted on any successful molt (2.0 = 1 heart).
+	moltBaseAbsorption = 4.0
+	#Absorption granted per debuff shed.
+	moltAbsorptionPerDebuff = 2.0
+	#Cooldown in seconds of Molt.
+	moltCooldown = 30
+	#Cooldown in seconds of Molt when mastered.
+	moltCooldownMastered = 15
+	#Magicule cost of the rewind.
+	coilBackCost = 20000.0
+	#How far back the rewind reaches, in ticks.
+	coilBackRewindTicks = 100
+	#Fraction of HP lost over the window that the rewind restores.
+	coilBackHealFraction = 0.5
+	#Cooldown in seconds of Coil Back.
+	coilBackCooldown = 60
+	#Radius in blocks of the arrival shockwave (set base and fraction to 0 to disable).
+	coilBackShockwaveRadius = 4.0
+	#Flat base damage of the arrival shockwave.
+	coilBackShockwaveBase = 50.0
+	#Extra shockwave damage per point of HP restored by the rewind.
+	coilBackShockwaveFraction = 5.0
+	#Fraction of MAX magicule paid to arm the cycle.
+	cycleArmCostFraction = 0.5
+	#Duration in ticks of the armed state (the visible effect icon).
+	cycleArmedDurationTicks = 6000
+	#Fraction of max HP restored on rebirth.
+	rebirthHealthFraction = 0.3
+	#Duration in ticks of one Cycle Debt application.
+	cycleDebtDurationTicks = 12000
+	#Cooldown in seconds of arming Cycle's End.
+	cycleCooldown = 600
+	#Magicule cost of the bite.
+	mawCost = 10000.0
+	#Cone reach in blocks.
+	mawRange = 6.0
+	#Full cone angle in degrees.
+	mawAngle = 90.0
+	#Flat damage per target.
+	mawBaseDamage = 100.0
+	#Fraction of target max HP added as damage.
+	mawMaxHpFraction = 0.1
+	#Fraction of total damage dealt returned as healing.
+	mawHealFraction = 0.25
+	#Cooldown in seconds of Serpent's Maw.
+	mawCooldown = 12
+	#If true, Coil Back's shockwave and Serpent's Maw also hit players in the user's own nation or hunt party.
+	friendlyFire = false
+
+[BeelzebuthSkill]
+	#Is this Skill Enabled?
+	IsEnabled = false
+	#The max range in blocks of the Predation mist.
+	predationRange = 12.0
+	#The max range in blocks of the Predation mist when mastered.
+	predationRangeMastered = 18.0
+	#The attack damage of the Predation mist.
+	predationDamage = 300.0
+	#The multiplier of the target's EP turned into the user's EP when killed by the Predation mist.
+	predationEPSteal = 0.8
+	#The amount of magicule the mist drains from targets per hit.
+	predationEPDrain = 5000.0
+	#The chance (percent) to steal skills from targets without killing them.
+	predationSkillChance = 80.0
+	#The number of skills stolen from a target at a time without killing it.
+	predationSkillNumber = 3
+	#The max number of Unique skills the kill-devour (devour all skills) can steal from a single target. Non-unique skills are not capped.
+	predationUniqueDevourLimit = 4
+	#The chance (0.0-1.0) for the kill-devour (devour all skills) to copy a target's Magic. 0 disables Magic copying.
+	predationMagicCopyChance = 1.0
+	#The duration in ticks of the Corrosion effect applied by the Predation mist.
+	predationCorrosionDuration = 200
+	#The level of the Corrosion effect applied by the Predation mist.
+	predationCorrosionLevel = 4
+	#Number of slots in the Stomach spatial storage.
+	stomachSlots = 108
+	#Max stack size per slot in the Stomach spatial storage.
+	stomachStackSize = 999
+	#Magicule Cost to absorb each of your own harmful status effects into the Isolate pool.
+	isolateCleanseCostPerEffect = 2000.0
+	#Magicule credited to the Isolate pool per absorbed harmful effect.
+	isolateEffectCredit = 250.0
+	#Multiplier applied to an item's dissolving registry value when converting quarantined items.
+	isolateConversionMultiplier = 3.0
+	#Flat magicule value per quarantined item with no dissolving registry entry.
+	isolateFallbackMagicule = 50.0
+	#Max number of quarantined item stacks the Isolate can hold.
+	isolateMaxStacks = 54
+	#Cooldown in seconds of the Isolate batch conversion.
+	isolateConvertCooldownSeconds = 8
+	#Cooldown in seconds of the Isolate batch conversion when mastered.
+	isolateConvertCooldownMasteredSeconds = 2
+	#Magicule Cost per hostile projectile swallowed while toggled.
+	absorbProjectileCost = 500.0
+	#Magicule credited to the Isolate pool per swallowed projectile.
+	isolateProjectileCredit = 500.0
+	#Internal cooldown in ticks between projectile absorbs.
+	isolateProjectileCooldown = 60
+	#The range in blocks for targeting a subordinate in Provide/Receive Mode.
+	provideRange = 5
+	#Cost of Provide % 0.9 = 90% magicules.
+	provideCostPercentage = 0.9
+	#Cooldown in seconds of Provide Mode (applied when the copy succeeds).
+	provideCooldownSeconds = 120
+	#Cooldown in seconds of Provide Mode when mastered.
+	provideCooldownMasteredSeconds = 60
+	#Cost of Receive % 0.9 = 90% magicules.
+	receiveCostPercentage = 0.9
+	#Cooldown in seconds of Receive Mode (applied when the copy succeeds).
+	receiveCooldownSeconds = 120
+	#Cooldown in seconds of Receive Mode when mastered.
+	receiveCooldownMasteredSeconds = 60
+	#Magicule Cost of Soul Consume, charged once per second while the aura is held.
+	soulConsumeMagiculeCost = 60000.0
+	#The duration in tick of the Soul Drain effect applied on targets hit while Soul Consume is slotted.
+	drainDuration = 200
+	#The level of the Soul Drain effect applied on targets hit while Soul Consume is slotted.
+	drainLevel = 3
+	#The radius in blocks of the held Soul Steal aura.
+	stealRadius = 32
+	#Max targets the Soul Steal aura reaps per second.
+	stealMaxTargets = 10
+	#HP fraction a target must be below to be instakilled by the Soul Steal aura.
+	stealHP = 0.4
+	#Fraction of the user's max EP a target must be below to be instakilled by the Soul Steal aura.
+	stealEP = 0.6
+	#Fear level a target must have to be instakilled by the Soul Steal aura.
+	stealFear = 2.0
+	#Multiplier of the target's max health dealt as Soul Steal instakill damage.
+	stealDamageMultiplier = 10.0
+	#If true, the Predation mist and Soul Steal aura also affect players in the user's own nation or hunt party.
+	friendlyFire = false
+
+[VoidSovereign]
+	#Is this Skill Enabled?
+	IsEnabled = false
+	#Magicule Acquirement Cost.
+	mpAcquirement = 50000.0
+	domainAuraDrainPerTick = 5.0
+	domainConcealmentLevel = 3
+	domainConcealmentLevelMastered = 5
+	domainDodgeBonus = 25.0
+	domainDodgeInvulnerabilityBonus = 3.0
+	domainChantSpeedMultiplier = 2.0
+	domainPassiveDamage = 8.0
+	domainPassiveDamageMastered = 16.0
+	nullSlashMagiculeCost = 1500.0
+	nullSlashDamage = 150.0
+	nullSlashDamageMastered = 300.0
+	nullSlashSize = 1.4
+	nullSlashSizeMastered = 2.0
+	nullSlashDuration = 80
+	nullSlashDurationMastered = 120
+	nullSlashCooldownSeconds = 1
+	nullSlashCooldownMasteredSeconds = 1
+	eventHorizonAuraCost = 3000.0
+	eventHorizonRange = 20.0
+	eventHorizonRangeMastered = 35.0
+	eventHorizonDamageBonus = 100.0
+	eventHorizonDamageBonusMastered = 555.0
+	eventHorizonDebuffDuration = 120
+	eventHorizonCooldown = 30
+	eventHorizonCooldownMastered = 20
+	soulCollapseMagiculeCost = 5000.0
+	soulCollapseBaseDamage = 60.0
+	soulCollapseBaseDamageMastered = 100.0
+	soulCollapseChargeMultiplier = 1.5
+	soulCollapseChargeMultiplierMastered = 2.5
+	soulCollapseMaxChargeTicks = 60
+	soulCollapseHitRadius = 3.0
+	soulCollapseHitRadiusMastered = 5.0
+	soulCollapseCooldown = 400
+	soulCollapseCooldownMastered = 260
+	#If true, Event Horizon and Soul Collapse also hit players in the user's own nation or hunt party.
+	friendlyFire = false
+
+[HephaestusSkill]
+	#Is this Skill Enabled?
+	IsEnabled = false
+	#Magicule cost to reforge, flat portion.
+	reforgeCost = 8000.0
+	#Extra magicule per point of durability missing.
+	reforgeCostPerDamage = 4.0
+	#Reforge cooldown in SECONDS.
+	reforgeCooldown = 120
+	#Lowest score a reforge can roll (0-100). Reforge does NOT inherit the item's old score.
+	reforgeScoreMin = 35.0
+	#Highest score a reforge can roll (0-100).
+	reforgeScoreMax = 95.0
+	#Magicule cost per level of the chosen engraving.
+	engraveCostPerLevel = 6000.0
+	#Engrave cooldown in SECONDS.
+	engraveCooldown = 90
+	#Forge recipe id used as the conjured weapon template.
+	conjureRecipeId = "forged_high_magisteel_sword"
+	#Magicule cost to conjure.
+	conjureCost = 25000.0
+	#Conjure cooldown in SECONDS.
+	conjureCooldown = 600
+	#How long a conjured weapon lasts, in ticks (20 ticks = 1 second).
+	conjureDurationTicks = 6000
+	#Forge mastery levels required per quality rank above POOR for the conjured weapon.
+	conjureMasteryPerRank = 8
+	#Base damage of the hammer strike.
+	hammerBaseDamage = 12.0
+	#Bonus damage per forge mastery level (mastery caps at 50).
+	hammerDamagePerMastery = 0.8
+	#Bonus damage per quality rank of the best item ever crafted (0-6).
+	hammerDamagePerQualityRank = 6.0
+	#Hammer reach in blocks.
+	hammerRange = 5.0
+	#Hammer cone half-angle in degrees.
+	hammerAngle = 60.0
+	#Magicule cost per hammer swing.
+	hammerCost = 4000.0
+	#Hammer cooldown in SECONDS.
+	hammerCooldown = 4
+	#Chains range in blocks.
+	chainsRange = 12.0
+	#Bound effect duration in ticks.
+	chainsDurationTicks = 120
+	#Bound effect amplifier (0 = level I).
+	chainsAmplifier = 1
+	#Magicule cost to cast Chains.
+	chainsCost = 10000.0
+	#Chains cooldown in SECONDS.
+	chainsCooldown = 30
+	#Ore Sense scan radius in blocks.
+	oreSenseRadius = 24
+	#Ticks between Ore Sense rescans. Lower = more responsive, more CPU.
+	oreSenseScanIntervalTicks = 40
+	#Magicule drained per skill tick callback while Ore Sense is toggled on.
+	oreSenseDrainPerTick = 150.0
+	#Enable the once-per-day free minigame stage.
+	divineHandEnabled = false
+	#Flat forge quality points granted to every member of the holder's nation.
+	nationBoonQualityFlat = 3.0
+	#If true, Hammer of Creation and Chains of Hephaestus also hit players in the user's own nation or hunt party.
+	friendlyFire = false
+
+[GaiaSkill]
+	#Is this Skill Enabled?
+	IsEnabled = false
+	#Power multiplier inside your own nation's claimed chunks.
+	homeMultiplier = 1.6
+	#Power multiplier on unclaimed land, or when the nation system is off.
+	wildMultiplier = 0.6
+	#Power multiplier inside another nation's claimed chunks.
+	hostileMultiplier = 0.3
+	#Power multiplier in an enemy claim while at war with that nation.
+	hostileAtWarMultiplier = 1.0
+	#If false, a declared war does NOT lift the hostile-claim penalty.
+	warLiftsPenalty = true
+	#Whether Tectonic Spikes and Stone Grasp can hit members of the caster's own nation.
+	#False (default) skips them: Bulwark already shields nation allies, so spiking the
+	#same teammate the toggle is protecting reads as a bug. Set true for the older
+	#behaviour where the cone hits everything except the caster.
+	friendlyFire = false
+	#Magicule cost of Tectonic Spikes.
+	spikesCost = 3000.0
+	#Cooldown of Tectonic Spikes, in SECONDS.
+	spikesCooldown = 8
+	#Base damage per spike hit, before the zone multiplier.
+	spikesDamage = 45.0
+	#Base cone length in blocks, before the zone multiplier.
+	spikesRange = 12.0
+	#Magicule cost of Stone Grasp.
+	graspCost = 12000.0
+	#Cooldown of Stone Grasp, in SECONDS.
+	graspCooldown = 35
+	#Base root duration in SECONDS, before the zone multiplier.
+	graspRootSeconds = 5.0
+	#Damage dealt per second while rooted, before the zone multiplier.
+	graspDamagePerSecond = 12.0
+	#Maximum targeting distance in blocks.
+	graspReach = 32.0
+	#Magicule cost of one Sculpt use.
+	sculptCost = 800.0
+	#Cooldown of Sculpt, in SECONDS.
+	sculptCooldown = 2
+	#Magicule cost paid by the caster for one Vein Bloom.
+	veinBloomCost = 5000.0
+	#Cooldown of Vein Bloom, in SECONDS.
+	veinBloomCooldown = 60
+	#Random block positions sampled in the chunk per use.
+	veinBloomSamples = 24
+	#Chance each sampled stone block converts to ore.
+	veinBloomChance = 0.35
+	#Chunk magicule consumed per converted block.
+	veinBloomChunkCostPerOre = 400.0
+	#Maximum ore blocks Vein Bloom may create in one chunk per in-game day.
+	veinBloomDailyCapPerChunk = 12
+	#Ore weight table, one entry per line as 'blockid|weight'.
+	veinBloomOreWeights = ["minecraft:iron_ore|40", "minecraft:copper_ore|30", "minecraft:coal_ore|20", "minecraft:gold_ore|7", "minecraft:redstone_ore|2", "minecraft:diamond_ore|1"]
+	#Cooldown of Geomancy, in SECONDS.
+	geomancyCooldown = 10
+	#Magicule moved per Geomancy use, clamped by whichever side has less.
+	geomancyTransferAmount = 2000.0
+	#How much one Geomancy use shifts the chunk's magicule CEILING: seeding raises it,
+	#draining (sneak) lowers it by the same figure. Hard-capped by the Magicule World
+	#entityMagiculeInfluenceChunkCap, and it decays naturally once the chunk stops being
+	#seeded. Moves capacity only — never income.
+	geomancyMaxRaisePerUse = 250.0
+	#Fraction of the caster's MAXIMUM magicule burned to strip capacity out of a chunk
+	#(sneak-Geomancy). Charged per successful strip, on top of nothing being refunded.
+	#Deliberately steep: stripping is not claim-gated, so raiding a rival's cultivated
+	#ground should cost far more than seeding your own. 0 = free.
+	geomancyStripCostPercent = 0.2
+	#Magicule drained per skill tick (ManasCore ticks skills every 100 game ticks = 5 s) while Bulwark is lit, even when suppressed.
+	bulwarkDrainPerTick = 1000.0
+	#Radius in blocks within which nation allies share the Bulwark buff.
+	bulwarkRadius = 12.0
+	#Damage-resistance amplifier granted by Bulwark (0 = Resistance I).
+	bulwarkResistanceAmplifier = 1
+	#Hard cap on blocks a single skill use may change. Safety valve.
+	reshapeBlockBudget = 96
+	#How long raised combat pillars stand, in SECONDS.
+	reshapeRevertSeconds = 10
+	#Nation level required to learn Gaia. Ignored when the nation system is off.
+	requiredNationLevel = 10
+	#Claimed chunks required to learn Gaia, as an alternative to nation level.
+	requiredClaimedChunks = 32
+
+[BasiliskSkin]
+	#Is this Skill Enabled? When false it can never be acquired.
+	IsEnabled = false
+	#Max EP at which the armour becomes Pure Magisteel (below: High Magisteel).
+	epTierPureMagisteel = 200000.0
+	#Max EP at which the armour becomes Adamantite.
+	epTierAdamantite = 800000.0
+	#Max EP at which the armour becomes Hihiirokane.
+	epTierHihiirokane = 1000000.0

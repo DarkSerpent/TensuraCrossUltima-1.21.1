@@ -1,0 +1,15 @@
+{
+  "item.hybrid_aquatic.tuna": "Yellowfin Tuna",
+  "item.hybrid_aquatic.tuna_spawn_egg": "Yellowfin Tuna Spawn Egg",
+  "entity.hybrid_aquatic.tuna": "Yellowfin Tuna",
+  "item.hybrid_aquatic.carp": "Golden Carp",
+  "item.hybrid_aquatic.carp_spawn_egg": "Golden Carp Spawn Egg",
+  "entity.hybrid_aquatic.carp": "Golden Carp",
+  "item.hybrid_aquatic.mackerel": "Spanish Mackerel",
+  "item.hybrid_aquatic.mackerel_spawn_egg": "Spanish Mackerel Spawn Egg",
+  "entity.hybrid_aquatic.mackerel": "Spanish Mackerel",
+  "item.hybrid_aquatic.coelacanth": "Blue Coelacanth",
+  "item.hybrid_aquatic.coelacanth_spawn_egg": "Blue Coelacanth Spawn Egg",
+  "entity.hybrid_aquatic.coelacanth": "Blue Coelacanth",
+  "journal.description.hybrid_aquatic.african_butterflyfish": "A small surface hunter with wing-like fins. It waits just under the water for insects to fall in, then leaps to snatch them."
+}

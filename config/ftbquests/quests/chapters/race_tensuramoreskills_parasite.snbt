@@ -1,0 +1,40 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_tensuramoreskills_parasite"
+	group: "5B307D448551FC61"
+	id: "4D2E8BE3726CF4F8"
+	order_index: 35
+	quest_links: [ ]
+	quests: [{
+		id: "2E9CBE666EF33B89"
+		invisible: true
+		rewards: [{
+			count: 50
+			id: "64B2506D6DC1AAD5"
+			item: {
+				count: 1
+				id: "tensura:gold_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			checkInterval: 60
+			exactMatch: false
+			id: "7DB1B3105ED0503B"
+			nbt: {
+				ManasCoreStorage: {
+					manascore_registry_storage: [{
+						manascore_registry_storage_id: "manascore_race:race_storage"
+						race_key: {
+							race: "tensuramoreskills:parasite"
+						}
+					}]
+				}
+			}
+			type: "playernbtftb:player_nbt"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

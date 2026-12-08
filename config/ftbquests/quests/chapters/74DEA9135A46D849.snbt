@@ -1,0 +1,192 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "74DEA9135A46D849"
+	group: "5B307D448551FC61"
+	id: "74DEA9135A46D849"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "224C89D395703D89"
+			invisible: true
+			rewards: [{
+				id: "6921804116CA6D2D"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7F44E5CFDDCDC4D1"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tensura:slime"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"224C89D395703D89"
+				"4B74BBCADA670F3A"
+			]
+			id: "5865EC3F97AC70E6"
+			rewards: [{
+				id: "2FB97B2C4FA1F081"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			size: 1.0d
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "1A0E3D51A9F429F9"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tensura:metal_slime"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -0.875d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"224C89D395703D89"
+				"4B74BBCADA670F3A"
+			]
+			id: "4D625E88CEA59FC8"
+			rewards: [{
+				id: "09202FC21D793EDD"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "637014BBA9422F66"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:serpent_slime"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5865EC3F97AC70E6"
+				"224C89D395703D89"
+			]
+			dependency_requirement: "one_completed"
+			id: "7376B55F294C7B71"
+			rewards: [{
+				id: "3ADAB2180482330F"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "544E33C4D48AF420"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tensura:demon_slime"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -0.875d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4D625E88CEA59FC8"]
+			id: "591486F679DF5EBA"
+			rewards: [{
+				count: 50
+				id: "49FD0C2A1481D54E"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "64BE0405433B264E"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:serpent_zinnia_slime"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7376B55F294C7B71"]
+			id: "1B87A99255FE69FD"
+			rewards: [{
+				count: 50
+				id: "78594DFC8534B008"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "1F62CB06E5AF5863"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tensura:god_slime"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -0.875d
+			y: 4.5d
+		}
+	]
+}

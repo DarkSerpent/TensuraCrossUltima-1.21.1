@@ -1,0 +1,211 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_ascension_frog"
+	group: "5B307D448551FC61"
+	id: "30BE911ED0EE487A"
+	order_index: 52
+	quest_links: [ ]
+	quests: [
+		{
+			id: "44C3ED7586040B15"
+			invisible: true
+			rewards: [{
+				id: "28A7AB9782635622"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "484B51856851766C"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:frog"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"44C3ED7586040B15"
+				"26351009DC2FA16F"
+			]
+			id: "74769A2F3DAAA9B7"
+			rewards: [{
+				id: "5AC8BF37A522887C"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "36DF7707A52B76A5"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:giant_frog"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["74769A2F3DAAA9B7"]
+			id: "2D1AAE7873C91767"
+			rewards: [{
+				id: "03702999FBE71C2F"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "3D25A85865DA2EA0"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:poison_toad"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2D1AAE7873C91767"]
+			id: "795CFB6A9233E8D8"
+			rewards: [{
+				id: "7CD1BBCAB54474A0"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "0014A573E05900C2"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:swamp_sovereign"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["795CFB6A9233E8D8"]
+			id: "22516916B3C8EF30"
+			rewards: [{
+				id: "7CB99DD9A5157582"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "06253619274AD55E"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:bog_ancient"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -0.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["795CFB6A9233E8D8"]
+			id: "5D722D8FF664AFAE"
+			rewards: [{
+				id: "6675C96DA1B7B879"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7A6AB878F700B5C9"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:venom_lord"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"22516916B3C8EF30"
+				"5D722D8FF664AFAE"
+			]
+			dependency_requirement: "one_completed"
+			id: "38195079D5C49202"
+			rewards: [{
+				count: 50
+				id: "18928A64972B2FAA"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "6802227672E0E164"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "ascension:frog_monarch"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+	]
+}

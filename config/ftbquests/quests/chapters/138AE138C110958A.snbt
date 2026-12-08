@@ -1,0 +1,161 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "138AE138C110958A"
+	group: "5B307D448551FC61"
+	id: "138AE138C110958A"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "44CBF2315DCD26D5"
+			invisible: true
+			rewards: [{
+				id: "6BC15BCC2C7C9272"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "68C84A47F9FCFDCF"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tensura:dwarf"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"44CBF2315DCD26D5"
+				"199836E9B12191CF"
+			]
+			id: "02F25E0BA9DBA32E"
+			rewards: [{
+				id: "196A143E063BE280"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "2E01B0A59C2F10D5"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tensura:enlightened_dwarf"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"02F25E0BA9DBA32E"
+				"199836E9B12191CF"
+			]
+			dependency_requirement: "one_completed"
+			id: "4D501BDEDC2368D8"
+			rewards: [{
+				id: "42628D2E87996211"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "78C38EC6E62C5012"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tensura:dwarf_saint"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4D501BDEDC2368D8"]
+			id: "69B55B19AB523451"
+			rewards: [{
+				count: 50
+				id: "54C82454D57ACEBD"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "5AAEF001D2CE1ACB"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "tensura:divine_dwarf"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -0.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4D501BDEDC2368D8"]
+			id: "3D1CBBCDF1AE8361"
+			rewards: [{
+				count: 50
+				id: "4D91D0C5AFC8E46D"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "63C5DAAAEC0AA0A1"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trnightmare:true_dwarf"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 4.5d
+		}
+	]
+}

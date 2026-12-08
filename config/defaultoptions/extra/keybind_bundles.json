@@ -1,0 +1,79 @@
+[
+  {
+    "id": "5a0c1f2e-7b3d-4c11-9e6a-0c3f6b1d2a01",
+    "name": "Great Sage",
+    "entries": [
+      {
+        "key": "key.greatsage.menu",
+        "title": "Open the Great Sage"
+      },
+      {
+        "key": "key.greatsage.scan",
+        "title": "Lock and scan target"
+      },
+      {
+        "key": "key.greatsage.assess",
+        "title": "Assess mode"
+      }
+    ],
+    "bookmark": -1
+  },
+  {
+    "id": "5a0c1f2e-7b3d-4c11-9e6a-0c3f6b1d2a02",
+    "name": "Backpack & Jetpack",
+    "entries": [
+      {
+        "key": "hotKey.fxntstorage.toggle_backpack",
+        "title": "Open Backpack"
+      },
+      {
+        "key": "hotKey.fxntstorage.toggle_jetpack",
+        "title": "Jetpack on/off"
+      },
+      {
+        "key": "hotKey.fxntstorage.toggle_jetpack_hover",
+        "title": "Jetpack hover"
+      },
+      {
+        "key": "hotKey.fxntstorage.compacting_wheel",
+        "title": "Compacting wheel"
+      }
+    ],
+    "bookmark": -1
+  },
+  {
+    "id": "5a0c1f2e-7b3d-4c11-9e6a-0c3f6b1d2a03",
+    "name": "Walker",
+    "entries": [
+      {
+        "key": "key.let_it_walk.dash",
+        "title": "Jet burst"
+      },
+      {
+        "key": "key.let_it_walk.flight",
+        "title": "Toggle flight"
+      },
+      {
+        "key": "key.let_it_walk.grab",
+        "title": "Spiked Feet grab"
+      },
+      {
+        "key": "key.let_it_walk.crab",
+        "title": "Crab walk"
+      },
+      {
+        "key": "key.let_it_walk.raise",
+        "title": "Suspension up"
+      },
+      {
+        "key": "key.let_it_walk.lower",
+        "title": "Suspension down"
+      },
+      {
+        "key": "key.let_it_walk.lean_mode",
+        "title": "Lean or turn mode"
+      }
+    ],
+    "bookmark": -1
+  }
+]

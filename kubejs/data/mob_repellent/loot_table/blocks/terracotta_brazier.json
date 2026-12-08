@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mob_repellent:terracotta_brazier"
+    }
+  ],
+  "type": "minecraft:block",
+  "random_sequence": "mob_repellent:blocks/terracotta_brazier",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mob_repellent:terracotta_brazier"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

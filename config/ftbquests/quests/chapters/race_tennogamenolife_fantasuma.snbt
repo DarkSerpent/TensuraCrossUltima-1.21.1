@@ -1,0 +1,40 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_tennogamenolife_fantasuma"
+	group: "5B307D448551FC61"
+	id: "197956332DCF8B54"
+	order_index: 33
+	quest_links: [ ]
+	quests: [{
+		id: "4C9E7AA9939E8F2C"
+		invisible: true
+		rewards: [{
+			count: 50
+			id: "35D7BEBEAB15A446"
+			item: {
+				count: 1
+				id: "tensura:gold_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			checkInterval: 60
+			exactMatch: false
+			id: "3E53DBD31BF9ACD5"
+			nbt: {
+				ManasCoreStorage: {
+					manascore_registry_storage: [{
+						manascore_registry_storage_id: "manascore_race:race_storage"
+						race_key: {
+							race: "tennogamenolife:fantasuma"
+						}
+					}]
+				}
+			}
+			type: "playernbtftb:player_nbt"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

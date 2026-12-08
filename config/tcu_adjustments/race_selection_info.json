@@ -1,0 +1,884 @@
+{
+  "_comment": [
+    "Race Selection screen: each starting race's Final Evolutions (up to 3 are shown) and its Racial Ability.",
+    "final_evolutions: 'race' is the evolution's race id. Its route line is either 'via' (a race id, shown as 'via <that race's name>') or 'route' (text, or a lang key). 'item' (an item id) replaces the gem with that item's icon.",
+    "racial_ability: null shows 'no Racial Ability at this stage'. type 'skill' takes the name, icon and description of 'skill'; type 'race_key' is the race's own action on the Race Ability key and shows that key; type 'text' has neither.",
+    "'name', 'description' and 'extra' are text or lang keys ('description' replaces a skill's own). 'also' lists further intrinsic skill ids, shown by name.",
+    "evolutions_from_offered_subtypes: the race becomes one of three offered subtypes; the screen then shows one end point of each offered subtype (taken from that subtype's own entry here) instead of final_evolutions.",
+    "Delete this file to get the default back. A broken file is reported in the log and the bundled default is used."
+  ],
+  "format": 1,
+  "races": {
+    "tensura:human": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_human",
+          "via": "tensura:human_saint"
+        },
+        {
+          "race": "tensura:divine_vampire",
+          "route": "tcu_adjustments.race_selection.route.vampire_branch"
+        },
+        {
+          "race": "mortal_cultivation:dao_breaking_race",
+          "route": "tcu_adjustments.race_selection.route.mortal_cultivation"
+        }
+      ],
+      "racial_ability": null
+    },
+    "tensura:elf": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_elf",
+          "via": "tensura:elf_saint"
+        }
+      ],
+      "racial_ability": null
+    },
+    "tensura:dwarf": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_dwarf",
+          "via": "tensura:dwarf_saint"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "stextras:blacksmith"
+      }
+    },
+    "tensura:merfolk": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_fish",
+          "via": "tensura:merfolk_saint"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:hydraulic_propulsion",
+        "also": [
+          "tensura:water_breathing"
+        ]
+      }
+    },
+    "tensura:beastfolk": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_beast",
+          "via": "tensura:spirit_beast"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:beast_transformation",
+        "also": [
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "tensura:harpy": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_bird",
+          "via": "tensura:spirit_bird"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.tensura.harpy.name",
+        "description": "tcu_adjustments.race_selection.ability.tensura.harpy.description",
+        "also": [
+          "tensura:magic_jamming"
+        ]
+      }
+    },
+    "tensura:goblin": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_oni",
+          "via": "tensura:spirit_oni"
+        },
+        {
+          "race": "tensura:divine_fighter",
+          "via": "tensura:death_oni"
+        }
+      ],
+      "racial_ability": null
+    },
+    "tensura:lizardman": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_dragon",
+          "via": "tensura:true_dragonewt"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:scale_armor"
+      }
+    },
+    "tensura:orc": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_boar",
+          "via": "tensura:spirit_boar"
+        }
+      ],
+      "racial_ability": null
+    },
+    "tensura:slime": {
+      "final_evolutions": [
+        {
+          "race": "tensura:god_slime",
+          "via": "tensura:demon_slime"
+        },
+        {
+          "race": "trnightmare:serpent_zinnia_slime",
+          "via": "trnightmare:serpent_slime"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.tensura.slime.name",
+        "description": "tcu_adjustments.race_selection.ability.tensura.slime.description",
+        "also": [
+          "tensura:absorb_and_dissolve",
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "tensura:wight": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_skeleton",
+          "via": "tensura:spirit_skeleton"
+        },
+        {
+          "race": "tensura:divine_human",
+          "via": "tensura:human"
+        },
+        {
+          "race": "tensura:divine_vampire",
+          "via": "tensura:human"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:pain_nullification",
+        "also": [
+          "tensura:physical_attack_resistance"
+        ]
+      }
+    },
+    "tensura:ghoul": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_vampire",
+          "via": "tensura:vampire_lord"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:paralysis",
+        "also": [
+          "tensura:strength",
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "tensura:lesser_daemon": {
+      "final_evolutions": [
+        {
+          "race": "tensura:devil_lord",
+          "via": "tensura:daemon_lord"
+        },
+        {
+          "race": "mysticism:devil_doll",
+          "route": "tcu_adjustments.race_selection.route.daemon_doll_branch"
+        },
+        {
+          "race": "mysticism:chaos_metalloid",
+          "route": "tcu_adjustments.race_selection.route.daemon_doll_branch"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.tensura.lesser_daemon.name",
+        "description": "tcu_adjustments.race_selection.ability.tensura.lesser_daemon.description",
+        "also": [
+          "tensura:possession",
+          "tensura:magic_resistance",
+          "trnightmare:material_creation"
+        ]
+      }
+    },
+    "tensura:giant": {
+      "final_evolutions": [
+        {
+          "race": "tensura:divine_giant",
+          "via": "tensura:ancient_giant"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:giantification",
+        "also": [
+          "tensura:steel_strength",
+          "tensura:strengthen_body",
+          "tensura:magic_resistance"
+        ]
+      }
+    },
+    "mysticism:attuned_wyrm": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:sundeity_loong",
+          "route": "tcu_adjustments.race_selection.route.pyre_branch"
+        },
+        {
+          "race": "mysticism:rimeblight_hydra",
+          "route": "tcu_adjustments.race_selection.route.glacier_branch"
+        },
+        {
+          "race": "mysticism:frostwrought_leviathan",
+          "route": "tcu_adjustments.race_selection.route.sea_serpent_branch"
+        }
+      ],
+      "racial_ability": null
+    },
+    "mysticism:direwolf": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_wolf",
+          "route": "tcu_adjustments.race_selection.route.any_spirit_wolf"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.mysticism.direwolf.name",
+        "description": "tcu_adjustments.race_selection.ability.mysticism.direwolf.description",
+        "also": [
+          "tensura:thought_communication",
+          "tensura:shadow_motion",
+          "tensura:coercion"
+        ]
+      }
+    },
+    "mysticism:dragonoid": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:true_dragonoid",
+          "route": "tcu_adjustments.race_selection.route.one_step"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.mysticism.dragonoid.name",
+        "description": "tcu_adjustments.race_selection.ability.mysticism.dragonoid.description",
+        "also": [
+          "tensura:dragon_eye",
+          "tensura:dragon_ear"
+        ]
+      }
+    },
+    "mysticism:forgotten": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_excelsius",
+          "via": "mysticism:ascended"
+        },
+        {
+          "race": "mysticism:divine_inferius",
+          "via": "mysticism:revenant"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "mysticism:relapse",
+        "also": [
+          "tensura:possession",
+          "tensura:spiritual_attack_resistance"
+        ]
+      }
+    },
+    "mysticism:insect": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_fire_ant",
+          "via": "mysticism:ant"
+        },
+        {
+          "race": "mysticism:divine_stag_beetle",
+          "via": "mysticism:beetle"
+        },
+        {
+          "race": "mysticism:divine_queen_wasp",
+          "via": "mysticism:wasp"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "mysticism:exoskeleton",
+        "also": [
+          "tensura:analytical_appraisal"
+        ]
+      },
+      "evolutions_from_offered_subtypes": true
+    },
+    "mysticism:lesser_angel": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:seraph",
+          "via": "mysticism:cherub"
+        },
+        {
+          "race": "mysticism:fallen",
+          "route": "tcu_adjustments.race_selection.route.darkness_core"
+        },
+        {
+          "race": "mysticism:divine_tengu",
+          "via": "mysticism:tengu"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.mysticism.lesser_angel.name",
+        "description": "tcu_adjustments.race_selection.ability.mysticism.lesser_angel.description",
+        "also": [
+          "mysticism:light_manipulation",
+          "tensura:possession",
+          "tensura:magic_resistance"
+        ]
+      }
+    },
+    "mysticism:lesser_elemental": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_elemental",
+          "via": "mysticism:elemental_lord"
+        },
+        {
+          "race": "mysticism:divine_majin_elemental",
+          "via": "mysticism:majin_lord"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.mysticism.lesser_elemental.name",
+        "description": "tcu_adjustments.race_selection.ability.mysticism.lesser_elemental.description",
+        "also": [
+          "tensura:possession"
+        ],
+        "extra": "tcu_adjustments.race_selection.ability.mysticism.lesser_elemental.extra"
+      }
+    },
+    "mysticism:phantom": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:mystic_angel",
+          "via": "mysticism:general"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:possession",
+        "also": [
+          "tensura:magic_resistance"
+        ]
+      }
+    },
+    "tensura_tno:baby_spirit_fox": {
+      "final_evolutions": [
+        {
+          "race": "tensura_tno:heavenly_fox_sovereign",
+          "route": "tcu_adjustments.race_selection.route.straight_line"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura_tno:contract_little_fox",
+        "also": [
+          "tensura_tno:spirit_summon",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "trnightmare:lesser_chimera": {
+      "final_evolutions": [
+        {
+          "race": "trnightmare:divine_chimera",
+          "via": "trnightmare:chimera_lord"
+        }
+      ],
+      "racial_ability": {
+        "type": "text",
+        "name": "tcu_adjustments.race_selection.ability.trnightmare.lesser_chimera.name",
+        "description": "tcu_adjustments.race_selection.ability.trnightmare.lesser_chimera.description"
+      }
+    },
+    "trnightmare:body_double": {
+      "final_evolutions": [
+        {
+          "race": "trnightmare:manas",
+          "via": "trnightmare:einherjar"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "trnightmare:conceptual_existence",
+        "description": "tcu_adjustments.wiki.trnightmare.conceptual_existence.description",
+        "also": [
+          "tensura:magic_resistance",
+          "tensura:self_regeneration"
+        ],
+        "extra": "tcu_adjustments.race_selection.ability.trnightmare.body_double.extra"
+      }
+    },
+    "trnightmare:lesser_mystic_fox": {
+      "final_evolutions": [
+        {
+          "race": "trnightmare:divine_fox",
+          "via": "trnightmare:soul_beast"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:abnormal_condition_nullification",
+        "also": [
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "trnightmare:lower_class_demon": {
+      "final_evolutions": [
+        {
+          "race": "trnightmare:ten_commandments",
+          "via": "trnightmare:high_class_demon"
+        },
+        {
+          "race": "trnightmare:demon_prince",
+          "via": "trnightmare:royal_demon"
+        },
+        {
+          "race": "trnightmare:knight_black",
+          "via": "trnightmare:demon_knight"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.trnightmare.lower_class_demon.name",
+        "description": "tcu_adjustments.race_selection.ability.trnightmare.lower_class_demon.description",
+        "also": [
+          "tensura:flame_manipulation",
+          "tensura:darkness_attack_resistance",
+          "tensura:flame_attack_resistance",
+          "tensura:self_regeneration",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "mysticism:restricted_human": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:heavenly_restriction",
+          "via": "mysticism:restricted_saint"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "mysticism:restricted"
+      }
+    },
+    "traddon:shardling": {
+      "final_evolutions": [
+        {
+          "race": "traddon:diamond_sovereign",
+          "via": "traddon:prism_knight"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "traddon:crystal_dust",
+        "also": [
+          "tensura:physical_attack_resistance"
+        ]
+      }
+    },
+    "mysticism:sculk_worm": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:reaper_aberration",
+          "route": "tcu_adjustments.race_selection.route.soul_line"
+        },
+        {
+          "race": "mysticism:violence_deity",
+          "route": "tcu_adjustments.race_selection.route.molten_line"
+        },
+        {
+          "race": "mysticism:dissonance_deity",
+          "route": "tcu_adjustments.race_selection.route.charged_line"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:sense_soundwave"
+      }
+    },
+    "createtensura:construct": {
+      "final_evolutions": [
+        {
+          "race": "createtensura:divine_golem",
+          "via": "createtensura:greater_golem"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "createtensura:mechanical_hand",
+        "also": [
+          "createtensura:mechanical_eye"
+        ]
+      }
+    },
+    "tennogamenolife:flugel": {
+      "final_evolutions": [
+        {
+          "race": "tennogamenolife:arutoshu",
+          "via": "tennogamenolife:azril"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.tennogamenolife.flugel.name",
+        "description": "tcu_adjustments.race_selection.ability.tennogamenolife.flugel.description",
+        "also": [
+          "tennogamenolife:eternal_fourth_protection",
+          "tensura:heavenly_eye",
+          "tensura:magic_sense",
+          "tensura:thought_acceleration",
+          "tensura:paralysis_nullification",
+          "tensura:wind_manipulation"
+        ]
+      }
+    },
+    "tennogamenolife:machine": {
+      "final_evolutions": [
+        {
+          "race": "tennogamenolife:horou",
+          "route": "tcu_adjustments.race_selection.route.commander_or_analyzer"
+        },
+        {
+          "race": "tennogamenolife:puraiya",
+          "via": "tennogamenolife:hubie_dora"
+        },
+        {
+          "race": "tennogamenolife:kampf",
+          "route": "tcu_adjustments.race_selection.route.specialisation"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.tennogamenolife.machine.name",
+        "description": "tcu_adjustments.race_selection.ability.tennogamenolife.machine.description",
+        "also": [
+          "tennogamenolife:barrier",
+          "tensura:magic_sense"
+        ]
+      }
+    },
+    "tennogamenolife:lesser_dragonia": {
+      "final_evolutions": [
+        {
+          "race": "tennogamenolife:aranreivu",
+          "via": "tennogamenolife:higher_dragonia"
+        },
+        {
+          "race": "tennogamenolife:hartyleif",
+          "via": "tennogamenolife:higher_dragonia"
+        },
+        {
+          "race": "tennogamenolife:reginreivu",
+          "via": "tennogamenolife:higher_dragonia"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:scale_armor"
+      }
+    },
+    "tennogamenolife:dwarf": {
+      "final_evolutions": [
+        {
+          "race": "tennogamenolife:ocain",
+          "via": "tennogamenolife:roni_dorauvuniru"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura:absorb_and_dissolve",
+        "also": [
+          "tensura:physical_attack_resistance",
+          "tensura:magic_resistance"
+        ]
+      }
+    },
+    "tensura_kumodesu:small_lesser_taratect": {
+      "final_evolutions": [
+        {
+          "race": "tensura_kumodesu:queen_taratect",
+          "via": "tensura_kumodesu:arch_taratect"
+        },
+        {
+          "race": "tensura_kumodesu:arachne",
+          "via": "tensura_kumodesu:zana_horowa"
+        },
+        {
+          "race": "tensura_kumodesu:orthocadinaht",
+          "route": "tcu_adjustments.race_selection.route.poison_line"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "tensura_kumodesu:spider_movement",
+        "also": [
+          "tensura:sticky_steel_thread",
+          "tensura:poison"
+        ]
+      }
+    },
+    "mortal_cultivation:monkey_race": {
+      "final_evolutions": [
+        {
+          "race": "mortal_cultivation:sun_wukong_victorious_buddha_race",
+          "via": "mortal_cultivation:enlightened_stone_monkey_race"
+        },
+        {
+          "race": "mortal_cultivation:cosmic_mind_ape_race",
+          "via": "mortal_cultivation:soundwave_immortal_ape_race"
+        }
+      ],
+      "racial_ability": null
+    },
+    "mortal_cultivation:wastelander_race": {
+      "final_evolutions": [
+        {
+          "race": "mortal_cultivation:dao_breaking_race",
+          "route": "tcu_adjustments.race_selection.route.righteous_path"
+        },
+        {
+          "race": "mortal_cultivation:demonic_void_return_race",
+          "route": "tcu_adjustments.race_selection.route.demonic_path"
+        }
+      ],
+      "racial_ability": null
+    },
+    "mysticism:ant": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_fire_ant",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        },
+        {
+          "race": "mysticism:divine_hardshell_ant",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "mysticism:exoskeleton",
+        "also": [
+          "tensura:analytical_appraisal"
+        ]
+      }
+    },
+    "mysticism:beetle": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_stag_beetle",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        },
+        {
+          "race": "mysticism:divine_drone_beetle",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "mysticism:exoskeleton",
+        "also": [
+          "tensura:analytical_appraisal",
+          "tensura:strength"
+        ]
+      }
+    },
+    "mysticism:centipede": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_yellow_centipede",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        },
+        {
+          "race": "mysticism:divine_blue_centipede",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        },
+        {
+          "race": "mysticism:divine_purple_centipede",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "mysticism:exoskeleton",
+        "also": [
+          "tensura:analytical_appraisal",
+          "tensura:paralysis"
+        ]
+      }
+    },
+    "mysticism:mantis": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_preying_mantis",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        },
+        {
+          "race": "mysticism:divine_lixivant_mantis",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "mysticism:exoskeleton",
+        "also": [
+          "tensura:analytical_appraisal"
+        ]
+      }
+    },
+    "mysticism:scorpion": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_loxodrome_scorpion",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        },
+        {
+          "race": "mysticism:divine_singularity_scorpion",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "mysticism:exoskeleton",
+        "also": [
+          "tensura:analytical_appraisal",
+          "tensura:poison"
+        ]
+      }
+    },
+    "mysticism:wasp": {
+      "final_evolutions": [
+        {
+          "race": "mysticism:divine_army_wasp",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        },
+        {
+          "race": "mysticism:divine_queen_wasp",
+          "route": "tcu_adjustments.race_selection.route.insect_end"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.mysticism.wasp.name",
+        "description": "tcu_adjustments.race_selection.ability.mysticism.wasp.description",
+        "also": [
+          "mysticism:exoskeleton",
+          "tensura:analytical_appraisal"
+        ]
+      }
+    },
+    "ascension:frog": {
+      "final_evolutions": [
+        {
+          "race": "ascension:frog_monarch",
+          "via": "ascension:bog_ancient"
+        },
+        {
+          "race": "ascension:frog_monarch",
+          "via": "ascension:venom_lord"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "ascension:toxic_skin",
+        "description": "tcu_adjustments.race_selection.ability.ascension.frog.description",
+        "also": [
+          "tensura:water_breathing"
+        ]
+      }
+    },
+    "ascension:fledgling_bloodfiend": {
+      "final_evolutions": [
+        {
+          "race": "tcu_adjustments:caine",
+          "via": "ascension:progenitor_bloodfiend"
+        }
+      ],
+      "racial_ability": {
+        "type": "skill",
+        "skill": "ascension:blood_frenzy",
+        "description": "tcu_adjustments.race_selection.ability.ascension.fledgling_bloodfiend.description",
+        "also": [
+          "tensura:self_regeneration",
+          "tensura:drain"
+        ]
+      }
+    },
+    "ascension:ender_dragonewt": {
+      "final_evolutions": [
+        {
+          "race": "ascension:chaos_dragon",
+          "via": "ascension:abyssal_dragonewt"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.ascension.ender_dragonewt.name",
+        "description": "tcu_adjustments.race_selection.ability.ascension.ender_dragonewt.description",
+        "also": [
+          "tensura:space_transform"
+        ],
+        "extra": "tcu_adjustments.race_selection.ability.ascension.ender_dragonewt.extra"
+      }
+    },
+    "ascension:corrupted_dragonkin": {
+      "final_evolutions": [
+        {
+          "race": "ascension:demon_dragon_god",
+          "via": "ascension:demonic_dragon"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.ascension.corrupted_dragonkin.name",
+        "description": "tcu_adjustments.race_selection.ability.ascension.corrupted_dragonkin.description",
+        "also": [
+          "tensura:shadow_motion",
+          "tensura:dragon_skin"
+        ],
+        "extra": "tcu_adjustments.race_selection.ability.ascension.corrupted_dragonkin.extra"
+      }
+    },
+    "elitetensura:lesser_saiyan": {
+      "final_evolutions": [
+        {
+          "race": "elitetensura:divine_saiyan",
+          "via": "elitetensura:high_saiyan"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.elitetensura.lesser_saiyan.name",
+        "description": "tcu_adjustments.race_selection.ability.elitetensura.lesser_saiyan.description"
+      }
+    }
+  }
+}

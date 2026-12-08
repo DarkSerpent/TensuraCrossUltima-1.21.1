@@ -1,0 +1,222 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_trarcane_genasi"
+	group: "5B307D448551FC61"
+	id: "23D9764FEF6172F6"
+	order_index: 36
+	quest_links: [ ]
+	quests: [
+		{
+			id: "241509BBA350131A"
+			invisible: true
+			rewards: [{
+				id: "69CCC1219CF916B9"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "41101CBFB20FA155"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:genasi"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"241509BBA350131A"
+				"2462741B1194F623"
+			]
+			id: "2201CA77C00AFF2A"
+			rewards: [{
+				id: "567535796975F0F2"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "5568B10BEC044E23"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:air_genasi"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"241509BBA350131A"
+				"2462741B1194F623"
+			]
+			id: "2DC15BC55212B902"
+			rewards: [{
+				id: "50948679C4106CFC"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "35E8AE77FF60C41D"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:water_genasi"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -0.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"241509BBA350131A"
+				"2462741B1194F623"
+			]
+			id: "21C2AF7C4DC92D58"
+			rewards: [{
+				id: "44071275D120450E"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "6606C73EE7113E64"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:fire_genasi"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"241509BBA350131A"
+				"2462741B1194F623"
+			]
+			id: "6E62FBC4FE9B9102"
+			rewards: [{
+				id: "183C93032941D9A8"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "639132C9CDBBB4C4"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:earth_genasi"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2201CA77C00AFF2A"
+				"6E62FBC4FE9B9102"
+				"21C2AF7C4DC92D58"
+				"2DC15BC55212B902"
+			]
+			dependency_requirement: "one_completed"
+			id: "246D8F4D4D33D0EF"
+			rewards: [{
+				id: "36D72627EC5932D1"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "24453C35170F099F"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:ancient_genasi"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["246D8F4D4D33D0EF"]
+			id: "673D4F3E30BE4C4B"
+			rewards: [{
+				count: 50
+				id: "062D8EF1EF8CC989"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "406A0B3AA9FFFD0E"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "trarcane:divine_genasi"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.75d
+			y: 4.5d
+		}
+	]
+}

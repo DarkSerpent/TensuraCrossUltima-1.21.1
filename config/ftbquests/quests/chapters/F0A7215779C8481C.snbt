@@ -1,0 +1,353 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "F0A7215779C8481C"
+	group: "13F20E01BC3FA737"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "12C20BBD612B9A6F"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "7071E6CEA90C4164"
+			size: 1.5d
+			tasks: [{
+				id: "1E50702BA00A479A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7071E6CEA90C4164"]
+			icon: {
+				id: "apotheosis:sigil_of_enhancement"
+			}
+			id: "4BB284BDFF7F4F68"
+			tasks: [{
+				id: "6F7905B8FA814AC5"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4BB284BDFF7F4F68"]
+			icon: {
+				id: "apotheosis:gem"
+			}
+			id: "153144F8AB0A4349"
+			rewards: [{
+				existence: "MAX_EP"
+				id: "5D6D24930B8A8B29"
+				type: "tensura_ftb:existence_value"
+				value: 500
+			}]
+			tasks: [
+				{
+					id: "0A72C519ED4CF2CC"
+					type: "checkmark"
+				}
+				{
+					id: "5681FC9C7AAAB554"
+					item: { count: 1, id: "apotheosis:gem" }
+					type: "item"
+				}
+			]
+			x: -8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["12FA4303E1F94F82"]
+			icon: {
+				id: "apotheosis:augmenting_table"
+			}
+			id: "5C06C41DE2914409"
+			tasks: [{
+				id: "15455A0F051BD8A4"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7071E6CEA90C4164"]
+			icon: {
+				id: "apotheosis:boss_summoner"
+			}
+			id: "227344A740254FF5"
+			tasks: [{
+				id: "71E219DF488D471C"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["60DE0B07AB2B96C3"]
+			icon: {
+				id: "apotheosis:sigil_of_malice"
+			}
+			id: "64E1D9F1C68C4893"
+			rewards: [{
+				command: "/rtitle grant {p} \"&7[Searching for Malice]\" desc Discovered the Sigil of Malice and learned its power over Affixes."
+				exclude_from_claim_all: true
+				id: "6D36D94425514CF1"
+				permission_level: 4
+				type: "command"
+			}]
+			tasks: [{
+				id: "217F5F00009D4A55"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7071E6CEA90C4164"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "04B4E0618E9652A7"
+			rewards: [{
+				count: 16
+				id: "21BA34B78F2AE6DC"
+				item: {
+					count: 1
+					id: "minecraft:lapis_lazuli"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "51764F0BCA8724CB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04B4E0618E9652A7"]
+			id: "587E887728543107"
+			rewards: [{
+				id: "5EC78ACB52548DBB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "3041A987DBB2B1A9"
+				item: { count: 1, id: "apothic_enchanting:hellshelf" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["587E887728543107"]
+			id: "050EE429366A1A2B"
+			rewards: [{
+				id: "41932AA66373E633"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "26F18C096F72F7D6"
+				item: { count: 1, id: "apothic_enchanting:infused_hellshelf" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["050EE429366A1A2B"]
+			id: "2E6409E5763E0478"
+			rewards: [{
+				id: "190E6899C82334CA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "2F1A341801D0A7FD"
+				item: { count: 1, id: "apothic_enchanting:deepshelf" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2E6409E5763E0478"]
+			id: "1B2D73BFF978BEB2"
+			rewards: [{
+				id: "25ECB93A85EFCAB6"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "10CAF29F1532C15D"
+				item: { count: 1, id: "apothic_enchanting:endshelf" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["04B4E0618E9652A7"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "3970C86C6BE6ACCB"
+			tasks: [{
+				id: "52AB42499526AFD4"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["587E887728543107"]
+			icon: {
+				id: "apothic_enchanting:scrap_tome"
+			}
+			id: "06AA34739CE3E0EB"
+			tasks: [{
+				id: "2118528A53400796"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["050EE429366A1A2B"]
+			id: "0A6CE6DA6732A318"
+			rewards: [{
+				id: "75E9D457BC4401C1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "1EE33FC461B80A37"
+				item: { count: 1, id: "apothic_enchanting:library" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["04B4E0618E9652A7"]
+			icon: {
+				id: "minecraft:chiseled_bookshelf"
+			}
+			id: "20790C1C786D2A52"
+			tasks: [{
+				id: "51F605C10815A28C"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["050EE429366A1A2B"]
+			icon: {
+				id: "apothic_enchanting:sightshelf"
+			}
+			id: "2DA8942C48D87A66"
+			tasks: [{
+				id: "764526BCD26D10D8"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4BB284BDFF7F4F68"]
+			icon: {
+				id: "apotheosis:luminous_crystal_shard"
+			}
+			id: "50E0360450CA3886"
+			tasks: [{
+				id: "49DCED89608955CA"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50E0360450CA3886"]
+			id: "12FA4303E1F94F82"
+			rewards: [{
+				id: "1EB6B094AF56816A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "7A195F83488EEFCF"
+				item: { count: 1, id: "apotheosis:salvaging_table" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5C06C41DE2914409"]
+			icon: {
+				id: "tensura:hihiirokane_block"
+			}
+			id: "65DC8C42BEAA7269"
+			tasks: [{
+				id: "3B6F69BF393EA701"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["153144F8AB0A4349"]
+			id: "342E8C46371E517B"
+			rewards: [{
+				id: "4A9D4FB6A276232D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "30FBBFB29AAE4FED"
+				item: { count: 1, id: "apotheosis:gem_cutting_table" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["227344A740254FF5"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "60DE0B07AB2B96C3"
+			tasks: [{
+				id: "7CE782A45216234E"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["227344A740254FF5"]
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "4A0424F40DAC6062"
+			tasks: [{
+				id: "191AC524EA59FDF8"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 3.0d
+		}
+	]
+}

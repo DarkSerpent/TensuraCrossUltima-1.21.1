@@ -1,0 +1,40 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_trnightmare_soul_witch"
+	group: "5B307D448551FC61"
+	id: "45B07B837EB9D4B6"
+	order_index: 51
+	quest_links: [ ]
+	quests: [{
+		id: "392616C62735A226"
+		invisible: true
+		rewards: [{
+			count: 50
+			id: "1C8A312E6AB4A77E"
+			item: {
+				count: 1
+				id: "tensura:gold_coin"
+			}
+			type: "item"
+		}]
+		tasks: [{
+			checkInterval: 60
+			exactMatch: false
+			id: "27065597382D54BF"
+			nbt: {
+				ManasCoreStorage: {
+					manascore_registry_storage: [{
+						manascore_registry_storage_id: "manascore_race:race_storage"
+						race_key: {
+							race: "trnightmare:soul_witch"
+						}
+					}]
+				}
+			}
+			type: "playernbtftb:player_nbt"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

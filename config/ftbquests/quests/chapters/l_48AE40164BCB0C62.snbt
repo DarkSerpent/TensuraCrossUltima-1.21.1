@@ -1,0 +1,499 @@
+{
+	autofocus_id: "159C166A67EF328B"
+	default_hide_dependency_lines: false
+	default_min_width: 300
+	default_quest_shape: ""
+	filename: "l_48AE40164BCB0C62"
+	group: "3535525D866EB536"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "48AE40164BCB0C62"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "159C166A67EF328B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "65EE47AE7E26B25D"
+					table_id: 1706234203185831244L
+					type: "random"
+				}
+				{
+					command: "/rtitle grant {p} \"&7[Labyrinth Delver]\" desc Set foot in a Labyrinth beneath the Overworld."
+					exclude_from_claim_all: true
+					id: "4AE87730A64CEAC7"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				icon: {
+					id: "minecraft:mossy_stone_bricks"
+				}
+				id: "31CF9B71DE525CEF"
+				structure: "trnightmare:labyrinth/labyrinth"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["159C166A67EF328B"]
+			id: "160C80D62077A488"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CC22C57DBC69FCC"
+				table_id: 1706234203185831244L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				icon: {
+					id: "minecraft:deepslate_bricks"
+				}
+				id: "2318D6FF864DC535"
+				nbt: {
+					NeoForgeData: {
+						trnightmare_labyrinth_floor: 2
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["160C80D62077A488"]
+			id: "3E7A76E76E9DA91B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "670A5EC629B9236A"
+				table_id: 1706234203185831244L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				icon: {
+					id: "minecraft:honeycomb_block"
+				}
+				id: "3301A2D770F31DB1"
+				nbt: {
+					NeoForgeData: {
+						trnightmare_labyrinth_floor: 4
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3E7A76E76E9DA91B"]
+			id: "47B97B9806DA2F14"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50FCEC48678ADCAE"
+				table_id: 1706234203185831244L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				icon: {
+					id: "minecraft:bone_block"
+				}
+				id: "1D6C9F679A65CCAA"
+				nbt: {
+					NeoForgeData: {
+						trnightmare_labyrinth_floor: 6
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["47B97B9806DA2F14"]
+			id: "3612A33F3CA17929"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "350BF75D401C61DC"
+				table_id: 1706234203185831244L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				icon: {
+					id: "minecraft:nether_bricks"
+				}
+				id: "768FB9325462ADB0"
+				nbt: {
+					NeoForgeData: {
+						trnightmare_labyrinth_floor: 8
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3612A33F3CA17929"]
+			id: "050416BF177BFBC8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DEA30A76E7F44A4"
+				table_id: 1706234203185831244L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				icon: {
+					id: "minecraft:amethyst_block"
+				}
+				id: "3502BAF89B986ACA"
+				nbt: {
+					NeoForgeData: {
+						trnightmare_labyrinth_floor: 10
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["159C166A67EF328B"]
+			id: "71A20256D28CF0D9"
+			shape: "rsquare"
+			tasks: [{
+				id: "532C455154E5CBFC"
+				item: { count: 1, id: "trnightmare:labyrinth_sigil" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["160C80D62077A488"]
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "58F132E962B9A39A"
+			rewards: [
+				{
+					existence: "MAX_EP"
+					id: "61985EC46E3FD716"
+					type: "tensura_ftb:existence_value"
+					value: 3000
+				}
+				{
+					command: "/rtitle grant {p} \"&a[Gatecrasher]\" desc Defeated Gorehorn and Ashmane and broke the first seal of the Labyrinth."
+					exclude_from_claim_all: true
+					id: "4EA06A8CCC632FA5"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "trnightmare:gorehorn"
+					icon: {
+						id: "minecraft:goat_horn"
+					}
+					id: "24EEA8FEFD9C53CE"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "trnightmare:ashmane"
+					icon: {
+						id: "minecraft:iron_horse_armor"
+					}
+					id: "65325B05C0481943"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3E7A76E76E9DA91B"]
+			id: "7329ED0726A0E261"
+			rewards: [
+				{
+					existence: "MAX_EP"
+					id: "14718A6385BC65C3"
+					type: "tensura_ftb:existence_value"
+					value: 3000
+				}
+				{
+					command: "/rtitle grant {p} \"&9[Queenslayer]\" desc Defeated Vesperine the Queen of the Hive."
+					exclude_from_claim_all: true
+					id: "4156C993CC1FF2C1"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:vesperine"
+				icon: {
+					id: "minecraft:bee_nest"
+				}
+				id: "6C6AE6CE8F828AD0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["47B97B9806DA2F14"]
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "1A131D3BF2243B1D"
+			rewards: [
+				{
+					existence: "MAX_EP"
+					id: "3F06DAB67F3EBCBA"
+					type: "tensura_ftb:existence_value"
+					value: 3000
+				}
+				{
+					command: "/rtitle grant {p} \"&9[Bonebreaker]\" desc Defeated Kaedric the Ashen Paladin and Morvaine the Bone Cantor."
+					exclude_from_claim_all: true
+					id: "16D426D21D95296D"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "trnightmare:kaedric"
+					icon: {
+						id: "minecraft:netherite_helmet"
+					}
+					id: "3535B690A4F5CB49"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "trnightmare:morvaine"
+					icon: {
+						id: "minecraft:bone"
+					}
+					id: "46401DBC9A67165A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3612A33F3CA17929"]
+			id: "6A028E0AD90D972C"
+			rewards: [
+				{
+					existence: "MAX_EP"
+					id: "2B422A1DEDC2FC2B"
+					type: "tensura_ftb:existence_value"
+					value: 5000
+				}
+				{
+					command: "/rtitle grant {p} \"&e[Forge Wyrm's Bane]\" desc Defeated Pyrrhaxis the Forge Wyrm."
+					exclude_from_claim_all: true
+					id: "72753EDC2AA89791"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:pyrrhaxis"
+				icon: {
+					id: "minecraft:fire_charge"
+				}
+				id: "2281C1B16F26B626"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["050416BF177BFBC8"]
+			id: "3D4149EA0A892E46"
+			rewards: [
+				{
+					existence: "MAX_EP"
+					id: "23FAEF47A27F2123"
+					type: "tensura_ftb:existence_value"
+					value: 7000
+				}
+				{
+					command: "/rtitle grant {p} \"&e[Depthbreaker]\" desc Defeated Kythrax the Warden of the Depths on the tenth floor."
+					exclude_from_claim_all: true
+					id: "5B1FFA1046C9666A"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				entity: "trnightmare:kythrax"
+				icon: {
+					id: "minecraft:amethyst_cluster"
+				}
+				id: "19F2A0BC67051AD6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["159C166A67EF328B"]
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "10E450EBA66680D2"
+			shape: "rsquare"
+			tasks: [{
+				id: "641AD580153412D4"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10E450EBA66680D2"]
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
+			id: "50BB1CC5A109358F"
+			shape: "rsquare"
+			tasks: [{
+				id: "31633B42ABB94C2C"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50BB1CC5A109358F"]
+			icon: {
+				id: "minecraft:ominous_bottle"
+			}
+			id: "7E55680AF59A3AE4"
+			shape: "rsquare"
+			tasks: [{
+				id: "44A4549ADC3FE5EF"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7E55680AF59A3AE4"]
+			icon: {
+				id: "minecraft:slime_block"
+			}
+			id: "5799862012A1080C"
+			shape: "rsquare"
+			tasks: [{
+				id: "452508FD5B638F0F"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5799862012A1080C"]
+			id: "0EC0C82B8D54611F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "403DA8923C33DBEA"
+				table_id: 1706234203185831244L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "72639D2B883A4965"
+				item: { components: { "minecraft:custom_data": { trnightmare_labyrinth_key: 1b } }, count: 1, id: "minecraft:trial_key" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"58F132E962B9A39A"
+				"7329ED0726A0E261"
+				"1A131D3BF2243B1D"
+				"6A028E0AD90D972C"
+				"3D4149EA0A892E46"
+			]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "4588691D394B2F68"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6DECA46F7D2DF41C"
+					table_id: 4631845433433211114L
+					type: "random"
+				}
+				{
+					count: 20
+					id: "5C7D497BF361DDAF"
+					item: {
+						count: 1
+						id: "tensura:gold_coin"
+					}
+					type: "item"
+				}
+				{
+					command: "/rtitle grant {p} \"&6[Labyrinth Conqueror]\" desc Felled every guardian of a Labyrinth and conquered all ten floors."
+					exclude_from_claim_all: true
+					id: "49FB5F5529454359"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "57CCD91CBA00440F"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 6.0d
+		}
+	]
+}
