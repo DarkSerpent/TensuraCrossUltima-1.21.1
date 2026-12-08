@@ -92,7 +92,7 @@ element {
 
 element {
   button_element_executable_block_identifier = d6da104b-74ad-48d0-9bf5-c33f7abe08ce-1730334973536
-  [executable_action_instance:cb4fee1c-2933-4f35-b501-7e7503cd0dca-1730336320647][action_type:joinserver] = 82.24.111.60:25565
+  [executable_action_instance:cb4fee1c-2933-4f35-b501-7e7503cd0dca-1730336320647][action_type:joinserver] = 217.217.79.2
   [executable_block:d6da104b-74ad-48d0-9bf5-c33f7abe08ce-1730334973536][type:generic] = [executables:cb4fee1c-2933-4f35-b501-7e7503cd0dca-1730336320647;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
