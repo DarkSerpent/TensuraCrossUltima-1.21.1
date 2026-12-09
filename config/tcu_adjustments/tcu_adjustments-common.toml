@@ -39,7 +39,7 @@
 	welcomeMessage = true
 	#Make tagged bosses detect invisible players, and let non-boss mobs target player attackers after three hits and maintain that target within 10 blocks; includes player-attributed skill and projectile damage.
 	nerfInvis = true
-	#Stop Music Triggers for a player during a tagged boss fight when another mod starts a music or record sound; allow the boss victory track to play.
+	#Tell a player's client when a boss fight starts and ends: Music Triggers stops there while another mod's music or record plays during the fight, a boss theme its mod never stops (the Exoframe's) ends with the fight, and the boss victory track may play. A known boss theme keeps Music Triggers silent for as long as it plays even with this off.
 	suppressMusicTriggersDuringBossMusic = true
 	#Show Lootr's dangerous-break warning once per player every 10 minutes across all Lootr blocks and entities.
 	lootrWarningCooldown = true
@@ -143,19 +143,19 @@
 		# Range: 0 ~ 1000
 		mediumGradeSkillLocks = 5
 		#Skill lock slots for High Grade.
-		# Default: 6
+		# Default: 7
 		# Range: 0 ~ 1000
 		highGradeSkillLocks = 7
 		#Skill lock slots for Greater Grade.
-		# Default: 7
+		# Default: 9
 		# Range: 0 ~ 1000
 		greaterGradeSkillLocks = 9
 		#Skill lock slots for Grand Grade.
-		# Default: 9
+		# Default: 11
 		# Range: 0 ~ 1000
 		grandGradeSkillLocks = 11
 		#Skill lock slots for Supreme Grade.
-		# Default: 10
+		# Default: 15
 		# Range: 0 ~ 1000
 		supremeGradeSkillLocks = 15
 		#Grant a random unique skill study book bonus for every 3 unblacklisted Unique Skills that are lost when a player prestiges due to not locking them.
@@ -2425,6 +2425,532 @@
 			# Default: 24
 			# Range: 0 ~ 512
 			iconicMobRange = 24
+
+	[modules.factionSystem]
+		#The Faction System: from Prestige endGamePrestige a player has completed their Journey of Reincarnation and belongs to the Holy, Majin or Chaos Faction by alignment. One real week after playersToStart players reached that point, the strongest Majin members become Demon Lords and the strongest Holy members Heroes (the council), and the Faction Era begins. Off: nothing is tracked or enforced, the hall skills are taken away by the next check, and every record is kept.
+		enabled = true
+		#The Prestige count (Tensura's reset counter) from which a player is end game and has a faction.
+		# Default: 3
+		# Range: 1 ~ 1000
+		endGamePrestige = 3
+		#How many players must have reached end game for the countdown to the first council to start. It does not restart if the count drops later.
+		# Default: 6
+		# Range: 1 ~ 1000
+		playersToStart = 6
+		#Real days between the countdown's start and the first council. Counted on the wall clock, so it runs while the server is off. 0 = the first council is chosen at once.
+		# Default: 7
+		# Range: 0 ~ 365
+		countdownDays = 7
+		#One Demon Lord seat per this many active end-game players of the Holy and Majin Factions (at least 1 seat). Heroes follow: 2 Demon Lords for every 1.5 Heroes, rounded down.
+		# Default: 3
+		# Range: 1 ~ 1000
+		playersPerDemonLordSeat = 3
+		#The most Demon Lord seats.
+		# Default: 8
+		# Range: 0 ~ 64
+		maxDemonLords = 8
+		#The most Hero seats.
+		# Default: 6
+		# Range: 0 ~ 64
+		maxHeroes = 6
+		#A player who has not logged in for this many real days is inactive: they are not counted for the number of seats, are never picked for a seat, and a seat they hold is freed. They can be picked again once they are back.
+		# Default: 7
+		# Range: 1 ~ 365
+		inactivityDays = 7
+		#Real hours a Hero removal motion, a replacement vote and a petition stay open. A vote ends early once its result cannot change.
+		# Default: 48
+		# Range: 1 ~ 720
+		voteHours = 48
+		#Real hours after a Prestige in which a Hero cannot be named in a removal motion and a Demon Lord's seat cannot be taken by defeat.
+		# Default: 24
+		# Range: 0 ~ 720
+		prestigeGraceHours = 24
+		#Real days a player must stay in the Chaos Faction after /faction renounce before /faction rejoin works.
+		# Default: 7
+		# Range: 0 ~ 365
+		renounceRejoinDays = 7
+		#Show the sender's faction as a small tag in chat, right after the timestamp. The tag is drawn only when its art is installed (font tcu_adjustments:faction_tags).
+		chatFactionTags = true
+		#From the Faction Era on, a member whose faction opposes the FTB team owner's (Holy against Majin) is removed from the team and cannot rejoin; invites, joins, owner transfers and ally links across that line are refused. The Chaos Faction and players still on their journey are never affected.
+		teamRule = true
+		#The two meeting halls (dimensions tcu_adjustments:holy_hall and tcu_adjustments:majin_hall) and the hall skills that take a seat holder there and back. Off: the skills are taken away and the builds are not placed; anyone still inside a hall is sent to their spawn.
+		halls = true
+		#Strength after Prestige. true: the player's lasting maximum EP (temporary boosts such as Kaioken left out), as last seen. false: their current EP (aura + magicules), which drops whenever energy is spent.
+		strengthUsesMaxEp = true
+		#For a Chaos-aligned player TCU has no pre-Chaos record of (Chaos from before this system): true first tries Tensura's stored original alignment, then the race's natural alignment; false uses only the race's. If the result is Chaos too, the player is in the Majin Faction.
+		chaosFallbackUsesOriginalAlignment = true
+		#Seconds after a Demon Lord's login, respawn or dimension change in which a defeat does not take the seat. 0 = no such protection.
+		# Default: 60
+		# Range: 0 ~ 3600
+		seatKillProtectionSeconds = 60
+		#Real days after joining a faction from another one in which the automated pick skips the player and they cannot be elected. 0 = no probation.
+		# Default: 7
+		# Range: 0 ~ 365
+		factionChangeProbationDays = 7
+		#true: Tensura's chance to turn Majin on a death (Magicule Poison, Haki fear) is skipped for a seat holder, so a Hero does not lose the seat to a dice roll. Players without a seat still flip.
+		refusePassiveMajinFlipForSeatHolders = true
+		#true: a seat holder who becomes another player's permanent subordinate (a Naming, a duel stake) gives up the seat.
+		subordinateGivesUpSeat = true
+		#A council member who cast no vote in this many full weeks (Thursday to Thursday, UTC) in which their council held at least absentMinVotes votes is Absent. An Absent Hero gets a removal vote opened automatically, or loses the seat at once while fewer than 3 Heroes are seated. One cast vote clears the mark. 0 = no Absent mark.
+		# Default: 2
+		# Range: 0 ~ 52
+		absentWeeks = 2
+		#How many votes a council must have held in those weeks for a silent member to be marked Absent.
+		# Default: 2
+		# Range: 1 ~ 100
+		absentMinVotes = 2
+		#While fewer than 3 Heroes are seated, the Heroes cannot vote one of their own off. A petition (/council petition <hero>) signed by more than half of the active Holy Faction members, and by at least this many, removes the Hero instead.
+		# Default: 3
+		# Range: 1 ~ 1000
+		smallCouncilPetitionMinSignatures = 3
+		#The team rule also covers Tensura Guild parties: a player cannot join a party whose leader is in the opposing faction, and is removed from one when that becomes true.
+		teamRuleCoversGuildParties = true
+		#Seconds a seat holder channels Sanctum Summons or Walpurgis Gate to enter their hall. Leaving the hall needs no channel. 0 = at once.
+		# Default: 5
+		# Range: 0 ~ 600
+		hallSkillCastSeconds = 5
+		#Seconds the hall skill rests after it took its holder into the hall. Leaving starts no cooldown.
+		# Default: 60
+		# Range: 0 ~ 86400
+		hallSkillCooldownSeconds = 60
+		#A council member's alignment does not change into the other faction's until they confirm that they give up the seat: the change is stalled and they are asked in chat. After Confirm they have this many seconds to use the skill or item again (a stalled skill use gives its Magicules and Aura back). A change that nothing can repeat, such as an evolution's, waits for the answer and is applied by Confirm. 0 = no warning; the change goes through and the seat is lost.
+		# Default: 60
+		# Range: 0 ~ 3600
+		alignmentConfirmSeconds = 60
+		#Renown: the most Renown one member earns in a day (the pack's daily clock, midnight UTC) from the daily sources: the Daily Reward, the daily Commission quest, Prestige and TR Beyond daily quests, bosses, Gateways, duels and kills. The weekly quests sit outside it. Renown is earned only by end-game members of the Holy or Majin Faction who have a race, also before the Faction Era; duels and kills pay only from the first council on.
+		# Default: 100
+		# Range: 0 ~ 100000
+		renownDailyCap = 100
+		#The lifetime Renown in a faction that ranks 1 to 5 need (Holy: Acolyte, Templar, Crusader, Paladin, Saint; Majin: Fiend, Named, High Majin, Calamity, Disaster). Five rising numbers starting at 0; any other list is ignored and the default used. Each rank's title is granted once and kept.
+		rankThresholds = [0, 300, 1200, 3500, 8000]
+		#Leaving the Holy or Majin Faction (an alignment change, /faction renounce, a race of the other faction) takes this percent of the lifetime Renown in the faction left, at once. The rest is kept for a return. This week's Renown starts again at 0 in the new faction.
+		# Default: 25
+		# Range: 0 ~ 100
+		renownLeavePercent = 25
+		#A boss, a duel opponent or a killed player is 'comparable' when their lasting maximum EP is at least this share of the earning player's. For a boss the player's EP is capped by the Contracts' mobEpCeiling, as the Contracts do.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		renownComparableEpRatio = 0.5
+		#Renown for a comparable radar boss (tag tcu_adjustments:radar_bosses). Credit follows the Contracts: bossDamageShare of the boss's health dealt, within bossKillRange blocks at its death; spawner, spawn-egg, command and owned bosses and anything in Center of the World give nothing.
+		# Default: 15
+		# Range: 0 ~ 10000
+		renownBossComparable = 15
+		#Renown for a lesser radar boss: EP below the comparable share but at least renownBossLesserEpRatio of the player's.
+		# Default: 5
+		# Range: 0 ~ 10000
+		renownBossLesser = 5
+		#Below this share of the player's EP a boss gives no Renown.
+		# Default: 0.1
+		# Range: 0.0 ~ 10.0
+		renownBossLesserEpRatio = 0.1
+		#Each further kill of the same boss type on one day pays this share of the kill before, rounded down: 15, 7, 3, 1, 0 at 0.5.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		renownBossRepeatFactor = 0.5
+		#Renown for a completed Gateway by tier: rising, veteran, elite, calamity. Paid to players inside the gate's range at its completion who hurt one of its wave mobs. Four numbers; any other list is ignored and the default used.
+		renownGate = [5, 10, 20, 30]
+		#Which Gateway is which tier, as '<gateway id>=<rising|veteran|elite|calamity>'. A gate not listed gives no Renown.
+		renownGateTiers = ["gateways:goblin_gateway=rising", "gateways:slime_gateway=rising", "gateways:dwarf_gateway=veteran", "gateways:orc_disaster_gateway=veteran", "gateways:otherworlder_gateway=veteran", "gateways:rimuru_ogre_fight_gateway=veteran", "gateways:lizardman_raid_gateway=veteran", "gateways:dwarf_alliance_gateway=elite", "gateways:hinata_gateway=elite", "gateways:carrion_gateway=elite", "gateways:falmuth_crusade_gateway=elite", "gateways:luminous_gateway=calamity", "gateways:charybdis_gateway=calamity"]
+		#How many Gateways a day give a member Renown.
+		# Default: 3
+		# Range: 0 ~ 1000
+		renownGatesPerDay = 3
+		#Renown for claiming the Daily Reward.
+		# Default: 5
+		# Range: 0 ~ 10000
+		renownDailyReward = 5
+		#Renown for the quest book's 'Finish Today's Daily Quests' (commissionDailyQuest), once a day.
+		# Default: 10
+		# Range: 0 ~ 10000
+		renownCommissionDaily = 10
+		#Renown for the quest book's 'Finish This Week's Weekly Quests' (commissionWeeklyQuest), once a week, outside the daily cap.
+		# Default: 40
+		# Range: 0 ~ 10000
+		renownCommissionWeekly = 40
+		#The FTB Quests id (16 hex digits) of 'Finish Today's Daily Quests'.
+		commissionDailyQuest = "5A6FAC9B1299143D"
+		#The FTB Quests id (16 hex digits) of 'Finish This Week's Weekly Quests'.
+		commissionWeeklyQuest = "5144DE98E23BAADC"
+		#Renown for each finished Prestige (Slime Throne Extras) daily quest, counted when it is completed, whether its rewards wait for a claim or not.
+		# Default: 3
+		# Range: 0 ~ 10000
+		renownPrestigeQuestDaily = 3
+		#How many Prestige daily quests a day give Renown.
+		# Default: 5
+		# Range: 0 ~ 1000
+		renownPrestigeQuestDailyLimit = 5
+		#Renown for each finished Prestige weekly quest, outside the daily cap.
+		# Default: 10
+		# Range: 0 ~ 10000
+		renownPrestigeQuestWeekly = 10
+		#How many Prestige weekly quests a week give Renown.
+		# Default: 3
+		# Range: 0 ~ 1000
+		renownPrestigeQuestWeeklyLimit = 3
+		#Renown for each finished TR Beyond daily mission, counted when it is completed. A mission a companion finished counts for its owner.
+		# Default: 2
+		# Range: 0 ~ 10000
+		renownBeyondMissionDaily = 2
+		#How many TR Beyond daily missions a day give Renown.
+		# Default: 5
+		# Range: 0 ~ 1000
+		renownBeyondMissionDailyLimit = 5
+		#Renown for each finished TR Beyond weekly mission, outside the daily cap.
+		# Default: 10
+		# Range: 0 ~ 10000
+		renownBeyondMissionWeekly = 10
+		#How many TR Beyond weekly missions a week give Renown.
+		# Default: 3
+		# Range: 0 ~ 1000
+		renownBeyondMissionWeeklyLimit = 3
+		#Faction Era only. Renown for winning an Arena duel against an end-game member of the opposing faction (Holy against Majin). Conditions for every duel result: the loser's lasting maximum EP at the start of the fight is at least renownComparableEpRatio of the winner's; a win by yield or by the opponent leaving needs renownDuelMinSeconds of fighting; only the first result against one opponent per day counts, and renownOpponentWeeklyLimit a week; master and subordinate, members of one nation and members of one party (an FTB team) earn nothing from each other.
+		# Default: 20
+		# Range: 0 ~ 10000
+		renownDuelOpposing = 20
+		#Faction Era only. Renown for winning an Arena duel against a member of the own faction. Members of one party (an FTB team) earn nothing from each other, as with every duel result: sparring pays between members who are not teamed up.
+		# Default: 5
+		# Range: 0 ~ 10000
+		renownDuelSameFaction = 5
+		#Faction Era only. Renown for losing an Arena duel to a member of the opposing faction.
+		# Default: 5
+		# Range: 0 ~ 10000
+		renownDuelLoss = 5
+		#Seconds of the fight phase a duel ended by a yield or by a fighter leaving must have lasted to count. A duel fought to defeat always counts.
+		# Default: 60
+		# Range: 0 ~ 3600
+		renownDuelMinSeconds = 60
+		#How many results (duels and open-world kills together) against one opponent give a member Renown in a week.
+		# Default: 3
+		# Range: 0 ~ 1000
+		renownOpponentWeeklyLimit = 3
+		#Faction Era only. Renown for killing an end-game member of the opposing faction outside Center of the World (a duel pays as a duel). The victim's lasting maximum EP must be at least renownComparableEpRatio of the killer's, they must have hurt the killer within renownKillFightBackSeconds, and they must not be AFK; the per-opponent limits are shared with duels. A Hardcore Mode victim pays nothing. 0 = off.
+		# Default: 15
+		# Range: 0 ~ 10000
+		renownPlayerKill = 15
+		#Seconds before their death within which the victim must have hurt the killer for the kill to give Renown.
+		# Default: 30
+		# Range: 1 ~ 3600
+		renownKillFightBackSeconds = 30
+		#How many times a week one member's death gives a killer Renown, whoever the killers are.
+		# Default: 3
+		# Range: 0 ~ 1000
+		renownVictimWeeklyPayouts = 3
+		#The Balance, from the first council on. At each weekly reset (Thursday 00:00 UTC, the pack's daily clock) each of the Holy and Majin Factions scores the summed weekly Renown of its best members. How many score: the smaller faction's number of active members (a login in the last inactivityDays), at least 1 and at most this. With no active member on either side there is no Balance that week.
+		# Default: 10
+		# Range: 1 ~ 100
+		balanceMaxScorers = 10
+		#Scores within this percent of the higher score are Balanced: nobody is Ascendant, no Tribute is paid and both factions lose their Resolve.
+		# Default: 5
+		# Range: 0 ~ 100
+		balancedPercent = 5
+		#Resolve: the faction that lost the week scores this percent more next week, for each loss in a row up to resolveMaxStacks. A win or a Balanced week clears it.
+		# Default: 10
+		# Range: 0 ~ 100
+		resolvePercent = 10
+		#The most losses in a row that Resolve counts.
+		# Default: 2
+		# Range: 0 ~ 10
+		resolveMaxStacks = 2
+		#Tribute: at the weekly reset the Ascendant faction's treasury takes this percent of the other faction's treasury, at most tributeMaxGold, and never more than it has room for.
+		# Default: 5
+		# Range: 0 ~ 100
+		tributePercent = 5
+		#The most gold one week's Tribute moves.
+		# Default: 100
+		# Range: 0 ~ 1000000
+		tributeMaxGold = 100
+		#The most gold a faction's treasury takes in. A donation that would pass it is refused and Tribute stops at it. Lowering it under a treasury's balance destroys nothing: the balance stays and only new coins are refused.
+		# Default: 2000
+		# Range: 1 ~ 100000000
+		treasuryCapGold = 2000
+		#The most gold one member gives their faction's treasury in a day (/faction donate <gold>, the Donate button). Only end-game members of the Holy or Majin Faction donate, to their own faction, from the first council on. Coins are taken from pouches and the inventory, change is given back, and nothing leaves a treasury except the fixed spends below.
+		# Default: 50
+		# Range: 0 ~ 1000000
+		donationMaxGoldPerDay = 50
+		#Renown for each gold coin given to the treasury, for the first renownDonationGoldPerDay gold a day. It counts toward the daily cap.
+		# Default: 2
+		# Range: 0 ~ 1000
+		renownPerGold = 2
+		#How many gold of a member's donations a day earn Renown.
+		# Default: 10
+		# Range: 0 ~ 1000000
+		renownDonationGoldPerDay = 10
+		#Stipends: at the weekly reset, after Tribute, this percent of each treasury is split equally among that faction's members who earned at least stipendMinRenown Renown in the week and hold at least rank stipendMinRank, at most stipendMaxGold each. What the limit leaves over stays in the treasury. A stipend waits for a member who is offline or has no room for the coins.
+		# Default: 20
+		# Range: 0 ~ 100
+		stipendPercent = 20
+		#The most gold one member's weekly stipend is.
+		# Default: 10
+		# Range: 0 ~ 1000000
+		stipendMaxGold = 10
+		#The weekly Renown a member needs for the stipend.
+		# Default: 200
+		# Range: 0 ~ 1000000
+		stipendMinRenown = 200
+		#The rank (1 to 5) a member needs for the stipend.
+		# Default: 2
+		# Range: 1 ~ 5
+		stipendMinRank = 2
+		#Edicts: each council may pass one Edict a week for its own faction (/council edict, the Council tab). It costs this much gold from the treasury for each active member of the faction, between edictMinGold and edictMaxGold, and the coins are destroyed. It is in force from the moment it passes until the weekly reset, and the same Edict cannot be passed two weeks running.
+		# Default: 5
+		# Range: 0 ~ 1000000
+		edictGoldPerMember = 5
+		#The least an Edict costs, in gold.
+		# Default: 20
+		# Range: 0 ~ 1000000
+		edictMinGold = 20
+		#The most an Edict costs, in gold.
+		# Default: 100
+		# Range: 0 ~ 1000000
+		edictMaxGold = 100
+		#The Edicts a council may propose: conquest (kill EP), muster (boss and Gateway Renown, a higher daily cap), largesse (larger stipends), marked_quarry (the council picks the Greater Hunt, which then pays more), public_works (a work bonus in Tensura Nightmares' nations that fly the faction's banner; without Nightmares it cannot be proposed), open_markets (merchant discount).
+		enabledEdicts = ["conquest", "muster", "largesse", "marked_quarry", "public_works", "open_markets"]
+		#How many proposals of one kind (Edicts) a council may see fail in a week before no more can be opened. A proposal is opened by any seat holder, one at a time per council. It passes at once when more than half of all seats voted Yes; after voteHours it passes with more Yes than No if at least half of the seats voted. A tie fails. A council of one decides alone.
+		# Default: 3
+		# Range: 1 ~ 100
+		proposalFailuresPerWeek = 3
+		#The Veto of Three: while Walpurgis has at least walpurgisVetoMinSeats Demon Lords, this many No votes defeat a proposal at once. 0 = no veto.
+		# Default: 3
+		# Range: 0 ~ 100
+		walpurgisVetoVotes = 3
+		#How many Demon Lords must be seated for the Veto of Three to apply.
+		# Default: 7
+		# Range: 1 ~ 100
+		walpurgisVetoMinSeats = 7
+		#Conquest: the faction's members gain this percent more EP from kills. It is added to the Spawn Manas contract's kill-EP boon; the two together stop at edictKillEpJointCap.
+		# Default: 5
+		# Range: 0 ~ 100
+		edictConquestPercent = 5
+		#The most extra kill EP, in percent, that Conquest and the Spawn Manas contract give together. A contract boon above it is never lowered.
+		# Default: 15
+		# Range: 0 ~ 1000
+		edictKillEpJointCap = 15
+		#Muster: the faction's members earn this percent more Renown from bosses and Gateways.
+		# Default: 25
+		# Range: 0 ~ 1000
+		edictMusterPercent = 25
+		#Muster: the daily Renown cap of the faction's members while it is in force (never below renownDailyCap).
+		# Default: 125
+		# Range: 0 ~ 1000000
+		edictMusterDailyCap = 125
+		#Largesse: the share of the treasury split as stipends at the reset that ends its week, in place of stipendPercent.
+		# Default: 40
+		# Range: 0 ~ 100
+		edictLargesseStipendPercent = 40
+		#Largesse: the most gold one member's stipend is at that reset, in place of stipendMaxGold.
+		# Default: 20
+		# Range: 0 ~ 1000000
+		edictLargesseStipendMaxGold = 20
+		#Marked Quarry: the council's seat holders pick the week's Greater Hunt from three offered (/council quarry <1-3>); the Greater Hunt then pays this much Renown in place of renownHuntGreater, and twice the bounty.
+		# Default: 60
+		# Range: 0 ~ 10000
+		edictQuarryRenown = 60
+		#Open Markets: this percent off at villagers and Tensura merchants for the faction's members. It is added to the Auction Manas contract's discount; the two together stop at edictMerchantJointCap. Wandering traders cannot be discounted.
+		# Default: 5
+		# Range: 0 ~ 100
+		edictOpenMarketsPercent = 5
+		#The most merchant discount, in percent, that Open Markets and the Auction Manas contract give together. A contract discount above it is never lowered.
+		# Default: 20
+		# Range: 0 ~ 100
+		edictMerchantJointCap = 20
+		#Hunts, from the first council on: each week each faction is posted a Lesser and a Greater Hunt from data/tcu_adjustments/faction/hunts.json, picked by the week number. Renown for the Lesser Hunt, once a week per member, outside the daily cap. Credit follows the Contracts' boss rule (bossDamageShare of the health dealt, within bossKillRange blocks; no spawner, spawn-egg, command or owned mobs, nothing in Center of the World).
+		# Default: 20
+		# Range: 0 ~ 10000
+		renownHuntLesser = 20
+		#Renown for the Greater Hunt, once a week per member, outside the daily cap.
+		# Default: 40
+		# Range: 0 ~ 10000
+		renownHuntGreater = 40
+		#Gold a finished Hunt pays its member from the faction's treasury, while the treasury can pay it.
+		# Default: 5
+		# Range: 0 ~ 1000000
+		huntBountyGold = 5
+		#The Grand Hunt (a World Motion; an operator can also name its boss with /faction admin hunt grand <entity>): Reincarnation Essence for every player who dealt any damage to the named boss and is within bossKillRange blocks at its death, below end game included, once per player per week. Faction members also earn the Greater Hunt's Renown once.
+		# Default: 25
+		# Range: 0 ~ 1000000
+		motionGrandHuntEssence = 25
+		#The most hired mercenaries can add to a faction's Balance score, in percent of the Renown its own top members earned that week. See enableMercenaries.
+		# Default: 25
+		# Range: 0 ~ 100
+		balanceMercenaryCapPercent = 25
+		#World Motions, from the first council on: one motion is decided each week and is in force for the whole server the week after. The councils take turns (Walpurgis in even weeks of the pack's weekly clock, the Conclave in odd ones): the council whose week it is votes for one motion, the other council votes to Accept or to Contest it. An accepted motion (silence accepts) is in force next week; a contested one only if the proposing faction is Ascendant at the reset. The motion in force cannot be chosen again for the next week. The motions a council may propose: open_the_gates, free_market, festival, grand_hunt, tournament, pax, temma_war.
+		enabledMotions = ["open_the_gates", "free_market", "festival", "grand_hunt", "tournament", "pax", "temma_war"]
+		#Days from the weekly reset in which the proposing council may choose a motion. A vote still open when they end is settled with the votes cast.
+		# Default: 2
+		# Range: 0 ~ 7
+		motionProposeDays = 2
+		#A motion proposal that the end of the proposing days cuts off counts as a missed vote for a seat that did not vote (the Absent rule) only when it was open for at least this many real hours before that. A proposal opened later marks no one.
+		# Default: 24
+		# Range: 0 ~ 168
+		motionMissedVoteHours = 24
+		#Days after the proposing days in which the other council may still answer. It may answer from the moment a motion is chosen; no answer by the end of these days (or by the weekly reset, if they reach it) accepts. A seat that did not answer missed a vote only when the council had these whole days for it.
+		# Default: 2
+		# Range: 0 ~ 7
+		motionAnswerDays = 2
+		#Open the Gates: in-game days between scheduled random Gateways while it is in force, in place of [modules.randomGateways] daysBetweenGateways (never more than that value).
+		# Default: 4
+		# Range: 1 ~ 3650
+		motionGatewayDays = 4
+		#Open the Gates: the chance per in-game day of an extra Gateway while it is in force, in place of the usual 0.3 (never lower).
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		motionGatewayChaos = 0.4
+		#Free Market: the Auction House's listing fee in XP points per 24 hours while it is in force, in place of [modules.auctionHouse] feePointsPerDay (never more than that value).
+		# Default: 35
+		# Range: 0 ~ 1000000
+		motionAuctionFee = 35
+		#Festival of the World: Renown from the Daily Reward, the Commission quests, Prestige quests and TR Beyond missions is multiplied by this (the daily cap stays). An ordinary Daily Reward day also rolls its pouch twice.
+		# Default: 2.0
+		# Range: 1.0 ~ 10.0
+		motionFestivalRenownFactor = 2.0
+		#Tournament Week: Renown from duels (wins and losses) is multiplied by this.
+		# Default: 2.0
+		# Range: 1.0 ~ 10.0
+		motionTournamentRenownFactor = 2.0
+		#Tournament Week: duel results against one opponent that count per week, in place of renownOpponentWeeklyLimit (never fewer). Open-world kills keep the usual limit.
+		# Default: 5
+		# Range: 0 ~ 1000
+		motionTournamentLimit = 5
+		#Temma War: Renown from duels against the opposing faction (wins and losses) and from open-world kills is multiplied by this.
+		# Default: 1.5
+		# Range: 1.0 ~ 10.0
+		motionTemmaRenownFactor = 1.5
+		#Temma War: the Tribute at the reset that ends its week, in percent of the losing treasury, in place of tributePercent (never less).
+		# Default: 10
+		# Range: 0 ~ 100
+		motionTemmaTributePercent = 10
+		#Temma War: the most gold that Tribute is, in place of tributeMaxGold (never less).
+		# Default: 200
+		# Range: 0 ~ 1000000
+		motionTemmaTributeMaxGold = 200
+		#Seat Challenges, from the first council on: an end-game Majin member without a seat, not on probation and of at least rank challengeMinRank, names one Demon Lord (/council challenge <name>) and puts a deposit down. A challenge against a seat that is being challenged, is resting (challengeSeatDays) or whose holder has just Prestiged is filed and opens in the order filed. For challengeWindowHours either side may call the fight (/council challenge call) while both are online and the caller stands in the Center of the World; the other accepts with /council challenge accept, and the fight is an Arena duel without stakes. The challenger wins (victory, yield, or the Demon Lord leaving the duel): the seat passes and the deposit is returned. The Demon Lord wins: the seat holds, the deposit goes to the Majin treasury and the challenger waits challengeLossDays. A draw: the seat holds, challengeFeeGold is kept and the challenger waits. False: no challenge can be issued, and open and filed ones end with their deposits returned.
+		enableSeatChallenges = true
+		#Gold a challenger puts down. An Absent Demon Lord (absentWeeks, absentMinVotes) is challenged without a deposit. 0: challenges cost nothing, and no fee is kept.
+		# Default: 25
+		# Range: 0 ~ 1000000
+		challengeDepositGold = 25
+		#The rank (1 to 5) a challenger needs.
+		# Default: 3
+		# Range: 1 ~ 5
+		challengeMinRank = 3
+		#Real hours a challenge stands. When they end without a fight: with a strike on the Demon Lord and none on the challenger the challenge is dodged (see challengeMaxDodges; with no strikes at all, see challengeShowUpMinutes); with a strike on the challenger and none on the Demon Lord it is abandoned (the deposit is kept); otherwise it is called off (challengeFeeGold is kept, the challenger waits challengeLossDays, and the seat can be challenged again at once).
+		# Default: 72
+		# Range: 1 ~ 720
+		challengeWindowHours = 72
+		#Real minutes the called player has to accept a call, in the Center of the World. A called player in another Arena duel gets them when that duel ends. A call that runs out is a strike for the called player; a caller who leaves the Center of the World or logs out during their own call takes the strike instead.
+		# Default: 10
+		# Range: 1 ~ 120
+		challengeCallMinutes = 10
+		#Strikes that lose a challenge at once: the Demon Lord's last strike forfeits the seat to the challenger, the challenger's abandons the challenge (the deposit is kept). A strike also goes to whoever leaves an accepted fight before it starts.
+		# Default: 2
+		# Range: 1 ~ 5
+		challengeStrikes = 2
+		#Real hours after a call that ended in a strike in which its caller cannot call again; the other side may call at once. 0: no wait between calls.
+		# Default: 12
+		# Range: 0 ~ 72
+		challengeCallCooldownHours = 12
+		#A window that ends with no fight and no strikes: if the Demon Lord was online for less than this many minutes of it and the challenger for at least as many, the challenge is dodged. Each player's own time online counts. 0 turns this rule off (such a window is then called off).
+		# Default: 60
+		# Range: 0 ~ 43200
+		challengeShowUpMinutes = 60
+		#Gold of the deposit that a drawn and a called-off challenge keep for the Majin treasury (never more than the deposit). 0: both return the whole deposit.
+		# Default: 10
+		# Range: 0 ~ 1000000
+		challengeFeeGold = 10
+		#This many dodged challenges in a row against one seat (any challengers) are a forfeit. A fought, forfeit or abandoned challenge clears the count; a called-off one leaves it. 0 turns this off.
+		# Default: 3
+		# Range: 0 ~ 100
+		challengeMaxDodges = 3
+		#Real days after a challenge opened in which no other challenge of the same seat opens (later ones are filed); a holder who took the seat by a challenge is protected for as long. A challenge that is called off does not count. An Absent Demon Lord is outside this limit. 0: a seat never rests.
+		# Default: 7
+		# Range: 0 ~ 365
+		challengeSeatDays = 7
+		#Real days a challenger waits before the next challenge after losing the fight, a draw, an abandoned or a called-off challenge. 0: no wait.
+		# Default: 7
+		# Range: 0 ~ 365
+		challengeLossDays = 7
+		#Chaos mercenaries, from the first council on: a Chaos Faction player may pledge to the Holy or the Majin Faction for the current week (/faction pledge <holy|majin>), only to the faction that was not Ascendant last week (to either after a Balanced week). Their Renown-earning actions that week (Daily Reward, quests, missions, bosses, Gateways; not duels, kills, Hunts or donations) count as Hire points by the same amounts, limits and daily cap. They gain no Renown, rank or seat. With stipendMinRenown Hire points a mercenary takes one stipend share of the hiring faction.
+		enableMercenaries = true
+		#Days from the weekly reset in which a Chaos Faction player may pledge for that week.
+		# Default: 2
+		# Range: 0 ~ 7
+		mercenaryPledgeDays = 2
+		#The share of a hired mercenary's Hire points that is added to the hiring faction's Balance score, in percent (never more in all than balanceMercenaryCapPercent of the faction's own Renown).
+		# Default: 50
+		# Range: 0 ~ 100
+		mercenaryWeightPercent = 50
+		#How many of a faction's mercenaries count for its Balance score: the ones with the most Hire points.
+		# Default: 2
+		# Range: 0 ~ 100
+		mercenaryMaxPerFaction = 2
+		#Nation Charters, from the first council on (needs Tensura Nightmares): a council may grant one by vote (/council charter <player>) to any online player who is not a member of the opposing faction, players below end game included. The player gets Nightmares' own charter (they still need its Leader skill to found a nation), and the nation they found flies the faction's banner. A banner drops when the nation's ruler is a member of the opposing faction, and an executive who is one is made a citizen; citizens are not restricted. A bannered nation matters for the Public Works Edict, the war bonus and the Pax motion (no war between nations of opposing banners while it is in force). False: no charter can be proposed; banners already flying stay.
+		enableCharters = true
+		#Real days between two charters granted by one council. 0: no wait.
+		# Default: 14
+		# Range: 0 ~ 365
+		charterDays = 14
+		#Gold a charter costs the faction's treasury, taken (and destroyed) when the vote passes. 0: charters are free.
+		# Default: 50
+		# Range: 0 ~ 1000000
+		charterGold = 50
+		#Balance points a faction's score takes in a week in which a nation flying its banner won a Tensura Nightmares war against a nation of the opposing banner; once a week however many wars are won. 0: wars give nothing.
+		# Default: 60
+		# Range: 0 ~ 100000
+		balanceWarBonus = 60
+		#Minutes a war must have lasted (server running time, from its declaration to its end) for its win to give the war bonus, so a war arranged and surrendered at once gives nothing. The bonus also needs both nations ruled by end-game members of the faction whose banner they fly, and no Pax in force. 0: no minimum.
+		# Default: 30
+		# Range: 0 ~ 100000
+		balanceWarMinMinutes = 30
+		#Public Works (an Edict): points added to the work bonus of Tensura Nightmares' nations that fly the faction's banner, on top of the nation's own tier, trade and faith bonuses. 0: the Edict does nothing.
+		# Default: 5
+		# Range: 0 ~ 100
+		edictPublicWorksPercent = 5
+		#The type of a Tensura Nightmares faith (Holy or Majin) whose god is an end-game member of the Holy or Majin Faction is that faction's. False: Nightmares' own rule (Holy alignment is Holy, everything else, Neutral included, is Majin).
+		faithTypeFollowsFaction = true
+		#Epithets: a council may vote one for a seat holder of its own (/council epithet <member> <words>): 3 to 24 letters (at least 3), spaces, apostrophes and hyphens, one voted epithet per council per week, shown as "the <epithet>" on the Factions page and in /council list, never in chat or on a nameplate. It goes with the seat. A council's newest member is "the Newbie" until it votes one. An operator clears one with /faction admin epithet <player>. False: no epithet can be proposed; those given stay.
+		enableEpithets = true
+		#The rank (1 to 5) a seat holder needs to be voted an epithet.
+		# Default: 4
+		# Range: 1 ~ 5
+		epithetMinRank = 4
+
+	[modules.ambientRegen]
+		#Ambient regen: a player's Magicules and Aura refill faster or slower depending on where they stand. It multiplies the base rate of the tcuMagiculeRegen / tcuAuraRegen game rules (empty to full in 10 minutes on ordinary land). Only players; mobs keep Tensura's own regen. Nothing is taken from the chunk or from Nature's Aura. false: regen is the same everywhere, and the regen attributes are not counted.
+		enabled = true
+		#Magicules refill at the rate magiculeCurve gives for the Magicule density where the player stands (Tensura's chunk density, the number Magicule Poison and mob spawning use). false: Magicules refill at x1.0 everywhere (the regen attribute still counts).
+		magiculesFollowDensity = true
+		#Aura refills at the rate auraCurve gives for Nature's Aura in the area (the reading the Environmental Eye shows, within auraRadius). Ignored, and x1.0, when Nature's Aura is not installed.
+		auraFollowsNaturesAura = true
+		#Magicule density to rate, as "density=rate" points joined by straight lines on a log10 scale of density (below the first point above 0 the line is straight in density); outside the points the end values hold. Rates are clamped to 0.1..10. Ordinary land is 500 (x1.0), the Ancient Forest 20,000 (x1.5), Hell about 100,500 (x2.0); inside a Magic Engine's cube it is 0 (x0.75). A malformed entry is skipped with a log line; an empty or unreadable list uses the default.
+		magiculeCurve = ["0=0.75", "500=1.0", "5000=1.25", "20000=1.5", "100000=2.0", "1000000=2.5"]
+		#Nature's Aura area value to rate, as "aura=rate" points joined by straight lines; outside the points the end values hold. Rates are clamped to 0.1..10. Untouched land is 1,000,000 (x1.0), "Luscious Surroundings" 1,500,000 (x1.25), a full Environmental Eye bar 2,000,000 (x1.5), a dying "Deadly Day" area 0 or less (x0.5).
+		auraCurve = ["0=0.5", "1000000=1.0", "2000000=1.5"]
+		#The radius, in blocks, Nature's Aura is read in around the player. 35 = the Environmental Eye's, so its bar and the rate agree.
+		# Default: 35
+		# Range: 1 ~ 128
+		auraRadius = 35
+		#Magic Engines count: inside an engine's cube the density is lowered as Tensura lowers it for Magicule Poison and mob spawning (to 0 on ordinary land, x0.75). false: engines do not change the rate.
+		countBlockModifiers = true
+		#Dimensions where Magicules and Aura always refill at x1.0 (Center of the World, its arena and duels): neither the place nor the regeneration attributes count there, so fights stay even.
+		neutralDimensions = ["tcu_adjustments:tcu_spawn"]
+		#Count Tensura's Magicule and Aura regeneration multiplier attributes (Magicule Absorption, Magicule Conduit and Aura Conduit engravings, Sloth's Rest, Energy Blockade, Infinite Imprisonment and other skills) for players, capped at regenAttributeCap (not in neutralDimensions). A value of 0 stops regen. false: they do nothing for players, as before 1.1.0.
+		countRegenAttributes = true
+		#The most a regeneration multiplier attribute can give a player (four armour pieces of Magicule Absorption II would reach x9 uncapped).
+		# Default: 2.0
+		# Range: 1.0 ~ 100.0
+		regenAttributeCap = 2.0
+		#The most the place and the attribute together can multiply a player's regen by. 4.0: Hell (x2.0) with capped gear (x2.0) refills empty to full in 2 min 30 s.
+		# Default: 4.0
+		# Range: 1.0 ~ 100.0
+		totalCap = 4.0
+		#How often, in ticks, each player's place is read again (staggered between players). A login, respawn or dimension change reads it at once.
+		# Default: 20
+		# Range: 1 ~ 1200
+		refreshTicks = 20
+		#The minimap's ambient regen row shows rates rounded to this step, and the server tells a client again only when a rounded rate changes.
+		# Default: 0.05
+		# Range: 0.01 ~ 1.0
+		hudStep = 0.05
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.

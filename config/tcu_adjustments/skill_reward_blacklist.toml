@@ -5,6 +5,8 @@ blacklisted_skills = [
     "tcu_adjustments:spawn_manas",
     "tcu_adjustments:arena_manas",
     "tcu_adjustments:manas_contract",
+    "tcu_adjustments:sanctum_summons",
+    "tcu_adjustments:walpurgis_gate",
     "mysticism:restricted",
     "mysticism:fourth_wall",
     "nightmareutils:sentient",
