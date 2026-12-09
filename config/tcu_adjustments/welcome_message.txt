@@ -4,9 +4,10 @@
 #   {days_joined} days since they first joined, {race} current race, {prestige} prestige count,
 #   {rank} leaderboard place (#3 of 12, '(hidden)' after /tcu leaderboard hide, Unranked without a race),
 #   {daily_reward} Ready to claim / Claimed today, {quest_claims} quests with rewards waiting to be claimed,
-#   {contract} contracted Manas (None), {affection} her Affection (e.g. 42%). Unknown {names} stay as typed.
+#   {contract} contracted Manas (None), {affection} her Affection (e.g. 42%),
+#   {pack_version} the pack version (e.g. 1.0.2; empty if unreadable). Unknown {names} stay as typed.
 &6&m                                                  
-  &e&lWelcome to Tensura Cross Ultima, &f&l{player}&e&l!
+  &e&lWelcome to Tensura Cross Ultima &7v{pack_version}&e&l, &f&l{player}&e&l!
   &7Race &b{race}  &8|  &7Prestige &d{prestige}  &8|  &7Rank &e{rank}
   &7Time played &a{playtime}  &8|  &7Days since you arrived &a{days_joined}
   &7Daily Reward &e{daily_reward}  &8|  &7Quest rewards waiting &e{quest_claims}

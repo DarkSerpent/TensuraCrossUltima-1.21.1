@@ -481,7 +481,8 @@
 	quest.04DE950291551F74.quest_desc: ["The Band of Aura generates mana for compatible trinkets while worn. It is an alternative to carrying a charged Band of Mana."]
 	quest.04DE950291551F74.title: "Band of Aura"
 	quest.04E11099363256BE.quest_desc: [
-		"It forges the &eCutlass&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eCutlass&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Cutlass has no Crafting Table recipe. A Netherite one is a Diamond Cutlass upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -992,7 +993,8 @@
 	]
 	quest.0983787012437700.quest_subtitle: "Catch More"
 	quest.09F9976ED13D1600.quest_desc: [
-		"It forges the &eWarglaive&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eWarglaive&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Warglaive has no Crafting Table recipe. A Netherite one is a Diamond Warglaive upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -4484,7 +4486,7 @@
 	quest.19A435BCF2961DDB.quest_desc: [
 		"A Dwarf Weaponsmith of the fourth level may sell it for 1 Gold Coin."
 		"A 20% chance in the chests of village smithies."
-		"&8It also forges the Claymore in Tensura's materials.&r"
+		"&8It also forges the Claymore, in Iron, Gold and Diamond and in Tensura's seven materials. A Claymore has no Crafting Table recipe.&r"
 		""
 		"&8Right-click the schematic to learn it. Its recipes then appear at the Smithing Bench.&r"
 	]
@@ -6425,7 +6427,8 @@
 	]
 	quest.2664956DBB3E5A1E.quest_subtitle: "Refined in spirit to a saint's degree"
 	quest.26B0CC74D036BC11.quest_desc: [
-		"It forges the &eGlaive&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eGlaive&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Glaive has no Crafting Table recipe. A Netherite one is a Diamond Glaive upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -7574,7 +7577,8 @@
 	quest.3013102F588F3BB7.quest_subtitle: "A &6Clockwork Bearing&r lets you create your own custom functional clock"
 	quest.3013102F588F3BB7.title: "Obtain Clockwork Bearing"
 	quest.3027400098B7237E.quest_desc: [
-		"It forges the &eChakram&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eChakram&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Chakram has no Crafting Table recipe. A Netherite one is a Diamond Chakram upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -8439,7 +8443,7 @@
 	quest.376A521FBEE60056.quest_desc: [
 		"A Dwarf Weaponsmith of the fourth level may sell it for 1 Gold Coin."
 		"It also lies in the chests of Dwarf smithies and, at 20%, of village smithies."
-		"&8It also forges the Broadblade in Tensura's materials.&r"
+		"&8It also forges the Broadblade, in Iron, Gold and Diamond and in Tensura's seven materials. A Broadblade has no Crafting Table recipe.&r"
 		""
 		"&8Right-click the schematic to learn it. Its recipes then appear at the Smithing Bench.&r"
 	]
@@ -8587,7 +8591,8 @@
 	]
 	quest.38BE2F3E7F5B1C5F.quest_subtitle: "Steady the portal and reopen the way home."
 	quest.38C1B84ABB8531BE.quest_desc: [
-		"It forges the &eTwinblade&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eTwinblade&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Twinblade has no Crafting Table recipe. A Netherite one is a Diamond Twinblade upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -8599,7 +8604,8 @@
 	quest.38C1B84ABB8531BE.quest_subtitle: "Where to find it."
 	quest.38C6CA73A1BFB0CF.title: "&eCandy Cane Pickaxe"
 	quest.38E15EEB061B2B90.quest_desc: [
-		"It forges the &eRapier&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eRapier&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Rapier has no Crafting Table recipe. A Netherite one is a Diamond Rapier upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -10737,7 +10743,7 @@
 	quest.4A73E90DD49AEA1B.quest_desc: [
 		"It lies in the smithy, throne and storage chests of Lizardman villages, and rarely in the tents of Orc villages."
 		"A master Lizardman trader may sell it for 1 Gold Coin."
-		"&8It also forges the Pike in Tensura's materials.&r"
+		"&8It also forges the Pike, in Iron, Gold and Diamond and in Tensura's seven materials. A Pike has no Crafting Table recipe.&r"
 		""
 		"&8Right-click the schematic to learn it. Its recipes then appear at the Smithing Bench.&r"
 	]
@@ -12430,7 +12436,8 @@
 	]
 	quest.4E2453D9C2E3FBD5.quest_subtitle: "A young dragon of stealth and shadow"
 	quest.4E2C8CD5A90579DF.quest_desc: [
-		"It forges the &eGreathammer&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eGreathammer&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Greathammer has no Crafting Table recipe. A Netherite one is a Diamond Greathammer upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -13700,7 +13707,8 @@
 	quest.57148A7A115AD70E.quest_subtitle: "Rituals are an important part of this mod."
 	quest.57148A7A115AD70E.title: "Preparing the Ritual"
 	quest.572725E8054A720A.quest_desc: [
-		"It forges the &eGreataxe&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eGreataxe&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Greataxe has no Crafting Table recipe. A Netherite one is a Diamond Greataxe upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -14719,13 +14727,13 @@
 	]
 	quest.5E0681E7364ADBA3.quest_subtitle: "Sainthood from humble roots"
 	quest.5E173415DC087BC4.quest_desc: [
-		"The &eSmithing Bench&r forges Tensura's weapons, armour and tools."
+		"The &eSmithing Bench&r forges Tensura's weapons, armour and tools, and Simply Swords' weapons."
 		"&8Recipe: 2 Paper, a Crafting Table, a Smithing Table and 2 Planks.&r"
 		""
 		"&e&lSchematics&r"
 		"At first it offers very little, because most recipes need a &eschematic&r that you have learned. Schematics come from:"
 		"- &eAdvancements.&r The first time you pick up a new material, such as Monster Leather, a Giant Ant Carapace or a Low Magisteel Ingot."
-		"- Chests in goblin, lizardman, orc and dwarf settlements."
+		"- Chests in goblin, lizardman, orc and dwarf settlements, and in villages and dungeons."
 		"- Dwarf traders, and a few bosses."
 		""
 		"&4&lLearn a schematic as soon as you get it.&r Right-click it and it is yours for good. An advancement pays out only once, so do not lose the scroll first."
@@ -16644,7 +16652,8 @@
 	]
 	quest.6F18C223B7806089.quest_subtitle: "A Tiefling of the chthonic branch"
 	quest.6F52C7EAAD66654E.quest_desc: [
-		"It forges the &eHalberd&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eHalberd&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Halberd has no Crafting Table recipe. A Netherite one is a Diamond Halberd upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."
@@ -16668,7 +16677,8 @@
 	]
 	quest.6F93F58EA9E14874.quest_subtitle: "Float Down Gently"
 	quest.70340C31ABAF61AE.quest_desc: [
-		"It forges the &eSai&r in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"It forges the &eSai&r in Iron, Gold and Diamond and in Tensura's seven materials, from Low Magisteel to Hihi'Irokane. Each recipe also needs that material's Gear Schematic."
+		"&8A Sai has no Crafting Table recipe. A Netherite one is a Diamond Sai upgraded at the Smithing Table.&r"
 		""
 		"It is one of ten weapon schematics that share the same chests:"
 		"- &e20%&r in the chests of Dwarf smithies, pillager outposts and village smithies."

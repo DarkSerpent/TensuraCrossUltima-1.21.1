@@ -1298,7 +1298,7 @@
 		enabled = true
 
 	[modules.simplySwordsTensuraTiers]
-		#Replace Simply Swords' Runic weapons with Tensura material tiers: 13 of its 15 weapon types (all but Katana and Scythe, which Tensura has its own of) in Low, High and Pure Magisteel, Mithril, Orichalcum, Adamantite and Hihi'irokane. Enables their Smithing Bench and Kiln recipes and their EP evolutions (Netherite evolves into Low Magisteel; needs modules.epEvolution), and removes the Runic weapon recipes. When false the new weapons stay registered but cannot be obtained, and Runic weapons work as before. Needs a restart.
+		#Replace Simply Swords' Runic weapons with Tensura material tiers: 13 of its 15 weapon types (all but Katana and Scythe, which Tensura has its own of) in Low, High and Pure Magisteel, Mithril, Orichalcum, Adamantite and Hihi'irokane. Enables their Smithing Bench and Kiln recipes and their EP evolutions (Netherite evolves into Low Magisteel; needs modules.epEvolution), and removes the Runic weapon recipes. Simply Swords' own Iron, Gold and Diamond weapons are made as Tensura's are: their Crafting Table recipes are removed, and each has a Smithing Bench recipe of the same cost that needs Tensura's gear schematic of the material and the weapon type's schematic (Netherite stays the Smithing Table upgrade of Diamond). When false the new weapons stay registered but cannot be obtained, and Runic weapons and Simply Swords' crafting recipes work as before. Needs a restart.
 		enabled = true
 		#Turn every existing Runic weapon into the Low Magisteel weapon of the same type, keeping its enchantments, name, damage and EP. Checked when a player logs in, opens a container or picks an item up, about once a second in player inventories, and for dropped items.
 		convertRunicWeapons = true
@@ -1738,16 +1738,8 @@
 		# Default: 300
 		# Range: 0 ~ 86400
 		spawnSkillCooldownSeconds = 300
-		#Show the strongest-player leaderboard in Center of the World: prestige count first, then total EP, offline players included. Right-click it to read your own rank.
+		#Show the strongest-player leaderboard in Center of the World: prestige count first, then total EP, offline players included. The board shows the top ten, each with their face and chosen name; right-click it to read your own rank.
 		leaderboard = true
-		#Seconds each leaderboard page (ten ranks) is shown before the next one.
-		# Default: 10
-		# Range: 2 ~ 600
-		leaderboardPageSeconds = 10
-		#Most pages the leaderboard cycles through. Players ranked below the last page still get their rank by right-clicking the board.
-		# Default: 10
-		# Range: 1 ~ 100
-		leaderboardMaxPages = 10
 		#Work out which skills are combat or destructive from their code when the server starts (skills that deal damage, cause explosions, change blocks or create projectiles), and block those outside the arena.
 		classifySkillsByCode = true
 		#When a skill that was not blocked tries something the dimension refuses (damage, a harmful effect on someone else, a block change, an explosion, a projectile), block that skill outside the arena from then on. The list is saved with the world.
