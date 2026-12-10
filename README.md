@@ -12,7 +12,14 @@
   <img src="https://i.imgur.com/6KUPE74.png" alt="Over 2,400 Quests: 81 chapters: the Main Story, 56 Path of Evolution chapters for your race, and a Post Game." width="796"><br>
   <img src="https://i.imgur.com/j2aRH7C.png" alt="Luck With a Safety Net: Spirit contracts have duplicate protection and pity, so stronger spirits are not locked behind hours of RNG grinding." width="796"><br>
   <img src="https://i.imgur.com/VthJcta.png" alt="A Polished Tensura: Targeted skill fixes, Tensura Nightmares fully integrated, and hundreds of new skill icons." width="796"><br>
-  <img src="https://i.imgur.com/v5ygXeh.png" alt="Built for Friends: Your own quest progress, server world pre-generation, and catch-up for new players: no one advances in lockstep." width="796">
+  <img src="https://i.imgur.com/v5ygXeh.png" alt="Built for Friends: Your own quest progress, server world pre-generation, and catch-up for new players: no one advances in lockstep." width="796"><br>
+  <img src="https://i.imgur.com/tFvxKvw.png" alt="Three Banners, Two Councils: Join the Holy Faction, the Majin or Chaos, earn Renown, and win a seat among the Heroes or the Demon Lords." width="796"><br>
+  <img src="https://i.imgur.com/jVt1Qbx.png" alt="Found a Nation: Build a city that grows into a nation: claim land, grant charters from your faction's council, and go to war." width="796"><br>
+  <img src="https://i.imgur.com/kux0FbL.png" alt="Affection Raising: Form a Contract with a Manas companion, raise her Affection and Bond as you adventure together, and hear her speak in her own voice." width="796"><br>
+  <img src="https://i.imgur.com/STrBWb7.png" alt="Simply Swords Integration: Simply Swords' weapons are woven into Tensura: real tiers, forging schematics, and gear that grows with you." width="796"><br>
+  <img src="https://i.imgur.com/jDa50EQ.png" alt="Built in 3D: Custom 3D models for races, weapons and creatures bring the Cardinal World's look to life." width="796"><br>
+  <img src="https://i.imgur.com/fWmMPwl.png" alt="Obtainable Titles: Earn titles from achievements, monster hunting, your race and more, and show them off in chat and above your name." width="796"><br>
+  <img src="https://i.imgur.com/5Xz9MSw.png" alt="Bug Fixes: Hundreds of fixes across Tensura and its addons, covering crashes, missing textures, and broken mechanics." width="796">
 </p>
 
 <p>
