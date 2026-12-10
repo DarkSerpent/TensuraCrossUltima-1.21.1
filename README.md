@@ -19,6 +19,11 @@
   <img src="https://i.imgur.com/STrBWb7.png" alt="Simply Swords Integration: Simply Swords' weapons are woven into Tensura: real tiers, forging schematics, and gear that grows with you." width="796"><br>
   <img src="https://i.imgur.com/jDa50EQ.png" alt="Built in 3D: Custom 3D models for races, weapons and creatures bring the Cardinal World's look to life." width="796"><br>
   <img src="https://i.imgur.com/fWmMPwl.png" alt="Obtainable Titles: Earn titles from achievements, monster hunting, your race and more, and show them off in chat and above your name." width="796"><br>
+  <img src="https://i.imgur.com/VfKaS1l.png" alt="Timed Gateways: Gateways open at random across the world, announced in chat by Arena Manas: race there, clear the waves, and claim the rewards." width="796"><br>
+  <img src="https://i.imgur.com/d4tlOXL.png" alt="Center of the World: A shared hub where every player arrives: trade at the Auction House, settle scores in the Arena, and meet the Manas who run it all." width="796"><br>
+  <img src="https://i.imgur.com/a55tJ30.png" alt="Taunting Brat: Spawn Manas has hundreds of voiced lines: she greets you, mocks your deaths, snaps back when you hit her, and has...grievances with Buckets of Milk." width="796"><br>
+  <img src="https://i.imgur.com/n2A8JkY.png" alt="Hardcore Mode: Choose Hardcore on the race screen and wear a skull beside your name: one death wipes your character and bars you from the server for a while." width="796"><br>
+  <img src="https://i.imgur.com/yqD60FB.png" alt="Restyled GUIs: Status, Skills, Evolution, the Auction House, Factions and more, rebuilt as hand-drawn pixel-art screens made for this pack." width="796"><br>
   <img src="https://i.imgur.com/5Xz9MSw.png" alt="Bug Fixes: Hundreds of fixes across Tensura and its addons, covering crashes, missing textures, and broken mechanics." width="796">
 </p>
 
