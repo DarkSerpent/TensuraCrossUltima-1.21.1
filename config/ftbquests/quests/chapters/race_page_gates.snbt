@@ -6,7 +6,7 @@
 	filename: "race_page_gates"
 	group: "5B307D448551FC61"
 	id: "46B5B48D3C10222A"
-	order_index: 57
+	order_index: 58
 	quest_links: [ ]
 	quests: [
 		{
@@ -9610,6 +9610,87 @@
 				}
 			]
 			x: 0.0d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			id: "6472E63F0B9763FA"
+			invisible: true
+			tasks: [
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "62F709E1D1683688"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "elitetensura:lesser_saiyan"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "3C642BACF3F77F1D"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "elitetensura:medium_saiyan"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "1FBD265594A5ED44"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "elitetensura:high_saiyan"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "2CE1B6FC89E8AB88"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "elitetensura:divine_saiyan"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+			]
+			x: 1.5d
 			y: 7.5d
 		}
 	]

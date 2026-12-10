@@ -878,6 +878,42 @@
 		enableSkyEnjoyerIcon = true
 		#Replace the Divine Protection of Time icon from Tensura Nightmares (trnightmare:time_blessing).
 		enableTimeBlessingIcon = true
+		#Replace the Gift icon from Tensura Nightmares (trnightmare:gift).
+		enableGiftIcon = true
+		#Replace the Light Blessing icon from Tensura Nightmares (trnightmare:light_blessing).
+		enableLightBlessingIcon = true
+		#Replace the Holy Blessing icon from Tensura Nightmares (trnightmare:holy_blessing).
+		enableHolyBlessingIcon = true
+		#Replace the Divine Protection of Judgement icon from Tensura Nightmares (trnightmare:judgement_blessing).
+		enableJudgementBlessingIcon = true
+		#Replace the Critical Blessing icon from Tensura Nightmares (trnightmare:critical_blessing).
+		enableCriticalBlessingIcon = true
+		#Replace the Dark Blessing icon from Tensura Nightmares (trnightmare:dark_blessing).
+		enableDarkBlessingIcon = true
+		#Replace the Divine Protection of Gathering Spirits icon from Tensura Nightmares (trnightmare:gathering_spirits_blessing).
+		enableGatheringSpiritsBlessingIcon = true
+		#Replace the Earth Blessing icon from Tensura Nightmares (trnightmare:earth_blessing).
+		enableEarthBlessingIcon = true
+		#Replace the Divine Protection of Sandplay icon from Tensura Nightmares (trnightmare:sandplay_blessing).
+		enableSandplayBlessingIcon = true
+		#Replace the Fire Blessing icon from Tensura Nightmares (trnightmare:fire_blessing).
+		enableFireBlessingIcon = true
+		#Replace the Divine Protection of Shedding Blood icon from Tensura Nightmares (trnightmare:shedding_blood_blessing).
+		enableSheddingBloodBlessingIcon = true
+		#Replace the Water Blessing icon from Tensura Nightmares (trnightmare:water_blessing).
+		enableWaterBlessingIcon = true
+		#Replace the Divine Protection of Lakes icon from Tensura Nightmares (trnightmare:lakes_blessing).
+		enableLakesBlessingIcon = true
+		#Replace the Wind Blessing icon from Tensura Nightmares (trnightmare:wind_blessing).
+		enableWindBlessingIcon = true
+		#Replace the Divine Protection of Unarmed Combat icon from Tensura Nightmares (trnightmare:unarmed_combat_blessing).
+		enableUnarmedCombatBlessingIcon = true
+		#Replace the Durability icon from Tensura Nightmares (trnightmare:durability).
+		enableDurabilityBlessingIcon = true
+		#Replace the Fortitude Blessing icon from Tensura Nightmares (trnightmare:fortitude_blessing).
+		enableFortitudeBlessingIcon = true
+		#Replace the Hero Banner Blessing icon from Tensura Nightmares (trnightmare:hero_banner_blessing).
+		enableHeroBannerBlessingIcon = true
 		#Replace the Void Gate icon from Tensura Nightmares (trnightmare:void_gate).
 		enableVoidGateIcon = true
 		#Replace the Ice Make: Cannon icon from Tensura Nightmares (trnightmare:ice_make_cannon).
@@ -1516,7 +1552,7 @@
 	[modules.afkTracking]
 		#Broadcast when players become or stop being AFK and mark AFK players in the player list.
 		enabled = true
-		#Minutes without movement or activity before a player is marked AFK.
+		#Minutes without movement or activity before a player is marked AFK. A player can turn the automatic mark off for themselves with /tcu afk auto off; rewards that refuse idle players (Contract Affection, Faction Renown, Soul Eater) still use this timer.
 		# Default: 3
 		# Range: 1 ~ 1440
 		idleMinutes = 3
@@ -2072,6 +2108,8 @@
 		ego = true
 		#Show TCU's Nation Records and Nation Hall in place of Tensura Nightmares' Nation Book and the panels of its nation blocks. They send the same actions to the server as Nightmares' screens. Read by each client; false brings back Nightmares' own screens.
 		nation = true
+		#Show TCU's Blessing Loadout in place of Tensura Nightmares' Blessing Loadout screen (Gift, Astraea and Zehirete: create, equip and unequip Divine Protections). It sends the same actions to the server as Nightmares' screen. Read by each client; false brings back Nightmares' own screen.
+		giftLoadout = true
 
 	[modules.voidSerpentSummon]
 		#Minutes between Void Serpent summons, for the whole world (not per player, so friends or alts cannot chain summons). It starts when Tensura Nightmares' Space Elemental Shard ritual begins, or when a Void Dragon Core summons the Serpent; while it runs, a shard on the ritual's bedrock or a charged Void Dragon Core is refused before anything is used, with the time left. Operator commands and spawn eggs stay free. Kept in the overworld's saved data, in game time. 0 turns it off.

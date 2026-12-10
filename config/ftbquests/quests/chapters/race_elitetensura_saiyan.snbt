@@ -1,0 +1,211 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "race_elitetensura_saiyan"
+	group: "5B307D448551FC61"
+	id: "63CDFAD5DD7E0410"
+	order_index: 57
+	quest_links: [ ]
+	quests: [
+		{
+			id: "680DE4AFC65AEA1D"
+			invisible: true
+			rewards: [{
+				id: "6CC227E96D129D54"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "7C4B17EC50B2013E"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "elitetensura:lesser_saiyan"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"680DE4AFC65AEA1D"
+				"6472E63F0B9763FA"
+			]
+			id: "7A3E0AF3891C6F95"
+			rewards: [{
+				id: "7C40A43784BE2BED"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "6AD3D392BD9A61FC"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "elitetensura:medium_saiyan"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: -1.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"7A3E0AF3891C6F95"
+				"680DE4AFC65AEA1D"
+			]
+			dependency_requirement: "one_completed"
+			id: "0B2C86A261BBE53A"
+			rewards: [{
+				id: "4979F00BF1BDD838"
+				table_id: 313187697425120324L
+				type: "random"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "4B7263ABB40AF19C"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "elitetensura:high_saiyan"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0B2C86A261BBE53A"]
+			id: "2496BCFBDEBCA4E2"
+			rewards: [{
+				count: 50
+				id: "55EDD3820163CABE"
+				item: {
+					count: 1
+					id: "tensura:gold_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				checkInterval: 60
+				exactMatch: false
+				id: "3C90163FAE473260"
+				nbt: {
+					ManasCoreStorage: {
+						manascore_registry_storage: [{
+							manascore_registry_storage_id: "manascore_race:race_storage"
+							race_key: {
+								race: "elitetensura:divine_saiyan"
+							}
+						}]
+					}
+				}
+				type: "playernbtftb:player_nbt"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6472E63F0B9763FA"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "1B53E79269D9FA0B"
+			shape: "circle"
+			tasks: [{
+				id: "6C6B99D90FEEC301"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6472E63F0B9763FA"]
+			id: "0E6FA942E7916DAB"
+			shape: "circle"
+			tasks: [
+				{
+					ability: "elitetensura:kaioken"
+					id: "73CF7C0B133B0FBD"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "elitetensura:kaioken"
+					id: "2E74634AD460F4AF"
+					status: "MASTERED"
+					type: "tensura_ftb:ability"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6472E63F0B9763FA"]
+			id: "115298CAE8BB7FBC"
+			shape: "circle"
+			tasks: [
+				{
+					ability: "tensura:thunder_lance"
+					id: "15F78435D14A793D"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "tensura:thunder_lance"
+					id: "76B2E69C017E87CC"
+					status: "MASTERED"
+					type: "tensura_ftb:ability"
+				}
+			]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"115298CAE8BB7FBC"
+				"6472E63F0B9763FA"
+			]
+			dependency_requirement: "one_completed"
+			id: "0836DDB0B3A85BE1"
+			shape: "circle"
+			tasks: [
+				{
+					ability: "elitetensura:kamehameha"
+					id: "0B7D5AFDC1CFEDEE"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "elitetensura:kamehameha"
+					id: "53CE8C7A91F6F028"
+					status: "MASTERED"
+					type: "tensura_ftb:ability"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+	]
+}
