@@ -73,12 +73,28 @@
 		daysBetweenGateways = 5
 		#Give one 30% chance per in-game day for an extra Gateway during each cooldown period.
 		chaosFactor = true
-		#The Gateways a random Gateway is drawn from, with equal odds. Only these can open naturally: the Gateways mod's own gates, Apotheosis' tiered gates and the Awakening Trials never roll unless listed here (the Awakening Trials and endless gates are refused even if listed). An id that does not resolve to a loaded normal Gateway is logged and skipped. Default: the 13 Tensura gates TCU ships.
-		gatewayPool = ["gateways:goblin_gateway", "gateways:slime_gateway", "gateways:dwarf_gateway", "gateways:dwarf_alliance_gateway", "gateways:orc_disaster_gateway", "gateways:otherworlder_gateway", "gateways:rimuru_ogre_fight_gateway", "gateways:hinata_gateway", "gateways:luminous_gateway", "gateways:carrion_gateway", "gateways:lizardman_raid_gateway", "gateways:falmuth_crusade_gateway", "gateways:charybdis_gateway"]
-		#Chance (0 to 1) that a completed random Gateway also drops one random plushie (loot table tcu_adjustments:gameplay/plushies). Gateways opened from a Gate Pearl and the Awakening Trials never drop one.
+		#The Gateways a random Gateway is drawn from. Each entry is a Gateway id, optionally followed by '=<weight>' (a whole number from 1 to 1000; no suffix means 1): an entry of weight 2 rolls twice as often as one of weight 1. A weight that is not a whole number from 1 to 1000 is logged and counts as 1. Only these can open naturally: the Gateways mod's own gates, Apotheosis' tiered gates and the Awakening Trials never roll unless listed here (the Awakening Trials and endless gates are refused even if listed). An id that does not resolve to a loaded normal Gateway is logged and skipped. Default: the 33 Tensura gates TCU ships, all at weight 1. Spawn Manas's Manas Trials offer a Trial for each gate listed here.
+		gatewayPool = ["gateways:goblin_gateway", "gateways:slime_gateway", "gateways:dwarf_gateway", "gateways:dwarf_alliance_gateway", "gateways:orc_disaster_gateway", "gateways:otherworlder_gateway", "gateways:rimuru_ogre_fight_gateway", "gateways:hinata_gateway", "gateways:luminous_gateway", "gateways:carrion_gateway", "gateways:lizardman_raid_gateway", "gateways:falmuth_crusade_gateway", "gateways:charybdis_gateway", "gateways:guild_exam_gateway", "gateways:direwolf_pack_gateway", "gateways:orc_foragers_gateway", "gateways:giant_ant_gateway", "gateways:trade_road_gateway", "gateways:sealed_cave_gateway", "gateways:ogre_vengeance_gateway", "gateways:old_battlefield_gateway", "gateways:hive_gateway", "gateways:marionette_gateway", "gateways:magic_armor_gateway", "gateways:frost_gateway", "gateways:jura_stampede_gateway", "gateways:botched_summoning_gateway", "gateways:taratect_brood_gateway", "gateways:labyrinth_floor_40_gateway", "gateways:spirit_trial_gateway", "gateways:adalmann_gate_gateway", "gateways:tenma_war_gateway", "gateways:labyrinth_nightmare_gateway"]
+		#Chance (0 to 1) that a completed random Gateway also drops one random plushie (loot table tcu_adjustments:gameplay/plushies), for a Gateway that is none of the tiered Tensura gates (a gate added to the pool that has no Manas Trial). The Tensura gates use the four chances by tier below. Gateways opened from a Gate Pearl, the Manas Trials and the Awakening Trials never drop one.
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
 		plushieChance = 0.1
+		#Plushie chance (0 to 1) of a completed random Rising Gateway.
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		plushieChanceRising = 0.05
+		#Plushie chance (0 to 1) of a completed random Veteran Gateway.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		plushieChanceVeteran = 0.1
+		#Plushie chance (0 to 1) of a completed random Elite Gateway.
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		plushieChanceElite = 0.15
+		#Plushie chance (0 to 1) of a completed random Calamity Gateway.
+		# Default: 0.2
+		# Range: 0.0 ~ 1.0
+		plushieChanceCalamity = 0.2
 
 	[modules.tcuPrestigeChanges]
 		#Limit learned Ultimate Skills by the configured number of slots for each Soul Grade; blocked skill-book uses are not consumed and blocked FTB Quest command rewards remain unclaimed.
@@ -1990,6 +2006,52 @@
 		# Default: 5
 		# Range: 1 ~ 600
 		chaosSpadesMaxHoldSeconds = 5
+		#Marshals: Shadow Necromancer and Shadow Monarch may raise a boss whose type is in the entity tag tcu_adjustments:arise_marshals (the pack: Tensura Nightmares' Lucius, Raymond, Glenda and Arios) as a Marshal. Never the Ender Dragon, the Wither, Tensura's hero bosses or an Apotheosis invader, whatever the tag says, nor a creature from a spawner, trial spawner, spawn egg, dispenser or command, a Gateway wave creature, somebody's shadow or subordinate, or a death in Center of the World. Every other boss leaves no soul flame. A Marshal's soul is never absorbed. false = no boss leaves a soul flame (pack 1.0.2's rule).
+		marshalsEnabled = true
+		#The strongest boss soul, in max EP, a Shadow Necromancer can raise as a Marshal. A stronger one leaves no flame. 400,000 = Demon Marionette's unmastered limit, which leaves Arios (450,000) to the Shadow Monarch.
+		# Default: 400000.0
+		# Range: 0.0 ~ 1.0E12
+		marshalEpCeilingNecromancer = 400000.0
+		#The strongest boss soul, in max EP, a Shadow Monarch can raise as a Marshal (Demon Marionette's mastered limit).
+		# Default: 800000.0
+		# Range: 0.0 ~ 1.0E12
+		marshalEpCeilingMonarch = 800000.0
+		#The caster must be the stronger one: their lasting max EP (skill and race bonuses count; gear, Kaioken and other timed boosts do not) must be at least the soul's max EP times this. A Marshal soul that fails it leaves no flame. The same rule holds for every soul Arise raises: an ordinary creature stronger than this keeps its flame, which can still be absorbed, but Arise refuses it without using an attempt or Magicules. 0 turns the rule off for both.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		marshalMinEpRatio = 1.0
+		#How many boss shadows a Shadow Necromancer may hold. Every boss shadow in the army counts, those raised before pack 1.0.2 and those of types outside the pool included; a player at or over the limit raises no new Marshal. Inside Ascension's army size, not on top of it.
+		# Default: 1
+		# Range: 0 ~ 50
+		marshalSlotsNecromancer = 1
+		#How many boss shadows a Shadow Monarch may hold, counted as for marshalSlotsNecromancer.
+		# Default: 3
+		# Range: 0 ~ 500
+		marshalSlotsMonarch = 3
+		#A player may hold only one shadow of each Marshal's creature type (no squad of three Arios).
+		marshalOnePerType = true
+		#Each Arise attempt on a Marshal's soul costs this share of the soul's max EP in Magicules (0.5 = half; Lucius 20,000, Glenda 75,000, Arios 225,000), in place of Ascension's ariseMp, and never less than ariseMp. The Magicules are read before anything is charged; a caster who cannot pay is refused, nothing is taken and no attempt is used.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		marshalCostFraction = 0.5
+		#Taken off Ascension's Arise chance for a Marshal's soul before its 5%-95% limits: ariseChance - this + 0.35 x log10(caster's lasting max EP / soul's EP), plus the Shadow Monarch's bonus.
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		marshalChancePenalty = 0.15
+		#Seconds a fallen boss shadow (a Marshal, or a boss raised before pack 1.0.2) takes to re-form, in place of Ascension's shadowReformSeconds. 600 = the length of an Arena duel, so a Marshal that falls in a duel is out of it.
+		# Default: 600
+		# Range: 0 ~ 86400
+		marshalReformSeconds = 600
+		#Whether Ascension shadows keep Tensura Nightmares' boss damage caps (config/nightmare/mechanic/damage_caps.toml). false = a shadow takes damage like an ordinary creature, capped only by the universal rule, so a Marshal dies as fast as a wild Otherworlder. Wild bosses keep their caps either way.
+		shadowsKeepBossDamageCaps = false
+		#Seconds before a shadow the player dismissed from the Shadow Army menu can be summoned again (the menu shows the wait, as for re-forming). Without it a hurt shadow came back at full health at once. Only the player's own dismiss counts; a shadow stored by a death, an unloaded chunk or TCU's own returns waits only as Ascension and marshalReformSeconds say. 0 turns it off.
+		# Default: 60
+		# Range: 0 ~ 86400
+		shadowDismissWaitSeconds = 60
+		#As shadowDismissWaitSeconds, for a boss shadow (a Marshal, or a boss raised before pack 1.0.2). Summoning a shadow that is out far away (beyond 8 blocks) to your side is not a dismiss: it adds no wait and the shadow keeps its health.
+		# Default: 300
+		# Range: 0 ~ 86400
+		marshalDismissWaitSeconds = 300
 
 	[modules.awakeningAltar]
 		#Every Ultimate Skill is awakened at Tensura Ascensions' Awakening Altar, where the player picks one of the Ultimates available to them. Each awakening costs one Ultimate Catalyst from the player's inventory, taken only once the Ultimate is learned (a cancelled awakening keeps it).
@@ -2461,7 +2523,7 @@
 		# Default: 48
 		# Range: 1 ~ 720
 		voteHours = 48
-		#Real hours after a Prestige in which a Hero cannot be named in a removal motion and a Demon Lord's seat cannot be taken by defeat.
+		#Real hours after a Prestige in which a Hero cannot be named in a removal motion and a Demon Lord's seat cannot be taken by defeat or challenged. Separate from Wavering (waverHours), which starts at the race pick.
 		# Default: 24
 		# Range: 0 ~ 720
 		prestigeGraceHours = 24
@@ -2487,8 +2549,6 @@
 		# Default: 7
 		# Range: 0 ~ 365
 		factionChangeProbationDays = 7
-		#true: Tensura's chance to turn Majin on a death (Magicule Poison, Haki fear) is skipped for a seat holder, so a Hero does not lose the seat to a dice roll. Players without a seat still flip.
-		refusePassiveMajinFlipForSeatHolders = true
 		#true: a seat holder who becomes another player's permanent subordinate (a Naming, a duel stake) gives up the seat.
 		subordinateGivesUpSeat = true
 		#A council member who cast no vote in this many full weeks (Thursday to Thursday, UTC) in which their council held at least absentMinVotes votes is Absent. An Absent Hero gets a removal vote opened automatically, or loses the seat at once while fewer than 3 Heroes are seated. One cast vote clears the mark. 0 = no Absent mark.
@@ -2513,17 +2573,39 @@
 		# Default: 60
 		# Range: 0 ~ 86400
 		hallSkillCooldownSeconds = 60
-		#A council member's alignment does not change into the other faction's until they confirm that they give up the seat: the change is stalled and they are asked in chat. After Confirm they have this many seconds to use the skill or item again (a stalled skill use gives its Magicules and Aura back). A change that nothing can repeat, such as an evolution's, waits for the answer and is applied by Confirm. 0 = no warning; the change goes through and the seat is lost.
+		#A council member's alignment does not change into the other faction's until they confirm that they give up the seat: the change is stalled and they are asked in chat. After Confirm they have this many seconds to use the skill or item again (a stalled skill use gives its Magicules and Aura back). A change that nothing can repeat, such as an evolution's, waits for the answer and is applied by Confirm. A confirmed change moves them to the other faction at once (no Wavering). A seat holder who already Wavers away is not asked again, and a race pick is never stalled (it Wavers). Also the time a namer has to Name a seat holder who agreed (seatHolderNamingConfirm). 0 = no warning; the change Wavers like anyone's.
 		# Default: 60
 		# Range: 0 ~ 3600
 		alignmentConfirmSeconds = 60
+		#Wavering: when a member's alignment starts to point to the other faction (Neutral counts as Holy), they stay in their own faction, with their seat, Renown and team, for up to this many real hours (offline time counts). If their alignment points home again in that time, nothing is lost; otherwise they then join the other faction (seat lost, renownLeavePercent taken, probation). /faction turn joins at once. A Wavering seat holder keeps the seat and may vote, but cannot propose, use the hall skill, take any other council action or be challenged. A confirmed seat prompt and an operator's alignment command move at once. 0 = off: every change moves the member at once.
+		# Default: 24
+		# Range: 0 ~ 720
+		waverHours = 24
+		#Each member has waverHours of Wavering per this many real days. The period starts with the first Wavering after the last period ran out; time in a Wavering that ended by return is used up; a move to the other faction refills it. A change with no Wavering time left moves the member at once.
+		# Default: 7
+		# Range: 1 ~ 365
+		waverPeriodDays = 7
+		#Minutes before a Wavering's end at which the member is reminded once in chat (they are also reminded at each login while Wavering). 0 = no reminder before the end.
+		# Default: 60
+		# Range: 0 ~ 1440
+		waverReminderMinutes = 60
+		#The Renown a move to the other faction costs, in percent of the lifetime Renown left behind, when the Wavering was another player's doing (a Naming by another player, a master's Harvest Festival gift or Marionette Heart, More Skills' kindred rite, Nightmares' Death Streak). At most once per involuntaryWaiverDays; a second such move inside it pays renownLeavePercent. The probation applies either way. Set it to renownLeavePercent to switch the waiver off.
+		# Default: 0
+		# Range: 0 ~ 100
+		renownLeavePercentInvoluntary = 0
+		#Real days between two moves that pay renownLeavePercentInvoluntary instead of renownLeavePercent.
+		# Default: 30
+		# Range: 0 ~ 365
+		involuntaryWaiverDays = 30
+		#true: another player's Naming of a seat holder (which makes them a subordinate and, with subordinateGivesUpSeat, costs the seat) is refused until the seat holder confirms in chat; nothing is spent on the refused attempt. After Confirm the namer has alignmentConfirmSeconds (60 if that is 0) to Name them.
+		seatHolderNamingConfirm = true
 		#Renown: the most Renown one member earns in a day (the pack's daily clock, midnight UTC) from the daily sources: the Daily Reward, the daily Commission quest, Prestige and TR Beyond daily quests, bosses, Gateways, duels and kills. The weekly quests sit outside it. Renown is earned only by end-game members of the Holy or Majin Faction who have a race, also before the Faction Era; duels and kills pay only from the first council on.
 		# Default: 100
 		# Range: 0 ~ 100000
 		renownDailyCap = 100
 		#The lifetime Renown in a faction that ranks 1 to 5 need (Holy: Acolyte, Templar, Crusader, Paladin, Saint; Majin: Fiend, Named, High Majin, Calamity, Disaster). Five rising numbers starting at 0; any other list is ignored and the default used. Each rank's title is granted once and kept.
 		rankThresholds = [0, 300, 1200, 3500, 8000]
-		#Leaving the Holy or Majin Faction (an alignment change, /faction renounce, a race of the other faction) takes this percent of the lifetime Renown in the faction left, at once. The rest is kept for a return. This week's Renown starts again at 0 in the new faction.
+		#Leaving the Holy or Majin Faction takes this percent of the lifetime Renown in the faction left, when the move happens: at the end of a Wavering (waverHours), at /faction turn, at a confirmed seat prompt, or at /faction renounce. A move that was another player's doing costs renownLeavePercentInvoluntary instead, and an operator's alignment command costs nothing. The rest is kept for a return. This week's Renown starts again at 0 in the new faction.
 		# Default: 25
 		# Range: 0 ~ 100
 		renownLeavePercent = 25
@@ -2550,7 +2632,7 @@
 		#Renown for a completed Gateway by tier: rising, veteran, elite, calamity. Paid to players inside the gate's range at its completion who hurt one of its wave mobs. Four numbers; any other list is ignored and the default used.
 		renownGate = [5, 10, 20, 30]
 		#Which Gateway is which tier, as '<gateway id>=<rising|veteran|elite|calamity>'. A gate not listed gives no Renown.
-		renownGateTiers = ["gateways:goblin_gateway=rising", "gateways:slime_gateway=rising", "gateways:dwarf_gateway=veteran", "gateways:orc_disaster_gateway=veteran", "gateways:otherworlder_gateway=veteran", "gateways:rimuru_ogre_fight_gateway=veteran", "gateways:lizardman_raid_gateway=veteran", "gateways:dwarf_alliance_gateway=elite", "gateways:hinata_gateway=elite", "gateways:carrion_gateway=elite", "gateways:falmuth_crusade_gateway=elite", "gateways:luminous_gateway=calamity", "gateways:charybdis_gateway=calamity"]
+		renownGateTiers = ["gateways:goblin_gateway=rising", "gateways:slime_gateway=rising", "gateways:dwarf_gateway=veteran", "gateways:orc_disaster_gateway=veteran", "gateways:otherworlder_gateway=veteran", "gateways:rimuru_ogre_fight_gateway=veteran", "gateways:lizardman_raid_gateway=veteran", "gateways:dwarf_alliance_gateway=elite", "gateways:hinata_gateway=elite", "gateways:carrion_gateway=elite", "gateways:falmuth_crusade_gateway=elite", "gateways:luminous_gateway=calamity", "gateways:charybdis_gateway=calamity", "gateways:guild_exam_gateway=rising", "gateways:direwolf_pack_gateway=rising", "gateways:orc_foragers_gateway=rising", "gateways:giant_ant_gateway=rising", "gateways:trade_road_gateway=rising", "gateways:sealed_cave_gateway=rising", "gateways:ogre_vengeance_gateway=rising", "gateways:old_battlefield_gateway=rising", "gateways:hive_gateway=rising", "gateways:marionette_gateway=rising", "gateways:magic_armor_gateway=rising", "gateways:frost_gateway=rising", "gateways:jura_stampede_gateway=rising", "gateways:botched_summoning_gateway=rising", "gateways:taratect_brood_gateway=rising", "gateways:labyrinth_floor_40_gateway=rising", "gateways:spirit_trial_gateway=veteran", "gateways:adalmann_gate_gateway=veteran", "gateways:tenma_war_gateway=elite", "gateways:labyrinth_nightmare_gateway=calamity"]
 		#How many Gateways a day give a member Renown.
 		# Default: 3
 		# Range: 0 ~ 1000

@@ -881,5 +881,583 @@
 			x: 18.0d
 			y: 2.5d
 		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensura:textures/gui/reset_medals/mithril_reset_medal.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "057571CC3EF2D9A3"
+			rewards: [{
+				id: "1A06EB4E789883A8"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1C3A0BC167150D25"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["057571CC3EF2D9A3"]
+			icon: {
+				id: "minecraft:oak_sign"
+			}
+			id: "78F86A70CF5923C2"
+			rewards: [{
+				id: "63A2DA9EA7B4AB24"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "31CC79D3043D67E5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["057571CC3EF2D9A3"]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "6C963E34200A9A2C"
+			rewards: [{
+				id: "088783FD1D5E4933"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "24945E0904174B54"
+				type: "checkmark"
+			}]
+			x: 3.125d
+			y: 9.5d
+		}
+		{
+			dependencies: ["6C963E34200A9A2C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/faction/chaos.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2998A357E15ED3D3"
+			rewards: [{
+				id: "5C7E8AAD3798B95F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "60EF54972A69D0F5"
+				type: "checkmark"
+			}]
+			x: 3.125d
+			y: 11.75d
+		}
+		{
+			dependencies: ["6C963E34200A9A2C"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "0C5FD0A9D17B373D"
+			rewards: [{
+				id: "4F6E95F07B759EB9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "3B4BAD6039B49F14"
+				type: "checkmark"
+			}]
+			x: 3.125d
+			y: 7.25d
+		}
+		{
+			dependencies: ["2998A357E15ED3D3"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "3D126599A9F3AC20"
+			rewards: [{
+				id: "3CB1E2A725A14522"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "2E246A0B03566DC5"
+				type: "checkmark"
+			}]
+			x: 3.125d
+			y: 14.0d
+		}
+		{
+			dependencies: ["6C963E34200A9A2C"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "008A527B2569587B"
+			rewards: [{
+				id: "65D77EB1C64EF6BB"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "43348CDA505E7D8F"
+				type: "checkmark"
+			}]
+			x: 6.25d
+			y: 9.5d
+		}
+		{
+			dependencies: ["008A527B2569587B"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/gui/title_scroll.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2C50FD14284153D4"
+			rewards: [{
+				id: "7EB08E9F6F8B3AF5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "47A30B8F1433755D"
+				type: "checkmark"
+			}]
+			x: 6.25d
+			y: 7.25d
+		}
+		{
+			dependencies: ["008A527B2569587B"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "1C315185A632429C"
+			rewards: [{
+				id: "6BFC2620E36CEEC9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "7AFDBFCC63751A45"
+				type: "checkmark"
+			}]
+			x: 6.25d
+			y: 11.75d
+		}
+		{
+			dependencies: ["008A527B2569587B"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "3D79E0A54A42A77D"
+			rewards: [{
+				id: "33D0A5EED77B6DF5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "05E923DACC729A9A"
+				type: "checkmark"
+			}]
+			x: 9.375d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3D79E0A54A42A77D"]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "2A38AF4A71AE1F65"
+			rewards: [{
+				id: "44FE7848515C30E4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "7D31D958F26905B5"
+				type: "checkmark"
+			}]
+			x: 9.375d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3D79E0A54A42A77D"]
+			icon: {
+				id: "minecraft:lectern"
+			}
+			id: "15AEA96B179EF34A"
+			rewards: [{
+				id: "08128DBDC0089705"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "7CE8B49FAC771A5E"
+				type: "checkmark"
+			}]
+			x: 12.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["15AEA96B179EF34A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/faction/majin.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "131624E51F1F55AE"
+			rewards: [{
+				id: "41A2D649DF5DA430"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "52EC6130DF4D7663"
+				type: "checkmark"
+			}]
+			x: 12.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["131624E51F1F55AE"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "0F761C240D95856E"
+			rewards: [{
+				id: "2A7EF847A7F3D75A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "1F8936C9FF6EFC6B"
+				type: "checkmark"
+			}]
+			x: 12.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["15AEA96B179EF34A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/faction/holy.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "68686B03D87A0774"
+			rewards: [{
+				id: "6E9958F59879EBA7"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "7A43F302CA6C851E"
+				type: "checkmark"
+			}]
+			x: 12.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["15AEA96B179EF34A"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "5594C2ACAB13DDE8"
+			rewards: [{
+				id: "10F1E3A9DC600868"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "4CCBFC45834A575B"
+				type: "checkmark"
+			}]
+			x: 15.625d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5594C2ACAB13DDE8"]
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "0C772DE1BCE3A07F"
+			rewards: [{
+				id: "6CB521AE8174C764"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "287C0E123873F222"
+				type: "checkmark"
+			}]
+			x: 18.75d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0C772DE1BCE3A07F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/faction/walpurgis_gate.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1F13740D04C7EECE"
+			optional: true
+			rewards: [{
+				id: "195E5C78CB089A47"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				ability: "tcu_adjustments:walpurgis_gate"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/faction/walpurgis_gate.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "3046A27CF1B60D9B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 18.75d
+			y: 7.25d
+		}
+		{
+			dependencies: ["0C772DE1BCE3A07F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/faction/sanctum_summons.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4B8EE316EC3606A1"
+			optional: true
+			rewards: [{
+				id: "2D13243321B89F4E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				ability: "tcu_adjustments:sanctum_summons"
+				icon: {
+					components: {
+						"ftbquests:icon": "tensuracrossultima:textures/ftb/faction/sanctum_summons.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "3BF4530ABC850E80"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 18.75d
+			y: 11.75d
+		}
+		{
+			dependencies: ["0C772DE1BCE3A07F"]
+			icon: {
+				id: "minecraft:light_weighted_pressure_plate"
+			}
+			id: "48AD6AD855D5963F"
+			rewards: [{
+				id: "495FF1E816907135"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "0D98B4D842EBEF7E"
+				type: "checkmark"
+			}]
+			x: 21.875d
+			y: 9.5d
+		}
+		{
+			dependencies: ["48AD6AD855D5963F"]
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "4A900D2984DA13F3"
+			rewards: [{
+				id: "6A5733784C87C45E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "77790A72222E2C4A"
+				type: "checkmark"
+			}]
+			x: 21.875d
+			y: 7.25d
+		}
+		{
+			dependencies: ["48AD6AD855D5963F"]
+			icon: {
+				id: "tensura:gold_coin"
+			}
+			id: "62DAC199CA26FF54"
+			rewards: [{
+				id: "2823DB61DC9F9757"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "18D03C609EA18D8D"
+				type: "checkmark"
+			}]
+			x: 21.875d
+			y: 11.75d
+		}
+		{
+			dependencies: ["62DAC199CA26FF54"]
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "457CB5D31844183F"
+			rewards: [{
+				id: "27D674B919F34C58"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "61885D18648E2F8E"
+				type: "checkmark"
+			}]
+			x: 21.875d
+			y: 14.0d
+		}
+		{
+			dependencies: ["48AD6AD855D5963F"]
+			icon: {
+				id: "minecraft:globe_banner_pattern"
+			}
+			id: "160BCFF85BCB5200"
+			rewards: [{
+				id: "0304F9E239A80DC0"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "468ECCD33D1080BE"
+				type: "checkmark"
+			}]
+			x: 25.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["160BCFF85BCB5200"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5A4821F5BC4E9A94"
+			rewards: [{
+				id: "36A6108E1AFB29CC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "6729A40E22E978E4"
+				type: "checkmark"
+			}]
+			x: 25.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["5A4821F5BC4E9A94"]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "554424BB632E5451"
+			rewards: [{
+				id: "790321A8ECF2C4D6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "4126EA9995D46BC0"
+				type: "checkmark"
+			}]
+			x: 25.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["160BCFF85BCB5200"]
+			icon: {
+				id: "trnightmare:nation_book"
+			}
+			id: "6D7FD0F89F6AF330"
+			rewards: [{
+				id: "5BED44960CE8956C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "36DAB60A1813E068"
+				type: "checkmark"
+			}]
+			x: 25.0d
+			y: 11.75d
+		}
 	]
 }
