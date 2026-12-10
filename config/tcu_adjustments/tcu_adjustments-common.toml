@@ -71,7 +71,7 @@
 		# Default: 5
 		# Range: 1 ~ 3650
 		daysBetweenGateways = 5
-		#Give one 30% chance per in-game day for an extra Gateway during each cooldown period.
+		#Give one 30% chance per in-game day for an extra Gateway during each cooldown period. Arena Manas warns 10 seconds before it opens, as for the scheduled Gateway, and it never opens within 30 seconds of another event Gateway.
 		chaosFactor = true
 		#The Gateways a random Gateway is drawn from. Each entry is a Gateway id, optionally followed by '=<weight>' (a whole number from 1 to 1000; no suffix means 1): an entry of weight 2 rolls twice as often as one of weight 1. A weight that is not a whole number from 1 to 1000 is logged and counts as 1. Only these can open naturally: the Gateways mod's own gates, Apotheosis' tiered gates and the Awakening Trials never roll unless listed here (the Awakening Trials and endless gates are refused even if listed). An id that does not resolve to a loaded normal Gateway is logged and skipped. Default: the 33 Tensura gates TCU ships, all at weight 1. Spawn Manas's Manas Trials offer a Trial for each gate listed here.
 		gatewayPool = ["gateways:goblin_gateway", "gateways:slime_gateway", "gateways:dwarf_gateway", "gateways:dwarf_alliance_gateway", "gateways:orc_disaster_gateway", "gateways:otherworlder_gateway", "gateways:rimuru_ogre_fight_gateway", "gateways:hinata_gateway", "gateways:luminous_gateway", "gateways:carrion_gateway", "gateways:lizardman_raid_gateway", "gateways:falmuth_crusade_gateway", "gateways:charybdis_gateway", "gateways:guild_exam_gateway", "gateways:direwolf_pack_gateway", "gateways:orc_foragers_gateway", "gateways:giant_ant_gateway", "gateways:trade_road_gateway", "gateways:sealed_cave_gateway", "gateways:ogre_vengeance_gateway", "gateways:old_battlefield_gateway", "gateways:hive_gateway", "gateways:marionette_gateway", "gateways:magic_armor_gateway", "gateways:frost_gateway", "gateways:jura_stampede_gateway", "gateways:botched_summoning_gateway", "gateways:taratect_brood_gateway", "gateways:labyrinth_floor_40_gateway", "gateways:spirit_trial_gateway", "gateways:adalmann_gate_gateway", "gateways:tenma_war_gateway", "gateways:labyrinth_nightmare_gateway"]
@@ -1776,6 +1776,8 @@
 		noticeSeconds = 3
 		#Keep a player's hunger as it is in Center of the World outside the arena: food and saturation never go down there (no exhaustion, no drain, no starving) and nothing is added for free; eating still raises them. In the arena hunger works as usual.
 		freezeHungerAtSpawn = true
+		#Utility skills that work in Center of the World outside the arena although the automatic checks would block them: analysis and appraisal, refining, synthesis and crafting on the user's own items, the user's own storage. Write a skill ID for every mode of a skill ("tensura:great_sage"), or a skill ID, '#' and a mode number counted from 0 for one mode of a skill whose other modes fight ("tensura:predator#1"). The skill's passive tick, where refining and crafting progress, runs for both. The dimension still refuses any damage, block change, harmful effect, forced move or summon they attempt; the only thing they may do to someone else is copy a skill without taking it away (Analysis).
+		allowedUtilitySkills = ["tensura:analytical_appraisal", "tensura:analyze", "tensura:sage", "tensura:great_sage", "tensura:analyst", "tensura:mathematician", "tensura:creator", "tensura:magic_sense", "tensura:researcher", "tensura:godly_craftsman", "tensura:spatial_storage", "trevolved:void_storage", "trnightmare:amatsumara", "trnightmare:material_creation", "trnightmare:skill_storage", "mysticism:scholar", "tensura:predator#1", "tensura:predator#2", "tensura:gluttony#1", "tensura:gourmet#2", "tensura:starved#1", "tensura:degenerate#0", "trnightmare:raphael_knowledge#0", "trnightmare:raphael_knowledge#1", "trnightmare:raphael_knowledge#2", "trnightmare:wise_manas#0", "trnightmare:wise_manas#1", "trnightmare:wise_manas#2", "trnightmare:raphael_wisdom#0", "trnightmare:raphael_wisdom#1", "trnightmare:raphael_wisdom#2", "trnightmare:investigator#0", "trnightmare:faust#0", "trnightmare:nyarlathotep#0", "trnightmare:vanity#0", "trnightmare:vainglory#0", "trnightmare:yaoyorozu#3", "trnightmare:grimoire#0", "trnightmare:deal_maker#3", "trnightmare:devil_host#1", "trnightmare:pazuzu#3", "trnightmare:carnation#3", "trnightmare:beelzebub#1", "foxablazeultimate:raphael#0", "foxablazeultimate:raphael#1", "foxablazeultimate:raphael#2", "foxablazeultimate:raphael#3", "foxablazeultimate:ciel#0", "foxablazeultimate:ciel#1", "foxablazeultimate:ciel#2", "foxablazeultimate:ciel#3", "foxablazeultimate:beelzebuth#1", "trevolved:dragon_god_orsted#2", "trevolved:dragon_king#2", "tr_unique_monsters:appraisal_eye#0", "trarcane:investigator#0", "trarcane:milim_eye#0"]
 
 	[modules.bossRework]
 
@@ -2146,7 +2148,7 @@
 	[modules.eliteTensura]
 		#Elite Tensura's Kamehameha can be learned only by a player whose current race is a stage of the Saiyan line (Lesser, Medium, High or Divine Saiyan), by every path: the magic menu, Spellbinding, scrolls, study books, copies and gifts. Operator commands still grant it. A player who leaves the Saiyan line keeps a Kamehameha already learned. false leaves Elite Tensura's own requirement (50,000 EP and a mastered Thunder Lance) for every race.
 		kamehamehaSaiyanOnly = true
-		#Ki Flight: every stage of the Saiyan line (Lesser, Medium, High and Divine Saiyan) toggles flight on and off with the Race Ability key, as the pack's other flying races (Lesser Daemon, Lower Class Demon, Flügel) do: no cost, no cooldown, no time limit. It ends when the race stops being a Saiyan, and Tensura's resets, Magic Interference and a respawn end it as they end every race-key flight. false: the key does nothing for Saiyans, and Ki flight in use ends within a second.
+		#Ki Flight: every stage of the Saiyan line (Lesser, Medium, High and Divine Saiyan) toggles flight on and off with the Race Ability key, as the pack's other flying races (Lesser Daemon, Lower Class Demon, Flügel) do: no cost, no cooldown, no time limit. It ends when the race stops being a Saiyan, and Tensura's resets and Magic Interference end it as they end every race-key flight; a dimension change, a death and a relog keep it (see [modules.raceFlight]). false: the key does nothing for Saiyans, and Ki flight in use ends within a second.
 		saiyanKiFlight = true
 
 	[modules.manasContracts]
@@ -3039,6 +3041,8 @@
 		betterFletchingTables = true
 		#Enchantments Encore's scheduled work (arrow trails, Illumination light clean-up, the Red Moon sleep check every tick; Seeker every 10 ticks) runs in TCU's Java code, which does the same things without scanning every entity, or saving every player to NBT, every tick. false: TCU runs the mod's own functions instead (the same behaviour, at the old cost). Takes effect at once.
 		enchantmentsEncore = true
+		#Enchantments Expansion's per-tick work (Soulbound returns, Magnetic, Veinminer, Timber, Eternal, True Shot, Smelting and Double Hit; its nine tick functions) runs in TCU's Java code, which finds the same items, arrows and players without scanning every entity in every world each tick, and runs the mod's own functions on them. false: TCU runs the mod's own tick functions instead (the same behaviour, at the old cost). Takes effect at once.
+		enchantmentsExpansion = true
 
 	[modules.soulEater]
 		#Meister (trnightmare:meister). [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
@@ -3097,6 +3101,18 @@
 		formReach = 1.0
 		#Blade Arm damage as a share of the form damage, by the Weapon's stage 1..4 (1.0 at Death Scythe: it wields itself).
 		bladeArmShare = [0.6, 0.6, 0.6, 1.0]
+		#Extra entity reach, in blocks, of an unmastered Blade Arm.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		bladeArmReach = 0.5
+		#Extra entity reach, in blocks, of a mastered Blade Arm (the Weapon Form scythe's reach).
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		bladeArmReachMastered = 1.0
+		#Mastery points that master a Soul Eater race ability (Soul Force, Blade Arm, Weapon Form; Tensura's intrinsic-skill total). Soul Force gains one per strike that lands; Blade Arm one per landed hit with the blade and Weapon Form one (the Weapon's) per landed hit with the scythe, at most one a second; each times Tensura's mastery gain. Forgotten when the race leaves its line.
+		# Default: 100
+		# Range: 1 ~ 100000
+		abilityMasteryPoints = 100
 		#Soul Force damage at full charge by the Meister's stage 1..4 (ignores armour).
 		soulForceDamage = [8.0, 16.0, 30.0, 50.0]
 		#Ticks of holding the Race Ability key for a full Soul Force charge. A release does half the full damage, plus the other half times the charge share.
@@ -3107,10 +3123,18 @@
 		# Default: 60
 		# Range: 0 ~ 72000
 		soulForceCooldownTicks = 60
+		#Race Ability cooldown after a mastered Soul Force strike, in ticks (whole seconds, rounded up).
+		# Default: 40
+		# Range: 0 ~ 72000
+		soulForceCooldownTicksMastered = 40
 		#Soul Force cost, in percent of max Magicules.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		soulForceCostPercent = 1.0
+		#Mastered Soul Force cost, in percent of max Magicules.
+		# Default: 0.7
+		# Range: 0.0 ~ 100.0
+		soulForceCostPercentMastered = 0.7
 		#Soul Force reach in blocks along the look line.
 		# Default: 4.0
 		# Range: 1.0 ~ 32.0
@@ -3127,10 +3151,22 @@
 		# Default: 1200
 		# Range: 0 ~ 72000
 		resonanceCooldownTicks = 1200
+		#Soul Resonance cooldown in ticks when both partners have mastered it (the cooldown belongs to the pact).
+		# Default: 800
+		# Range: 0 ~ 72000
+		resonanceCooldownTicksMastered = 800
 		#Soul Resonance cost for each partner, in percent of max Magicules.
 		# Default: 5.0
 		# Range: 0.0 ~ 100.0
 		resonanceCostPercent = 5.0
+		#Soul Resonance cost, in percent of max Magicules, for a partner who has mastered it (each partner pays by their own mastery).
+		# Default: 3.5
+		# Range: 0.0 ~ 100.0
+		resonanceCostPercentMastered = 3.5
+		#Soul Resonance mastery points each partner gains per Resonance that starts (times Tensura's mastery gain; the skill masters at 100).
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		resonanceMasteryPerUse = 2.0
 		#Form damage multiplier while resonating, at Soul Sync rank 0.
 		# Default: 1.4
 		# Range: 1.0 ~ 100.0
@@ -3167,6 +3203,14 @@
 		# Default: 10.0
 		# Range: 0.0 ~ 100.0
 		witchHunterCostSolo = 10.0
+		#Partner Witch Hunter cost, in percent of max Magicules, for a partner who has mastered Witch Hunter (each partner pays by their own mastery).
+		# Default: 5.5
+		# Range: 0.0 ~ 100.0
+		witchHunterCostPartnerMastered = 5.5
+		#Mastered solo Witch Hunter cost, in percent of max Magicules.
+		# Default: 6.5
+		# Range: 0.0 ~ 100.0
+		witchHunterCostSoloMastered = 6.5
 		#Partner Witch Hunter cooldown in ticks.
 		# Default: 400
 		# Range: 0 ~ 72000
@@ -3175,6 +3219,18 @@
 		# Default: 600
 		# Range: 0 ~ 72000
 		witchHunterCooldownSolo = 600
+		#Partner Witch Hunter cooldown in ticks once the Meister has mastered it.
+		# Default: 260
+		# Range: 0 ~ 72000
+		witchHunterCooldownPartnerMastered = 260
+		#Mastered solo Witch Hunter cooldown in ticks.
+		# Default: 400
+		# Range: 0 ~ 72000
+		witchHunterCooldownSoloMastered = 400
+		#Witch Hunter mastery points per strike (times Tensura's mastery gain; the skill masters at 500, and a Death Meister needs it mastered).
+		# Default: 1.0
+		# Range: 0.0 ~ 500.0
+		witchHunterMasteryPerUse = 1.0
 		#Witch Hunter's reach in blocks.
 		# Default: 7.0
 		# Range: 1.0 ~ 64.0
@@ -3187,6 +3243,10 @@
 		# Default: 20.0
 		# Range: 0.0 ~ 100.0
 		formFeedbackPercent = 20.0
+		#Share, in percent, of the damage the Meister takes that also reaches the Weapon once the Weapon has mastered Weapon Form (never below 1 health).
+		# Default: 13.0
+		# Range: 0.0 ~ 100.0
+		formFeedbackPercentMastered = 13.0
 		#Share of a form kill's EP the Weapon gains, at Soul Sync rank 0 (through Tensura's own EP gain).
 		# Default: 0.4
 		# Range: 0.0 ~ 1.0
@@ -3211,6 +3271,10 @@
 		# Default: 60
 		# Range: 0 ~ 72000
 		formCooldownTicks = 60
+		#Ticks after Weapon Form ends before it can start again, once the Weapon has mastered Weapon Form.
+		# Default: 40
+		# Range: 0 ~ 72000
+		formCooldownTicksMastered = 40
 		#Real hours after leaving a Soul Pact before either player can form a new one.
 		# Default: 24
 		# Range: 0 ~ 8760
@@ -3337,10 +3401,18 @@
 		# Default: 0.3
 		# Range: 0.0 ~ 100.0
 		armamentDrainPercent = 0.3
+		#Mastered Spirit Armament drain, in percent of max EP per second.
+		# Default: 0.2
+		# Range: 0.0 ~ 100.0
+		armamentDrainPercentMastered = 0.2
 		#Spirit Armament switches off when current EP falls below this percent of max EP.
 		# Default: 5.0
 		# Range: 0.0 ~ 100.0
 		armamentFloorPercent = 5.0
+		#Mastery points that master Spirit Armament (Tensura's intrinsic-skill total): one per landed melee hit it strengthens, at most one a second, times Tensura's mastery gain. Forgotten when the race leaves the Mole Dwarf line.
+		# Default: 100
+		# Range: 1 ~ 100000
+		armamentMasteryPoints = 100
 		#Spirit Cannon base damage.
 		# Default: 30.0
 		# Range: 0.0 ~ 1000000.0
@@ -3357,10 +3429,18 @@
 		# Default: 3.0
 		# Range: 0.0 ~ 100.0
 		cannonCostPercent = 3.0
+		#Mastered Spirit Cannon cost in percent of max EP (Aura first).
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		cannonCostPercentMastered = 2.0
 		#Spirit Cannon cooldown in ticks.
 		# Default: 120
 		# Range: 0 ~ 72000
 		cannonCooldownTicks = 120
+		#Mastered Spirit Cannon cooldown in ticks.
+		# Default: 80
+		# Range: 0 ~ 72000
+		cannonCooldownTicksMastered = 80
 		#Ticks Spirit Cannon must be held before a release fires.
 		# Default: 20
 		# Range: 0 ~ 1200
@@ -3375,6 +3455,8 @@
 		cannonRange = 48.0
 		#Spirit Infusion: EP spent per point of gear EP, for Roni Dorauvuniru and Ocain.
 		infusionRatio = [10.0, 5.0]
+		#Mastered Spirit Infusion: EP spent per point of gear EP, for Roni Dorauvuniru and Ocain.
+		infusionRatioMastered = [7.0, 3.5]
 		#Spirit Infusion spends at most this percent of max EP per cast.
 		# Default: 20.0
 		# Range: 0.0 ~ 100.0
@@ -3383,6 +3465,14 @@
 		# Default: 6000
 		# Range: 0 ~ 720000
 		infusionCooldownTicks = 6000
+		#Mastered Spirit Infusion cooldown in ticks.
+		# Default: 4000
+		# Range: 0 ~ 720000
+		infusionCooldownTicksMastered = 4000
+		#Spirit Infusion mastery points per infusion (times Tensura's mastery gain; the skill masters at 500).
+		# Default: 10.0
+		# Range: 0.0 ~ 500.0
+		infusionMasteryPerUse = 10.0
 		#Spirit Infusion also repairs this percent of the item's max durability.
 		# Default: 25.0
 		# Range: 0.0 ~ 100.0
@@ -3415,10 +3505,22 @@
 		# Default: 15.0
 		# Range: 0.0 ~ 100.0
 		uberArcherCostPercent = 15.0
+		#Mastered Über Archer cost in percent of max EP (Aura first).
+		# Default: 10.0
+		# Range: 0.0 ~ 100.0
+		uberArcherCostPercentMastered = 10.0
 		#Über Archer cooldown in ticks.
 		# Default: 2400
 		# Range: 0 ~ 720000
 		uberArcherCooldownTicks = 2400
+		#Mastered Über Archer cooldown in ticks.
+		# Default: 1600
+		# Range: 0 ~ 720000
+		uberArcherCooldownTicksMastered = 1600
+		#Über Archer mastery points per bombardment (times Tensura's mastery gain; the skill masters at 500).
+		# Default: 5.0
+		# Range: 0.0 ~ 500.0
+		uberArcherMasteryPerUse = 5.0
 		#Über Archer: ticks between marking the point and the first shell.
 		# Default: 40
 		# Range: 0 ~ 1200
@@ -3431,6 +3533,14 @@
 		# Default: 64.0
 		# Range: 1.0 ~ 256.0
 		uberArcherRange = 64.0
+
+	[modules.nightmaresMobPerformance]
+		#Tensura Nightmares' mobs ask for a new path to their target every few ticks, or every tick (flying sentient bosses and angels, Dragon Bond clones, regrouping angels, breeding ogres), and a path for a giant (an Albion or a big Red Demon, about 20 blocks wide) costs tens of milliseconds. With this on they keep the path they are walking, as vanilla's melee mobs do, until the target has moved a quarter of the mob's width (at least 1 block), the path is 1 second old, or it ends: at least 4 ticks between new paths, plus 5 beyond 16 blocks and 10 beyond 32, plus 10 more for each path in a row that cannot reach the target (up to 30). A mob already standing where its last path to an unreachable target ended waits there until the target moves. Attacks, special moves and the mobs' own timers are unchanged. false asks for every path as Nightmares does.
+		enabled = true
+
+	[modules.raceFlight]
+		#Flight a race toggles with its Race Ability key (Lesser Daemon line, Lower Class Demon, Flügel and Ex Machina, Mysticism's angels, fallen, dragonoids, elementals and flying insects, the Nightmares dragons and fairies, Mortal Cultivation's flying realms, Ki Flight and the rest) stays on through a dimension change, a death and respawn and a relog, as long as the player still has a race whose key toggles flight. Vampire Bat Mode comes back after a death with the time it had left, and Demon Dragon flight is kept through a death. The key, Magic Interference, Tensura's resets and Prestige, a switch to creative or spectator and a change to a race without key flight still end it. false: those flights end at every respawn, login and game-mode switch, as before.
+		keepToggledFlight = true
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
