@@ -149,5 +149,45 @@
 			x: 0.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["19C3E78B8185EE77"]
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "0F693DF9669BCAEC"
+			shape: "circle"
+			tasks: [{
+				id: "05323E4A81505CBD"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19C3E78B8185EE77"]
+			icon: {
+				id: "tensura:smithing_bench"
+			}
+			id: "714A310FC8728CB7"
+			shape: "circle"
+			tasks: [{
+				id: "3FC081B234ADE8DE"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["19C3E78B8185EE77"]
+			id: "70AF446FCED1CDC7"
+			shape: "circle"
+			tasks: [{
+				id: "0F62063F3207CE07"
+				item: { count: 1, id: "tennogamenolife:mechanical_core" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
 	]
 }

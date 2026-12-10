@@ -31,34 +31,7 @@
 				}
 				type: "playernbtftb:player_nbt"
 			}]
-			x: -2.0d
-			y: 0.0d
-		}
-		{
-			id: "40829FC7883D0577"
-			invisible: true
-			rewards: [{
-				id: "4D6F71A3E8DE71D5"
-				table_id: 313187697425120324L
-				type: "random"
-			}]
-			tasks: [{
-				checkInterval: 60
-				exactMatch: false
-				id: "194D9E422DFC684A"
-				nbt: {
-					ManasCoreStorage: {
-						manascore_registry_storage: [{
-							manascore_registry_storage_id: "manascore_race:race_storage"
-							race_key: {
-								race: "trnightmare:soul_weapon"
-							}
-						}]
-					}
-				}
-				type: "playernbtftb:player_nbt"
-			}]
-			x: 1.75d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -88,37 +61,7 @@
 				}
 				type: "playernbtftb:player_nbt"
 			}]
-			x: -2.0d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"40829FC7883D0577"
-				"6B20ABCFD18FFF72"
-			]
-			id: "506F31694FE8266F"
-			rewards: [{
-				id: "5BE30EBDF86672AE"
-				table_id: 313187697425120324L
-				type: "random"
-			}]
-			tasks: [{
-				checkInterval: 60
-				exactMatch: false
-				id: "1A5182DFF51B4059"
-				nbt: {
-					ManasCoreStorage: {
-						manascore_registry_storage: [{
-							manascore_registry_storage_id: "manascore_race:race_storage"
-							race_key: {
-								race: "trnightmare:evolved_weapon"
-							}
-						}]
-					}
-				}
-				type: "playernbtftb:player_nbt"
-			}]
-			x: 1.75d
+			x: 0.0d
 			y: 1.5d
 		}
 		{
@@ -145,16 +88,11 @@
 				}
 				type: "playernbtftb:player_nbt"
 			}]
-			x: -1.25d
+			x: 0.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"21005251653EA572"
-				"506F31694FE8266F"
-				"141A47494D08E316"
-			]
-			dependency_requirement: "one_completed"
+			dependencies: ["141A47494D08E316"]
 			id: "42C4542DA1783CCD"
 			rewards: [{
 				count: 50
@@ -181,7 +119,103 @@
 				}
 				type: "playernbtftb:player_nbt"
 			}]
-			x: -2.0d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6B20ABCFD18FFF72"]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "30E4420B9D119270"
+			shape: "circle"
+			tasks: [{
+				id: "179396A97CAFE0DF"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B20ABCFD18FFF72"]
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "35ABFE5D6CDA9065"
+			shape: "circle"
+			tasks: [{
+				id: "67FDE58635656616"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35ABFE5D6CDA9065"]
+			icon: {
+				id: "tensura:high_magisteel_scythe"
+			}
+			id: "0338A3A7A6E1D67C"
+			shape: "circle"
+			tasks: [{
+				id: "416FC5E882477CE5"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0338A3A7A6E1D67C"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "4781407A4D0A825C"
+			shape: "circle"
+			tasks: [{
+				id: "53DB7EFA99F9EC42"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"30E4420B9D119270"
+				"4781407A4D0A825C"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "tensura:hihiirokane_scythe"
+			}
+			id: "328BD2232FBC71A7"
+			shape: "circle"
+			tasks: [
+				{
+					ability: "tcu_adjustments:witch_hunter"
+					id: "3BA93CC59159F722"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+				{
+					ability: "tcu_adjustments:witch_hunter"
+					id: "7EA556C3C3C425B3"
+					status: "MASTERED"
+					type: "tensura_ftb:ability"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6B20ABCFD18FFF72"]
+			id: "7425D791D82743C8"
+			shape: "circle"
+			tasks: [{
+				id: "53AA416E0ACA22A0"
+				item: { count: 1, id: "tcu_adjustments:witch_soul" }
+				type: "item"
+			}]
+			x: 2.0d
 			y: 4.5d
 		}
 	]

@@ -3034,6 +3034,404 @@
 		# Range: 0.01 ~ 1.0
 		hudStep = 0.05
 
+	[modules.datapackTickPerformance]
+		#Better Fletching Tables' per-tick work (its bft:tick function: the look-at-a-fletching-table check, the menu, the minecart looks) runs in TCU's Java code, which does the same things without scanning every entity in every world several times per player per tick. false: TCU runs the mod's own tick function instead (the same behaviour, at the old cost). Takes effect at once.
+		betterFletchingTables = true
+		#Enchantments Encore's scheduled work (arrow trails, Illumination light clean-up, the Red Moon sleep check every tick; Seeker every 10 ticks) runs in TCU's Java code, which does the same things without scanning every entity, or saving every player to NBT, every tick. false: TCU runs the mod's own functions instead (the same behaviour, at the old cost). Takes effect at once.
+		enchantmentsEncore = true
+
+	[modules.soulEater]
+		#Meister (trnightmare:meister). [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		meisterStats = [1500.0, 3000.0, 500.0, 1000.0, 10.0, 40.0, 0.5, 0.1, 0.01, 0.05, 0.0]
+		#Evolved Meister. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		evolvedMeisterStats = [50000.0, 50000.0, 30000.0, 30000.0, 100.0, 350.0, 1.5, 0.3, 0.02, 0.1, 0.0]
+		#Witch Hunter Meister. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		witchHunterMeisterStats = [200000.0, 200000.0, 150000.0, 150000.0, 500.0, 3000.0, 3.0, 0.5, 0.05, 0.2, 0.0]
+		#Death Meister. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		deathMeisterStats = [900000.0, 900000.0, 700000.0, 700000.0, 1000.0, 6500.0, 4.5, 0.8, 0.08, 0.3, 0.0]
+		#Soul Weapon (trnightmare:soul_weapon). [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		soulWeaponStats = [1000.0, 2000.0, 1000.0, 2000.0, 15.0, 50.0, 1.0, 0.0, 0.0, 0.1, 0.0]
+		#Evolved Weapon. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		evolvedWeaponStats = [40000.0, 40000.0, 40000.0, 40000.0, 120.0, 380.0, 2.0, 0.2, 0.01, 0.15, 0.0]
+		#Witch Hunter Weapon (tcu_adjustments:witch_hunter_weapon). [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		witchHunterWeaponStats = [175000.0, 175000.0, 175000.0, 175000.0, 560.0, 3200.0, 3.5, 0.4, 0.03, 0.25, 0.0]
+		#Death Scythe (tcu_adjustments:death_scythe). [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		deathScytheStats = [800000.0, 800000.0, 800000.0, 800000.0, 1100.0, 6800.0, 5.0, 0.6, 0.06, 0.35, 0.0]
+		#Base max EP needed for stage 2 of both Soul Eater lines (Evolved Meister, Evolved Weapon).
+		# Default: 100000.0
+		# Range: 0.0 ~ 1.0E10
+		evolvedEp = 100000.0
+		#Base max EP needed for stage 3 (Witch Hunter Meister, Witch Hunter Weapon); both also need the Witch Hunter skill learned.
+		# Default: 400000.0
+		# Range: 0.0 ~ 1.0E10
+		witchHunterEp = 400000.0
+		#Base max EP needed for stage 4 (Death Meister, Death Scythe).
+		# Default: 2000000.0
+		# Range: 0.0 ~ 1.0E10
+		finalEp = 2000000.0
+		#Kishin Eggs a Soul Weapon must eat to become a Death Scythe (counted from the lifetime 'used' statistic).
+		# Default: 99
+		# Range: 0 ~ 10000
+		kishinEggs = 99
+		#Witch Souls each final stage (Death Meister, Death Scythe) must eat.
+		# Default: 1
+		# Range: 0 ~ 10000
+		witchSouls = 1
+		#Bosses defeated (Tensura's boss statistic) after which a Soul Eater player learns Witch Hunter without a partner.
+		# Default: 3
+		# Range: 0 ~ 10000
+		witchHunterSoloBosses = 3
+		#Attack damage of the Weapon Form scythe by the Weapon's stage 1..4 (a Tensura scythe of that tier: Low Magisteel 13, High 21, Pure 35, Adamantite 51).
+		formDamage = [12.0, 20.0, 32.0, 50.0]
+		#Extra form damage, as a share, for a Weapon whose base max EP reaches the next stage's gate (linear from its own stage's gate).
+		# Default: 0.25
+		# Range: 0.0 ~ 10.0
+		formEpBonusMax = 0.25
+		#Attack speed modifier of the Weapon Form scythe (-3.0 = one swing a second with the player's base 4.0).
+		# Default: -3.0
+		# Range: -4.0 ~ 10.0
+		formAttackSpeed = -3.0
+		#Extra entity reach, in blocks, while holding the Weapon Form scythe.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		formReach = 1.0
+		#Blade Arm damage as a share of the form damage, by the Weapon's stage 1..4 (1.0 at Death Scythe: it wields itself).
+		bladeArmShare = [0.6, 0.6, 0.6, 1.0]
+		#Soul Force damage at full charge by the Meister's stage 1..4 (ignores armour).
+		soulForceDamage = [8.0, 16.0, 30.0, 50.0]
+		#Ticks of holding the Race Ability key for a full Soul Force charge. A release does half the full damage, plus the other half times the charge share.
+		# Default: 30
+		# Range: 1 ~ 1200
+		soulForceChargeTicks = 30
+		#Race Ability cooldown after a Soul Force strike, in ticks (the race key rests in whole seconds, rounded up).
+		# Default: 60
+		# Range: 0 ~ 72000
+		soulForceCooldownTicks = 60
+		#Soul Force cost, in percent of max Magicules.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		soulForceCostPercent = 1.0
+		#Soul Force reach in blocks along the look line.
+		# Default: 4.0
+		# Range: 1.0 ~ 32.0
+		soulForceRange = 4.0
+		#Ticks within which both partners must press Soul Resonance.
+		# Default: 30
+		# Range: 1 ~ 1200
+		resonanceWindowTicks = 30
+		#Ticks Soul Resonance lasts.
+		# Default: 400
+		# Range: 1 ~ 72000
+		resonanceDurationTicks = 400
+		#Soul Resonance cooldown in ticks, from its start.
+		# Default: 1200
+		# Range: 0 ~ 72000
+		resonanceCooldownTicks = 1200
+		#Soul Resonance cost for each partner, in percent of max Magicules.
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		resonanceCostPercent = 5.0
+		#Form damage multiplier while resonating, at Soul Sync rank 0.
+		# Default: 1.4
+		# Range: 1.0 ~ 100.0
+		resonanceMultiplier = 1.4
+		#Added to the Resonance multiplier per Soul Sync rank.
+		# Default: 0.06
+		# Range: 0.0 ~ 10.0
+		resonanceMultiplierPerRank = 0.06
+		#Witch Hunter with a partner: damage as a multiple of the form's current damage (Resonance included).
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		witchHunterPartner = 3.0
+		#Witch Hunter alone: damage as a multiple of the held weapon's (or Blade Arm's) attack damage.
+		# Default: 1.5
+		# Range: 0.0 ~ 100.0
+		witchHunterSolo = 1.5
+		#A Death Meister's partner Witch Hunter (Kishin Hunter) multiplier.
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		kishinHunterPartner = 4.0
+		#Kishin Hunter's extra multiplier against Majin-aligned or undead targets.
+		# Default: 1.5
+		# Range: 1.0 ~ 100.0
+		kishinHunterBane = 1.5
+		#A Death Scythe's solo Witch Hunter multiplier.
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		deathScytheSolo = 2.0
+		#Partner Witch Hunter cost for each partner, in percent of max Magicules.
+		# Default: 8.0
+		# Range: 0.0 ~ 100.0
+		witchHunterCostPartner = 8.0
+		#Solo Witch Hunter cost, in percent of max Magicules.
+		# Default: 10.0
+		# Range: 0.0 ~ 100.0
+		witchHunterCostSolo = 10.0
+		#Partner Witch Hunter cooldown in ticks.
+		# Default: 400
+		# Range: 0 ~ 72000
+		witchHunterCooldownPartner = 400
+		#Solo Witch Hunter cooldown in ticks.
+		# Default: 600
+		# Range: 0 ~ 72000
+		witchHunterCooldownSolo = 600
+		#Witch Hunter's reach in blocks.
+		# Default: 7.0
+		# Range: 1.0 ~ 64.0
+		witchHunterRange = 7.0
+		#Witch Hunter's arc in degrees, centred on the look direction.
+		# Default: 120.0
+		# Range: 1.0 ~ 360.0
+		witchHunterArc = 120.0
+		#Share, in percent, of the damage the Meister takes while wielding the Weapon that also reaches the Weapon (never below 1 health).
+		# Default: 20.0
+		# Range: 0.0 ~ 100.0
+		formFeedbackPercent = 20.0
+		#Share of a form kill's EP the Weapon gains, at Soul Sync rank 0 (through Tensura's own EP gain).
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		weaponEpShare = 0.4
+		#Added to the Weapon's EP share per Soul Sync rank.
+		# Default: 0.04
+		# Range: 0.0 ~ 1.0
+		weaponEpSharePerRank = 0.04
+		#Both players must be within this many blocks to invite and to accept a Soul Pact.
+		# Default: 8.0
+		# Range: 1.0 ~ 256.0
+		pactRange = 8.0
+		#Seconds a Soul Pact invitation stays open.
+		# Default: 60
+		# Range: 5 ~ 3600
+		pactRequestSeconds = 60
+		#The Meister must be within this many blocks for the Weapon to take Weapon Form.
+		# Default: 3.0
+		# Range: 1.0 ~ 32.0
+		formRange = 3.0
+		#Ticks after Weapon Form ends before it can start again.
+		# Default: 60
+		# Range: 0 ~ 72000
+		formCooldownTicks = 60
+		#Real hours after leaving a Soul Pact before either player can form a new one.
+		# Default: 24
+		# Range: 0 ~ 8760
+		pactBreakCooldownHours = 24
+		#Soul Pacts a Meister can hold. Only 1 is supported.
+		# Default: 1
+		# Range: 1 ~ 1
+		maxWeaponsPerMeister = 1
+		#Soul Sync points for ranks 1..5.
+		syncRanks = [150, 400, 800, 1400, 2200]
+		#Soul Sync points per hostile kill made with the form (not spawner, spawn egg or command mobs).
+		# Default: 1
+		# Range: 0 ~ 10000
+		syncPerKill = 1
+		#Soul Sync points per boss kill made with the form.
+		# Default: 5
+		# Range: 0 ~ 10000
+		syncPerBoss = 5
+		#Soul Sync points per Soul Resonance.
+		# Default: 3
+		# Range: 0 ~ 10000
+		syncPerResonance = 3
+		#Soul Sync points a pact can gain per UTC day (the pack's daily reset).
+		# Default: 80
+		# Range: 0 ~ 1000000
+		syncDailyCap = 80
+		#Soul Sync rank at which both partners learn Witch Hunter.
+		# Default: 2
+		# Range: 0 ~ 5
+		witchHunterSyncRank = 2
+		#Kishin Eggs a Weapon can gain per UTC day.
+		# Default: 25
+		# Range: 0 ~ 1000000
+		kishinEggDailyCap = 25
+		#Soul Imprints: a Soul Weapon-line player eats enchanted books to imprint their enchantments on its soul, and its soul engraves itself at Tensura's gear EP tiers; Weapon Form's scythe and Blade Arm carry them. false: books do nothing for a Soul Weapon, the screen does not open and nothing is carried (stored imprints are kept).
+		imprintsEnabled = true
+		#Soul Capacity (active imprint levels) by the Weapon's stage 1..4.
+		imprintCapacity = [6, 12, 20, 30]
+		#Kishin Eggs eaten (lifetime) per point of extra Soul Capacity.
+		# Default: 9
+		# Range: 1 ~ 10000
+		imprintKishinEggsPerCapacity = 9
+		#The most Soul Capacity Kishin Eggs can add.
+		# Default: 11
+		# Range: 0 ~ 1000
+		imprintKishinEggCapacityMax = 11
+		#Experience points per imprint level added, times the enchantment's anvil cost.
+		# Default: 50
+		# Range: 0 ~ 100000
+		imprintXpPerLevel = 50
+		#The anvil cost used in the imprint price is clamped to 1..this.
+		# Default: 4
+		# Range: 1 ~ 64
+		imprintAnvilCostMax = 4
+		#Imprints a soul can store, sealed ones included (engravings are not counted). At most 12, the rows the Soul Imprints screen shows.
+		# Default: 12
+		# Range: 1 ~ 12
+		imprintMaxStored = 12
+		#Ticks between two actions on the Soul Imprints screen.
+		# Default: 4
+		# Range: 0 ~ 200
+		imprintActionCooldownTicks = 4
+		#The item a book must fit, and an engraving must fit, to go on a soul (the form is a scythe).
+		imprintReferenceItem = "tensura:iron_scythe"
+		#The Weapon's soul engraves itself when its lasting EP passes Tensura's gear tiers (enchantment_config.toml uniqueEP / legendEP / godEP), with Tensura's odds and lists and never a curse. false: no new rolls; held engravings stay.
+		imprintEngravings = true
+
+	[modules.moleDwarf]
+		#Mole Dwarf (tennogamenolife:dwarf). [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		moleDwarfStats = [900.0, 1500.0, 100.0, 200.0, 20.0, 80.0, 1.0, 0.0, 0.0, 0.25, -0.3]
+		#Nii Tiruvirugu. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		niiTiruviruguStats = [30000.0, 30000.0, 5000.0, 5000.0, 120.0, 300.0, 2.0, 0.05, 0.0, 0.3, -0.25]
+		#Veigu Dorauvuniru. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		veiguDorauvuniruStats = [250000.0, 250000.0, 50000.0, 50000.0, 400.0, 1400.0, 3.5, 0.15, 0.0, 0.35, -0.2]
+		#Roni Dorauvuniru. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		roniDorauvuniruStats = [700000.0, 700000.0, 100000.0, 100000.0, 700.0, 3000.0, 5.0, 0.2, 0.0, 0.4, -0.15]
+		#Ocain. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		ocainStats = [1600000.0, 1600000.0, 200000.0, 200000.0, 1100.0, 6000.0, 7.0, 0.25, 0.0, 0.5, -0.1]
+		#Base max EP needed for Nii Tiruvirugu.
+		# Default: 50000.0
+		# Range: 0.0 ~ 1.0E10
+		niiEp = 50000.0
+		#Magic Ore Shards to dissolve (Absorb & Dissolve) for Nii Tiruvirugu.
+		# Default: 50
+		# Range: 0 ~ 10000
+		niiShards = 50
+		#Base max EP needed for Veigu Dorauvuniru.
+		# Default: 400000.0
+		# Range: 0.0 ~ 1.0E10
+		veiguEp = 400000.0
+		#Mechanical Cores to consume (eat or dissolve) for Veigu Dorauvuniru.
+		# Default: 8
+		# Range: 0 ~ 10000
+		veiguCores = 8
+		#Base max EP needed for Roni Dorauvuniru.
+		# Default: 1000000.0
+		# Range: 0.0 ~ 1.0E10
+		roniEp = 1000000.0
+		#Mechanical Cores to consume for Roni Dorauvuniru.
+		# Default: 12
+		# Range: 0 ~ 10000
+		roniCores = 12
+		#Roni Dorauvuniru also needs Awakening (True Demon Lord or True Hero), as No Game No Life had it.
+		roniRequiresAwakening = false
+		#Base max EP needed for Ocain.
+		# Default: 2000000.0
+		# Range: 0.0 ~ 1.0E10
+		ocainEp = 2000000.0
+		#Star Essences to consume for Ocain.
+		# Default: 1
+		# Range: 0 ~ 10000
+		ocainStarEssence = 1
+		#Maker's Mark: gear a Mole Dwarf crafts gains Tensura gear EP this many times faster for whoever uses it, by the maker's stage 1..5 at the time. 1.0 everywhere turns the mark's effect off (the mark is still written).
+		makersMark = [1.25, 1.35, 1.5, 1.65, 1.8]
+		#Spirit Armament: share of the held item's attack damage added to each melee hit, by stage 1..5.
+		armamentDamage = [0.15, 0.2, 0.25, 0.3, 0.4]
+		#Spirit Armament: armour toughness per worn armour piece, by stage 1..5.
+		armamentToughness = [1.0, 1.5, 2.0, 2.5, 3.0]
+		#Spirit Armament's damage share is multiplied by this when the held item carries a Maker's Mark.
+		# Default: 1.5
+		# Range: 1.0 ~ 10.0
+		armamentMarkedBonus = 1.5
+		#Spirit Armament drain, in percent of max EP per second (Aura first, then Magicules).
+		# Default: 0.3
+		# Range: 0.0 ~ 100.0
+		armamentDrainPercent = 0.3
+		#Spirit Armament switches off when current EP falls below this percent of max EP.
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		armamentFloorPercent = 5.0
+		#Spirit Cannon base damage.
+		# Default: 30.0
+		# Range: 0.0 ~ 1000000.0
+		cannonBaseDamage = 30.0
+		#Spirit Cannon damage added per point of the caster's max EP.
+		# Default: 5.0E-5
+		# Range: 0.0 ~ 1.0
+		cannonEpScale = 5.0E-5
+		#Spirit Cannon damage cap.
+		# Default: 400.0
+		# Range: 0.0 ~ 1000000.0
+		cannonDamageCap = 400.0
+		#Spirit Cannon cost in percent of max EP (Aura first).
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		cannonCostPercent = 3.0
+		#Spirit Cannon cooldown in ticks.
+		# Default: 120
+		# Range: 0 ~ 72000
+		cannonCooldownTicks = 120
+		#Ticks Spirit Cannon must be held before a release fires.
+		# Default: 20
+		# Range: 0 ~ 1200
+		cannonChargeTicks = 20
+		#Spirit Cannon blast radius in blocks (breaks no blocks).
+		# Default: 3.0
+		# Range: 0.5 ~ 32.0
+		cannonRadius = 3.0
+		#Spirit Cannon range in blocks.
+		# Default: 48.0
+		# Range: 1.0 ~ 256.0
+		cannonRange = 48.0
+		#Spirit Infusion: EP spent per point of gear EP, for Roni Dorauvuniru and Ocain.
+		infusionRatio = [10.0, 5.0]
+		#Spirit Infusion spends at most this percent of max EP per cast.
+		# Default: 20.0
+		# Range: 0.0 ~ 100.0
+		infusionMaxPercent = 20.0
+		#Spirit Infusion cooldown in ticks.
+		# Default: 6000
+		# Range: 0 ~ 720000
+		infusionCooldownTicks = 6000
+		#Spirit Infusion also repairs this percent of the item's max durability.
+		# Default: 25.0
+		# Range: 0.0 ~ 100.0
+		infusionRepairPercent = 25.0
+		#Über Archer: shells per bombardment.
+		# Default: 6
+		# Range: 1 ~ 100
+		uberArcherShells = 6
+		#Über Archer: shells land within this radius of the marked point.
+		# Default: 6.0
+		# Range: 0.0 ~ 64.0
+		uberArcherRadius = 6.0
+		#Über Archer: blast radius of each shell (breaks no blocks).
+		# Default: 3.0
+		# Range: 0.5 ~ 32.0
+		uberArcherBlastRadius = 3.0
+		#Über Archer: base damage per shell.
+		# Default: 40.0
+		# Range: 0.0 ~ 1000000.0
+		uberArcherBaseDamage = 40.0
+		#Über Archer: damage per shell added per point of the caster's max EP.
+		# Default: 4.0E-5
+		# Range: 0.0 ~ 1.0
+		uberArcherEpScale = 4.0E-5
+		#Über Archer: damage cap per shell.
+		# Default: 600.0
+		# Range: 0.0 ~ 1000000.0
+		uberArcherDamageCap = 600.0
+		#Über Archer cost in percent of max EP (Aura first).
+		# Default: 15.0
+		# Range: 0.0 ~ 100.0
+		uberArcherCostPercent = 15.0
+		#Über Archer cooldown in ticks.
+		# Default: 2400
+		# Range: 0 ~ 720000
+		uberArcherCooldownTicks = 2400
+		#Über Archer: ticks between marking the point and the first shell.
+		# Default: 40
+		# Range: 0 ~ 1200
+		uberArcherDelayTicks = 40
+		#Über Archer: ticks over which the shells fall.
+		# Default: 60
+		# Range: 0 ~ 1200
+		uberArcherDurationTicks = 60
+		#Über Archer: how far away, in blocks, the point can be marked.
+		# Default: 64.0
+		# Range: 1.0 ~ 256.0
+		uberArcherRange = 64.0
+
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
 	forceMobSkillPrivacy = true

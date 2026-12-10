@@ -6,7 +6,7 @@
 	filename: "race_page_gates"
 	group: "5B307D448551FC61"
 	id: "46B5B48D3C10222A"
-	order_index: 56
+	order_index: 57
 	quest_links: [ ]
 	quests: [
 		{
@@ -8802,24 +8802,6 @@
 					checkInterval: 60
 					disable_toast: true
 					exactMatch: false
-					id: "4C91D06E6E3BDE2A"
-					nbt: {
-						ManasCoreStorage: {
-							manascore_registry_storage: [{
-								manascore_registry_storage_id: "manascore_race:race_storage"
-								race_key: {
-									race: "trnightmare:death_meister"
-								}
-							}]
-						}
-					}
-					optional_task: true
-					type: "playernbtftb:player_nbt"
-				}
-				{
-					checkInterval: 60
-					disable_toast: true
-					exactMatch: false
 					id: "1C3FCD7885071414"
 					nbt: {
 						ManasCoreStorage: {
@@ -8838,42 +8820,6 @@
 					checkInterval: 60
 					disable_toast: true
 					exactMatch: false
-					id: "393F5EE875E143E8"
-					nbt: {
-						ManasCoreStorage: {
-							manascore_registry_storage: [{
-								manascore_registry_storage_id: "manascore_race:race_storage"
-								race_key: {
-									race: "trnightmare:evolved_weapon"
-								}
-							}]
-						}
-					}
-					optional_task: true
-					type: "playernbtftb:player_nbt"
-				}
-				{
-					checkInterval: 60
-					disable_toast: true
-					exactMatch: false
-					id: "6AA061283E9E88D9"
-					nbt: {
-						ManasCoreStorage: {
-							manascore_registry_storage: [{
-								manascore_registry_storage_id: "manascore_race:race_storage"
-								race_key: {
-									race: "trnightmare:soul_weapon"
-								}
-							}]
-						}
-					}
-					optional_task: true
-					type: "playernbtftb:player_nbt"
-				}
-				{
-					checkInterval: 60
-					disable_toast: true
-					exactMatch: false
 					id: "11C414F71B91C802"
 					nbt: {
 						ManasCoreStorage: {
@@ -8881,6 +8827,24 @@
 								manascore_registry_storage_id: "manascore_race:race_storage"
 								race_key: {
 									race: "trnightmare:witch_hunter_meister"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "4C91D06E6E3BDE2A"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "trnightmare:death_meister"
 								}
 							}]
 						}
@@ -9566,6 +9530,87 @@
 			]
 			x: 13.5d
 			y: 6.0d
+		}
+		{
+			disable_toast: true
+			id: "24C9D922385586DE"
+			invisible: true
+			tasks: [
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "6AA061283E9E88D9"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "trnightmare:soul_weapon"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "393F5EE875E143E8"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "trnightmare:evolved_weapon"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "359BBB0E8BD155C5"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "tcu_adjustments:witch_hunter_weapon"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+				{
+					checkInterval: 60
+					disable_toast: true
+					exactMatch: false
+					id: "4C4759AEA7A1E486"
+					nbt: {
+						ManasCoreStorage: {
+							manascore_registry_storage: [{
+								manascore_registry_storage_id: "manascore_race:race_storage"
+								race_key: {
+									race: "tcu_adjustments:death_scythe"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					type: "playernbtftb:player_nbt"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
 		}
 	]
 }

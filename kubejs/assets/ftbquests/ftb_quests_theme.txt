@@ -243,6 +243,9 @@ background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
 [546B99647F3278FB]
 background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
 
+[0627C6D6E67EAEE4]
+background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
+
 [441CDAB785BDC337]
 background: tensuracrossultima:textures/race/background.png; tint=#FFFFFF
 

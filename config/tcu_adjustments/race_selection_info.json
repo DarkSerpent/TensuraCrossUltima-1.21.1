@@ -614,9 +614,12 @@
         }
       ],
       "racial_ability": {
-        "type": "skill",
-        "skill": "tensura:absorb_and_dissolve",
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.tennogamenolife.dwarf.name",
+        "description": "tcu_adjustments.race_selection.ability.tennogamenolife.dwarf.description",
         "also": [
+          "stextras:blacksmith",
+          "tensura:absorb_and_dissolve",
           "tensura:physical_attack_resistance",
           "tensura:magic_resistance"
         ]
@@ -878,6 +881,45 @@
         "type": "race_key",
         "name": "tcu_adjustments.race_selection.ability.elitetensura.lesser_saiyan.name",
         "description": "tcu_adjustments.race_selection.ability.elitetensura.lesser_saiyan.description"
+      }
+    },
+    "trnightmare:meister": {
+      "final_evolutions": [
+        {
+          "race": "trnightmare:death_meister",
+          "via": "trnightmare:witch_hunter_meister"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.trnightmare.meister.name",
+        "description": "tcu_adjustments.race_selection.ability.trnightmare.meister.description",
+        "also": [
+          "tcu_adjustments:soul_resonance",
+          "tensura:heavenly_eye",
+          "tensura:spiritual_attack_resistance",
+          "tensura:physical_attack_resistance",
+          "tensura:self_regeneration"
+        ]
+      }
+    },
+    "trnightmare:soul_weapon": {
+      "final_evolutions": [
+        {
+          "race": "tcu_adjustments:death_scythe",
+          "via": "tcu_adjustments:witch_hunter_weapon"
+        }
+      ],
+      "racial_ability": {
+        "type": "race_key",
+        "name": "tcu_adjustments.race_selection.ability.trnightmare.soul_weapon.name",
+        "description": "tcu_adjustments.race_selection.ability.trnightmare.soul_weapon.description",
+        "also": [
+          "tcu_adjustments:soul_resonance",
+          "tensura:physical_attack_resistance",
+          "tensura:pierce_resistance",
+          "tensura:self_regeneration"
+        ]
       }
     }
   }

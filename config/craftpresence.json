@@ -31,16 +31,103 @@
     "dimensionData": {
       "default": {
         "textOverride": "In the {dimension.name}"
+      },
+      "tcu_spawn": {
+        "textOverride": "At the Center of the World"
+      },
+      "holy_hall": {
+        "textOverride": "In the Hall of the Conclave"
+      },
+      "majin_hall": {
+        "textOverride": "In the Hall of Walpurgis"
+      },
+      "hell": {
+        "textOverride": "In Hell"
+      },
+      "labyrinth": {
+        "textOverride": "In the Labyrinth"
+      },
+      "elemental_realm": {
+        "textOverride": "In the Elemental Realm"
+      },
+      "kamui_dimension": {
+        "textOverride": "In the Kamui Dimension"
+      },
+      "boss_area": {
+        "textOverride": "In the Boss Area"
+      },
+      "walpurgis_hall": {
+        "textOverride": "In the Walpurgis Hall"
+      },
+      "hyperbolic_chamber": {
+        "textOverride": "In the Hyperbolic Time Chamber"
+      },
+      "asmoday_prison_realm": {
+        "textOverride": "In the Prison Realm"
+      },
+      "avalon": {
+        "textOverride": "In the Kingdom of Avalon"
+      },
+      "paths": {
+        "textOverride": "On the Paths"
+      },
+      "molten_theatre": {
+        "textOverride": "In the Molten Theatre"
+      },
+      "imaginary_space": {
+        "textOverride": "In Imaginary Space"
+      },
+      "carcosa": {
+        "textOverride": "In Carcosa"
+      },
+      "domicile": {
+        "textOverride": "In a Domicile"
+      },
+      "inner_world": {
+        "textOverride": "In an Inner World"
+      },
+      "void": {
+        "textOverride": "In the Void"
+      },
+      "mindscape": {
+        "textOverride": "In the Mindscape"
+      },
+      "dread_land": {
+        "textOverride": "In the Dread Land"
+      },
+      "second_dimention": {
+        "textOverride": "In the Second Dimension"
+      },
+      "afterdark": {
+        "textOverride": "In the Afterdark"
+      },
+      "starlight": {
+        "textOverride": "In Eternal Starlight"
+      },
+      "chronodawn": {
+        "textOverride": "In Chronodawn"
+      },
+      "twilight_forest": {
+        "textOverride": "In the Twilight Forest"
+      },
+      "overworld": {
+        "textOverride": "In the Overworld"
+      },
+      "the_nether": {
+        "textOverride": "In the Nether"
+      },
+      "the_end": {
+        "textOverride": "In the End"
       }
     }
   },
   "serverSettings": {
     "fallbackServerIcon": "default",
-    "fallbackServerName": "Minecraft Server",
-    "fallbackServerMotd": "A Minecraft Server",
+    "fallbackServerName": "Tensura Cross Ultima",
+    "fallbackServerMotd": "Tensura Cross Ultima",
     "serverData": {
       "default": {
-        "textOverride": "Playing on {server.motd.raw}"
+        "textOverride": "Playing Tensura Cross Ultima"
       }
     },
     "pingRateInterval": 5,
@@ -54,10 +141,10 @@
       "textOverride": "Loading..."
     },
     "lanData": {
-      "textOverride": "Playing on a LAN Server"
+      "textOverride": "Playing Tensura Cross Ultima (LAN)"
     },
     "singleplayerData": {
-      "textOverride": "Playing Singleplayer"
+      "textOverride": "Playing Tensura Cross Ultima (Singleplayer)"
     },
     "realmData": {
       "textOverride": "Playing on {server.motd.raw}"
@@ -120,21 +207,22 @@
       "partyPrivacy": 1,
       "details": "{getFirst(menu.message, dimension.message)}",
       "detailsUrl": "",
-      "gameState": "{getOrDefault(server.message)} {getOrDefault(pack.name)}",
+      "gameState": "{getOrDefault(server.message)}",
       "gameStateUrl": "",
       "appName": "",
-      "largeImageKey": "{getFirst(menu.icon, dimension.icon)}",
-      "largeImageText": "{getFirst(menu.message, dimension.message)}",
+      "largeImageKey": "tcu_logo",
+      "largeImageText": "Tensura Cross Ultima",
       "largeImageUrl": "",
-      "smallImageKey": "{getFirst(server.icon, pack.icon)}",
-      "smallImageText": "{getOrDefault(server.message)} {getOrDefault(pack.name)}",
+      "smallImageKey": "",
+      "smallImageText": "",
       "smallImageUrl": "",
       "startTimestamp": "{data.general.time}",
       "endTimestamp": "",
       "buttons": {}
     },
     "dynamicIcons": {
-      "217.217.79.2": "https://api.mcsrvstat.us/icon/217.217.79.2"
+      "217.217.79.2": "https://api.mcsrvstat.us/icon/217.217.79.2",
+      "tcu_logo": "https://raw.githubusercontent.com/DarkSerpent/TensuraCrossUltima-1.21.1/main/config/fancymenu/assets/icon.png"
     },
     "dynamicVariables": {
       "mods": "{general.mods} Mod(s)",
