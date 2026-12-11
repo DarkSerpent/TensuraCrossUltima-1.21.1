@@ -749,22 +749,22 @@
 			tasks: [
 				{
 					id: "6656B058EED45A9B"
-					item: { count: 1, id: "tensura:low_magisteel_helmet" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:low_magisteel_helmet)item(tensura:high_magisteel_helmet)item(tensura:pure_magisteel_helmet)item(tensura:adamantite_helmet)item(tensura:hihiirokane_helmet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "52EC4BC8922BC6A4"
-					item: { count: 1, id: "tensura:low_magisteel_chestplate" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:low_magisteel_chestplate)item(tensura:high_magisteel_chestplate)item(tensura:pure_magisteel_chestplate)item(tensura:adamantite_chestplate)item(tensura:hihiirokane_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "2C1D64307A08D07F"
-					item: { count: 1, id: "tensura:low_magisteel_leggings" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:low_magisteel_leggings)item(tensura:high_magisteel_leggings)item(tensura:pure_magisteel_leggings)item(tensura:adamantite_leggings)item(tensura:hihiirokane_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "6D15A887FB39755D"
-					item: { count: 1, id: "tensura:low_magisteel_boots" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:low_magisteel_boots)item(tensura:high_magisteel_boots)item(tensura:pure_magisteel_boots)item(tensura:adamantite_boots)item(tensura:hihiirokane_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
@@ -953,6 +953,9 @@
 		{
 			dependencies: ["3B5B1BFC34011F6C"]
 			hide_dependency_lines: true
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
 			id: "0A78354A482CA2D2"
 			rewards: [{
 				id: "3A95FC2B90729639"
@@ -963,11 +966,62 @@
 				type: "item"
 			}]
 			shape: "diamond"
-			tasks: [{
-				id: "35987FB3AA3A9D4B"
-				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "35987FB3AA3A9D4B"
+					item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "71633FAF56B02B77"
+					item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2B8321025C6B69CB"
+					item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "395BD478C1581C59"
+					item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "64D25DB1F652E707"
+					item: { count: 1, id: "tensura_tno:low_magisteel_backpack" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7B2EE03413D7D805"
+					item: { count: 1, id: "tensura_tno:high_magisteel_backpack" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "28D009C2B66BD5F7"
+					item: { count: 1, id: "tensura_tno:pure_magisteel_backpack" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "21C65B41A005F768"
+					item: { count: 1, id: "tensura_tno:adamantite_backpack" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2CD11481860D7ABC"
+					item: { count: 1, id: "tensura_tno:hihiirokane_backpack" }
+					optional_task: true
+					type: "item"
+				}
+			]
 			x: -1.5d
 			y: -1.5d
 		}
@@ -1941,22 +1995,22 @@
 			tasks: [
 				{
 					id: "58F925B26F6F996D"
-					item: { count: 1, id: "tensura:high_magisteel_helmet" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:high_magisteel_helmet)item(tensura:pure_magisteel_helmet)item(tensura:adamantite_helmet)item(tensura:hihiirokane_helmet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "124E48E29D53EFAD"
-					item: { count: 1, id: "tensura:high_magisteel_chestplate" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:high_magisteel_chestplate)item(tensura:pure_magisteel_chestplate)item(tensura:adamantite_chestplate)item(tensura:hihiirokane_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "25B9EC217061A057"
-					item: { count: 1, id: "tensura:high_magisteel_leggings" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:high_magisteel_leggings)item(tensura:pure_magisteel_leggings)item(tensura:adamantite_leggings)item(tensura:hihiirokane_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "316311252686C526"
-					item: { count: 1, id: "tensura:high_magisteel_boots" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:high_magisteel_boots)item(tensura:pure_magisteel_boots)item(tensura:adamantite_boots)item(tensura:hihiirokane_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
@@ -1980,22 +2034,22 @@
 			tasks: [
 				{
 					id: "7870334FAE1CE90C"
-					item: { count: 1, id: "tensura:pure_magisteel_helmet" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:pure_magisteel_helmet)item(tensura:adamantite_helmet)item(tensura:hihiirokane_helmet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "600F5043E28F7633"
-					item: { count: 1, id: "tensura:pure_magisteel_chestplate" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:pure_magisteel_chestplate)item(tensura:adamantite_chestplate)item(tensura:hihiirokane_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "2A7913875D5AF0B2"
-					item: { count: 1, id: "tensura:pure_magisteel_leggings" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:pure_magisteel_leggings)item(tensura:adamantite_leggings)item(tensura:hihiirokane_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "1813E8DCD5EE714E"
-					item: { count: 1, id: "tensura:pure_magisteel_boots" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:pure_magisteel_boots)item(tensura:adamantite_boots)item(tensura:hihiirokane_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
@@ -2019,22 +2073,22 @@
 			tasks: [
 				{
 					id: "45754842EAB63C3B"
-					item: { count: 1, id: "tensura:adamantite_helmet" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:adamantite_helmet)item(tensura:hihiirokane_helmet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "6909119685784DCC"
-					item: { count: 1, id: "tensura:adamantite_chestplate" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:adamantite_chestplate)item(tensura:hihiirokane_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "7DEAEC3ECD90E3FD"
-					item: { count: 1, id: "tensura:adamantite_leggings" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:adamantite_leggings)item(tensura:hihiirokane_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "7B701410CE349289"
-					item: { count: 1, id: "tensura:adamantite_boots" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:adamantite_boots)item(tensura:hihiirokane_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]

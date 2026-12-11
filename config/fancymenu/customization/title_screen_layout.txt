@@ -64,9 +64,9 @@ element {
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
-  anchor_point = top-centered
+  anchor_point = mid-centered
   x = -120
-  y = 13
+  y = -167
   width = 240
   height = 120
   stretch_x = false

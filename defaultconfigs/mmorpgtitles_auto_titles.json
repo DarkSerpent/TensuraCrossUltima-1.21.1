@@ -15444,6 +15444,48 @@
       ]
     },
     {
+      "id": "mob_hunt_tcu_adjustments_radiant_lion_10",
+      "title": "&a[Radiant Lion Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:radiant_lion"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_radiant_lion_50",
+      "title": "&9[Radiant Lion Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:radiant_lion"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_radiant_lion_100",
+      "title": "&e[Radiant Lion Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:radiant_lion"
+        }
+      ]
+    },
+    {
       "id": "mob_hunt_mysticism_solidification_shield_10",
       "title": "&a[Solidification Shield Hunter]",
       "description": "Defeated this creature 10 times.",

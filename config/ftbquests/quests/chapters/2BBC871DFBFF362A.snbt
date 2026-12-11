@@ -1606,6 +1606,9 @@
 		}
 		{
 			dependencies: ["3A9101C87B524BD3"]
+			icon: {
+				id: "tensura:low_magic_staff"
+			}
 			id: "068F19A731087BC0"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1613,16 +1616,34 @@
 				table_id: 6682925850089026690L
 				type: "random"
 			}]
-			tasks: [{
-				id: "39A4A268B0427C67"
-				item: { count: 1, id: "tensura:low_magic_staff" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "39A4A268B0427C67"
+					item: { count: 1, id: "tensura:low_magic_staff" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5634C6BDCF350BBC"
+					item: { count: 1, id: "tensura:medium_magic_staff" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "071C2B20DEEE4EB4"
+					item: { count: 1, id: "tensura:high_magic_staff" }
+					optional_task: true
+					type: "item"
+				}
+			]
 			x: 2.5d
 			y: -8.5d
 		}
 		{
 			dependencies: ["3A9101C87B524BD3"]
+			icon: {
+				id: "tensura:medium_magic_staff"
+			}
 			id: "2A616C1ABBDB8D9D"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1630,11 +1651,20 @@
 				table_id: 6682925850089026690L
 				type: "random"
 			}]
-			tasks: [{
-				id: "637C8D39037781C3"
-				item: { count: 1, id: "tensura:medium_magic_staff" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "637C8D39037781C3"
+					item: { count: 1, id: "tensura:medium_magic_staff" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3636340D135B43C8"
+					item: { count: 1, id: "tensura:high_magic_staff" }
+					optional_task: true
+					type: "item"
+				}
+			]
 			x: 0.5d
 			y: -6.5d
 		}

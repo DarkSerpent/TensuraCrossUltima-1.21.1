@@ -247,10 +247,10 @@
 		"&e&lWhere it drops&r"
 		"Blazes 1%, and Ignis of the Burning Arena 35%."
 		""
-		"&e&lTen crystals&r"
-		"Eat &e10&r and Velgrynd becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
+		"&e&lSkill lock&r"
+		"Velgrynd needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
-	quest.01C15539C13DCD2F.quest_subtitle: "Keep Velgrynd through your next life."
+	quest.01C15539C13DCD2F.quest_subtitle: "Crystals that feed Velgrynd."
 	quest.01C15539C13DCD2F.title: "&6【Advanced】&r Flame Crystal"
 	quest.01C7E47DCCB05994.quest_desc: [
 		"&6Together We Will Reach Beyond&r"
@@ -472,11 +472,11 @@
 		"- For 10 minutes you learn and master skills faster."
 		"- Adds mastery to Raphael, and more to Great Sage and Sage."
 		""
-		"&e&lTen crystals&r"
-		"Eat &e10&r and Fortune King · Fortuna becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
-		"&8For Fortuna the crystals only count while you hold the skill. Each one also adds a little mastery to it.&r"
+		"&e&lSkill lock&r"
+		"Fortune King · Fortuna needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
+		"&8Each crystal also adds a little mastery to Fortuna while you hold it.&r"
 	]
-	quest.04AB969794B55A42.quest_subtitle: "Keep Fortuna through your next life."
+	quest.04AB969794B55A42.quest_subtitle: "Crystals that feed Fortuna."
 	quest.04AB969794B55A42.title: "&6【Advanced】&r Wisdom Crystal"
 	quest.04B4E0618E9652A7.quest_desc: [
 		"Every &6Enchanting Table&r now shows three stats, set by the shelves around it. Shelves count in the same 32 spots as vanilla Bookshelves, with air between them and the table."
@@ -532,10 +532,10 @@
 		"&e&lEating one&r"
 		"Adds mastery to Wrath."
 		""
-		"&e&lTen crystals&r"
-		"Eat &e10&r and Wrath King · Satanael becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
+		"&e&lSkill lock&r"
+		"Wrath King · Satanael needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
-	quest.0500D8F45231086A.quest_subtitle: "Keep Satanael through your next life."
+	quest.0500D8F45231086A.quest_subtitle: "Crystals that feed Satanael."
 	quest.0500D8F45231086A.title: "&6【Advanced】&r Wrath Crystal"
 	quest.050416BF177BFBC8.quest_desc: [
 		"&e&lFloors 9-10: The Crystal Depths&r"
@@ -629,10 +629,10 @@
 		"- For 10 minutes you learn and master skills faster."
 		"- Adds mastery to Raphael, and more to Great Sage and Sage."
 		""
-		"&e&lTen crystals&r"
-		"Eat &e10&r and Raphael (or Manas · Ciel) becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
+		"&e&lSkill lock&r"
+		"Raphael (or Manas · Ciel) needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
-	quest.05966C3C01F23D2A.quest_subtitle: "Keep Raphael through your next life."
+	quest.05966C3C01F23D2A.quest_subtitle: "Crystals that feed Raphael."
 	quest.05966C3C01F23D2A.title: "&6【Advanced】&r Wisdom Crystal"
 	quest.05B71D210DA748E0.quest_desc: [
 		"A true immortal: a cultivator who has survived heavenly tribulation and successfully ascended."
@@ -719,6 +719,8 @@
 		"- At 18,000 EP it evolves into a Medium Magic Staff."
 		""
 		"&8Forge it at the Smithing Bench from a Magic Stone, 2 Low Magisteel Ingots and 3 Sticks, with the Magic Staff Schematic. A Magic Trainer also sells it for 1 to 5 Gold Coins.&r"
+		""
+		"&8A staff that has grown into a Medium or High Magic Staff counts too.&r"
 	]
 	quest.068F19A731087BC0.quest_subtitle: "A caster's first tool."
 	quest.069126C16BEEDBBC.quest_desc: [
@@ -1337,8 +1339,9 @@
 	quest.0A78354A482CA2D2.quest_desc: [
 		"A &eBackpack&r is a second inventory that travels with you. Wear it in your chestplate slot and open it with &eKeypad 1&r. &8(You can change the key under Controls.)&r"
 		""
-		"This quest asks for an &eIron Backpack&r. Craft one, or let a plain Backpack grow into it."
-		""
+		"This quest asks for an &eIron Backpack&r, or any backpack an Iron Backpack grows into. Craft one, or let a plain Backpack grow into it."
+		"&eCarry it in your inventory&r to complete the quest: a backpack you are wearing does not count."
+		"{@pagebreak}"
 		"&e&lIt grows with you&r"
 		"A backpack in your chestplate slot gains EP from your kills, as armour does, and evolves by itself:"
 		"Backpack (1,000 EP) > Copper (2,500) > Iron (4,000) > Gold (6,000) > Diamond (9,000) > Netherite (13,000) > Low Magisteel (16,000) > High Magisteel (20,000) > Pure Magisteel (25,000) > Adamantite (40,000) > &eHihiirokane Backpack&r"
@@ -2904,10 +2907,10 @@
 		"&e&lEating one&r"
 		"Adds mastery to Gluttony and Predator."
 		""
-		"&e&lTen crystals&r"
-		"Eat &e10&r and Beelzebuth becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
+		"&e&lSkill lock&r"
+		"Beelzebuth needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
-	quest.15009A4C69307199.quest_subtitle: "Keep Beelzebuth through your next life."
+	quest.15009A4C69307199.quest_subtitle: "Crystals that feed Beelzebuth."
 	quest.15009A4C69307199.title: "&6【Advanced】&r Gluttony Crystal"
 	quest.150EB703857C4EFA.quest_desc: [
 		"A lowly mimic, a creature whose nature is imitation. It is the first and least of its line."
@@ -3348,8 +3351,12 @@
 		"&7/tcu slots shows how many you have used.&r"
 		"{@pagebreak}"
 		"&e&lWhat can be locked&r"
-		"Unique, Extra, Common and Intrinsic Skills, Magic and Battlewill."
-		"&cUltimate Skills, Resistances and temporary skills cannot be locked.&r"
+		"Unique, Ultimate, Extra, Common and Intrinsic Skills, Magic and Battlewill."
+		"&cResistances and temporary skills cannot be locked.&r"
+		""
+		"&e&lUltimate Skills&r"
+		"A locked Ultimate Skill takes one slot, like any other. At most &e7&r can be locked at once."
+		"&cOne that came with your race, and Feldway's authorities, cannot be locked.&r Shub-Niggurath needs 10 Harvest Crystals first."
 		""
 		"&e&lWhat a lock keeps&r"
 		"The skill survives the prestige, but part of its mastery does not. At Low Grade it loses 85% (65% if the skill was mastered), and every grade softens the loss, down to 10% at Supreme (15% if mastered). Your first prestige already counts as Low Grade."
@@ -4828,7 +4835,7 @@
 		"&e&lWhere it drops&r"
 		"A 1% chance on any kill where the killer or the victim is under the Rampage effect."
 		""
-		"Eat &e10&r and Wrath King · Satanael becomes eligible for a skill lock."
+		"&8Wrath King · Satanael can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0500D8F45231086A\" } } ]"
 	]
 	quest.1A3F6434B2919A16.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -5666,7 +5673,7 @@
 		"&e&lWhere it drops&r"
 		"Rimuru Tempest, 80%."
 		""
-		"Eat &e10&r and Beelzebuth becomes eligible for a skill lock."
+		"&8Beelzebuth can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"15009A4C69307199\" } } ]"
 	]
 	quest.1FA401913848D8B4.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -6269,7 +6276,7 @@
 		"It also lies in the throne and storage chests of Lizardman villages."
 		""
 		"&e&lUse&r"
-		"The Dragonewt evolution takes 10. Eating 10 while you hold the Ultimate Skill Veldora makes it eligible for a skill lock."
+		"The Dragonewt evolution takes 10."
 	]
 	quest.23CADA6DEFB8211D.quest_subtitle: "Where to find it."
 	quest.23CF5D09EA8927ED.quest_desc: [
@@ -6300,7 +6307,7 @@
 		"- type /evolve hero."
 		""
 		"&eReward:&r your EP is multiplied by 3, you gain the skill Unpredictability, and your Resistances become Nullifications."
-		"&8Click the task to hand this quest in.&r"
+		"&8This quest completes by itself when you awaken.&r"
 	]
 	quest.23EA140A74800390.quest_subtitle: "The egg hatches in the hour of greatest need."
 	quest.23EA140A74800390.title: "&6【Hero Line】&r Awaken as a True Hero"
@@ -6542,10 +6549,10 @@
 		"&e&lEating one&r"
 		"Adds mastery to Infinity Prison."
 		""
-		"&e&lTen crystals&r"
-		"Eat &e10&r and Uriel becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
+		"&e&lSkill lock&r"
+		"Uriel needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
-	quest.2515FE33D75FECAB.quest_subtitle: "Keep Uriel through your next life."
+	quest.2515FE33D75FECAB.quest_subtitle: "Crystals that feed Uriel."
 	quest.2515FE33D75FECAB.title: "&6【Advanced】&r Covenant Crystal"
 	quest.25207A8A32465083.title: "Obtain Package Frogport"
 	quest.252DB89B2484F49C.quest_desc: [
@@ -6964,7 +6971,7 @@
 		"- &e4 spell slots.&r"
 		"- At 52,000 EP it evolves into a High Magic Staff."
 		""
-		"&8A Low Magic Staff grows into it. You can also forge it with High Magisteel Ingots, or buy it from a Magic Trainer for 5 to 10 Gold Coins.&r"
+		"&8A Low Magic Staff grows into it. You can also forge it with High Magisteel Ingots, or buy it from a Magic Trainer for 5 to 10 Gold Coins. A High Magic Staff counts too.&r"
 	]
 	quest.2A616C1ABBDB8D9D.quest_subtitle: "Room for one spell more."
 	quest.2A6A33536E5A8A34.quest_desc: [
@@ -7501,7 +7508,7 @@
 		"- having &enamed&r each of Ifrit, Undine, Akash, War Gnome and Sylphide."
 		"Then pray on the Labyrinth Praying Path for 10 seconds. Chat lists what you still lack."
 		""
-		"&8Click the task to hand this quest in once you carry the egg.&r"
+		"&8This quest completes by itself once you carry the egg.&r"
 		"[ { \"text\": \"Tutorial: Awakening: Demon Lord and Hero\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"189459C7825E1561\" } } ]"
 	]
 	quest.2DE2EA8E74C55722.quest_subtitle: "The world marks those it may one day call Hero."
@@ -7547,6 +7554,7 @@
 		"- 500,000 to 1,000,000 maximum Soul Energy."
 		"- A prestige title for each of your first 10 prestiges, and a Unique Skill Study Book of your choice at prestiges 2, 4, 6, 8 and 10."
 		"- Something back for what you left behind: a random Unique Skill Study Book for every 3 unlocked Unique Skills lost, and a Battlewill Manual for every 2 Battlewills lost."
+		"- For an unlocked Ultimate Skill, the Study Books of the Unique Skills it consumed."
 		""
 		"[ { \"text\": \"Locking Skills\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"166F39FFE1C98A63\" } } ]"
 	]
@@ -9242,11 +9250,11 @@
 		"&e&lEating one&r"
 		"Adds a quarter of the mastery bar to &5Time Traveler&r while it is unmastered, so four crystals master it. It also teleports you a short way, like a Chorus Fruit."
 		""
-		"&e&lTen crystals&r"
-		"Eat &e10&r and Time-Space Lord · Yog-Sothoth becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
-		"&8It does not unlock the skill itself.&r"
+		"&e&lSkill lock&r"
+		"Time-Space Lord · Yog-Sothoth needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
+		"&8The crystals do not unlock the skill itself.&r"
 	]
-	quest.3B9FAA9A2B1AE6A4.quest_subtitle: "Keep Yog-Sothoth through your next life."
+	quest.3B9FAA9A2B1AE6A4.quest_subtitle: "Crystals that feed Yog-Sothoth."
 	quest.3B9FAA9A2B1AE6A4.title: "&6【Advanced】&r Time Crystal"
 	quest.3BAA1FCA7CFE6F49.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.3C22C2AAD2D12114.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
@@ -9575,7 +9583,11 @@
 	quest.3ED0226315017D8D.quest_subtitle: "A &aSticker&r sticks to blocks when powered by &credstone&r. Great for mobile anchors on airships"
 	quest.3ED0226315017D8D.title: "Obtain Sticker"
 	quest.3EDF5BDA8A033513.quest_subtitle: "&dCulinary Ordeal &8| &f+20,000 EP"
-	quest.3F046818B4E935CB.quest_desc: ["High Magisteel armour becomes &ePure Magisteel&r at 52,000 EP."]
+	quest.3F046818B4E935CB.quest_desc: [
+		"High Magisteel armour becomes &ePure Magisteel&r at 52,000 EP."
+		""
+		"&8Pieces of a higher metal count too. Carry them in your inventory: armour you are wearing does not count.&r"
+	]
 	quest.3F046818B4E935CB.quest_subtitle: "The third tier."
 	quest.3F046818B4E935CB.title: "Pure Magisteel Set"
 	quest.3F2CD9EDBCBFF597.quest_subtitle: "&aA Few More Steps &8| &f+6,000 EP"
@@ -9617,7 +9629,7 @@
 	]
 	quest.3F92724DDA398BAB.title: "Defeat Stern"
 	quest.3F98657DFD336347.quest_desc: [
-		"Forge a full set of &eLow Magisteel&r armour at the Smithing Bench."
+		"Forge a full set of &eLow Magisteel&r armour at the Smithing Bench. A piece that has already grown into a higher metal counts too."
 		""
 		"&e&lIt evolves&r"
 		"Armour you wear gains EP from your kills. When a piece is full, it becomes the next metal:"
@@ -9627,6 +9639,8 @@
 		"&eAdamantite&r - 750,000 EP"
 		"&eHihi'Irokane&r - the final form"
 		"&8Each number is the EP at which that tier evolves. Monster Leather armour climbs its own ladder in the same way.&r"
+		""
+		"&8Carry the pieces in your inventory to complete this quest: armour you are wearing does not count.&r"
 		""
 		"[ { \"text\": \"Tutorial: The Evolution of Weapons\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"24A44C95A35D658D\" } } ]"
 	]
@@ -9862,10 +9876,10 @@
 		"&e&lWhere it drops&r"
 		"The Wither, 20%."
 		""
-		"&e&lTen crystals&r"
-		"Eat &e10&r and Azathoth, God of the Void becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
+		"&e&lSkill lock&r"
+		"Azathoth, God of the Void needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
-	quest.40B67AE14F3BEE69.quest_subtitle: "Keep Azathoth through your next life."
+	quest.40B67AE14F3BEE69.quest_subtitle: "Crystals that feed Azathoth."
 	quest.40B67AE14F3BEE69.title: "&6【Advanced】&r Void Crystal"
 	quest.40C16CEC0BC003ED.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.40C70D05C46DCF4E.title: "&2Detector Rail"
@@ -10778,7 +10792,7 @@
 		""
 		"Eating one makes you learn and master skills faster for 10 minutes."
 		""
-		"Eat &e10&r and Raphael, or Fortune King · Fortuna, becomes eligible for a skill lock."
+		"&8Raphael, or Fortune King · Fortuna can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"05966C3C01F23D2A\" } } ]"
 	]
 	quest.4876462A04B3094B.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -11104,7 +11118,7 @@
 		"&e&lWhat it does&r"
 		"It is unbreakable. When you fall below half health it knocks back everything near you and raises your defence, knockback resistance and regeneration."
 		""
-		"&8Gear EP: starts at 0. At 6,000 it evolves into a Low Magisteel Helmet, and the helm's own powers are lost.&r"
+		"&8Gear EP: starts at 0. At 6,000 it evolves into a Low Magisteel Helmet, and the helm's own powers are lost. To finish this quest, carry it in your inventory.&r"
 	]
 	quest.4AAF730F2A6A96E2.quest_subtitle: "A horned helmet that never breaks."
 	quest.4AAF730F2A6A96E2.title: "Monstrous Helm"
@@ -12836,7 +12850,11 @@
 	]
 	quest.4E85E85739AC7B71.quest_subtitle: "A devil whose authority is a god's"
 	quest.4E8857BE0D33AFAC.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
-	quest.4E8B980CF62609B7.quest_desc: ["Low Magisteel armour becomes &eHigh Magisteel&r at 18,000 EP. You can also forge it at the Smithing Bench once you have the High Magisteel Gear Schematic."]
+	quest.4E8B980CF62609B7.quest_desc: [
+		"Low Magisteel armour becomes &eHigh Magisteel&r at 18,000 EP. You can also forge it at the Smithing Bench once you have the High Magisteel Gear Schematic."
+		""
+		"&8Pieces of a higher metal count too. Carry them in your inventory: armour you are wearing does not count.&r"
+	]
 	quest.4E8B980CF62609B7.quest_subtitle: "The second tier."
 	quest.4E8B980CF62609B7.title: "High Magisteel Set"
 	quest.4EBF53A4AA4745EE.quest_desc: [
@@ -13610,7 +13628,7 @@
 		"&e&lWhere it drops&r"
 		"Blazes 1%, and Ignis of the Burning Arena 35%."
 		""
-		"Eat &e10&r and Velgrynd becomes eligible for a skill lock."
+		"&8Velgrynd can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"01C15539C13DCD2F\" } } ]"
 	]
 	quest.54A65C21C2F61A39.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -14377,7 +14395,7 @@
 		""
 		"Eating one adds a quarter of the mastery bar to Time Traveler and teleports you a short way, like a Chorus Fruit."
 		""
-		"Eat &e10&r and Time-Space Lord · Yog-Sothoth becomes eligible for a skill lock."
+		"&8Time-Space Lord · Yog-Sothoth can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3B9FAA9A2B1AE6A4\" } } ]"
 	]
 	quest.59F847D65743536C.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -14611,7 +14629,7 @@
 		"&e&lWhere it drops&r"
 		"The Wither, 20%."
 		""
-		"Eat &e10&r and Azathoth, God of the Void becomes eligible for a skill lock."
+		"&8Azathoth, God of the Void can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"40B67AE14F3BEE69\" } } ]"
 	]
 	quest.5BC16D805F2BC6FA.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -15468,7 +15486,7 @@
 		"&e&lWhere it drops&r"
 		"Hinata Sakaguchi, 80%."
 		""
-		"Eat &e10&r and Uriel becomes eligible for a skill lock."
+		"&8Uriel can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2515FE33D75FECAB\" } } ]"
 	]
 	quest.60CAD3547CAF1AE2.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -18845,7 +18863,11 @@
 	]
 	quest.7B0890B7DB6ECDF0.quest_subtitle: "&7Common"
 	quest.7B0890B7DB6ECDF0.title: "Catch Anchovy"
-	quest.7B2094413769B668.quest_desc: ["Pure Magisteel armour becomes &eAdamantite&r at 225,000 EP."]
+	quest.7B2094413769B668.quest_desc: [
+		"Pure Magisteel armour becomes &eAdamantite&r at 225,000 EP."
+		""
+		"&8Pieces of a higher metal count too. Carry them in your inventory: armour you are wearing does not count.&r"
+	]
 	quest.7B2094413769B668.quest_subtitle: "The fourth tier."
 	quest.7B2094413769B668.title: "Adamantite Set"
 	quest.7B21752E363AC030.quest_desc: [
@@ -18921,7 +18943,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 		"&4Learning it takes 400,000 from your maximum Magicule.&r Your wind skill is kept."
 		""
-		"&8To make Veldora eligible for a skill lock, eat 10 Dragon Essence while you hold it.&r"
+		"&8Veldora can take a skill lock as soon as you hold it.&r"
 		""
 		"&8Live checklist: /foxablazeultimate debug requirements veldora&r"
 	]
@@ -19972,6 +19994,7 @@
 	task.11B04A6B1020B634.title: "Arch Taratect"
 	task.11EAD6FFDA9D2AE3.title: "Learn Thought Acceleration"
 	task.124985117E1ABC7F.title: "Demonic Great Ascension Stage"
+	task.124E48E29D53EFAD.title: "High Magisteel Chestplate or higher"
 	task.125387846BD6F234.title: "Find a Wrought Chamber"
 	task.126F5517EF87F6CD.title: "Ancient Giant"
 	task.12F65F5369D8EE4C.title: "Skill Lock"
@@ -20004,6 +20027,7 @@
 	task.179396A97CAFE0DF.title: "Understood"
 	task.17B0FB38118FEC95.title: "Enter the Starlight Dimension"
 	task.17F11CF220612859.title: "Guardian Vault"
+	task.1813E8DCD5EE714E.title: "Pure Magisteel Boots or higher"
 	task.18F2335BA60373B9.title: "Recycle Unique Skill"
 	task.19692C6D78AC7A92.title: "Death Scythe"
 	task.1978AE8702A3FF95.title: "Awakening"
@@ -20029,8 +20053,12 @@
 	task.1D6C9F679A65CCAA.title: "Reach Floor 6"
 	task.1FF763205621FB47.title: "Kindred Neonate"
 	task.2318D6FF864DC535.title: "Reach Floor 2"
+	task.25B9EC217061A057.title: "High Magisteel Leggings or higher"
+	task.2A7913875D5AF0B2.title: "Pure Magisteel Leggings or higher"
 	task.2A93D5E07C6814F3.title: "Defeat the Wither"
+	task.2C1D64307A08D07F.title: "Low Magisteel Leggings or higher"
 	task.2E74634AD460F4AF.title: "Master Kaioken"
+	task.316311252686C526.title: "High Magisteel Boots or higher"
 	task.31633B42ABB94C2C.title: "I will watch my step"
 	task.31CF9B71DE525CEF.title: "Enter a Labyrinth"
 	task.3301A2D770F31DB1.title: "Reach Floor 4"
@@ -20046,20 +20074,27 @@
 	task.44A4549ADC3FE5EF.title: "I will read the warnings"
 	task.452508FD5B638F0F.title: "I am ready"
 	task.456F92947BBA8A98.title: "Shackled True Dragon"
+	task.45754842EAB63C3B.title: "Adamantite Helmet or higher"
 	task.4B7263ABB40AF19C.title: "High Class Saiyan"
+	task.52EC4BC8922BC6A4.title: "Low Magisteel Chestplate or higher"
 	task.53CE8C7A91F6F028.title: "Master Kamehameha"
 	task.53DB7EFA99F9EC42.title: "Understood"
 	task.57A33C3F58522911.title: "Understood"
 	task.57CCD91CBA00440F.title: "The Labyrinth is conquered"
+	task.58F925B26F6F996D.title: "High Magisteel Helmet or higher"
 	task.5DC01A8D35A993EB.title: "Lesser Dragon"
+	task.600F5043E28F7633.title: "Pure Magisteel Chestplate or higher"
 	task.6136F0E2113989F5.title: "Understood"
 	task.6199B9AD3CE6C84F.title: "Dragon Lord"
 	task.641AD580153412D4.title: "I know the laws"
+	task.6656B058EED45A9B.title: "Low Magisteel Helmet or higher"
 	task.67FDE58635656616.title: "Understood"
 	task.6802227672E0E164.title: "Gold Grung Sovereign"
+	task.6909119685784DCC.title: "Adamantite Chestplate or higher"
 	task.6AD3D392BD9A61FC.title: "Medium Class Saiyan"
 	task.6B05F7A1D38E2C94.title: "Defeat the Ender Dragon"
 	task.6C6B99D90FEEC301.title: "Understood"
+	task.6D15A887FB39755D.title: "Low Magisteel Boots or higher"
 	task.72639D2B883A4965.title: "Labyrinth Key"
 	task.73CF7C0B133B0FBD.title: "Gain Kaioken"
 	task.768FB9325462ADB0.title: "Reach Floor 8"
@@ -21895,6 +21930,7 @@
 	task.76956A772FFC0B26.title: "Continue"
 	task.76B2E69C017E87CC.title: "Master Thunder Lance"
 	task.77EBD6F8B132EBAE.title: "Hobgoblin Saint"
+	task.7870334FAE1CE90C.title: "Pure Magisteel Helmet or higher"
 	task.78C38EC6E62C5012.title: "Dwarf Saint"
 	task.791A1CA1ACD2C7B8.title: "Arutoshu, God of War"
 	task.796802FD2BB6CBDC.title: "Defeat the Chronos Warden"
@@ -21907,6 +21943,7 @@
 	task.7AED5497A4EA6008.title: "Dominion Dragon"
 	task.7B1973524205FDDD.title: "Hobgoblin"
 	task.7B5B17C677E7D9BB.title: "Demon Monkey"
+	task.7B701410CE349289.title: "Adamantite Boots or higher"
 	task.7C05AF8626BFF48E.title: "Immortal Ape"
 	task.7C4B17EC50B2013E.title: "Lesser Saiyan"
 	task.7C54335CE07989C0.title: "Seat"
@@ -21928,6 +21965,7 @@
 	task.7DA5F00000000003.title: "Purple Centipede Insectoid"
 	task.7DA5F00000000004.title: "Purple Centipede Sage"
 	task.7DA5F00000000005.title: "Divine Purple Centipede"
+	task.7DEAEC3ECD90E3FD.title: "Adamantite Leggings or higher"
 	task.7E68D3B5F0A9C412.title: "Orthocadinaht"
 	task.7EA2BEEB327C9A0B.title: "Dragonewt"
 	task.7EA556C3C3C425B3.title: "Master Witch Hunter"
@@ -22513,6 +22551,12 @@
 		"&e&lTensura Ascensions' eleven&r"
 		"The Ultimates that grow from Ascension's Uniques (the rows below the Feldway section) also need the Unique &emastered&r, &e5,000,000&r maximum EP, and to be a &eTrue Demon Lord&r or &eTrue Hero&r. They are listed as soon as you hold the Unique."
 		"Each consumes its Unique. Your maximum EP grows by &a25%&r, and every other player and named creature within 16 blocks gains EP equal to &a2%&r of yours."
+		"{@pagebreak}"
+		"&e&lThrough a prestige&r"
+		"- An Ultimate with a &eskill lock&r stays. Awakening a locked Unique consumes it and passes its lock to the Ultimate."
+		"- An Ultimate you did not lock is lost. The Unique Skills it consumed come back to you as &eSkill Study Books&r. One that consumed none counts as 3 lost Unique Skills, which is one random Unique book."
+		"- An Ultimate still waiting here keeps waiting if every skill it grows from is locked."
+		"[ { \"text\": \"Tutorial: Locking Skills\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"166F39FFE1C98A63\" } } ]"
 		"{@pagebreak}"
 		"&e&lLearnt directly, not here&r"
 		"- An Ultimate from a &eSkill Study Book&r. It needs a free slot."

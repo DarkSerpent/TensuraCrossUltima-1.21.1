@@ -869,7 +869,8 @@
 			"tensura:salamander",
 			"tensura:winged_cat",
 			"tensura:aqua_frog",
-			"tensura:feathered_serpent"
+			"tensura:feathered_serpent",
+			"tcu_adjustments:radiant_lion"
 		]
 		target_any_player = true
 		persistence = 5
