@@ -1354,6 +1354,8 @@
 		enableEliteTensuraKaiokenIcon = true
 		#Replace the Kamehameha icon from Elite Tensura (elitetensura:kamehameha).
 		enableEliteTensuraKamehamehaIcon = true
+		#Replace the Material Creation icon from Tensura Nightmares (trnightmare:material_creation).
+		enableMaterialCreationIcon = true
 
 	[modules.individualQuestProgress]
 		#Keep FTB Quests progress individual instead of sharing it with FTB Teams members.
@@ -1526,7 +1528,7 @@
 		disableNationSystem = false
 		#Disable the Tensura Nightmares cosmetics menu and its keybind, while leaving cosmetic actions available.
 		disableCosmeticsMenu = true
-		#Disable the Tensura Nightmares racial progression menu, its keybind, and progression purchases.
+		#Disable Tensura Nightmares' own Racial Progression menu, its keybind and its purchases, and leave its five race trees (Demon Clan, Giant Clan, Goddess Clan, Mystic Fox, Vampire) unloaded. The trees of the Slayer skills and of Alchemist, Flame Alchemist, Electromaster and Forest Guardian stay: see [modules.skillTrees].
 		disableRacialProgressionMenu = true
 		#Scale Tensura Nightmares Slayer Magic tome chest drops; 0 disables them, 1 gives each tome entry a 20% roll chance with at most 1 tome per chest, 2-9 progressively increase the chance and cap, 10 preserves the default behavior, and 11-20 increase relative weight up to double.
 		# Default: 1
@@ -2136,7 +2138,7 @@
 		giftLoadout = true
 
 	[modules.voidSerpentSummon]
-		#Minutes between Void Serpent summons, for the whole world (not per player, so friends or alts cannot chain summons). It starts when Tensura Nightmares' Space Elemental Shard ritual begins, or when a Void Dragon Core summons the Serpent; while it runs, a shard on the ritual's bedrock or a charged Void Dragon Core is refused before anything is used, with the time left. Operator commands and spawn eggs stay free. Kept in the overworld's saved data, in game time. 0 turns it off.
+		#Minutes between Void Serpent summons, for the whole world (not per player, so friends or alts cannot chain summons). It starts when Tensura Nightmares' offering ritual begins (four Elemental Prisms laid in the End), or when a Void Dragon Core summons the Serpent; while it runs, a Prism on the ritual's bedrock or a charged Void Dragon Core is refused before anything is used, with the time left. Operator commands and spawn eggs stay free. Kept in the overworld's saved data, in game time. 0 turns it off.
 		# Default: 30
 		# Range: 0 ~ 10080
 		voidSerpentSummonCooldownMinutes = 30
@@ -2208,6 +2210,50 @@
 		blockedSkills = ["tensura:spatial_motion#1", "tensura:traveler#1", "tensura:suppressor#2", "tensura:warp_portal", "tensura:gate", "tensura:escape", "tensura:unyielding#1", "trnightmare:belial#0", "trnightmare:samael#2", "trnightmare:astaroth#3", "trnightmare:tempter#1", "trnightmare:tempter#2", "trnightmare:azazel#1", "trnightmare:azazel#3", "trnightmare:abaddon#1", "trnightmare:lilith#1", "trnightmare:livyatan#0", "trnightmare:king_in_yellow#0", "trnightmare:azathoth#0", "trnightmare:nodens#1", "trnightmare:draco#2", "trnightmare:inner_world#0", "trnightmare:domicile", "trnightmare:the_warden", "trnightmare:pazuzu#5", "trnightmare:sariel#0", "trnightmare:soul_determination#1", "trnightmare:deluge#0", "trnightmare:summoner#1", "trnightmare:world_map#1", "trnightmare:world_map#5", "trnightmare:divine_wisdom_core#3", "trnightmare:divine_wisdom_core#5", "trnightmare:manas_host#0", "mysticism:phaser#1", "mysticism:crasher#1", "tensuramoreskills:asmoday#3", "tensuramoreskills:caedros_god_of_conquest#3", "tensuramoreskills:witch_of_vainglory#3", "tensuramoreskills:avalon_god_of_eternal_kingdom#1", "tensuramoreskills:istaroth#7", "ascension:hell_passage", "ascension:hyperbolic_passage", "trevolved:man_god_hitogami#2", "trevolved:man_god_hitogami#6", "foxablazeultimate:yog_sothoth#7", "tennogamenolife:heavenly_shift#1", "tno_tensura_extras:time_traveler", "tcu_adjustments:spawn", "tcu_adjustments:auction_manas#0", "tcu_adjustments:spawn_manas"]
 		#Commands a fighter cannot run during a duel (the first word, without the slash): the pack's teleport and home commands.
 		blockedCommands = ["home", "homes", "back", "spawn", "rtp", "tpa", "tpahere", "tpaccept", "warp", "tp", "teleport", "tpx", "tpl", "waystones", "wild", "leave"]
+		#Best-of matches (pack 1.1.6): a challenge can be sent as best of 1, 3 or 5. A fighter who would die loses the round; both are put back on their marks with the health, spiritual health, Magicules and Aura they had when round 1 began (never more than their maximum), the opponent's harmful effects removed, cooldowns left as they are, and held for roundBreakSeconds. The first who can no longer be caught wins the match and the stakes. Off: only best of 1 can be sent.
+		roundsEnabled = true
+		#The longest match that can be sent: 1, 3 or 5 rounds (an even number allows the odd number below it). Seat Challenges are always best of 1.
+		# Default: 5
+		# Range: 1 ~ 5
+		maxRounds = 5
+		#Seconds both fighters are held (and cannot be hurt) on their marks between two rounds. Arena Manas's round calls name no number of seconds.
+		# Default: 15
+		# Range: 3 ~ 120
+		roundBreakSeconds = 15
+		#In a best of 3 or 5, how long each round may last, in minutes. A round whose time runs out is used up and nobody scores; level scores after the last round are a draw. A best of 1 keeps timeLimitMinutes.
+		# Default: 5
+		# Range: 1 ~ 60
+		roundTimeLimitMinutes = 5
+		#Wager matches (pack 1.1.6): a challenge can be sent "open to wagers". Once accepted, the match starts wagerWaitSeconds later, Arena Manas tells every online player, and anyone with a race but the two fighters can put Tensura coins on either fighter (one side per player, raised only, never taken back). The winners share the whole pool by the size of their bets after wagerFeePercent, which is destroyed with the bronze lost to rounding down; if nobody backed the winner, or the match is not decided (draw, cancelled, no-show, server stop), every bet is returned in full. Off: the option is gone and open pools are returned.
+		wagersEnabled = true
+		#Seconds between accepting a wager match and its start. The fighters may leave Center of the World meanwhile; one who is not back at the start is a no-show (match cancelled, stakes and bets returned). Her lines say "five minutes"; keep this at 300 unless they are changed.
+		# Default: 300
+		# Range: 60 ~ 1800
+		wagerWaitSeconds = 300
+		#Seconds before a wager match's start when Arena Manas gives the last call (her line says "one minute") and the arena stops starting other duels, so the match begins on time.
+		# Default: 60
+		# Range: 10 ~ 600
+		wagerLastCallSeconds = 60
+		#The arena's fee on a decided wager pool, in percent, destroyed (nobody receives it). Not taken when bets are returned.
+		# Default: 5
+		# Range: 0 ~ 25
+		wagerFeePercent = 5
+		#The smallest wager a player can have on a match, in bronze (100 = 1 Silver).
+		# Default: 100
+		# Range: 1 ~ 100000000
+		wagerMinBronze = 100
+		#The most one player can wager on one match in total, in bronze (10,000 = 1 Gold).
+		# Default: 100000
+		# Range: 1 ~ 100000000
+		wagerMaxBronze = 100000
+		#Minutes after a wager match ends before the next one can be accepted. One wager match exists at a time.
+		# Default: 10
+		# Range: 0 ~ 1440
+		wagerGapMinutes = 10
+		#Minutes a player waits between two wager matches of their own, counted from the accept (a no-show waits too).
+		# Default: 30
+		# Range: 0 ~ 1440
+		wagerFighterCooldownMinutes = 30
 
 	[modules.eliteTensura]
 		#Elite Tensura's Kamehameha can be learned only by a player whose current race is a stage of the Saiyan line (Lesser, Medium, High or Divine Saiyan), by every path: the magic menu, Spellbinding, scrolls, study books, copies and gifts. Operator commands still grant it. A player who leaves the Saiyan line keeps a Kamehameha already learned. false leaves Elite Tensura's own requirement (50,000 EP and a mastered Thunder Lance) for every race.
@@ -3639,6 +3685,562 @@
 		enabled = true
 		#Skill IDs that switch themselves on when gained. The defaults are every Manipulation and Domination skill with a toggle, Divine Ki Release and Unpredictability. An ID without a toggle, or of a missing mod, is ignored.
 		skills = ["tensura:earth_manipulation", "tensura:flame_manipulation", "tensura:gravity_manipulation", "tensura:law_manipulation", "tensura:lightning_manipulation", "tensura:mana_manipulation", "tensura:sound_manipulation", "tensura:spatial_manipulation", "tensura:water_manipulation", "tensura:wind_manipulation", "tensura:earth_domination", "tensura:flame_domination", "tensura:gravity_domination", "tensura:lightning_domination", "tensura:sound_domination", "tensura:spatial_domination", "tensura:water_domination", "tensura:wind_domination", "mysticism:darkness_manipulation", "mysticism:ice_manipulation", "mysticism:light_manipulation", "mysticism:darkness_domination", "mysticism:ice_domination", "mysticism:light_domination", "trnightmare:spacetime_manipulation", "trnightmare:spacetime_domination", "trnightmare:law_domination", "trnightmare:beast_domination", "ascension:blood_manipulation", "ascension:blood_domination", "tensura:divine_ki_release", "tensura:unpredictability"]
+
+	[modules.skillTrees]
+		#Skill Trees: each Dragon, God and Devil Slayer Extra Skill, and the Unique Skills Alchemist, Flame Alchemist, Electromaster and Forest Guardian, has its own skill tree. Pressing a slotted Slayer skill, or the Skill Tree button on the Skills page, opens it, and each node is bought once with maximum Magicules, as a skill's obtain cost is, and never refunded (Alchemist and Flame Alchemist nodes also take materials). Every node except the Roar, Bellow and Appetite the school itself teaches also needs a minimum of lasting EP (epRequirementMultiplier). The trees, their rules and most prices are Tensura Nightmares' own; its five race trees are not loaded. Restart the server after changing it. false: no tree can be opened or bought from and percentage bonuses from bought nodes stop; abilities and methods already bought stay.
+		enabled = true
+		#Multiplies the price of every skill tree node, which is taken from maximum Magicules. 0.2 = a fifth of the listed prices (the Adventure Archive shows the prices at 0.2). Materials are not changed.
+		# Default: 0.2
+		# Range: 0.0 ~ 100.0
+		magiculeCostMultiplier = 0.2
+		#Multiplies every skill tree node's EP requirement (data/tcu_adjustments/skill_tree_requirements.json: 6,000 EP for a tree's first arts up to 400,000 for its Secret Art). The player's lasting EP (maximum Magicules plus maximum Aura, without Kaioken and other timed states, effects, gear or Curios) must reach it before the node can be learned, free nodes included; nothing is taken for it, and a learned node stays learned whatever happens to the EP later. The Roar, Bellow and Appetite a Slayer school teaches by itself have none. Creative players skip it. 0 = no EP requirements.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		epRequirementMultiplier = 1.0
+
+	[modules.raceSkills]
+		#The Demon Clan, Mystic Fox and Vampire stages teach the skills in intrinsicSkills as intrinsic skills, free of charge, when a player reaches the stage. Players already at a stage learn what they miss at their next login. false: the races teach only their own mods' skills; nobody loses a skill they already have.
+		enabled = true
+		#What each stage adds to its race's own intrinsic skills, as "<race id>=<skill id>,<skill id>". A stage lists everything its line has given up to there. Only the Demon Clan, the Mystic Foxes and the Vampires from Vampire Overcomer on are read. Unknown ids are skipped with a warning. Read at start-up.
+		intrinsicSkills = ["trnightmare:mid_class_demon=trnightmare:infernal_breath,trnightmare:dark_snow", "trnightmare:high_class_demon=trnightmare:infernal_breath,trnightmare:dark_snow,trnightmare:dark_burn,trnightmare:grey_ray", "trnightmare:demon_knight=trnightmare:infernal_breath,trnightmare:dark_snow,trnightmare:dark_burn,trnightmare:grey_ray,trnightmare:dark_nebula", "trnightmare:knight_black=trnightmare:infernal_breath,trnightmare:dark_snow,trnightmare:dark_burn,trnightmare:grey_ray,trnightmare:dark_nebula,trnightmare:gokuencho", "trnightmare:hell_rizer=trnightmare:infernal_breath,trnightmare:dark_snow,trnightmare:dark_burn,trnightmare:grey_ray,trnightmare:dark_nebula,trnightmare:gokuencho", "trnightmare:ten_commandments=trnightmare:infernal_breath,trnightmare:dark_snow,trnightmare:dark_burn,trnightmare:grey_ray,trnightmare:dark_nebula,trnightmare:void_ray,trnightmare:dead_end", "trnightmare:royal_demon=trnightmare:infernal_breath,trnightmare:dark_snow,trnightmare:dark_burn,trnightmare:grey_ray,trnightmare:dark_nebula,trnightmare:void_ray", "trnightmare:demon_prince=trnightmare:infernal_breath,trnightmare:dark_snow,trnightmare:dark_burn,trnightmare:grey_ray,trnightmare:dark_nebula,trnightmare:void_ray,trnightmare:gokuencho,trnightmare:kaijinryu", "trnightmare:greater_mystic_fox=tensura:charm", "trnightmare:ninehead=tensura:charm", "trnightmare:ninetail=tensura:charm", "trnightmare:soul_beast=tensura:charm", "trnightmare:divine_fox=tensura:charm", "tensura:vampire_overcomer=tensura:drain,trnightmare:devour", "tensura:vampire_lord=tensura:drain,trnightmare:devour,trnightmare:night_strike,tensura:universal_perception,trnightmare:piercing_blood", "tensura:divine_vampire=tensura:drain,trnightmare:devour,trnightmare:night_strike,tensura:universal_perception,trnightmare:piercing_blood,trnightmare:blood_armory", "trnightmare:god_vampire=tensura:drain,trnightmare:devour,trnightmare:night_strike,tensura:universal_perception,trnightmare:piercing_blood,trnightmare:blood_armory", "trnightmare:true_vampire=tensura:drain,trnightmare:devour,trnightmare:night_strike,tensura:universal_perception,trnightmare:piercing_blood,trnightmare:blood_armory"]
+		#Dark Snow cast as a skill deals 50 times the target's max health (at least 10,000) per flake while darkSnowLethal is on in config/nightmare/mob/grey_demon.toml, as the Grey Demon's own does. false: a cast deals that file's darkSnowDamage (300) per flake instead, because a Mid Class Demon has it for 4,000 Magicules. The Grey Demon's own Dark Snow is not changed.
+		castDarkSnowKills = false
+
+	#The thirteen Lord-tier Spiritual Magic spells of TCU. A list of five numbers follows the spell's mastery: at 0%, 25%, 50%, 75% and Mastered.
+	[modules.lordSpiritualMagic]
+		#The thirteen spells can be cast, and a player with a Lord contract who lacks one of them gets it at login. false: they cannot be cast; players keep what they learned.
+		enabled = true
+		#How long these spells hold, seal, paralyse, blind or madden a player, as a share of the time for other creatures. Bosses never are.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		playerControlMultiplier = 0.5
+		#Seconds after such a hold ends before the same spell can hold that player again.
+		# Default: 10
+		# Range: 0 ~ 3600
+		playerControlImmunitySeconds = 10
+		#Mastery points for each enemy a cast damages, on top of the 1 point for the cast.
+		# Default: 1
+		# Range: 0 ~ 1000
+		masteryPerEnemy = 1
+		#The most mastery points one cast gives.
+		# Default: 5
+		# Range: 1 ~ 10000
+		masteryMaxPerCast = 5
+
+		[modules.lordSpiritualMagic.heavensPillar]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 800000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 800000.0
+			#Seconds the key must be held.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 4.0
+			#Seconds of cooldown.
+			cooldownSeconds = [18.0, 18.0, 18.0, 18.0, 15.0]
+			#Light damage of the pillar.
+			damage = [800.0, 850.0, 850.0, 850.0, 960.0]
+			#How far away the spot may be, in blocks.
+			range = [48.0, 48.0, 64.0, 64.0, 64.0]
+			#Radius of the pillar, in blocks.
+			radius = [4.0, 4.0, 4.0, 5.0, 5.0]
+			#Seconds the ring shows on the ground before the pillar falls.
+			# Default: 1.0
+			# Range: 0.0 ~ 1.0E9
+			warningSeconds = 1.0
+			#Seconds of Flashed Blindness II for those near the centre.
+			# Default: 6.0
+			# Range: 0.0 ~ 1.0E9
+			blindSeconds = 6.0
+			#How near the centre a target must be to be blinded, in blocks.
+			blindRadius = [2.0, 2.0, 2.0, 2.0, 5.0]
+			#How high above the spot the pillar reaches, in blocks.
+			# Default: 32.0
+			# Range: 0.0 ~ 1.0E9
+			height = 32.0
+
+		[modules.lordSpiritualMagic.prismaticLance]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 750000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 750000.0
+			#Seconds the key must be held.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 3.0
+			#Seconds of cooldown.
+			cooldownSeconds = [15.0, 15.0, 15.0, 15.0, 12.0]
+			#Light damage to each creature the beams touch, once however many beams touch it.
+			damage = [720.0, 760.0, 760.0, 800.0, 860.0]
+			#Length of each beam, in blocks.
+			range = [32.0, 32.0, 40.0, 40.0, 40.0]
+			#Number of beams.
+			beams = [3.0, 3.0, 3.0, 3.0, 4.0]
+			#Width of a beam, in blocks.
+			# Default: 1.5
+			# Range: 0.0 ~ 1.0E9
+			width = 1.5
+			#Angle between two beams next to each other.
+			# Default: 15.0
+			# Range: 0.0 ~ 1.0E9
+			fanDegrees = 15.0
+			#The same angle when the caster sneaks as the chant ends.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			narrowFanDegrees = 5.0
+
+		[modules.lordSpiritualMagic.sanctuaryOfDawn]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 600000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 600000.0
+			#Seconds the key must be held.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 4.0
+			#Seconds of cooldown.
+			cooldownSeconds = [90.0, 90.0, 90.0, 90.0, 75.0]
+			#How long the aura lasts.
+			durationSeconds = [15.0, 15.0, 15.0, 20.0, 24.0]
+			#Radius of the aura, in blocks.
+			radius = [8.0, 8.0, 10.0, 10.0, 10.0]
+			#Percent of maximum health an ally inside regains each second.
+			healPercent = [1.5, 2.0, 2.0, 2.0, 2.0]
+			#The most health one ally regains in a second.
+			healCap = [150.0, 200.0, 200.0, 200.0, 200.0]
+			#Level of the Resistance effect allies inside have.
+			resistanceLevel = [1.0, 1.0, 1.0, 1.0, 2.0]
+
+		[modules.lordSpiritualMagic.shadowMaw]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 750000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 750000.0
+			#Seconds the key must be held.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 4.0
+			#Seconds of cooldown.
+			cooldownSeconds = [15.0, 15.0, 15.0, 15.0, 15.0]
+			#Darkness damage to the target.
+			damage = [900.0, 950.0, 950.0, 1000.0, 1080.0]
+			#How far away the target may be, in blocks.
+			range = [32.0, 32.0, 40.0, 40.0, 40.0]
+			#Brightest light level the target may stand in (open daylight is 15).
+			maxLight = [11.0, 11.0, 11.0, 11.0, 15.0]
+			#Seconds the target is held in place. Never a boss; players for playerControlMultiplier of it.
+			# Default: 6.0
+			# Range: 0.0 ~ 1.0E9
+			holdSeconds = 6.0
+			#Level of the Movement Interference that holds the target. 10 stops all movement.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			holdLevel = 10.0
+			#The same level against a target with Darkness Attack Resistance switched on.
+			# Default: 2.0
+			# Range: 0.0 ~ 1.0E9
+			holdLevelResisted = 2.0
+			#Percent of Attack Damage the target loses while held.
+			# Default: 20.0
+			# Range: 0.0 ~ 1.0E9
+			weakenPercent = 20.0
+
+		[modules.lordSpiritualMagic.graveLegion]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 1200000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 1200000.0
+			#Seconds the key must be held.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 5.0
+			#Seconds of cooldown.
+			cooldownSeconds = [120.0, 120.0, 120.0, 120.0, 120.0]
+			#Number of undead.
+			count = [3.0, 3.0, 3.0, 3.0, 4.0]
+			#How long they stand.
+			durationSeconds = [60.0, 75.0, 75.0, 75.0, 90.0]
+			#Their Attack Damage.
+			attack = [120.0, 120.0, 150.0, 150.0, 150.0]
+			#Their health, in percent of the caster's maximum.
+			healthPercent = [25.0, 25.0, 25.0, 30.0, 30.0]
+			#Their health is at least this.
+			# Default: 400.0
+			# Range: 0.0 ~ 1.0E9
+			healthMin = 400.0
+			#Their health is at most this.
+			healthMax = [2500.0, 2500.0, 2500.0, 3000.0, 3000.0]
+			#Their EP, in percent of the caster's.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			epPercent = 5.0
+			#Their EP is at most this.
+			# Default: 250000.0
+			# Range: 0.0 ~ 1.0E9
+			epMax = 250000.0
+			#How far away the ground they rise from may be, in blocks.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			range = 10.0
+
+		[modules.lordSpiritualMagic.requiemOfTheDead]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 900000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 900000.0
+			#Seconds the key must be held.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 4.0
+			#Seconds of cooldown.
+			cooldownSeconds = [20.0, 20.0, 20.0, 20.0, 20.0]
+			#Soul damage (to spiritual health).
+			damage = [2000.0, 2100.0, 2100.0, 2250.0, 2400.0]
+			#How far away the spot may be, in blocks.
+			range = [32.0, 32.0, 40.0, 40.0, 40.0]
+			#Radius of the chord, in blocks.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			radius = 5.0
+			#Seconds the notes rise before the chord sounds.
+			# Default: 1.0
+			# Range: 0.0 ~ 1.0E9
+			warningSeconds = 1.0
+			#The most one cast takes, in percent of the target's maximum spiritual health.
+			# Default: 25.0
+			# Range: 0.0 ~ 1.0E9
+			maxSoulPercent = 25.0
+			#The same limit for a boss.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			bossSoulPercent = 10.0
+			#Seconds of Insanity. Never a boss; players for playerControlMultiplier of it.
+			# Default: 6.0
+			# Range: 0.0 ~ 1.0E9
+			insanitySeconds = 6.0
+			#Level of the Insanity.
+			insanityLevel = [2.0, 2.0, 2.0, 2.0, 3.0]
+
+		[modules.lordSpiritualMagic.spatialVoid]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 1200000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 1200000.0
+			#Seconds the key must be held.
+			# Default: 6.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 6.0
+			#Seconds of cooldown.
+			cooldownSeconds = [45.0, 45.0, 45.0, 45.0, 36.0]
+			#Space damage of the coffin each second.
+			damage = [250.0, 270.0, 270.0, 270.0, 300.0]
+			#How far away the target may be, in blocks.
+			range = [16.0, 16.0, 20.0, 20.0, 24.0]
+			#Seconds the target is sealed. Never a boss; players for playerControlMultiplier of it.
+			sealSeconds = [6.0, 6.0, 6.0, 8.0, 8.0]
+			#Enemies this close to the caster cannot teleport once the spell completes, in blocks.
+			# Default: 24.0
+			# Range: 0.0 ~ 1.0E9
+			blockadeRadius = 24.0
+			#For how many seconds they cannot.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			blockadeSeconds = 5.0
+			#A target with more than this many times the caster's EP cannot be sealed.
+			# Default: 2.0
+			# Range: 0.0 ~ 1.0E9
+			maxEpRatio = 2.0
+			#Seconds after a seal before the same target can be sealed again.
+			# Default: 30.0
+			# Range: 0.0 ~ 1.0E9
+			sealAgainSeconds = 30.0
+
+		[modules.lordSpiritualMagic.spaceSeverance]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 800000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 800000.0
+			#Seconds the key must be held.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 3.0
+			#Seconds of cooldown.
+			cooldownSeconds = [15.0, 15.0, 15.0, 15.0, 12.0]
+			#Space damage to everything on the line. Armour does not reduce it.
+			damage = [700.0, 740.0, 740.0, 780.0, 840.0]
+			#Length of the line, in blocks. Walls do not stop it.
+			range = [32.0, 32.0, 40.0, 40.0, 48.0]
+			#Width of the line, in blocks.
+			# Default: 1.5
+			# Range: 0.0 ~ 1.0E9
+			width = 1.5
+
+		[modules.lordSpiritualMagic.grandTransposition]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 400000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 400000.0
+			#Seconds the key must be held.
+			# Default: 2.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 2.0
+			#Seconds of cooldown.
+			cooldownSeconds = [90.0, 90.0, 90.0, 75.0, 75.0]
+			#How many allies come along.
+			allies = [5.0, 7.0, 7.0, 7.0, 10.0]
+			#Transpose: how far away the spot may be, in blocks.
+			range = [48.0, 48.0, 64.0, 64.0, 64.0]
+			#How near the caster an ally must stand to come along, in blocks.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			gatherRadius = 10.0
+			#Rally: seconds the chant lasts.
+			# Default: 20.0
+			# Range: 0.0 ~ 1.0E9
+			rallyChantSeconds = 20.0
+			#Rally: seconds of cooldown, for both modes.
+			rallyCooldownSeconds = [300.0, 300.0, 300.0, 240.0, 240.0]
+			#Rally: how far away the party member may be, in blocks. 0 is anywhere in the dimension.
+			rallyRange = [10000.0, 10000.0, 10000.0, 10000.0, 0.0]
+			#Rally: Magicules for each block of distance, on top of the cost above.
+			# Default: 50.0
+			# Range: 0.0 ~ 1.0E9
+			rallyCostPerBlock = 50.0
+			#Rally: the most it costs.
+			# Default: 1500000.0
+			# Range: 0.0 ~ 1.0E9
+			rallyMaxCost = 1500000.0
+			#Rally cannot start within this many seconds of dealing or taking damage.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			combatSeconds = 10.0
+
+		[modules.lordSpiritualMagic.stormSpear]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 900000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 900000.0
+			#Seconds the key must be held.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 4.0
+			#Seconds of cooldown.
+			cooldownSeconds = [18.0, 18.0, 18.0, 18.0, 18.0]
+			#Lightning damage to everything on the line.
+			damage = [800.0, 850.0, 850.0, 900.0, 960.0]
+			#Length of the line, in blocks. It stops at blocks.
+			range = [40.0, 40.0, 50.0, 50.0, 50.0]
+			#Width of the line, in blocks.
+			# Default: 2.0
+			# Range: 0.0 ~ 1.0E9
+			width = 2.0
+			#Ticks the bolt takes to reach the far end.
+			# Default: 6.0
+			# Range: 0.0 ~ 1.0E9
+			travelTicks = 6.0
+			#Seconds of Paralysis. Never a boss; players for playerControlMultiplier of it.
+			paralysisSeconds = [4.0, 4.0, 4.0, 4.0, 6.0]
+			#Level of the Paralysis.
+			paralysisLevel = [2.0, 2.0, 2.0, 2.0, 3.0]
+
+		[modules.lordSpiritualMagic.skySovereign]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 600000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 600000.0
+			#Seconds the key must be held.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 4.0
+			#Seconds of cooldown.
+			cooldownSeconds = [120.0, 120.0, 120.0, 100.0, 100.0]
+			#How long the flight lasts.
+			durationSeconds = [45.0, 55.0, 55.0, 55.0, 75.0]
+			#How many allies fly with the caster.
+			allies = [5.0, 5.0, 7.0, 7.0, 7.0]
+			#How near the caster an ally must stand as the chant ends, in blocks.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			gatherRadius = 10.0
+			#How near the caster the speed and the projectile protection reach, in blocks.
+			windRadius = [24.0, 24.0, 24.0, 24.0, 32.0]
+			#Percent of movement and flying speed gained there.
+			# Default: 30.0
+			# Range: 0.0 ~ 1.0E9
+			speedPercent = 30.0
+			#Seconds of Slow Falling when the flight ends.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			slowFallSeconds = 10.0
+
+		[modules.lordSpiritualMagic.greatRift]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 800000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 800000.0
+			#Seconds the key must be held.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 4.0
+			#Seconds of cooldown.
+			cooldownSeconds = [15.0, 15.0, 15.0, 15.0, 15.0]
+			#Earth damage to creatures on the ground in the crack's way.
+			damage = [800.0, 850.0, 850.0, 900.0, 960.0]
+			#Length of the crack, in blocks.
+			range = [28.0, 28.0, 34.0, 34.0, 34.0]
+			#Width of the crack, in blocks.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			width = 3.0
+			#Blocks the crack advances each tick.
+			# Default: 2.0
+			# Range: 0.0 ~ 1.0E9
+			blocksPerTick = 2.0
+			#Seconds a target is held in place. Never a boss; players for playerControlMultiplier of it.
+			holdSeconds = [3.0, 3.0, 3.0, 3.0, 6.0]
+
+		[modules.lordSpiritualMagic.seaOfFlames]
+			#Magicules a cast takes, when the chant ends.
+			# Default: 1200000.0
+			# Range: 0.0 ~ 1.0E9
+			cost = 1200000.0
+			#Seconds the key must be held.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			chantSeconds = 5.0
+			#Seconds of cooldown.
+			cooldownSeconds = [60.0, 60.0, 60.0, 60.0, 50.0]
+			#Fire damage when the sea opens.
+			openingDamage = [540.0, 580.0, 580.0, 580.0, 650.0]
+			#Fire damage each second to enemies standing in it.
+			damage = [250.0, 250.0, 250.0, 250.0, 300.0]
+			#How long it burns.
+			durationSeconds = [12.0, 12.0, 12.0, 16.0, 16.0]
+			#Radius, in blocks.
+			radius = [7.0, 7.0, 8.0, 8.0, 10.0]
+			#Depth of the flames above the ground, in blocks.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			height = 3.0
+			#How far away the spot may be, in blocks.
+			# Default: 32.0
+			# Range: 0.0 ~ 1.0E9
+			range = 32.0
+			#Seconds a creature stays on fire after leaving.
+			# Default: 8.0
+			# Range: 0.0 ~ 1.0E9
+			burnSeconds = 8.0
+
+	#The seven Lesser Spirits (Fire, Water, Wind, Earth, Space, Light, Darkness), the small wisps that live in their element's land of the Elemental Realm in place of Mysticism's Allays, Vexes and Blazes. They are neutral: they fight only who hit them, or who hit a wild spirit of their element within assistRange blocks. Light and Darkness are rareMultiplier stronger. EP and spiritual health are data (entity_existence), spawns are biome modifiers, drops are loot tables.
+	[modules.lesserSpirits]
+		#Maximum health of the five common Lesser Spirits.
+		# Default: 16.0
+		# Range: 1.0 ~ 10000.0
+		health = 16.0
+		#Attack of the five common Lesser Spirits; the slam and the mote are multiples of it.
+		# Default: 4.0
+		# Range: 0.0 ~ 10000.0
+		attack = 4.0
+		#Health and attack of the Light and Darkness Lesser Spirits, times the common five's.
+		# Default: 1.15
+		# Range: 0.1 ~ 10.0
+		heroSpiritMultiplier = 1.15
+		#Share of damage of its own element a Lesser Spirit takes (1.0 = all of it).
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		ownElementTaken = 0.5
+		#Body slam: ticks it stays still, shrinking and glowing, before it surges at its target (3-8 blocks away, in sight).
+		# Default: 16
+		# Range: 1 ~ 200
+		slamChargeTicks = 16
+		#Body slam: the charge tick at which its aim is locked; a sidestep after it dodges.
+		# Default: 12
+		# Range: 0 ~ 200
+		slamAimLockTick = 12
+		#Body slam: blocks a tick of the surge, a straight line.
+		# Default: 1.4
+		# Range: 0.1 ~ 5.0
+		slamSpeed = 1.4
+		#Body slam: the longest surge in ticks (it also stops after 9 blocks, on a block or on its first hit).
+		# Default: 10
+		# Range: 1 ~ 100
+		slamTicks = 10
+		#Body slam damage, times its attack, as its element's damage.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		slamDamageMultiplier = 1.0
+		#Body slam knockback.
+		# Default: 0.6
+		# Range: 0.0 ~ 10.0
+		slamKnockback = 0.6
+		#Body slam: ticks it sits still after the surge (the opening to hit it).
+		# Default: 20
+		# Range: 0 ~ 400
+		slamRecoveryTicks = 20
+		#Body slam: ticks after the recovery before the next slam.
+		# Default: 80
+		# Range: 0 ~ 2400
+		slamCooldownTicks = 80
+		#Homing mote (fired at a target 6-16 blocks away, in sight): blocks a tick. A Shulker bullet does about 0.15; a sprint outruns 0.25.
+		# Default: 0.25
+		# Range: 0.05 ~ 3.0
+		moteSpeed = 0.25
+		#Homing mote: the most it turns towards its target in one tick, in degrees.
+		# Default: 12.0
+		# Range: 0.0 ~ 180.0
+		moteTurnDegrees = 12.0
+		#Homing mote: ticks before it fades.
+		# Default: 100
+		# Range: 1 ~ 1200
+		moteLifeTicks = 100
+		#Homing mote damage, times its attack, as its element's damage. A hit carries the element's effect: Fire burns 3 s, Water slows 4 s and puts out fire, Wind pushes away, Space teleports the target up to 8 blocks (once every 10 s per target), Darkness blinds 3 s, Light makes it glow 8 s, weakens it 4 s and ends Invisibility, Earth hits harder and gives Mining Fatigue 5 s. A hit the target's Resistance refuses carries no effect.
+		# Default: 0.75
+		# Range: 0.0 ~ 100.0
+		moteDamageMultiplier = 0.75
+		#The Earth spirit's mote damage, times its attack.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		earthMoteDamageMultiplier = 1.0
+		#Homing mote: ticks between motes; one mote of a spirit is in the air at a time.
+		# Default: 120
+		# Range: 1 ~ 2400
+		moteCooldownTicks = 120
+		#When a player or a player's subordinate hurts a wild spirit of any rank, every calm wild Lesser Spirit of that element within this many blocks of it turns on the attacker. A Lesser Spirit that joins calls no one by itself.
+		# Default: 16.0
+		# Range: 0.0 ~ 64.0
+		assistRange = 16.0
+		#The most Lesser Spirits that assist against one attacker at a time (nearest first).
+		# Default: 8
+		# Range: 0 ~ 64
+		assistCap = 8
+		#Ticks a Lesser Spirit stays angry after it last saw or was hurt by its target.
+		# Default: 600
+		# Range: 20 ~ 24000
+		angerTicks = 600
+		#Feeding a wild Lesser Spirit a shard of its element tames it 1 time in this many.
+		# Default: 3
+		# Range: 1 ~ 100
+		tamingOneIn = 3
+		#Percent chance that taming a Lesser Spirit gives its element's Lesser spirit contract, when the player has no contract of that element (Tensura gives Medium 15%, Greater 5%; Tensura itself gave Lesser always).
+		# Default: 25
+		# Range: 0 ~ 100
+		lesserSpiritTamePercentage = 25
+
+	[modules.npcEmotes]
+		#Auction Manas, Spawn Manas and Arena Manas play Essential emotes at Center of the World now and then: Auction Manas Coin Flippin' and Heads or Tails, Spawn Manas Boba Sip, Doomscrollin' and Cozy Gaming, Arena Manas Blade Challenge. Talking to her does not stop an emote. A summoned Manas (Manas Contract) never emotes. Players see the emotes only with Essential running and its cosmetics loaded (and the client option [npcEmotes] manasEmotes on); everyone else sees her as before. Off: no emotes (Arena Manas still wears her Hollow Blade).
+		enabled = true
+		#Shortest rest between two emotes of one Manas, in seconds. Each rest is a random length between this and maxDelaySeconds.
+		# Default: 45
+		# Range: 5 ~ 3600
+		minDelaySeconds = 45
+		#Longest rest between two emotes of one Manas, in seconds.
+		# Default: 120
+		# Range: 5 ~ 3600
+		maxDelaySeconds = 120
+		#How long a looping emote (Doomscrollin', Cozy Gaming) plays, in seconds. An emote with an end of its own stops there, or here if that comes first.
+		# Default: 10
+		# Range: 2 ~ 60
+		playSeconds = 10
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.

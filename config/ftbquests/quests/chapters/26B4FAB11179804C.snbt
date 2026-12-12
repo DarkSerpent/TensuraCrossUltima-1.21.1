@@ -56,6 +56,24 @@
 			x: -16.09047619047628d
 			y: -1.5940476190476716d
 		}
+		{
+			alpha: 233
+			height: 6.0d
+			image: "tensuracrossultima:textures/ftb/aurora.png"
+			rotation: 0.0d
+			width: 6.0d
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			alpha: 233
+			height: 6.0d
+			image: "tensuracrossultima:textures/ftb/umbra.png"
+			rotation: 0.0d
+			width: 6.0d
+			x: 16.0d
+			y: -1.5d
+		}
 	]
 	order_index: 3
 	quest_links: [ ]
@@ -377,6 +395,132 @@
 			y: -2.0d
 		}
 		{
+			dependencies: ["21D64A9C2520E210"]
+			id: "581D314F0F9F4C8B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CB70DA6F0296C0F"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				element: "LIGHT"
+				icon: {
+					id: "tcu_adjustments:element_core_light"
+				}
+				id: "1E853ED25C5B20A7"
+				level: "GREATER"
+				type: "tensura_ftb:spirit"
+			}]
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["21D64A9C2520E210"]
+			id: "158C97B5BADBE4BD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6421CA7B4FA9B256"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				element: "DARKNESS"
+				icon: {
+					id: "tcu_adjustments:element_core_darkness"
+				}
+				id: "4A07C07B9073E889"
+				level: "GREATER"
+				type: "tensura_ftb:spirit"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["21D64A9C2520E210"]
+			id: "246558A1BE434091"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "236969676EEDC2F6"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				element: "LIGHT"
+				icon: {
+					id: "tcu_adjustments:element_core_light"
+				}
+				id: "0570DC73544A3964"
+				level: "LESSER"
+				type: "tensura_ftb:spirit"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21D64A9C2520E210"]
+			id: "73FD9380D55A6AA6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FA35BAD4D277304"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				element: "LIGHT"
+				icon: {
+					id: "tcu_adjustments:element_core_light"
+				}
+				id: "7FD95F60CC8970C3"
+				level: "MEDIUM"
+				type: "tensura_ftb:spirit"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21D64A9C2520E210"]
+			id: "1FC68D12C90943D4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26AC780C92B85927"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				element: "DARKNESS"
+				icon: {
+					id: "tcu_adjustments:element_core_darkness"
+				}
+				id: "4A74EC59F39AB9A6"
+				level: "LESSER"
+				type: "tensura_ftb:spirit"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21D64A9C2520E210"]
+			id: "2CFBF1D296699A15"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "088139D62908EFC6"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			tasks: [{
+				element: "DARKNESS"
+				icon: {
+					id: "tcu_adjustments:element_core_darkness"
+				}
+				id: "34A24829C1050380"
+				level: "MEDIUM"
+				type: "tensura_ftb:spirit"
+			}]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
 			dependencies: ["4835EBAC6D933CDB"]
 			hide_dependent_lines: true
 			id: "21D64A9C2520E210"
@@ -407,7 +551,7 @@
 				id: "0733C7C1071A98EF"
 				type: "dimension"
 			}]
-			x: -9.0d
+			x: -2.5d
 			y: 3.0d
 		}
 		{
@@ -429,7 +573,7 @@
 				status: "HERO_EGG"
 				type: "tensura_ftb:awakening"
 			}]
-			x: -10.524659863945644d
+			x: -4.02466d
 			y: 2.9627125850339624d
 		}
 		{
@@ -451,7 +595,7 @@
 				status: "HERO"
 				type: "tensura_ftb:awakening"
 			}]
-			x: -11.821938775510269d
+			x: -5.321939d
 			y: 2.9783588435373645d
 		}
 		{
@@ -499,7 +643,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -7.617857142857197d
+			x: -1.117857d
 			y: 3.021237244897911d
 		}
 		{
@@ -512,7 +656,7 @@
 				item: { count: 1, id: "tensuraenigmatic:ring_of_the_elves" }
 				type: "item"
 			}]
-			x: -9.0d
+			x: -2.5d
 			y: 4.5d
 		}
 	]

@@ -2946,6 +2946,8 @@
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
 		""
 		"&8Final evolution: nothing lies beyond this race.&r"
+		"{@pagebreak}"
+		"&eNew skills:&r Abnormal Condition Nullification, Flame Attack Nullification, Gravity Attack Resistance, Spatial Attack Nullification, Magic Darkness Transform, &6Dark Nebula&r, &6Void Ray&r, &6Dead End&r"
 	]
 	quest.15291A3D8C9995BB.quest_subtitle: "Chosen to bear a Commandment"
 	quest.153144F8AB0A4349.quest_desc: [
@@ -2968,6 +2970,21 @@
 	quest.153144F8AB0A4349.title: "&6Gems and Sockets"
 	quest.156DC76AB7CD1065.quest_subtitle: "A &6Shaft&r is another basic but important machinery part that is required to make anything move with rotation. You can also extend the shaft to make it longer and affect more than one contraption that requires rotation"
 	quest.156DC76AB7CD1065.title: "Rod of Constant Rotation"
+	quest.158C97B5BADBE4BD.quest_desc: [
+		"Contract a &eGreater Spirit of Darkness&r."
+		""
+		"&e&lWhat it adds&r"
+		"- The magic &eDarkness Cannon and True Darkness&r."
+		"- &eSummon Greater Elemental&r, which calls &eUmbra&r."
+		"- One step towards the &eHero Egg&r (Light or Darkness, either one)."
+		""
+		"&e&lIn the wild&r"
+		"Very rarely &eUmbra&r appears in place of a Shadow Imp in the darkness lands of the Elemental Realm. It is neutral until struck, and no item tames it."
+		""
+		"&8Click the task to hand it in. A higher spirit of the same element counts as well.&r"
+	]
+	quest.158C97B5BADBE4BD.quest_subtitle: "One of the six a Hero needs."
+	quest.158C97B5BADBE4BD.title: "Greater Spirit of Darkness"
 	quest.1594EE53CAACA73A.quest_desc: [
 		"The Design type is an Ex-Machina evolved for creation and design, with deeper reserves of magicules."
 		""
@@ -5679,6 +5696,17 @@
 	quest.1FA401913848D8B4.quest_subtitle: "A crystal for keeping an Ultimate Skill."
 	quest.1FC0D1E50C61E0BA.quest_desc: ["The Runic Altar crafts runes from infused materials and other ingredients. Read its entry in the Lexica Botania for the full process."]
 	quest.1FC0D1E50C61E0BA.title: "Runic Altar"
+	quest.1FC68D12C90943D4.quest_desc: [
+		"Contract a &eLesser Spirit of Darkness&r, or a higher one, at the Labyrinth Praying Path."
+		""
+		"&e&lWhat it gives&r"
+		"- The spiritual magic &eDarkness&r."
+		"- The chance to learn &eDarkness Manipulation&r."
+		""
+		"&8Click the task to hand it in. A higher spirit of the same element counts as well.&r"
+	]
+	quest.1FC68D12C90943D4.quest_subtitle: "The first whisper of an element."
+	quest.1FC68D12C90943D4.title: "Lesser Spirit of Darkness"
 	quest.1FFB3E3FECBC0A64.quest_subtitle: "&aA Few More Steps &8| &f+6,000 EP"
 	quest.2005FA370149167D.quest_subtitle: "An &6Item Drain&r allows for the extraction of liquids from items manually or automatically"
 	quest.2005FA370149167D.title: "Obtain Item Drain"
@@ -6369,6 +6397,17 @@
 	]
 	quest.245F5B23F80A2EDA.quest_subtitle: "&2Uncommon"
 	quest.245F5B23F80A2EDA.title: "Catch Discus"
+	quest.246558A1BE434091.quest_desc: [
+		"Contract a &eLesser Spirit of Light&r, or a higher one, at the Labyrinth Praying Path."
+		""
+		"&e&lWhat it gives&r"
+		"- The spiritual magic &eLight&r."
+		"- The chance to learn &eLight Manipulation&r."
+		""
+		"&8Click the task to hand it in. A higher spirit of the same element counts as well.&r"
+	]
+	quest.246558A1BE434091.quest_subtitle: "The first whisper of an element."
+	quest.246558A1BE434091.title: "Lesser Spirit of Light"
 	quest.24693FD7ECC78DDF.title: "Create Andesite Alloy"
 	quest.246D8F4D4D33D0EF.quest_desc: [
 		"The form in which the four elemental branches rejoin. Air Genasi, Earth Genasi, Fire Genasi and Water Genasi alike may become an Ancient Genasi."
@@ -6521,6 +6560,8 @@
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
 		""
 		"&8Final evolution: nothing lies beyond this race.&r"
+		"{@pagebreak}"
+		"&eNew skills:&r Divine Ki Release, &6Gokuencho&r"
 	]
 	quest.24AB7B8F6233F066.quest_subtitle: "The knight's road ends in black"
 	quest.24DBD8AAE292A647.quest_desc: [
@@ -6669,6 +6710,8 @@
 		"&eRace ability: &6Bats Mode&r"
 		"Press &eL&r to turn into a swarm of bats, or back: free flight at half size with your presence hidden, but no armor and no attacking."
 		"While you are hurt or hungry and aim at a creature with blood within 5 blocks, &eL&r drains it instead: 2 damage, and you regain 2 health and 2 hunger."
+		"{@pagebreak}"
+		"&eNew skills:&r Ultraspeed Regeneration, Universal Perception, &6Night Strike&r, &6Piercing Blood&r"
 	]
 	quest.26D8DC34A4C6EDEB.quest_subtitle: "A lord to rival Demon Lords"
 	quest.2735D224F962092B.quest_desc: [
@@ -6815,6 +6858,8 @@
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
 		""
 		"&8Final evolution: nothing lies beyond this race.&r"
+		"{@pagebreak}"
+		"&eNew skills:&r Electricity Nullification, Spiritual Attack Nullification, Gravity Attack Nullification, Magic Nullification, Magic Darkness Transform, Dark Magic Release, &6Gokuencho&r, &6Kaijinryu&r"
 	]
 	quest.28F566646270EB8E.quest_subtitle: "A prince of the Demon Clan"
 	quest.2904FBE33AAB0CC3.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
@@ -7405,6 +7450,17 @@
 	]
 	quest.2CCA7E5864A9FDDF.quest_subtitle: "A blade that carries the crescent"
 	quest.2CD1F10AF1477541.quest_subtitle: "&dCulinary Ordeal &8| &f+20,000 EP"
+	quest.2CFBF1D296699A15.quest_desc: [
+		"Contract a &eMedium Spirit of Darkness&r or a higher one."
+		""
+		"&e&lWhat it adds&r"
+		"- The magic &eDark Cube and Shadow Bind&r."
+		"- &eSummon Medium Elemental&r, which calls a Shadow Imp to fight for you."
+		""
+		"&8Click the task to hand it in. A higher spirit of the same element counts as well.&r"
+	]
+	quest.2CFBF1D296699A15.quest_subtitle: "A spirit with a shape of its own."
+	quest.2CFBF1D296699A15.title: "Medium Spirit of Darkness"
 	quest.2D020F4C90F8A506.quest_desc: ["Mana String is used in recipes for cobwebs and several useful trinkets. Keep some on hand as your workshop expands."]
 	quest.2D020F4C90F8A506.title: "Mana String"
 	quest.2D03C7DFCB2C894C.quest_desc: [
@@ -8402,6 +8458,8 @@
 		""
 		"&eRace ability: &6Flight&r"
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
+		"{@pagebreak}"
+		"&eNew skills:&r Physical Attack Resistance, Ultraspeed Regeneration, &6Infernal Breath&r, &6Dark Snow&r"
 	]
 	quest.3420AD0A637C3291.quest_subtitle: "Risen from the clan's lowest ranks"
 	quest.342A1EF584823D2C.quest_desc: ["Okay this achievement is kind of a lie. It might be more analogous to “teach a man to fish”.  Regardless, the point is that if you teach your builder to make simple items that fit in a 2x2 crafting grid (like torches) they can craft the item themselves instead of asking for help."]
@@ -8721,6 +8779,8 @@
 		""
 		"&eRace ability:&r none"
 		"&8Pressing &eL&8 does nothing for this race.&r"
+		"{@pagebreak}"
+		"&eNew skills:&r &6Charm&r"
 	]
 	quest.3727E5BB0DC426D0.quest_subtitle: "Sharper senses, deeper spirit"
 	quest.373744259B4E6ABB.quest_desc: [
@@ -9125,6 +9185,8 @@
 		""
 		"&eRace ability: &6Flight&r"
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
+		"{@pagebreak}"
+		"&eNew skills:&r Abnormal Condition Nullification, Magic Resistance, Thermal Fluctuation Nullification, Electricity Resistance, Gravity Attack Resistance, Spiritual Attack Resistance, Majesty, Assault Mode, &6Dark Nebula&r, &6Void Ray&r"
 	]
 	quest.39C63231F7021AF9.quest_subtitle: "A demon of royal standing"
 	quest.39C80E7870D80734.quest_desc: [
@@ -9216,6 +9278,8 @@
 		"While you are hurt or hungry and aim at a creature with blood within 5 blocks, &eL&r drains it instead: 2 damage, and you regain 2 health and 2 hunger."
 		""
 		"&8Final evolution: nothing lies beyond this race.&r"
+		"{@pagebreak}"
+		"&eNew skills:&r Divine Ki Release, Infinite Regeneration, &6Blood Armory&r"
 	]
 	quest.3B4DEC7925040470.quest_subtitle: "Eternal night made divine"
 	quest.3B5B1BFC34011F6C.quest_desc: [
@@ -11636,6 +11700,8 @@
 		""
 		"&eRace ability: &6Flight&r"
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
+		"{@pagebreak}"
+		"&eNew skills:&r Aura Sword, Darkness Attack Nullification, &6Dark Nebula&r"
 	]
 	quest.4DFC9E96A6534CA0.quest_subtitle: "A knight of the Demon Clan"
 	quest.4DFD037F631CCBDF.quest_desc: [
@@ -13201,6 +13267,8 @@
 		"&eRace ability: &6Bats Mode&r"
 		"Press &eL&r to turn into a swarm of bats, or back: free flight at half size with your presence hidden, but no armor and no attacking."
 		"While you are hurt or hungry and aim at a creature with blood within 5 blocks, &eL&r drains it instead: 2 damage, and you regain 2 health and 2 hunger."
+		"{@pagebreak}"
+		"&eNew skills:&r Blood Mist, &6Drain&r, &6Devour&r"
 	]
 	quest.514EED697021E411.quest_subtitle: "The sun holds no fear"
 	quest.515AC509CEF2D7C6.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
@@ -13983,6 +14051,8 @@
 		""
 		"&eRace ability: &6Flight&r"
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
+		"{@pagebreak}"
+		"&eNew skills:&r Abnormal Condition Resistance, Black Flame, Infinite Regeneration, Universal Perception, &6Dark Burn&r, &6Grey Ray&r"
 	]
 	quest.56A2AD459B6FDEA4.quest_subtitle: "The clan's upper ranks, and a crossroads"
 	quest.56AA5B9E9263217D.quest_desc: [
@@ -14195,6 +14265,21 @@
 	quest.58020190DBD3261D.title: "&6【Helpful Tip】&r Sense Soundwave"
 	quest.580217CDEDF641E1.quest_subtitle: "&aA Few More Steps &8| &f+6,000 EP"
 	quest.58156390D5FB0C43.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
+	quest.581D314F0F9F4C8B.quest_desc: [
+		"Contract a &eGreater Spirit of Light&r."
+		""
+		"&e&lWhat it adds&r"
+		"- The magic &eSolar Flare and Solar Rain&r."
+		"- &eSummon Greater Elemental&r, which calls &eAurora&r."
+		"- One step towards the &eHero Egg&r (Light or Darkness, either one)."
+		""
+		"&e&lIn the wild&r"
+		"Very rarely &eAurora&r appears in place of a Radiant Lion in the light lands of the Elemental Realm. She is neutral until struck, and no item tames her."
+		""
+		"&8Click the task to hand it in. A higher spirit of the same element counts as well.&r"
+	]
+	quest.581D314F0F9F4C8B.quest_subtitle: "One of the six a Hero needs."
+	quest.581D314F0F9F4C8B.title: "Greater Spirit of Light"
 	quest.5827E9110E4B19F9.quest_desc: ["I hope your citizens appreciate all that you do for them. Spoiler alert: they don't. They are probably still complaining about not enough guards, poor housing conditions, or refusing to eat the slop you put in front of them. (only commoners eat steak...)"]
 	quest.5827E9110E4B19F9.quest_subtitle: "Build a Level 5 Mystical Site"
 	quest.582DE0CF782DAF36.quest_desc: ["Lenses change a Mana Spreader's bursts. Some extend their range or improve efficiency; others create effects such as light or fire."]
@@ -16882,6 +16967,8 @@
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
 		""
 		"&8Final evolution: nothing lies beyond this race.&r"
+		"{@pagebreak}"
+		"&eNew skills:&r Abnormal Condition Nullification, Flame Attack Nullification, Gravity Attack Resistance, Spatial Attack Nullification, Magic Darkness Transform, &6Dark Nebula&r, &6Gokuencho&r"
 	]
 	quest.6CA080EF40C2FCEE.quest_subtitle: "A demon risen bearing Hell's name"
 	quest.6CDE2D00904FEB89.quest_desc: [
@@ -17300,6 +17387,17 @@
 		"Hold &eL&r on the ground to charge a jump, then let go to launch yourself where you are looking. The power grows with the charge and is full after &a3&r seconds. No cost and no cooldown."
 	]
 	quest.7376B55F294C7B71.quest_subtitle: "A Slime crowned Demon Lord"
+	quest.73FD9380D55A6AA6.quest_desc: [
+		"Contract a &eMedium Spirit of Light&r or a higher one."
+		""
+		"&e&lWhat it adds&r"
+		"- The magic &eSolar Beam and Solar Wave&r."
+		"- &eSummon Medium Elemental&r, which calls a Radiant Lion to fight for you."
+		""
+		"&8Click the task to hand it in. A higher spirit of the same element counts as well.&r"
+	]
+	quest.73FD9380D55A6AA6.quest_subtitle: "A spirit with a shape of its own."
+	quest.73FD9380D55A6AA6.title: "Medium Spirit of Light"
 	quest.74027129B17A5245.quest_desc: [
 		"An elf of the true race, beyond the Elf Saint, with a refined affinity for spirits and a mastery of the arcane."
 		""
@@ -20391,7 +20489,7 @@
 	quest.3556227F0C4A5733.title: "&6【Boss Hunt】&r Slay a Dragon Lord"
 	quest.362BDFF4BFE79136.quest_desc: [
 		"&e&lHow to summon&r"
-		"In &ethe End&r, after the Ender Dragon is dead. Right-click the bedrock of the &eexit portal&r with &eElemental Shards (Space)&r, one per click. The fourth shard calls it."
+		"In &ethe End&r, after the Ender Dragon is dead. Right-click the bedrock of the &eexit portal&r with &eElemental Prisms&r, one per click. The fourth Prism calls it. &8A Prism is crafted from one of each of the seven Elemental Shards.&r"
 		"&8End bedrock within 4 blocks of a Lodestone works as well.&r"
 		""
 		"&e&lThe enemy&r"

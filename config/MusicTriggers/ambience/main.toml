@@ -337,6 +337,11 @@
 		triggers = [ "tcu_spawn_arena" ]
 		[songs.Arena.interrupt_handler]
 			priority = 8501
+	[songs."Arena Duel"]
+		location = "Arena.ogg"
+		triggers = [ "tcu_arena_duel" ]
+		[songs."Arena Duel".interrupt_handler]
+			priority = 9004
 [triggers]
 	[[triggers.awakening_flame]]
 		identifier = "awakening_flame"
@@ -358,6 +363,12 @@
 	[[triggers.tcu_spawn_arena]]
 		identifier = "tcu_spawn_arena"
 		priority = 8501
+		persistence = 5
+		fade_in = "50"
+		fade_out = "50"
+	[[triggers.tcu_arena_duel]]
+		identifier = "tcu_arena_duel"
+		priority = 9004
 		persistence = 5
 		fade_in = "50"
 		fade_out = "50"

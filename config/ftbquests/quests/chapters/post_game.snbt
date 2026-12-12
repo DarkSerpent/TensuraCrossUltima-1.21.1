@@ -732,7 +732,7 @@
 			tasks: [{
 				entity: "trnightmare:void_serpent"
 				icon: {
-					id: "tensura:element_core_space"
+					id: "tcu_adjustments:elemental_prism"
 				}
 				id: "7489738AB97474FF"
 				type: "kill"

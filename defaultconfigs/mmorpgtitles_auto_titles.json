@@ -15486,6 +15486,384 @@
       ]
     },
     {
+      "id": "mob_hunt_tcu_adjustments_aurora_10",
+      "title": "&a[Aurora Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:aurora"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_aurora_50",
+      "title": "&9[Aurora Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:aurora"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_aurora_100",
+      "title": "&e[Aurora Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:aurora"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_umbra_10",
+      "title": "&a[Umbra Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:umbra"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_umbra_50",
+      "title": "&9[Umbra Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:umbra"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_umbra_100",
+      "title": "&e[Umbra Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:umbra"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_fire_spirit_10",
+      "title": "&7[Lesser Fire Spirit Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:lesser_fire_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_fire_spirit_50",
+      "title": "&a[Lesser Fire Spirit Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:lesser_fire_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_fire_spirit_100",
+      "title": "&9[Lesser Fire Spirit Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:lesser_fire_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_water_spirit_10",
+      "title": "&7[Lesser Water Spirit Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:lesser_water_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_water_spirit_50",
+      "title": "&a[Lesser Water Spirit Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:lesser_water_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_water_spirit_100",
+      "title": "&9[Lesser Water Spirit Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:lesser_water_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_wind_spirit_10",
+      "title": "&7[Lesser Wind Spirit Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:lesser_wind_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_wind_spirit_50",
+      "title": "&a[Lesser Wind Spirit Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:lesser_wind_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_wind_spirit_100",
+      "title": "&9[Lesser Wind Spirit Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:lesser_wind_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_earth_spirit_10",
+      "title": "&7[Lesser Earth Spirit Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:lesser_earth_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_earth_spirit_50",
+      "title": "&a[Lesser Earth Spirit Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:lesser_earth_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_earth_spirit_100",
+      "title": "&9[Lesser Earth Spirit Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:lesser_earth_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_space_spirit_10",
+      "title": "&7[Lesser Space Spirit Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:lesser_space_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_space_spirit_50",
+      "title": "&a[Lesser Space Spirit Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:lesser_space_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_space_spirit_100",
+      "title": "&9[Lesser Space Spirit Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:lesser_space_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_light_spirit_10",
+      "title": "&7[Lesser Light Spirit Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:lesser_light_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_light_spirit_50",
+      "title": "&a[Lesser Light Spirit Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:lesser_light_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_light_spirit_100",
+      "title": "&9[Lesser Light Spirit Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:lesser_light_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_darkness_spirit_10",
+      "title": "&7[Lesser Darkness Spirit Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:lesser_darkness_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_darkness_spirit_50",
+      "title": "&a[Lesser Darkness Spirit Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:lesser_darkness_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lesser_darkness_spirit_100",
+      "title": "&9[Lesser Darkness Spirit Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:lesser_darkness_spirit"
+        }
+      ]
+    },
+    {
       "id": "mob_hunt_mysticism_solidification_shield_10",
       "title": "&a[Solidification Shield Hunter]",
       "description": "Defeated this creature 10 times.",
