@@ -276,7 +276,7 @@
 		divineWisdomCoreFixes = true
 		#Prevent lending Ultimate Skills, and limit Divine Wisdom Core loans to one skill plus one additional skill per target Prestige; new loans replace the oldest when the target is at the limit, and a host who dies loses every skill loaned to them.
 		divineWisdomCoreNerf = true
-		#Make the skill-mastery minigame harder, keep separate positive/red orb caps with occasional shifts, spawn red orbs about 15% slower than positive orbs with natural overlap, and give new red orbs a short growth and click-grace period.
+		#Make the Study minigame of the Conceptual Existence / Divine Wisdom Core host menu harder: separate positive and red orb caps that shift at random, red orbs with natural overlap and a short growth and click-grace period, smaller and shorter-lived positive orbs, moving orbs, a flatter payout curve and a server-side payout cap (the study* options below).
 		trnightmaresMasteryMinigameDifficulty = true
 		#Apply a 1,200-second cooldown after Food Chain successfully transfers a skill.
 		foodChainNerf = true
@@ -288,6 +288,80 @@
 		# Default: 10.0
 		# Range: 0.0 ~ 1000000.0
 		perseveranceMagiculesPerPreventedDamage = 10.0
+		#Study minigame (with trnightmaresMasteryMinigameDifficulty): milliseconds between blue, silver and gold orb spawns, before the jitter below (Nightmares: 320; TCU before 1.1.8: 16).
+		# Default: 300
+		# Range: 1 ~ 5000
+		studyPositiveSpawnMillis = 300
+		#Study minigame: up to this many milliseconds are added at random to each wait between positive orb spawns (Nightmares: 260; TCU before 1.1.8: 13).
+		# Default: 200
+		# Range: 0 ~ 5000
+		studyPositiveSpawnJitterMillis = 200
+		#Study minigame: the most orbs on the board at once, red included (TCU before 1.1.8: 15).
+		# Default: 13
+		# Range: 2 ~ 30
+		studyTotalOrbCap = 13
+		#Study minigame: the fewest positive (blue, silver, gold) orbs the board allows at once; the cap shifts at random between this and studyPositiveCapMax, and red orbs may fill the rest of studyTotalOrbCap (TCU before 1.1.8: 8).
+		# Default: 5
+		# Range: 1 ~ 29
+		studyPositiveCapMin = 5
+		#Study minigame: the most positive orbs the board allows at once (TCU before 1.1.8: 12).
+		# Default: 8
+		# Range: 1 ~ 29
+		studyPositiveCapMax = 8
+		#Study minigame: chance each client tick (20 a second) that a red orb spawns while red orbs are below their cap (TCU before 1.1.8: 0.87).
+		# Default: 0.35
+		# Range: 0.0 ~ 1.0
+		studyRedSpawnChance = 0.35
+		#Study minigame: chance that a new orb moves across the board (TCU before 1.1.8: 0.2).
+		# Default: 0.35
+		# Range: 0.0 ~ 1.0
+		studyMovingOrbChance = 0.35
+		#Study minigame: slowest speed of a moving orb, in GUI pixels per tick (TCU before 1.1.8: 1.5).
+		# Default: 2.0
+		# Range: 0.0 ~ 20.0
+		studyOrbSpeedMin = 2.0
+		#Study minigame: fastest speed of a moving orb, in GUI pixels per tick (TCU before 1.1.8: 3.1).
+		# Default: 4.0
+		# Range: 0.0 ~ 20.0
+		studyOrbSpeedMax = 4.0
+		#Study minigame: pixels taken off the radius of each positive orb (Nightmares draws them 6 to 8; red orbs stay 5; never below 3).
+		# Default: 2
+		# Range: 0 ~ 5
+		studyPositiveRadiusShrink = 2
+		#Study minigame: how long a positive orb stays, as a share of Nightmares' 1.6 to 2.9 seconds (moving orbs stay 1.5 times as long; TCU before 1.1.8: 0.8).
+		# Default: 0.6
+		# Range: 0.1 ~ 2.0
+		studyPositiveLifetimeScale = 0.6
+		#Study minigame: milliseconds a new red orb grows in, during which clicking it does nothing (TCU before 1.1.8: 800).
+		# Default: 500
+		# Range: 0 ~ 5000
+		studyRedGraceMillis = 500
+		#Study minigame: every this many orbs of one color raise that color's multiplier by studyMultiplierPerStep (Nightmares: doubles every 10, up to x256).
+		# Default: 10
+		# Range: 1 ~ 1000
+		studyMultiplierStep = 10
+		#Study minigame: added to a color's multiplier for every studyMultiplierStep orbs of it.
+		# Default: 0.25
+		# Range: 0.0 ~ 100.0
+		studyMultiplierPerStep = 0.25
+		#Study minigame: the highest multiplier a color can reach.
+		# Default: 2.0
+		# Range: 1.0 ~ 256.0
+		studyMultiplierMax = 2.0
+		#Study minigame: share of the payout kept when a red orb is clicked (Nightmares: 0.5).
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		studyRedHitKeepShare = 0.25
+		#Study minigame: the server accepts at most this many mastery points per second since the host menu opened or the last Study paid, whatever the client sends (Nightmares trusts the client). 0 turns the cap off. Applies only while trnightmaresMasteryMinigameDifficulty is on.
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		studyServerMaxPointsPerSecond = 8.0
+		#When a Manas (Divine Wisdom Core) or Body Double (Conceptual Existence) Study gives their host mastery in a skill, the player gains the same mastery in their own copy of that skill, if they hold it permanently (never a temporary, lent or copied one, nor one still being learned).
+		studyMasteryToOwnSkill = true
+		#Share of a player host's kill EP that a Manas inside that host (Divine Wisdom Core host view) also gains, through Tensura's own EP gain, as a Soul Pact Weapon does for its Meister. Nothing while the Manas is AFK. 0 turns it off.
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		manasHostEpShare = 0.4
 
 	[modules.realisticEPRegen]
 		#Regenerate Aura over time and while sleeping, replacing Tensura's passive Aura regeneration.
