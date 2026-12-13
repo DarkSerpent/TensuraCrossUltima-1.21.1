@@ -2190,6 +2190,12 @@
 		# Default: 0.2
 		# Range: 0.0 ~ 1.0
 		chaosSpadesSpiritualShare = 0.2
+		#Unbound Jester, the Ultimate awakened from Imprisoned Jester (which the awakening consumes), gets Imprisoned Jester's Chaos Spades as its fourth mode: the same breath, damage, Chaos Fire, spiritual share and Magicule cost, and the same hold limit (chaosSpadesMaxHoldSeconds) until Unbound Jester is mastered. Its cooldown is unboundJesterChaosSpadesCooldownSeconds; once Unbound Jester is mastered it has no cooldown and can be held for as long as the Magicules last. false = the mod's three modes only.
+		unboundJesterChaosSpades = true
+		#Unbound Jester, Chaos Spades: the cooldown, in seconds, started when it is let go or reaches its hold limit, while Unbound Jester is not mastered. Mastered: none.
+		# Default: 5
+		# Range: 0 ~ 600
+		unboundJesterChaosSpadesCooldownSeconds = 5
 
 	[modules.awakeningAltar]
 		#Every Ultimate Skill is awakened at Tensura Ascensions' Awakening Altar, where the player picks one of the Ultimates available to them. Each awakening costs one Ultimate Catalyst from the player's inventory, taken only once the Ultimate is learned (a cancelled awakening keeps it).
