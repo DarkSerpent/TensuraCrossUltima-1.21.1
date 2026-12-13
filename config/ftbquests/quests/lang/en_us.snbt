@@ -8020,9 +8020,6 @@
 	quest.3103AA1D921B71BC.quest_subtitle: "As the name implies, &aSuper Glue&r allows you to glue blocks together. Particularly useful when making contraptions"
 	quest.3103AA1D921B71BC.title: "&aSuper Glue"
 	quest.31148C0753B498F2.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
-	quest.31179AE571AD06FD.quest_desc: ["You may have discovered that villagers don't have a use for your emeralds in our modern day. No worries. The &eArmored Nation of Dwargon&r always has a use for them."]
-	quest.31179AE571AD06FD.quest_subtitle: "It's quite the good deal."
-	quest.31179AE571AD06FD.title: "&#FF6854【Recycle】&f We Buy Emeralds"
 	quest.3122BBA0D13F219A.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.313B89CDDEC26A69.quest_subtitle: "A &6Train Observer&r gives off a &credstone&r signal when detecting a train"
 	quest.313B89CDDEC26A69.title: "Obtain Track Observer"
@@ -13417,7 +13414,6 @@
 		"Place the Shifting Sundial on the ground, put an Item Frame against it, and insert the Hand of Time into the frame. Right-click it to rotate it to the desired time, then drop a Clock in front of the block."
 	]
 	quest.52A30DD2FEEEAB9B.quest_subtitle: "The Ability to Change Time"
-	quest.52BB3788E78BDEC5.title: "&#FF6854【Recycling】&f Battlewill Guide"
 	quest.52C781E26E4B7479.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.52D7AA671B2B5E9B.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.52E043CA3F3DADF1.quest_desc: ["Create turns rotational force into motion. Start with the Wrench and Engineer's Goggles, then learn to combine power, materials, and automation."]
@@ -13843,7 +13839,6 @@
 		"&8Made from the Whispering Amulet.&r"
 	]
 	quest.5607EC73F64E7547.quest_subtitle: "Upgraded from the Whispering Amulet"
-	quest.561045977B27EDC9.title: "&#FF6854【Recycle】&f Armored Catgirl Parts"
 	quest.56143EC527358E72.quest_desc: [
 		"&e&lRecipe&r"
 		"Nine things, in any order:"
@@ -15891,7 +15886,6 @@
 	]
 	quest.646AD8F08500C517.quest_subtitle: "The advancement \"Beyond Death\"."
 	quest.646AD8F08500C517.title: "Flawless: Helvar"
-	quest.6477051F3EB3AC02.title: "&#FF6854【Recycling】&f Advanced Arcane Potion"
 	quest.6481B49070CF9ADD.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.6486AF878BA790CC.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.6495AC5A20EE5827.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
