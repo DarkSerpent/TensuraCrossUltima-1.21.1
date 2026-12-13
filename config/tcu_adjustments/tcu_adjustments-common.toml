@@ -21,7 +21,7 @@
 	doImmediateRespawn = true
 	#Disable Tensura Guild's Free Guild prefix in player names and tab-list names.
 	disableTensuraGuildPrefix = true
-	#Apply spawn-radius behavior for Tensura race home dimensions and use race home spawns for Recall Potions when no valid saved spawn point remains.
+	#Apply spawn-radius behavior for Tensura race home dimensions and for arrivals in the Elemental Realm through the Labyrinth Tree ceiling, and use race home spawns for Recall Potions when no valid saved spawn point remains.
 	spawnRadiusTensura = true
 	#Set players to Survival in the Overworld, Nether, End, Elemental Realm, and Demon World, and to Adventure in the Labyrinth Tree and Exoframe boss dimensions.
 	gamemodeValidation = true

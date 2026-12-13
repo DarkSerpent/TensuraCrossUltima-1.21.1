@@ -602,7 +602,7 @@
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
 			}]
-			x: 7.5d
+			x: 7.0d
 			y: 13.0d
 		}
 		{
@@ -614,7 +614,7 @@
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
 			}]
-			x: 8.5d
+			x: 8.0d
 			y: 13.0d
 		}
 		{
@@ -626,7 +626,7 @@
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
 			}]
-			x: 9.5d
+			x: 9.0d
 			y: 13.0d
 		}
 		{
@@ -638,7 +638,7 @@
 				status: "LEARNT"
 				type: "tensura_ftb:ability"
 			}]
-			x: 10.5d
+			x: 10.0d
 			y: 13.0d
 		}
 		{
@@ -2256,6 +2256,555 @@
 			}]
 			x: 12.5d
 			y: 21.5d
+		}
+		{
+			id: "0D215B9CD5F32BCD"
+			tasks: [{
+				ability: "trevolved:originator"
+				id: "217E05CE26AE846F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -10.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0D215B9CD5F32BCD"]
+			id: "6CB4CBB46921F499"
+			tasks: [{
+				ability: "trevolved:technique_god_laplace"
+				id: "5070148212102A13"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -10.5d
+			y: 13.0d
+		}
+		{
+			id: "6A3BFD6B7D1C7F81"
+			tasks: [{
+				ability: "trevolved:demonic_soul"
+				id: "77258784D70D4088"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -9.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["6A3BFD6B7D1C7F81"]
+			id: "38855EAD8E3E8205"
+			tasks: [{
+				ability: "trevolved:demon_god_laplace"
+				id: "276FD94C60CCBBA9"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -9.5d
+			y: 13.0d
+		}
+		{
+			id: "1E12CAF576D6B510"
+			tasks: [{
+				ability: "trevolved:quagmire"
+				id: "5970BD41CE07461C"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -8.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1E12CAF576D6B510"]
+			id: "6959BD18EC5F5C95"
+			tasks: [{
+				ability: "trevolved:education_god_quagmire"
+				id: "438B454CEA13E2C3"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -8.5d
+			y: 13.0d
+		}
+		{
+			id: "37E9FB127E7729B6"
+			tasks: [{
+				ability: "trevolved:dragon_king"
+				id: "09C0073588639354"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -7.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["37E9FB127E7729B6"]
+			id: "6ACBB6AD0B12843D"
+			tasks: [{
+				ability: "trevolved:dragon_god_orsted"
+				id: "60DD32067CC4EEFE"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -7.5d
+			y: 13.0d
+		}
+		{
+			id: "43FF2BCC5C6B03DC"
+			tasks: [{
+				ability: "trevolved:manipulator"
+				id: "75A71684D575D61E"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -6.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["43FF2BCC5C6B03DC"]
+			id: "4D1C6710E68D663A"
+			tasks: [{
+				ability: "trevolved:man_god_hitogami"
+				id: "2079C243739AC193"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -6.5d
+			y: 13.0d
+		}
+		{
+			id: "6B43B8F537AF4D0C"
+			tasks: [{
+				ability: "trevolved:trickster"
+				id: "487DE1EC24074EC7"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["6B43B8F537AF4D0C"]
+			id: "173ACA83A5526BCB"
+			tasks: [{
+				ability: "trevolved:north_god_kalman"
+				id: "6C436278AFB355AA"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 13.0d
+		}
+		{
+			id: "45F9BBCE328DB0AD"
+			tasks: [{
+				ability: "trevolved:fencer"
+				id: "1BD40001B3C1DADE"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["45F9BBCE328DB0AD"]
+			id: "359028A8E1C10B14"
+			tasks: [{
+				ability: "trevolved:sword_god_gal_farion"
+				id: "3AF9B47591D73CE1"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 13.0d
+		}
+		{
+			id: "3F81EE7F1F38DF59"
+			tasks: [{
+				ability: "trevolved:undead"
+				id: "1F3FD56CB8D1C776"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["3F81EE7F1F38DF59"]
+			id: "4F2E79F20CB755AF"
+			tasks: [{
+				ability: "trevolved:death_god_randolph"
+				id: "515F6F18712EE53A"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 13.0d
+		}
+		{
+			id: "02C48185CFAD6248"
+			tasks: [{
+				ability: "trevolved:golden_shell"
+				id: "3A655E9817A387A5"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["02C48185CFAD6248"]
+			id: "3C620DD89735530B"
+			tasks: [{
+				ability: "trevolved:fighting_god_badigadi"
+				id: "2D9112EB272A2509"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 13.0d
+		}
+		{
+			id: "3174935D5234D550"
+			tasks: [{
+				ability: "trevolved:water_saint"
+				id: "627041DA6F947AEB"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["3174935D5234D550"]
+			id: "1E9EDAF0C13EC278"
+			tasks: [{
+				ability: "trevolved:water_god_reida_reia"
+				id: "14F3FCB60DC7DE17"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"6CB4CBB46921F499"
+				"38855EAD8E3E8205"
+			]
+			id: "077F12F8D5919175"
+			tasks: [{
+				ability: "trevolved:magic_god_laplace"
+				id: "73CF758FEC7BAB80"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -10.0d
+			y: 14.0d
+		}
+		{
+			id: "77C39F4B0DB0903B"
+			tasks: [{
+				ability: "trnightmare:gift"
+				id: "526E2533B96D04F9"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["77C39F4B0DB0903B"]
+			id: "4DBF244924B5A13B"
+			tasks: [{
+				ability: "trnightmare:astraea"
+				id: "0C99E6363529AD29"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.5d
+			y: 31.5d
+		}
+		{
+			id: "1D29FCDEEF267A45"
+			tasks: [{
+				ability: "tensura:creator"
+				id: "29CACD8236ABCA79"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["1D29FCDEEF267A45"]
+			id: "11FFA3FA191D7782"
+			tasks: [{
+				ability: "trnightmare:astral_light"
+				id: "2F8850E2E8DE2B36"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 31.5d
+		}
+		{
+			id: "3A66E25DE290FDB8"
+			tasks: [{
+				ability: "trnightmare:infinity"
+				id: "09B0B0FA7CECD883"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["3A66E25DE290FDB8"]
+			id: "6CD72CAFF71877C9"
+			tasks: [{
+				ability: "trnightmare:merlin"
+				id: "595556A2BA867390"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.5d
+			y: 31.5d
+		}
+		{
+			id: "27AE662F08A61383"
+			tasks: [{
+				ability: "tensura:commander"
+				id: "23952662A5717CB8"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["27AE662F08A61383"]
+			id: "5F076D3FFCF0BE58"
+			tasks: [{
+				ability: "trnightmare:amaterasu"
+				id: "124EB2DAD31D23D3"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.5d
+			y: 31.5d
+		}
+		{
+			id: "6A142BA26F84E45D"
+			tasks: [{
+				ability: "trnightmare:sunshine"
+				id: "7995DA9D85718E9D"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["6A142BA26F84E45D"]
+			id: "75BBA0BC7E06704D"
+			tasks: [{
+				ability: "trnightmare:galatine"
+				id: "5E619FD13C33A89F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -1.5d
+			y: 31.5d
+		}
+		{
+			id: "7B79117866060C92"
+			tasks: [{
+				ability: "trnightmare:breaker"
+				id: "48EC6B36FF296D3A"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["7B79117866060C92"]
+			id: "4DD007619868FED6"
+			tasks: [{
+				ability: "trnightmare:abaddon"
+				id: "5E379056F98989E8"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["11FFA3FA191D7782"]
+			id: "7B0BA454169E822D"
+			tasks: [{
+				ability: "trnightmare:akashic_records"
+				id: "11132AABCF902330"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -4.5d
+			y: 32.5d
+		}
+		{
+			id: "06994304855452A7"
+			tasks: [{
+				ability: "tensura:greed"
+				id: "03E4E58D041905A0"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -7.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["06994304855452A7"]
+			id: "755445890C3867E1"
+			tasks: [{
+				ability: "foxablazeultimate:mammon"
+				id: "6BB37DCF27BBE65F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -7.5d
+			y: 7.5d
+		}
+		{
+			id: "1A698AC018A64F31"
+			tasks: [{
+				ability: "tensura:merciless"
+				id: "1AC1E221938A6B4A"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1A698AC018A64F31"]
+			id: "73668E1E57F4B54A"
+			tasks: [{
+				ability: "foxablazeultimate:samael"
+				id: "263E1DDBB4096A7A"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["73668E1E57F4B54A"]
+			id: "0002261E17027DED"
+			shape: "diamond"
+			tasks: [{
+				id: "6E3FE9BDA7C4E881"
+				item: { count: 1, id: "foxablazeultimate:poison_crystal" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3D905AACA9BE52EC"]
+			id: "60DAEC26CD71A8DD"
+			tasks: [{
+				ability: "tensuramoreskills:caedros_god_of_conquest"
+				id: "0219F4F4088E4D38"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 11.0d
+			y: 13.0d
+		}
+		{
+			id: "5AA039C25564B2B3"
+			tasks: [{
+				ability: "trnightmare:endorse"
+				id: "6E149712395805C9"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 30.5d
+		}
+		{
+			id: "0E7AC440AA6AB4BF"
+			tasks: [{
+				ability: "tensura:analyst"
+				id: "2C5FA470A1013A2B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.0d
+			y: 30.5d
+		}
+		{
+			id: "710EF23D89022B73"
+			tasks: [{
+				ability: "trnightmare:manufacturer"
+				id: "0E701DB9A64E844A"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.0d
+			y: 30.5d
+		}
+		{
+			dependencies: ["5AA039C25564B2B3"]
+			id: "5081844CD32D06D4"
+			tasks: [{
+				ability: "trnightmare:raguel"
+				id: "413BFDBEE3BD4E8A"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["5081844CD32D06D4"]
+			id: "49C1C76A266CAAA6"
+			tasks: [{
+				ability: "trnightmare:cthugha"
+				id: "7A27DA4F9DD08177"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.0d
+			y: 32.5d
+		}
+		{
+			dependencies: ["5081844CD32D06D4"]
+			id: "163C4BB67C6C4637"
+			tasks: [{
+				ability: "trnightmare:agni"
+				id: "0985C9E72F73BD13"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 1.0d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"0E7AC440AA6AB4BF"
+				"710EF23D89022B73"
+			]
+			id: "59539408D5930622"
+			tasks: [{
+				ability: "trnightmare:yaoyorozu"
+				id: "0C2CC00653D17D1C"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.5d
+			y: 31.5d
 		}
 	]
 }
