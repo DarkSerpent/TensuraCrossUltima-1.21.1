@@ -272,7 +272,7 @@
 		demonicPowerAdjustments = true
 		#Set Pressure Training's learning cost to 100,000 Aura per use and its active cost to 10,000 Aura per second (5,000 when mastered), increase the training needed for mastery tenfold, and apply its configured self-damage directly to health while granting a learn point to the selected Resistance skill.
 		pressureTrainingFix = true
-		#Fix Divine Wisdom Core and Conceptual Existence Unity return-body tracking, replace Conceptual Existence with Divine Wisdom Core on Manas evolution and repair existing Manas players on login, keep Ego Boost mode available, sever connected Divine Wisdom Core sessions without retaining the prior host, and show remaining Unity hijack time.
+		#Fix Divine Wisdom Core and Conceptual Existence Unity return-body tracking, replace Conceptual Existence with Divine Wisdom Core on Manas evolution and repair existing Manas players on login, keep Ego Boost mode available, sever connected Divine Wisdom Core sessions without retaining the prior host, show remaining Unity hijack time, and move a Named player Manas whose owner is offline to the player she joins by Unity (the old owner's offline clone is removed and his next login does not take her back).
 		divineWisdomCoreFixes = true
 		#Prevent lending Ultimate Skills, and limit Divine Wisdom Core loans to one skill plus one additional skill per target Prestige; new loans replace the oldest when the target is at the limit, and a host who dies loses every skill loaned to them.
 		divineWisdomCoreNerf = true
@@ -374,6 +374,10 @@
 		# Default: 3
 		# Range: 0 ~ 100
 		studyGoldOrbPoints = 3
+		#With divineWisdomCoreFixes on, Unity on a player (Divine Wisdom Core or Conceptual Existence, including Host Management entering a player host) first asks that player to accept; a request not answered within this many seconds is cancelled, with no cost and no cooldown.
+		# Default: 30
+		# Range: 5 ~ 300
+		unityRequestTimeoutSeconds = 30
 
 	[modules.realisticEPRegen]
 		#Regenerate Aura over time and while sleeping, replacing Tensura's passive Aura regeneration.
@@ -1909,7 +1913,7 @@
 		#Switch off a player's blocked toggle skills while they are in Center of the World outside the arena, and switch them back on when they enter the arena or leave the dimension.
 		suspendActiveSkills = true
 		#Skill IDs that can never be used in Center of the World outside the arena, in addition to the ones found automatically. Example: "tensura:black_flame".
-		blockedSkills = []
+		blockedSkills = ["trnightmare:asriel_dreemurr"]
 		#Skill IDs that are never blocked, even when the automatic checks would block them. The dimension still refuses any damage, block change or harmful effect they attempt.
 		allowedSkills = ["tcu_adjustments:auction_manas", "tcu_adjustments:spawn_manas", "tcu_adjustments:arena_manas"]
 		#Item IDs, or item tags written as #namespace:tag, that cannot be used (right-clicked) in Center of the World outside the arena, in addition to the built-in classes (blocks, buckets, projectiles and throwables, bows, spawn eggs, fire starters, bone meal, boats, minecarts, armor stands, item frames and so on).
@@ -4445,6 +4449,111 @@
 	[modules.hostAssistEffect]
 		#Show when a Manas is really channelling energy into its Host (Divine Wisdom Core's Host Management: energy assist on, skill key held). While energy moves, the server tells the Host, the Manas and every player near the Host, and their game draws motes flowing into the Host, a soft aura on it and a ring at each one-second transfer, coloured by the pool chosen in the menu (Magicules blue, Aura gold, Holy Power white-gold, Nihility violet). It stops as soon as the key is let go, the assist is turned off, the Manas runs dry or the Host is full. Each player can turn the picture off in the client config ([hostAssistEffect]). False: the server sends nothing.
 		enabled = true
+
+	#Tensura Nightmares' Unique Skill Plant without human SOULs (off in this pack): LOVE replaces Power of SOULs, SAVE and LOAD replace Soul Harvest, every Friendliness Pellet lands, and Asriel Dreemurr is reached at a LV instead of with seven SOULs.
+	[modules.plantRework]
+		#Switches the rework on. false: Plant and Asriel Dreemurr behave as Tensura Nightmares made them (Soul Harvest and Power of SOULs need SOULs, which are off).
+		enabled = true
+		#Total EXP for LV 2, LV 3 and so on, ascending (Undertale's table). The last entry is the top LV and the most EXP Plant holds.
+		loveThresholds = [10, 30, 70, 120, 200, 300, 500, 800, 1200, 1700, 2500, 3500, 5000, 7000, 10000, 15000, 25000, 50000, 99999]
+		#Damage dealt added per LV, as a fraction (0.025 = +2.5% a LV, x1.5 at LV 20). Applies to every hit whose attacker is the holder.
+		# Default: 0.025
+		# Range: 0.0 ~ 1.0
+		damageDealtPerLove = 0.025
+		#Damage taken removed per LV, as a fraction (0.01 = -1% a LV, -20% at LV 20).
+		# Default: 0.01
+		# Range: 0.0 ~ 0.05
+		damageTakenPerLove = 0.01
+		#Highest LV while Plant is not mastered. EXP past it is still counted and shows once Plant is mastered.
+		# Default: 15
+		# Range: 1 ~ 100
+		loveCapUnmastered = 15
+		#EP of a victim per EXP it gives (a kill of a foe as strong as you at 100,000 EP gives 100 EXP).
+		# Default: 1000.0
+		# Range: 1.0 ~ 1.0E9
+		epPerExp = 1000.0
+		#A victim with less EP than this share of yours gives no EXP. Below your own EP the EXP is scaled down by the victim's share.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		minVictimEpRatio = 0.1
+		#A victim with at least this share of your EP always gives at least 1 EXP.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		comparableEpRatio = 0.5
+		#Most EXP one kill gives.
+		# Default: 2500
+		# Range: 0 ~ 1000000
+		maxExpPerKill = 2500
+		#Most EXP a player gains in one UTC day (the pack's daily reset).
+		# Default: 10000
+		# Range: 0 ~ 10000000
+		dailyExpCap = 10000
+		#Most EXP one player kill gives. A player counts only outside Center of the World, with at least comparableEpRatio of your EP, after hurting you within fightBackSeconds, while not AFK and not your master, subordinate, FTB team mate or nation mate.
+		# Default: 1000
+		# Range: 0 ~ 1000000
+		maxExpPerPlayerKill = 1000
+		#How many times a week (UTC) one player can give you EXP.
+		# Default: 3
+		# Range: 0 ~ 100
+		playerKillsPerVictimPerWeek = 3
+		#A player victim must have hurt you within this many seconds before the kill.
+		# Default: 30
+		# Range: 1 ~ 3600
+		fightBackSeconds = 30
+		#Percent of EXP lost when the holder dies for good (not for /kill, not in Center of the World).
+		# Default: 20.0
+		# Range: 0.0 ~ 100.0
+		deathExpLoss = 20.0
+		#After a death has cost EXP, further deaths within this many minutes cost nothing.
+		# Default: 10
+		# Range: 0 ~ 1440
+		deathLossCooldownMinutes = 10
+		#Percent of EXP a Soul Locked Plant keeps through a Prestige (an unlocked Plant is forgotten with its LOVE).
+		# Default: 50.0
+		# Range: 0.0 ~ 100.0
+		prestigeExpKept = 50.0
+		#Plant mastery points for every kill that gives EXP (each cast still gives 1).
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		masteryPerExpKill = 2.0
+		#Lowest LV at which LOAD can refuse a death. LOAD refuses every killing blow, spiritual death, Curse and Disintegration included, except the void and /kill.
+		# Default: 3
+		# Range: 1 ~ 100
+		loadMinLove = 3
+		#Percent of EXP a LOAD costs.
+		# Default: 10.0
+		# Range: 0.0 ~ 100.0
+		loadExpCost = 10.0
+		#Percent of maximum health and Spiritual Health after a LOAD.
+		# Default: 40.0
+		# Range: 1.0 ~ 100.0
+		loadHealthPercent = 40.0
+		#Ticks after a LOAD in which the holder takes no damage, spiritual damage included (the void and /kill still land).
+		# Default: 60
+		# Range: 0 ~ 1200
+		loadGraceTicks = 60
+		#A LOAD removes every harmful effect (poisons, Fatal Poison, Black Burn, Magicule Poison and the like) and keeps the beneficial ones.
+		loadClearsHarmfulEffects = true
+		#A LOAD returns the holder to the SAVE when it is in the same dimension within this many blocks and free to stand in; otherwise they stay where they fell. 0 = always stay.
+		# Default: 32
+		# Range: 0 ~ 100000
+		loadReturnRange = 32
+		#Seconds after a LOAD before SAVE can be switched on again (overworld game time).
+		# Default: 1800
+		# Range: 0 ~ 86400
+		loadCooldownSeconds = 1800
+		#The same wait once Plant is mastered.
+		# Default: 1200
+		# Range: 0 ~ 86400
+		loadCooldownSecondsMastered = 1200
+		#Every Friendliness Pellet clears its target's damage immunity before it hits, so all 12 land (Nightmares lets about 2 of them hurt).
+		pelletsAllLand = true
+		#Plant's LV needed for Asriel Dreemurr, in place of the seven SOULs.
+		# Default: 20
+		# Range: 1 ~ 100
+		asrielRequiredLove = 20
+		#Asriel Dreemurr can be reached with asrielRequiredLove. false: its seven-SOUL condition stays, so it cannot be reached while SOULs are off.
+		asrielReachable = true
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "trnightmare:gabriel",
+      "required": false
+    },
+    {
+      "id": "trnightmare:cthulhu",
+      "required": false
+    }
+  ]
+}

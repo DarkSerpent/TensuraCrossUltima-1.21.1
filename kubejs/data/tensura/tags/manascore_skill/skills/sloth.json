@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "trnightmare:belphegor",
+      "required": false
+    },
+    {
+      "id": "trnightmare:astaroth",
+      "required": false
+    }
+  ]
+}

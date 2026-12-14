@@ -12234,7 +12234,7 @@
 	quest.4E1D317A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Asmodeus, Lord of Lust. It is kept."
-		"- An &eEgo&r of Lust at its &efourth stage&r. The Ego follows Lust when it becomes Asmodeus."
+		"- An &eEgo&r of Lust at its &efourth stage&r, grown in Lust (it follows Lust into Asmodeus) or in Asmodeus itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12249,7 +12249,7 @@
 	quest.4E1D327A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Lucifer, Lord of Pride. It is kept."
-		"- An &eEgo&r of Pride at its &efourth stage&r. The Ego follows Pride when it becomes Lucifer."
+		"- An &eEgo&r of Pride at its &efourth stage&r, grown in Pride (it follows Pride into Lucifer) or in Lucifer itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot, and &eMedium Grade&r or better."
 		""
@@ -12264,7 +12264,7 @@
 	quest.4E1D337A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Mammon, Lord of Greed. It is kept."
-		"- An &eEgo&r of Greed at its &efourth stage&r. The Ego follows Greed when it becomes Mammon."
+		"- An &eEgo&r of Greed at its &efourth stage&r, grown in Greed (it follows Greed into Mammon) or in Mammon itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12279,7 +12279,7 @@
 	quest.4E1D347A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Satanael, Lord of Wrath. It is kept."
-		"- An &eEgo&r of Wrath at its &efourth stage&r. The Ego follows Wrath when it becomes Satanael."
+		"- An &eEgo&r of Wrath at its &efourth stage&r, grown in Wrath (it follows Wrath into Satanael) or in Satanael itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12294,7 +12294,7 @@
 	quest.4E1D357A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Leviathan, Lord of Envy. It is kept."
-		"- An &eEgo&r of Envy at its &efourth stage&r. The Ego follows Envy when it becomes Leviathan."
+		"- An &eEgo&r of Envy at its &efourth stage&r, grown in Envy (it follows Envy into Leviathan) or in Leviathan itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12309,7 +12309,7 @@
 	quest.4E1D367A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Gabriel, Lord of Patience. It is kept."
-		"- An &eEgo&r of Cadence at its &efourth stage&r. The Ego follows Cadence when it becomes Gabriel."
+		"- An &eEgo&r of Cadence at its &efourth stage&r, grown in Cadence (it follows Cadence into Gabriel) or in Gabriel itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12324,7 +12324,7 @@
 	quest.4E1D377A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Belphegor, Lord of Sloth. It is kept."
-		"- An &eEgo&r of Sloth at its &efourth stage&r. The Ego follows Sloth when it becomes Belphegor."
+		"- An &eEgo&r of Sloth at its &efourth stage&r, grown in Sloth (it follows Sloth into Belphegor) or in Belphegor itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12339,7 +12339,7 @@
 	quest.4E1D387A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Uriel, Lord of Vows. It is kept."
-		"- An &eEgo&r of Infinity Prison at its &efourth stage&r. The Ego follows Infinity Prison when it becomes Uriel."
+		"- An &eEgo&r of Infinity Prison at its &efourth stage&r, grown in Infinity Prison (it follows Infinity Prison into Uriel) or in Uriel itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12354,7 +12354,7 @@
 	quest.4E1D397A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Michael, Lord of Justice. It is kept."
-		"- An &eEgo&r of Dominator at its &efourth stage&r. The Ego follows Dominator when it becomes Michael."
+		"- An &eEgo&r of Dominator at its &efourth stage&r, grown in Dominator (it follows Dominator into Michael) or in Michael itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12369,7 +12369,7 @@
 	quest.4E1D3A7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Sariel, Lord of Hope. It is kept."
-		"- An &eEgo&r of Unyielding at its &efourth stage&r. The Ego follows Unyielding when it becomes Sariel."
+		"- An &eEgo&r of Unyielding at its &efourth stage&r, grown in Unyielding (it follows Unyielding into Sariel) or in Sariel itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -12384,7 +12384,7 @@
 	quest.4E1D3B7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Metatron, Lord of Purity. It is kept."
-		"- An &eEgo&r of Saint at its &efourth stage&r. The Ego follows Saint when it becomes Metatron."
+		"- An &eEgo&r of Saint at its &efourth stage&r, grown in Saint (it follows Saint into Metatron) or in Metatron itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4Naming costs maximum Magicule.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -22670,10 +22670,10 @@
 		"&8Your first Ego gives you the Extra Skill Ego Management, which completes this quest.&r"
 		"{@pagebreak}"
 		"&e&lWhich skills&r"
-		"Only these can grow an Ego: Pride, Gluttony, Sloth, Envy, Greed, Lust, Wrath, Infinity Prison, Unyielding, Cadence, Saint, Endorse, Dominator and Astral Light, Lord of Creation."
+		"These Uniques can grow an Ego: Pride, Gluttony, Sloth, Envy, Greed, Lust, Wrath, Infinity Prison, Unyielding, Cadence, Saint, Endorse and Dominator. So can Astral Light, Lord of Creation, and &eevery Ultimate that grows from those Uniques&r (Asmodeus, Lucifer, then Nodens ...), with the line's personality."
 		""
 		"- At most &e3 Egos&r: one per skill and one per personality."
-		"- When the skill evolves into its Ultimate, &athe Ego goes with it&r."
+		"- When the skill evolves, &athe Ego goes with it&r. No Ego before awakening? &aThe Ultimate can still grow one&r."
 		"{@pagebreak}"
 		"&e&lHow one awakens&r"
 		"- &eUse&r such a skill, or gain mastery in it, once it has &e30%&r of its mastery. Each time there is a small chance: &e1% to 10%&r, by personality."

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "trnightmare:metatron",
+      "required": false
+    },
+    {
+      "id": "trnightmare:surya",
+      "required": false
+    }
+  ]
+}

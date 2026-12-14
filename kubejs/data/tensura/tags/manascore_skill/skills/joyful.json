@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "trnightmare:raguel",
+      "required": false
+    },
+    {
+      "id": "trnightmare:cthugha",
+      "required": false
+    },
+    {
+      "id": "trnightmare:agni",
+      "required": false
+    }
+  ]
+}

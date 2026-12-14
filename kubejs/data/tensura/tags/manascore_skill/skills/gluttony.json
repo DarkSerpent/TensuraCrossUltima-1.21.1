@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "foxablazeultimate:beelzebuth",
+      "required": false
+    },
+    {
+      "id": "foxablazeultimate:azathoth",
+      "required": false
+    }
+  ]
+}

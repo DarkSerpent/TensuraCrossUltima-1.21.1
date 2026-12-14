@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "trnightmare:satanael",
+      "required": false
+    },
+    {
+      "id": "foxablazeultimate:satanael",
+      "required": false
+    }
+  ]
+}
