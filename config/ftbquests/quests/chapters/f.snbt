@@ -676,6 +676,29 @@
 			y: 11.0d
 		}
 		{
+			dependencies: ["3D905AACA9BE52EC"]
+			id: "07DFD9E4D519C267"
+			rewards: [{
+				command: "/rtitle grant {p} \"&6[Usurper of Heaven]\" desc Struck down the awakened Feldway, first of the primal angels."
+				exclude_from_claim_all: true
+				id: "5E58B9C3BA829AEA"
+				permission_level: 4
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "tensuramoreskills:feldway_awakened"
+				icon: {
+					id: "tensuramoreskills:feldway_angel_summoner"
+				}
+				id: "649C09CE230ADFEC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.5d
+			y: 11.0d
+		}
+		{
 			dependencies: ["0A032BF14B496525"]
 			id: "669B57F2D05B7884"
 			tasks: [{

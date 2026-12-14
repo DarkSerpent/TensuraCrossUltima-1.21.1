@@ -256,7 +256,7 @@
 	[modules.skillBalanceChanges]
 		#Limit Fungus Infection Amp per effect, select Analyze effects in a GUI, spend current Magicules with a 300-second Analyze cooldown (150 seconds when mastered), and charge 1,500 Magicules for the first stack with each next stack costing 25% more.
 		fungusInfectionNerf = true
-		#Show Enchantment Descriptions mod text in the Godly Craftsman enchantment tab, with the magnifier tooltip icon.
+		#Show a tooltip on enchantment rows in the Researcher, Godly Craftsman, Amatsumara and other Researcher-style enchanting tabs: the enchantment's name and level, its description (Enchantment Descriptions mod text), and what it applies to, with the magnifier icon.
 		godlyCraftsmanEnhancements = true
 		#Fix Domain of Negation's caster Anti-Skill effect and improve its mastered effects, passive damage, and Divine Cancellation cooldown.
 		domainNegationBuffs = true
@@ -2328,6 +2328,8 @@
 		# Default: 120
 		# Range: 0 ~ 10080
 		awakeningCooldownMinutes = 120
+		#Aspectual Magic left out of Timeless Mage's awakening requirement (one learned spell of every Aspectual school). An entry is a school name (barrier, earth, enhancement, explosion, fire, gravity, ice, illusion, lightning, mental, recovery, space, water, wind, misc) or a spell id. A listed spell never counts and is never needed; a school is required only while at least one of its registered spells is neither listed nor on the pack's skill blacklist. List spells only some races can learn (Kamehameha is Saiyan-only). Also used by Tensura Ascensions' /ascension checkult.
+		timelessMageExcludedAspectuals = ["misc", "elitetensura:kamehameha"]
 
 	[modules.nightmaresScreens]
 		#Show TCU's Friendship screen in place of Tensura Nightmares' Friendship and Dragon Bond screens. It sends the same requests to the server as Nightmares' screen. Read by each client; false brings back Nightmares' own screens.
@@ -4554,6 +4556,149 @@
 		asrielRequiredLove = 20
 		#Asriel Dreemurr can be reached with asrielRequiredLove. false: its seven-SOUL condition stays, so it cannot be reached while SOULs are off.
 		asrielReachable = true
+
+	#Tensura More Skills' Feldway fight (Feldway, Michael Manas, the awakened Feldway; Avalon Novari shares the lock, Resistance and Judgment rules): bounded seals, binds and blockades, survivable ordinary hits, telegraphed Judgment attacks that take a share of health, soft damage caps, a reset, an honest Paths gate and the reward for every contributor.
+	[modules.feldwayFight]
+		#Switches the rework on. false: the fight behaves as More Skills made it (apart from its config values).
+		enabled = true
+		#Seal (Anti-Skill effect, Silence): the longest one lock lasts in an encounter, in ticks, before Resolve and defenses.
+		# Default: 80
+		# Range: 1 ~ 1200
+		sealMaxTicks = 80
+		#Ticks after a Seal ends in which no new Seal is accepted.
+		# Default: 160
+		# Range: 0 ~ 2400
+		sealImmunityTicks = 160
+		#Bind (Oppression, Movement Interference, Paralysis, Temporal Stutter, Timeline Verdict): the longest one lock lasts, in ticks.
+		# Default: 60
+		# Range: 1 ~ 1200
+		bindMaxTicks = 60
+		#Ticks after a Bind ends in which no new Bind is accepted.
+		# Default: 120
+		# Range: 0 ~ 2400
+		bindImmunityTicks = 120
+		#Anchor (Spatial Blockade, Magic Interference): the longest one lock lasts, in ticks.
+		# Default: 100
+		# Range: 1 ~ 1200
+		anchorMaxTicks = 100
+		#Ticks after an Anchor ends in which no new Anchor is accepted.
+		# Default: 160
+		# Range: 0 ~ 2400
+		anchorImmunityTicks = 160
+		#Resolve: lock lengths are multiplied by resolveEp / the target's lasting EP (timed boosts and gear left out), kept within resolveMin and resolveMax.
+		# Default: 2.5E7
+		# Range: 1.0 ~ 1.0E12
+		resolveEp = 2.5E7
+		#Lowest Resolve multiplier (the strongest players).
+		# Default: 0.6
+		# Range: 0.01 ~ 10.0
+		resolveMin = 0.6
+		#Highest Resolve multiplier (the weakest players).
+		# Default: 1.25
+		# Range: 0.01 ~ 10.0
+		resolveMax = 1.25
+		#Lock length multiplier for a toggled matching Resistance (Seal: Spiritual Attack, Bind: Abnormal Condition, Anchor: Spatial Attack).
+		# Default: 0.75
+		# Range: 0.0 ~ 1.0
+		lockResistanceFactor = 0.75
+		#Lock length multiplier for a toggled matching Nullification.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		lockNullificationFactor = 0.5
+		#Anything living within this many blocks of a living Feldway, Michael (with a Feldway master), awakened Feldway, Feldway Angel or Avalon Novari in the same dimension is in the encounter.
+		# Default: 128
+		# Range: 8 ~ 512
+		encounterRadius = 128
+		#When a Judgment attack's warning starts on a player, their Bind effects are removed and Bind is refused until the attack has landed plus this many ticks.
+		# Default: 20
+		# Range: 0 ~ 200
+		judgmentBindGraceTicks = 20
+		#Ticks after the awakening's final throw in which Bind and Anchor are refused.
+		# Default: 100
+		# Range: 0 ~ 1200
+		awakeningGraceTicks = 100
+		#Soft cap: the part of a hit above the soft share of the boss's maximum health counts at this share, up to More Skills' hard per-hit cap.
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		capOverflowShare = 0.05
+		#Feldway: share of maximum health a hit counts in full.
+		# Default: 0.005
+		# Range: 0.0 ~ 1.0
+		softCapFeldway = 0.005
+		#Michael Manas: share of maximum health a hit counts in full.
+		# Default: 0.02
+		# Range: 0.0 ~ 1.0
+		softCapMichael = 0.02
+		#Awakened Feldway: share of maximum health a hit counts in full.
+		# Default: 0.005
+		# Range: 0.0 ~ 1.0
+		softCapAwakened = 0.005
+		#Multiplier on Feldway's Heavenfall bursts (hard-coded 1,050 / 1,600 in More Skills).
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		burstDamageScale = 0.25
+		#The awakened Feldway's melee hit (hard-coded 1,200 in More Skills).
+		# Default: 300.0
+		# Range: 0.0 ~ 100000.0
+		awakenedMeleeDamage = 300.0
+		#The awakened Feldway's melee spiritual damage (hard-coded 650 in More Skills).
+		# Default: 300.0
+		# Range: 0.0 ~ 100000.0
+		awakenedMeleeSpiritualDamage = 300.0
+		#A toggled matching Resistance (and no Nullification) multiplies the ordinary hits of these bosses by this, whatever their resistance bypass below 2.0.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		resistanceMultiplier = 0.5
+		#A Judgment hit (a share of maximum health that pierces every defense) is multiplied by this with the matching Nullification toggled.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		judgmentNullificationFactor = 0.5
+		#A Judgment hit is multiplied by this with the matching Resistance toggled (and no Nullification).
+		# Default: 0.75
+		# Range: 0.0 ~ 1.0
+		judgmentResistanceFactor = 0.75
+		#A player takes at most one Judgment hit (and one Judgment spiritual hit) per this many ticks.
+		# Default: 10
+		# Range: 0 ~ 200
+		judgmentLockoutTicks = 10
+		#Michael starts at most one attack per this many ticks; at most two wait, the rest are skipped and their cooldown returned.
+		# Default: 30
+		# Range: 0 ~ 400
+		michaelAttackSpacingTicks = 30
+		#Ticks of warning before Michael's Solar Cage lands (the other attacks use More Skills' circle lifetimes).
+		# Default: 30
+		# Range: 0 ~ 200
+		cageTelegraphTicks = 30
+		#Ticks between Sun Judgement's warning circle and its first ray.
+		# Default: 30
+		# Range: 0 ~ 200
+		sunJudgementGraceTicks = 30
+		#How long Michael's Apocalypse columns hold a target in place (Tensura's column holds 113-300 ticks).
+		# Default: 40
+		# Range: 0 ~ 300
+		apocalypseBindTicks = 40
+		#When no boss of an encounter has had a valid target for this many seconds, Feldway returns to full health and his first phase (Michael and the angels are removed), and an awakened Feldway returns to full health. 0 = never.
+		# Default: 45
+		# Range: 0 ~ 3600
+		resetAfterSeconds = 45
+		#Lasting EP (timed boosts and gear left out) the Paths portal asks for.
+		# Default: 5000000.0
+		# Range: 0.0 ~ 1.0E12
+		pathsEntryEp = 5000000.0
+		#After a death in the Paths, the portal lets the player back in for this many real minutes whatever their EP.
+		# Default: 30
+		# Range: 0 ~ 1440
+		pathsReturnMinutes = 30
+		#Below this lasting EP, or without a permanent Ultimate Skill, the Feldway shrine warns first; a second click within 10 seconds summons him.
+		# Default: 1.5E7
+		# Range: 0.0 ~ 1.0E12
+		summonWarningEp = 1.5E7
+		#Every player in the dimension who dealt at least this share of the awakened Feldway's maximum health is offered the authority, not only the last hitter.
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		rewardDamageShare = 0.05
+		#A player takes at most one of Feldway's five authorities (Ronova, Naberius, Istaroth, Asmoday, Caedros) per Slime Throne Prestige, whatever the route (reward, books, quests, random rewards, copies). Operator commands are exempt.
+		oneAuthorityPerPrestige = true
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
