@@ -276,7 +276,7 @@
 		divineWisdomCoreFixes = true
 		#Prevent lending Ultimate Skills, and limit Divine Wisdom Core loans to one skill plus one additional skill per target Prestige; new loans replace the oldest when the target is at the limit, and a host who dies loses every skill loaned to them.
 		divineWisdomCoreNerf = true
-		#Make the Study minigame of the Conceptual Existence / Divine Wisdom Core host menu harder: separate positive and red orb caps that shift at random, red orbs with natural overlap and a short growth and click-grace period, smaller and shorter-lived positive orbs, moving orbs, a flatter payout curve and a server-side payout cap (the study* options below).
+		#Make the Study minigame of the Conceptual Existence / Divine Wisdom Core host menu harder: separate positive and red orb caps that shift at random, red orbs with natural overlap and a short growth and click-grace period, smaller and shorter-lived positive orbs, moving orbs, points per orb color (blue 1, silver 2, gold 3), a flatter payout curve and a server-side payout cap (the study* options below).
 		trnightmaresMasteryMinigameDifficulty = true
 		#Apply a 1,200-second cooldown after Food Chain successfully transfers a skill.
 		foodChainNerf = true
@@ -352,16 +352,28 @@
 		# Default: 0.25
 		# Range: 0.0 ~ 1.0
 		studyRedHitKeepShare = 0.25
-		#Study minigame: the server accepts at most this many mastery points per second since the host menu opened or the last Study paid, whatever the client sends (Nightmares trusts the client). 0 turns the cap off. Applies only while trnightmaresMasteryMinigameDifficulty is on.
-		# Default: 8.0
+		#Study minigame: the server accepts at most this many mastery points per second since the host menu opened or the last Study paid, whatever the client sends (Nightmares trusts the client). 0 turns the cap off. Applies only while trnightmaresMasteryMinigameDifficulty is on (TCU before 1.1.9: 8, when every orb was worth 1).
+		# Default: 10.0
 		# Range: 0.0 ~ 1000.0
-		studyServerMaxPointsPerSecond = 8.0
+		studyServerMaxPointsPerSecond = 10.0
 		#When a Manas (Divine Wisdom Core) or Body Double (Conceptual Existence) Study gives their host mastery in a skill, the player gains the same mastery in their own copy of that skill, if they hold it permanently (never a temporary, lent or copied one, nor one still being learned).
 		studyMasteryToOwnSkill = true
 		#Share of a player host's kill EP that a Manas inside that host (Divine Wisdom Core host view) also gains, through Tensura's own EP gain, as a Soul Pact Weapon does for its Meister. Nothing while the Manas is AFK. 0 turns it off.
 		# Default: 0.4
 		# Range: 0.0 ~ 1.0
 		manasHostEpShare = 0.4
+		#Study minigame: mastery points each blue orb is worth, before that color's multiplier (Nightmares and TCU before 1.1.9: every orb 1).
+		# Default: 1
+		# Range: 0 ~ 100
+		studyBlueOrbPoints = 1
+		#Study minigame: mastery points each silver orb is worth, before that color's multiplier (Nightmares and TCU before 1.1.9: 1).
+		# Default: 2
+		# Range: 0 ~ 100
+		studySilverOrbPoints = 2
+		#Study minigame: mastery points each gold orb is worth, before that color's multiplier (Nightmares and TCU before 1.1.9: 1).
+		# Default: 3
+		# Range: 0 ~ 100
+		studyGoldOrbPoints = 3
 
 	[modules.realisticEPRegen]
 		#Regenerate Aura over time and while sleeping, replacing Tensura's passive Aura regeneration.
@@ -2196,6 +2208,114 @@
 		# Default: 5
 		# Range: 0 ~ 600
 		unboundJesterChaosSpadesCooldownSeconds = 5
+		#Trash Gamer's Duplication Glitch and Fortune Gamer's Divine Duplication are a gamble on the held item (Double or Nothing): a real copy, an Unstable Copy, nothing, or the item is lost, with the chances below, so over many presses they make no items from nothing. No Magicule cost (Ascension's duplicationMpFraction keys are not read). false = the mod's duplication with TCU's refusals (one item a press; Trash Gamer costs Magicules).
+		glitchRoll = true
+		#Duplication Glitch (Trash Gamer, not mastered): the chance of a real copy (+1 item).
+		# Default: 0.3
+		# Range: 0.0 ~ 1.0
+		trashGamerDupeChance = 0.3
+		#Duplication Glitch (not mastered): the chance the staked item is lost (Corrupt). With the Dupe chance 0.30 the average is -0.05 items a press.
+		# Default: 0.35
+		# Range: 0.0 ~ 1.0
+		trashGamerCorruptChance = 0.35
+		#Duplication Glitch, Trash Gamer mastered: the chance of a real copy.
+		# Default: 0.33
+		# Range: 0.0 ~ 1.0
+		trashGamerDupeChanceMastered = 0.33
+		#Duplication Glitch, Trash Gamer mastered: the chance the staked item is lost (average -0.02 items a press).
+		# Default: 0.35
+		# Range: 0.0 ~ 1.0
+		trashGamerCorruptChanceMastered = 0.35
+		#Divine Duplication (Fortune Gamer, mastered or not): the chance of a real copy (+1).
+		# Default: 0.33
+		# Range: 0.0 ~ 1.0
+		fortuneGamerDupeChance = 0.33
+		#Divine Duplication: the chance of a Jackpot (fortuneGamerJackpotCopies real copies).
+		# Default: 0.01
+		# Range: 0.0 ~ 1.0
+		fortuneGamerJackpotChance = 0.01
+		#Divine Duplication: the chance the staked item is lost. 0.33 + 0.01 x 2 - 0.35 = an average of exactly 0 items a press.
+		# Default: 0.35
+		# Range: 0.0 ~ 1.0
+		fortuneGamerCorruptChance = 0.35
+		#Divine Duplication: how many real copies of the stake a Jackpot gives.
+		# Default: 2
+		# Range: 1 ~ 64
+		fortuneGamerJackpotCopies = 2
+		#The largest average of real items a press may make (Dupe + Jackpot x copies - Corrupt). Settings above it are cut back when the config loads, Dupe first (then Jackpot), with a warning in the log; if the shares add up to more than 100%, the Unstable share is cut first. 0 = never more items on average.
+		# Default: 0.0
+		# Range: -1.0 ~ 0.0
+		glitchRollMaxAverage = 0.0
+		#The roll's Unstable result: a glitched twin of a food, a vanilla potion or an item of the tag tcu_adjustments:glitch_throwable (Ender Pearl, Snowball, splash and lingering potions), bound to its owner, that can only be eaten, drunk or thrown and crashes when its time runs out, when dropped, at death or in anyone else's inventory. It cannot be put in any container slot. For any other item the Unstable result is a Nothing. false = the Unstable share is a Nothing for every item.
+		unstableCopies = true
+		#Duplication Glitch (not mastered): the chance of an Unstable Copy (taken from Nothing: 15% left).
+		# Default: 0.2
+		# Range: 0.0 ~ 1.0
+		trashGamerUnstableChance = 0.2
+		#Duplication Glitch, Trash Gamer mastered: the chance of an Unstable Copy (7% Nothing left).
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		trashGamerUnstableChanceMastered = 0.25
+		#Divine Duplication: the chance of an Unstable Copy. 0.31 = all of what would be Nothing, so Fortune Gamer never rolls a blank on a consumable.
+		# Default: 0.31
+		# Range: 0.0 ~ 1.0
+		fortuneGamerUnstableChance = 0.31
+		#How long an Unstable Copy from Trash Gamer lasts, in seconds of game time (time logged out on a running server counts). A new copy that joins a glitched stack takes that stack's time.
+		# Default: 600
+		# Range: 10 ~ 86400
+		trashGamerUnstableSeconds = 600
+		#How long an Unstable Copy from Fortune Gamer lasts, in seconds of game time.
+		# Default: 1800
+		# Range: 10 ~ 86400
+		fortuneGamerUnstableSeconds = 1800
+		#The most glitched stacks a player may hold at once. Past it, or with no free inventory slot, an Unstable result gives nothing ("No room. The copy crashed.").
+		# Default: 9
+		# Range: 1 ~ 36
+		unstableCopyMaxStacks = 9
+		#Duplication Glitch's cooldown with the roll on, in seconds (Trash Gamer not mastered; Buff Glitch's). Every press that rolls starts it, whatever the result.
+		# Default: 60
+		# Range: 0 ~ 3600
+		trashGamerRollCooldownSeconds = 60
+		#Duplication Glitch's cooldown with the roll on, Trash Gamer mastered, in seconds. Divine Duplication keeps Ascension's own cooldown (duplicateCooldownSeconds, 5 s and 1 s mastered).
+		# Default: 10
+		# Range: 0 ~ 3600
+		trashGamerRollCooldownSecondsMastered = 10
+		#Divine Duplication, Fortune Gamer mastered: sneak while pressing to go All In. The whole main-hand stack is one stake: doubled on a Dupe, tripled on a Jackpot, matched by a glitched stack on an Unstable result, or lost on a Corrupt. Same odds.
+		fortuneGamerAllIn = true
+		#Fortune Gamer gets Loaded Dice, its version of Trash Gamer's Buff Glitch, as its fifth mode: fortuneGamerLoadedDiceEffects different effects from Buff Glitch's 13, each at the higher of fortuneGamerLoadedDiceRolls rolls of I to X, for Buff Glitch's duration (buffDurationSeconds). false = no fifth mode.
+		fortuneGamerLoadedDice = true
+		#Loaded Dice: how many different effects a press gives.
+		# Default: 2
+		# Range: 1 ~ 13
+		fortuneGamerLoadedDiceEffects = 2
+		#Loaded Dice: each effect's level is the highest of this many rolls of I to X (2 = an average of 7.2, against Buff Glitch's 5.5).
+		# Default: 2
+		# Range: 1 ~ 10
+		fortuneGamerLoadedDiceRolls = 2
+		#Loaded Dice's cooldown in seconds, mastered or not (a mastered Buff Glitch's).
+		# Default: 10
+		# Range: 0 ~ 3600
+		fortuneGamerLoadedDiceCooldownSeconds = 10
+		#The highest level of Resistance Buff Glitch (Trash Gamer) and Loaded Dice (Fortune Gamer) can roll. Resistance V takes all damage that respects the effect to zero; IV = 80%. 10 = the mod's I to X.
+		# Default: 4
+		# Range: 1 ~ 10
+		buffGlitchResistanceMaxLevel = 4
+		#Fortune Gamer gets True Prodigy, its version of Trash Gamer's Prodigy, as its sixth mode: the same length, max health 1, speed, dodge, damage and cooldown (Ascension's prodigy* keys), but when it ends only fortuneGamerProdigyEnergyKept of Aura and Magicules is kept (Prodigy: none) and the Paralysis lasts fortuneGamerProdigyParalysisSeconds. Only one Prodigy runs at a time. false = no sixth mode.
+		fortuneGamerProdigy = true
+		#True Prodigy: how long the Paralysis X at its end lasts, in seconds (Prodigy: 180).
+		# Default: 60
+		# Range: 0 ~ 3600
+		fortuneGamerProdigyParalysisSeconds = 60
+		#True Prodigy: the share of current Aura and Magicules kept when it ends (0.5 = halved; Prodigy keeps 0). Dying ends it with no crash.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		fortuneGamerProdigyEnergyKept = 0.5
+		#Fortune Gamer's Jackpot ends the cooldowns of Prodigy (Trash Gamer) and True Prodigy (Fortune Gamer) too. false = it leaves those two on cooldown, so Prodigy's uptime stays a third.
+		jackpotResetsProdigy = false
+		#Lucky Break's damage roll applies while a Prodigy (either skill's) is active. false = it adds nothing then (x5, not up to x25).
+		prodigyStacksWithLuckyBreak = false
+		#Fortune Gamer's toggle (no single hit takes more than 20% of max health) applies while a Prodigy (either skill's) is active. false = it does not: at 1 max health a hit that lands kills, as for Trash Gamer's Prodigy.
+		damageCapDuringProdigy = false
 
 	[modules.awakeningAltar]
 		#Every Ultimate Skill is awakened at Tensura Ascensions' Awakening Altar, where the player picks one of the Ultimates available to them. Each awakening costs one Ultimate Catalyst from the player's inventory, taken only once the Ultimate is learned (a cancelled awakening keeps it).
@@ -2286,8 +2406,8 @@
 		# Default: 15.0
 		# Range: 2.0 ~ 19.0
 		startDistance = 15.0
-		#Skills a fighter cannot use during a duel, because they send someone to another dimension or straight out of the arena. An entry is a skill ID (every mode), or a skill ID, a # and a mode number counted from 0 (that mode only), e.g. "tensura:traveler#1". The fighter gets an action bar message. Whatever is not listed is still caught: a fighter cannot change dimension during a duel, and any teleport that would land outside the arena ends at the nearest point inside it (the skill still goes on its cooldown).
-		blockedSkills = ["tensura:spatial_motion#1", "tensura:traveler#1", "tensura:suppressor#2", "tensura:warp_portal", "tensura:gate", "tensura:escape", "tensura:unyielding#1", "trnightmare:belial#0", "trnightmare:samael#2", "trnightmare:astaroth#3", "trnightmare:tempter#1", "trnightmare:tempter#2", "trnightmare:azazel#1", "trnightmare:azazel#3", "trnightmare:abaddon#1", "trnightmare:lilith#1", "trnightmare:livyatan#0", "trnightmare:king_in_yellow#0", "trnightmare:azathoth#0", "trnightmare:nodens#1", "trnightmare:draco#2", "trnightmare:inner_world#0", "trnightmare:domicile", "trnightmare:the_warden", "trnightmare:pazuzu#5", "trnightmare:sariel#0", "trnightmare:soul_determination#1", "trnightmare:deluge#0", "trnightmare:summoner#1", "trnightmare:world_map#1", "trnightmare:world_map#5", "trnightmare:divine_wisdom_core#3", "trnightmare:divine_wisdom_core#5", "trnightmare:manas_host#0", "mysticism:phaser#1", "mysticism:crasher#1", "tensuramoreskills:asmoday#3", "tensuramoreskills:caedros_god_of_conquest#3", "tensuramoreskills:witch_of_vainglory#3", "tensuramoreskills:avalon_god_of_eternal_kingdom#1", "tensuramoreskills:istaroth#7", "ascension:hell_passage", "ascension:hyperbolic_passage", "trevolved:man_god_hitogami#2", "trevolved:man_god_hitogami#6", "foxablazeultimate:yog_sothoth#7", "tennogamenolife:heavenly_shift#1", "tno_tensura_extras:time_traveler", "tcu_adjustments:spawn", "tcu_adjustments:auction_manas#0", "tcu_adjustments:spawn_manas"]
+		#Skills a fighter cannot use during a duel. Only what teleports, opens a gate or portal, escapes, or moves someone to another dimension belongs here; nothing else is refused or weakened for fighters. An entry is a skill ID (every mode); a skill ID, a # and a mode number counted from 0 (that mode only), e.g. "tensura:traveler#1"; or a skill ID, an @ and an action: the part of a mode that moves someone (tensura:escape@escape is the escape to the mark, not placing it; trnightmare:azathoth@enter_imaginary_space is the sneak press, not the storage; tensura:unyielding@swap_to_backup, trnightmare:sariel@swap_to_backup and trnightmare:deluge@swap_to_mist_body are the swap into the spare body, not making it; trnightmare:astaroth@fallen_world_travel is Fallen World's Nightmares and Ruination, not Creation; tennogamenolife:heavenly_shift@return is Return, not Imprint) or a mode by its name for skills whose mode numbers move (trnightmare:divine_wisdom_core@imaginary_space and @enter_mind, whatever number the Ego gives them; Sever is never refused). tensuramoreskills:istaroth#7 (Temporal Banishment) is listed because it sends the opponent far away and brings it back later. The fighter gets an action bar message. Whatever is not listed is still caught: a fighter cannot change dimension during a duel, and any teleport that would land outside the arena ends at the nearest point inside it (the skill still goes on its cooldown).
+		blockedSkills = ["tensura:spatial_motion#1", "tensura:traveler#1", "tensura:suppressor#2", "tensura:warp_portal", "tensura:gate", "tensura:escape@escape", "tensura:unyielding@swap_to_backup", "trnightmare:belial#0", "trnightmare:samael#2", "trnightmare:astaroth@fallen_world_travel", "trnightmare:tempter#1", "trnightmare:tempter#2", "trnightmare:azazel#1", "trnightmare:azazel#3", "trnightmare:abaddon#1", "trnightmare:lilith#1", "trnightmare:livyatan#0", "trnightmare:king_in_yellow#0", "trnightmare:azathoth@enter_imaginary_space", "trnightmare:nodens@enter_imaginary_space", "trnightmare:draco#2", "trnightmare:inner_world#0", "trnightmare:domicile", "trnightmare:the_warden", "trnightmare:pazuzu#5", "trnightmare:sariel@swap_to_backup", "trnightmare:soul_determination#1", "trnightmare:deluge@swap_to_mist_body", "trnightmare:summoner#1", "trnightmare:world_map#1", "trnightmare:world_map#5", "trnightmare:divine_wisdom_core@enter_mind", "trnightmare:divine_wisdom_core@imaginary_space", "mysticism:phaser#1", "mysticism:crasher#1", "tensuramoreskills:asmoday#3", "tensuramoreskills:caedros_god_of_conquest#3", "tensuramoreskills:witch_of_vainglory#3", "tensuramoreskills:avalon_god_of_eternal_kingdom#1", "tensuramoreskills:istaroth#7", "ascension:hell_passage", "ascension:hyperbolic_passage", "trevolved:man_god_hitogami#2", "trevolved:man_god_hitogami#6", "tennogamenolife:heavenly_shift@return", "tno_tensura_extras:time_traveler#0", "tcu_adjustments:spawn"]
 		#Commands a fighter cannot run during a duel (the first word, without the slash): the pack's teleport and home commands.
 		blockedCommands = ["home", "homes", "back", "spawn", "rtp", "tpa", "tpahere", "tpaccept", "warp", "tp", "teleport", "tpx", "tpl", "waystones", "wild", "leave"]
 		#Best-of matches (pack 1.1.6): a challenge can be sent as best of 1, 3 or 5. A fighter who would die loses the round; both are put back on their marks with the health, spiritual health, Magicules and Aura they had when round 1 began (never more than their maximum), the opponent's harmful effects removed, cooldowns left as they are, and held for roundBreakSeconds. The first who can no longer be caught wins the match and the stakes. Off: only best of 1 can be sent.
@@ -2545,13 +2665,13 @@
 			# Default: 5
 			# Range: 1 ~ 6
 			keepHotbarTier = 5
-			#Arena Manas: percent more damage to humanoid foes (outside arena duels).
+			#Arena Manas: percent more damage to humanoid foes (arena duels included).
 			foeDamage = [2.0, 4.0, 6.0, 8.0, 10.0]
-			#Arena Manas: percent more damage to players (outside arena duels).
+			#Arena Manas: percent more damage to players (arena duels included).
 			playerDamage = [1.0, 2.0, 3.0, 4.0, 5.0]
 			#Arena Manas: percent less damage from humanoid foes.
 			foeDefence = [0.0, 2.0, 4.0, 6.0, 8.0]
-			#Arena Manas: percent less damage from players (outside arena duels).
+			#Arena Manas: percent less damage from players (arena duels included).
 			playerDefence = [0.0, 1.0, 2.0, 3.0, 4.0]
 			#Arena Manas: percent off the cost of Naming.
 			namingDiscount = [5.0, 10.0, 15.0, 20.0, 25.0]
@@ -4321,6 +4441,10 @@
 		# Default: 10
 		# Range: 2 ~ 60
 		playSeconds = 10
+
+	[modules.hostAssistEffect]
+		#Show when a Manas is really channelling energy into its Host (Divine Wisdom Core's Host Management: energy assist on, skill key held). While energy moves, the server tells the Host, the Manas and every player near the Host, and their game draws motes flowing into the Host, a soft aura on it and a ring at each one-second transfer, coloured by the pool chosen in the menu (Magicules blue, Aura gold, Holy Power white-gold, Nihility violet). It stops as soon as the key is let go, the assist is turned off, the Manas runs dry or the Host is full. Each player can turn the picture off in the client config ([hostAssistEffect]). False: the server sends nothing.
+		enabled = true
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
