@@ -3345,9 +3345,9 @@
 		auraRadius = 35
 		#Magic Engines count: inside an engine's cube the density is lowered as Tensura lowers it for Magicule Poison and mob spawning (to 0 on ordinary land, x0.75). false: engines do not change the rate.
 		countBlockModifiers = true
-		#Dimensions where Magicules and Aura always refill at x1.0 (Center of the World, its arena and duels): neither the place nor the regeneration attributes count there, so fights stay even.
+		#Dimensions whose place always counts as x1.0 for Magicule and Aura refill (Center of the World, its arena and duels). The regeneration attributes (countRegenAttributes) still count there, as everywhere.
 		neutralDimensions = ["tcu_adjustments:tcu_spawn"]
-		#Count Tensura's Magicule and Aura regeneration multiplier attributes (Magicule Absorption, Magicule Conduit and Aura Conduit engravings, Sloth's Rest, Energy Blockade, Infinite Imprisonment and other skills) for players, capped at regenAttributeCap (not in neutralDimensions). A value of 0 stops regen. false: they do nothing for players, as before 1.1.0.
+		#Count Tensura's Magicule and Aura regeneration multiplier attributes (Magicule Absorption, Magicule Conduit and Aura Conduit engravings, Sloth's Rest, Energy Blockade, Infinite Imprisonment and other skills) for players, capped at regenAttributeCap, in every dimension (neutralDimensions included). A value of 0 stops regen. false: they do nothing for players, as before 1.1.0.
 		countRegenAttributes = true
 		#The most a regeneration multiplier attribute can give a player (four armour pieces of Magicule Absorption II would reach x9 uncapped).
 		# Default: 2.0
