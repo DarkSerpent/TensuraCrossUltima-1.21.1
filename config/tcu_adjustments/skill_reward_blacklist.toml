@@ -102,6 +102,7 @@ blacklisted_skills = [
     "elitetensura:beelzebuth",
     "elitetensura:hephaestus",
     "elitetensura:gaia",
+    "tcu_adjustments:inner_concealment",
 ]
 
 # These skills are excluded only while the player has the matching race.

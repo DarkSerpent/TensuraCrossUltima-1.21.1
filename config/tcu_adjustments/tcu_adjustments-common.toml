@@ -1,7 +1,7 @@
 [modules]
 	#Disable baked-potato furnace and smoker recipes, and serve finished Wok food that needs no bowl on a plain Kitchen Shovel right-click instead of only while sneaking.
 	bakedPotatoFix = true
-	#Allow multiple players to obtain the same Ultimate Skill. Lifts every global one-owner rule: Tensura's Unique storage (FoxABlaze, Nightmares God-Class, Isekai Evolved), More Skills' exclusive authorities, and Nightmares' True Dragon seeds (every player may eat each seed and keeps their own bond).
+	#Allow multiple players to obtain the same Ultimate Skill. Lifts every global one-owner rule: Tensura's Unique storage (FoxABlaze, Nightmares God-Class, Isekai Evolved), More Skills' exclusive authorities, Nightmares' True Dragon seeds (every player may eat each seed and keeps their own bond), Nightmares' Deal Maker holder cap (the maxDealMakerUsers game rule is ignored, 0 included; holders are still whitelisted) and the one-claimant "unique" nodes of Nightmares' racial trees.
 	allowSharedUltimateSkills = true
 	#Log button labels, classes, bounds, and source JARs when screens open.
 	debugLogScreenButtons = false
@@ -196,6 +196,8 @@
 		keepAwakeningsOfLockedUniques = true
 		#Keep a player's bed or respawn point through a prestige. Tensura's character reset forgets it otherwise, and the jump out of Center of the World then scatters the player instead of taking them to their bed. A respawn point whose Magicules would poison the new character (Hell, the Ancient Forest and other biomes unsafe to start in) is kept too, but the jump passes over it until they are strong enough. A Character Reset Scroll used without a prestige, the Race Reset Scroll, the Reincarnation spell and the Hardcore Mode reset still forget it.
 		keepRespawnPointOnPrestige = true
+		#Keep a player's saved warp points and warp pads (the Spatial Movement menu of Spatial Motion, Warp Portal, Gate, Traveler, World Map and the other spatial skills) and Escape's escape mark through a prestige, the Race and Skill Reset Scrolls, the Reincarnation spell and an awakening that consumes a spatial skill. Points these would delete wait and come back, newest first, as the player gains new warp point slots (a Soul Locked spatial skill, the new race's, an awakened Ultimate's or one learned later), never more than the slots allow; a slot the player frees by deleting a point stays free. An operator's plain skill removal deletes them as in Tensura. false: everything deletes them as in Tensura. The Hardcore Mode reset always forgets them.
+		keepWarpPointsThroughResets = true
 
 	[modules.tensuraMysticism]
 		#Allow players with Mysticism's Restricted skill to learn Unique Skills through TCU's Great Sage choice and Unique or Ultimate Skill Study Books.
@@ -204,6 +206,8 @@
 		restrictedMartialMasterEnhancements = true
 		#Restore Crasher's two in-slot passives that Mysticism's 1.21.1 port dropped: Void Infusion (Severance Blade while slotted, level 2 when mastered, and armour damage on physical hits) and Unstable Transmitter (at 10% health or less: absorption equal to 75% of max health and nearby enemies thrown away; 120 s cooldown).
 		crasherPassives = true
+		#Ame-no-Uzume-no-Mikoto's Spotlight (TCU's port of the 1.19.2 Mysticism Ultimate) also makes nearby players walk to and attack the spotlit target, as Mysticism's canAttackOtherPlayers option did. Off: only mobs are turned on it.
+		spotlightForcesPlayers = true
 
 	[modules.reawakeningUniqueSkillBook]
 		#Offer a selectable Unique Skill Study Book after reincarnations at prestige counts 2, 4, 6, 8, and 10; closing the selection grants a random unblacklisted Unique Skill Study Book.
@@ -282,7 +286,7 @@
 		foodChainNerf = true
 		#Remove duplicate Ritual Scythes from player inventories while preserving one copy.
 		spiritualistFixes = true
-		#Validate Deal Maker/Pazuzu contracts before acceptance, restrict attribute deals to the fixed player-stat dropdown, apply attribute effects only to accepted contracts, keep each attribute share stable across player lifecycle changes, preserve unrelated and one-time modifiers, transfer maximum Magicules/Aura exactly within current limits, prevent duplicate acceptance, and make transferred Unique Skills free of Mysticism Soul Energy costs.
+		#Validate Deal Maker/Pazuzu contracts before acceptance, restrict attribute deals to the fixed player-stat dropdown, apply attribute effects only to accepted contracts, keep each attribute share stable across player lifecycle changes, preserve unrelated and one-time modifiers, transfer maximum Magicules/Aura exactly within current limits, prevent duplicate acceptance, and make transferred Unique Skills free of Mysticism Soul Energy costs. Also (pack 1.1.12): check every contract term on the server against what the offerer's skill may use (Deal Maker or Pazuzu) when drafts are saved and finalised, templates saved and used, and contracts accepted or forced; take exactly the named items and soul points; run expiry, delayed and recurring payments from saved data; end signed contracts by opt-out or by both parties' consent; keep contract templates per player; record and return Devil Power loans; let Pazuzu hold lent skill modes and inherit Deal Maker's storage; execute Pazuzu's forced soul deals; and check Enter Mind's contract again when a player is picked.
 		dealMakerFixes = true
 		#Magicules Kumo Desu's Perseverance spends for each point of damage it turns aside when it leaves its holder at 1 health instead of dying (from a full hit's overkill to a whole hit while at 1 health). A holder who cannot pay takes the hit. 0 makes it free.
 		# Default: 10.0
@@ -1446,6 +1450,14 @@
 		enableEliteTensuraKamehamehaIcon = true
 		#Replace the Material Creation icon from Tensura Nightmares (trnightmare:material_creation).
 		enableMaterialCreationIcon = true
+		#Replace the Boogie Woogie icon from Tensura More Skills (tensuramoreskills:boogie_woogie).
+		enableBoogieWoogieIcon = true
+		#Replace the Gene Editor icon from Tensura More Skills (tensuramoreskills:gene_editor).
+		enableGeneEditorIcon = true
+		#Replace the Mitama Faith icon from Tensura More Skills (tensuramoreskills:mitama_faith).
+		enableMitamaFaithIcon = true
+		#Replace the I Want to Be Just Like You! icon from Tensura More Skills (tensuramoreskills:i_want_to_be_just_like_you).
+		enableIWantToBeJustLikeYouIcon = true
 
 	[modules.individualQuestProgress]
 		#Keep FTB Quests progress individual instead of sharing it with FTB Teams members.
@@ -2156,16 +2168,16 @@
 		# Default: 5
 		# Range: 1 ~ 600
 		chaosSpadesMaxHoldSeconds = 5
-		#Marshals: Shadow Necromancer and Shadow Monarch may raise a boss whose type is in the entity tag tcu_adjustments:arise_marshals (the pack: Tensura Nightmares' Lucius, Raymond, Glenda and Arios) as a Marshal. Never the Ender Dragon, the Wither, Tensura's hero bosses or an Apotheosis invader, whatever the tag says, nor a creature from a spawner, trial spawner, spawn egg, dispenser or command, a Gateway wave creature, somebody's shadow or subordinate, or a death in Center of the World. Every other boss leaves no soul flame. A Marshal's soul is never absorbed. false = no boss leaves a soul flame (pack 1.0.2's rule).
+		#Marshals: Shadow Necromancer and Shadow Monarch may raise a boss whose type is in the entity tag tcu_adjustments:arise_marshals (the pack: Tensura Nightmares' Lucius, Raymond, Glenda, Arios, Mariabell Rosso, the Ancient Daemon, Kokuyou, Yuuki (Grandmaster; only once this file's disableYuukiWorldBoss is turned off, since no Yuuki spawns while it is on), the Primordial Daemon and the six Primordials Vert, Bleu, Jaune, Blanc, Violet and Noir) as a Marshal. Never the Ender Dragon, the Wither, Tensura's hero bosses or an Apotheosis invader, whatever the tag says, nor a creature from a spawner, trial spawner, spawn egg, dispenser or command, a Gateway wave creature, somebody's shadow or subordinate, or a death in Center of the World. Every other boss leaves no soul flame. A Marshal's soul is never absorbed. false = no boss leaves a soul flame (pack 1.0.2's rule).
 		marshalsEnabled = true
-		#The strongest boss soul, in max EP, a Shadow Necromancer can raise as a Marshal. A stronger one leaves no flame. 400,000 = Demon Marionette's unmastered limit, which leaves Arios (450,000) to the Shadow Monarch.
+		#The strongest boss soul, in max EP, a Shadow Necromancer can raise as a Marshal. A stronger one leaves no flame. 400,000 = Demon Marionette's unmastered limit: Lucius, Raymond and Glenda, and a Mariabell Rosso (200,000-500,000) or an Ancient Daemon (400,000-850,000) whose soul rolled no higher; Arios (450,000) and the stronger bosses are left to the Shadow Monarch.
 		# Default: 400000.0
 		# Range: 0.0 ~ 1.0E12
 		marshalEpCeilingNecromancer = 400000.0
-		#The strongest boss soul, in max EP, a Shadow Monarch can raise as a Marshal (Demon Marionette's mastered limit).
-		# Default: 800000.0
+		#The strongest boss soul, in max EP, a Shadow Monarch can raise as a Marshal. 7,000,000 admits every boss of the pool, up to the Primordials (1,500,000-6,666,666); marshalMinEpRatio still asks the caster to be at least as strong as the soul.
+		# Default: 7000000.0
 		# Range: 0.0 ~ 1.0E12
-		marshalEpCeilingMonarch = 800000.0
+		marshalEpCeilingMonarch = 7000000.0
 		#The caster must be the stronger one: their lasting max EP (skill and race bonuses count; gear, Kaioken and other timed boosts do not) must be at least the soul's max EP times this. A Marshal soul that fails it leaves no flame. The same rule holds for every soul Arise raises: an ordinary creature stronger than this keeps its flame, which can still be absorbed, but Arise refuses it without using an attempt or Magicules. 0 turns the rule off for both.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
@@ -2342,6 +2354,8 @@
 		nation = true
 		#Show TCU's Blessing Loadout in place of Tensura Nightmares' Blessing Loadout screen (Gift, Astraea and Zehirete: create, equip and unequip Divine Protections). It sends the same actions to the server as Nightmares' screen. Read by each client; false brings back Nightmares' own screen.
 		giftLoadout = true
+		#Show TCU's Deal Making screens in place of Tensura Nightmares' Deal Maker and Pazuzu screens: Deal Creation, the Contract Book and End Deal (both skills), Skill Crystallize and Enter Mind (Pazuzu), and a contract screen for Pazuzu's Deal mode in place of its Book & Quill. Every action is checked by the server against what the player's skill may put in a contract. Read by each client; false brings back Nightmares' own screens and Pazuzu's Book & Quill.
+		dealMaking = true
 
 	[modules.voidSerpentSummon]
 		#Minutes between Void Serpent summons, for the whole world (not per player, so friends or alts cannot chain summons). It starts when Tensura Nightmares' offering ritual begins (four Elemental Prisms laid in the End), or when a Void Dragon Core summons the Serpent; while it runs, a Prism on the ritual's bedrock or a charged Void Dragon Core is refused before anything is used, with the time left. Operator commands and spawn eggs stay free. Kept in the overworld's saved data, in game time. 0 turns it off.
@@ -2413,7 +2427,7 @@
 		# Range: 2.0 ~ 19.0
 		startDistance = 15.0
 		#Skills a fighter cannot use during a duel. Only what teleports, opens a gate or portal, escapes, or moves someone to another dimension belongs here; nothing else is refused or weakened for fighters. An entry is a skill ID (every mode); a skill ID, a # and a mode number counted from 0 (that mode only), e.g. "tensura:traveler#1"; or a skill ID, an @ and an action: the part of a mode that moves someone (tensura:escape@escape is the escape to the mark, not placing it; trnightmare:azathoth@enter_imaginary_space is the sneak press, not the storage; tensura:unyielding@swap_to_backup, trnightmare:sariel@swap_to_backup and trnightmare:deluge@swap_to_mist_body are the swap into the spare body, not making it; trnightmare:astaroth@fallen_world_travel is Fallen World's Nightmares and Ruination, not Creation; tennogamenolife:heavenly_shift@return is Return, not Imprint) or a mode by its name for skills whose mode numbers move (trnightmare:divine_wisdom_core@imaginary_space and @enter_mind, whatever number the Ego gives them; Sever is never refused). tensuramoreskills:istaroth#7 (Temporal Banishment) is listed because it sends the opponent far away and brings it back later. The fighter gets an action bar message. Whatever is not listed is still caught: a fighter cannot change dimension during a duel, and any teleport that would land outside the arena ends at the nearest point inside it (the skill still goes on its cooldown).
-		blockedSkills = ["tensura:spatial_motion#1", "tensura:traveler#1", "tensura:suppressor#2", "tensura:warp_portal", "tensura:gate", "tensura:escape@escape", "tensura:unyielding@swap_to_backup", "trnightmare:belial#0", "trnightmare:samael#2", "trnightmare:astaroth@fallen_world_travel", "trnightmare:tempter#1", "trnightmare:tempter#2", "trnightmare:azazel#1", "trnightmare:azazel#3", "trnightmare:abaddon#1", "trnightmare:lilith#1", "trnightmare:livyatan#0", "trnightmare:king_in_yellow#0", "trnightmare:azathoth@enter_imaginary_space", "trnightmare:nodens@enter_imaginary_space", "trnightmare:draco#2", "trnightmare:inner_world#0", "trnightmare:domicile", "trnightmare:the_warden", "trnightmare:pazuzu#5", "trnightmare:sariel@swap_to_backup", "trnightmare:soul_determination#1", "trnightmare:deluge@swap_to_mist_body", "trnightmare:summoner#1", "trnightmare:world_map#1", "trnightmare:world_map#5", "trnightmare:divine_wisdom_core@enter_mind", "trnightmare:divine_wisdom_core@imaginary_space", "mysticism:phaser#1", "mysticism:crasher#1", "tensuramoreskills:asmoday#3", "tensuramoreskills:caedros_god_of_conquest#3", "tensuramoreskills:witch_of_vainglory#3", "tensuramoreskills:avalon_god_of_eternal_kingdom#1", "tensuramoreskills:istaroth#7", "ascension:hell_passage", "ascension:hyperbolic_passage", "trevolved:man_god_hitogami#2", "trevolved:man_god_hitogami#6", "tennogamenolife:heavenly_shift@return", "tno_tensura_extras:time_traveler#0", "tcu_adjustments:spawn"]
+		blockedSkills = ["tensura:spatial_motion#1", "tensura:traveler#1", "tensura:suppressor#2", "tensura:warp_portal", "tensura:gate", "tensura:escape@escape", "tensura:unyielding@swap_to_backup", "trnightmare:belial#0", "trnightmare:samael#2", "trnightmare:astaroth@fallen_world_travel", "trnightmare:tempter#1", "trnightmare:tempter#2", "trnightmare:azazel#1", "trnightmare:azazel#3", "trnightmare:abaddon#1", "trnightmare:lilith#1", "trnightmare:livyatan#0", "trnightmare:king_in_yellow#0", "trnightmare:azathoth@enter_imaginary_space", "trnightmare:nodens@enter_imaginary_space", "trnightmare:draco#2", "trnightmare:inner_world#0", "trnightmare:domicile", "trnightmare:the_warden", "trnightmare:pazuzu#5", "trnightmare:sariel@swap_to_backup", "trnightmare:soul_determination#1", "trnightmare:deluge@swap_to_mist_body", "trnightmare:summoner#1", "trnightmare:world_map#1", "trnightmare:world_map#5", "trnightmare:divine_wisdom_core@enter_mind", "trnightmare:divine_wisdom_core@imaginary_space", "mysticism:phaser#1", "mysticism:crasher#1", "tensuramoreskills:asmoday#3", "tensuramoreskills:caedros_god_of_conquest#3", "tensuramoreskills:witch_of_vainglory#3", "tensuramoreskills:avalon_god_of_eternal_kingdom#1", "tensuramoreskills:istaroth#7", "ascension:hell_passage", "ascension:hyperbolic_passage", "trevolved:man_god_hitogami#2", "trevolved:man_god_hitogami#6", "tennogamenolife:heavenly_shift@return", "tno_tensura_extras:time_traveler#0", "tcu_adjustments:spawn", "tcu_adjustments:dionysus#1", "tcu_adjustments:tsukuyomi#2"]
 		#Commands a fighter cannot run during a duel (the first word, without the slash): the pack's teleport and home commands.
 		blockedCommands = ["home", "homes", "back", "spawn", "rtp", "tpa", "tpahere", "tpaccept", "warp", "tp", "teleport", "tpx", "tpl", "waystones", "wild", "leave"]
 		#Best-of matches (pack 1.1.6): a challenge can be sent as best of 1, 3 or 5. A fighter who would die loses the round; both are put back on their marks with the health, spiritual health, Magicules and Aura they had when round 1 began (never more than their maximum), the opponent's harmful effects removed, cooldowns left as they are, and held for roundBreakSeconds. The first who can no longer be caught wins the match and the stakes. Off: only best of 1 can be sent.
@@ -4699,6 +4713,169 @@
 		rewardDamageShare = 0.05
 		#A player takes at most one of Feldway's five authorities (Ronova, Naberius, Istaroth, Asmoday, Caedros) per Slime Throne Prestige, whatever the route (reward, books, quests, random rewards, copies). Operator commands are exempt.
 		oneAuthorityPerPrestige = true
+
+	[modules.innerWorldIntrusion]
+		#The Voice of the World warns the owner of a Tensura Nightmares Inner World when another player arrives in it by any route (guest entry, Enter Mind, a skill, a potion, a command): "Warning. An intruder has entered your Inner World.", or "Notice. An ally has entered your Inner World." when the visitor is a member or an ally of the owner's team, or "Notice. Your master has entered your Inner World." when the visitor is the owner's permanent master (a permanent owner, or the top of a Food Chain ownership chain). An owner who is offline hears one report at their next login; a master's visit is never reported to an offline owner. The visitor is told the owner will be informed. The visitor is never named. Not told: the owner's own Named Manas and subordinates, and creatures the owner pulled in with a skill (Temptation World, Death World, Fallen World, Nihilistic World, Abaddon, the Ultimate Worlds). A visitor whose presence is concealed (tensura:presence_concealment of at least concealmentThreshold, an effect in the mob effect tag tcu_adjustments:inner_world_concealment, or a skill in the skill tag tcu_adjustments:inner_world_concealment that is toggled on, or held while invisible) is not reported and hears nothing, unless the owner holds a skill in the skill tag tcu_adjustments:inner_world_true_sight.
+		enabled = true
+		#Seconds before the same visitor's arrival in the same Inner World is announced again.
+		# Default: 60
+		# Range: 0 ~ 86400
+		repeatSeconds = 60
+		#A visitor with at least this much tensura:presence_concealment is concealed (Tensura hides a creature from sight at 1). Every skill that conceals through Tensura's Presence Concealment (Haze, Formhide, Hidden Ruler, Shadow Motion and many more) raises it. 0 turns this check off; the tags still apply.
+		# Default: 1.0
+		# Range: 0.0 ~ 1024.0
+		concealmentThreshold = 1.0
+
+	[modules.mobSniper]
+		#Creatures that hold Tensura's Unique Skill Sniper (Glenda as a boss, a shadow or a subordinate, any subordinate or NPC that learned it) fight with its Walther P99. While a creature with Sniper has a target within 30 blocks and an empty hand, it draws the pistol for Sniper's weapon cost (100 Magicules), as Create Weapon does. It then fires at its target while it can see it within 30 blocks: the same bullet, damage and Aura or Magicule cost as a player's shot, a physical bullet when it can pay the Aura, else a magic one; the pistol's cooldown after each shot (3 seconds after a magic bullet unless Sniper is mastered) and never less than one use of the pistol (13 ticks) between shots; a mastery point per shot. The shot is the creature's own (kill credit). It never fires at its owner or an ally, nor while one stands in the line of fire, nor without a target. false: creatures with Sniper never draw or fire the pistol on their own, as in Tensura.
+		enabled = true
+
+	[modules.spaceEmbodiment]
+		#Seconds before the same caster may use Asmoday's Space Embodiment (To a Player) on the same target again, counted from the choice and separate from the mode's own cooldown. The target shows as refused in the caster's list until then; a jump cancelled while its rift opens gives the time back. 0 turns it off.
+		# Default: 60
+		# Range: 0 ~ 3600
+		targetCooldownSeconds = 60
+
+	#Tensura More Skills' Unique I Want to Be Just Like You! reworked: you choose an Idol and grow toward them (Likeness, Closing the Gap, Me Too!, Just Like You, Watch and Learn, Graduation) in place of Limbo.
+	[modules.justLikeYou]
+		#Switches the rework on. Off: the skill is More Skills' Limbo again (a killer's skill card on death, the sealed room at 0, -32, 0).
+		enabled = true
+		#Look Up To: the creature or player you look at within this many blocks becomes your Idol.
+		# Default: 24.0
+		# Range: 1.0 ~ 256.0
+		chooseRange = 24.0
+		#The bond works only while the Idol is within this many blocks in your dimension (and alive, online, not a spectator).
+		# Default: 48.0
+		# Range: 1.0 ~ 512.0
+		bondRange = 48.0
+		#Seconds of cooldown after Look Up To.
+		# Default: 5
+		# Range: 0 ~ 3600
+		chooseCooldownSeconds = 5
+		#How many beings (players, kinds of creature) the skill remembers Likeness for; the oldest is forgotten first.
+		# Default: 16
+		# Range: 1 ~ 256
+		rememberedBeings = 16
+		#Ticks between two Likeness gains from watching your Idol fight.
+		# Default: 60
+		# Range: 1 ~ 12000
+		likenessIntervalTicks = 60
+		#Likeness when your Idol deals or takes a damaging hit.
+		# Default: 1
+		# Range: 0 ~ 100
+		likenessWitnessed = 1
+		#Likeness, instead, when your Idol's hit lands on you.
+		# Default: 2
+		# Range: 0 ~ 100
+		likenessWhenHit = 2
+		#Likeness for each Me Too! that lands.
+		# Default: 2
+		# Range: 0 ~ 100
+		likenessPerMeToo = 2
+		#Strength of every effect at Likeness 0, in percent; it rises in a straight line to 100% at Likeness 100.
+		# Default: 25.0
+		# Range: 0.0 ~ 100.0
+		likenessFloorPercent = 25.0
+		#Closing the Gap: share of the gap between your Idol's stat and yours that you gain.
+		# Default: 0.3
+		# Range: 0.0 ~ 1.0
+		gapShare = 0.3
+		#The same share once the skill is mastered.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		gapShareMastered = 0.5
+		#Closing the Gap never adds more than this share of your own value of the stat.
+		# Default: 0.3
+		# Range: 0.0 ~ 10.0
+		gapCap = 0.3
+		#The same cap once the skill is mastered.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		gapCapMastered = 0.5
+		#Me Too!: seconds the largest hit your Idol landed is remembered.
+		# Default: 10
+		# Range: 1 ~ 600
+		rememberSeconds = 10
+		#Me Too!: share of the remembered hit's damage that it deals.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		meTooShare = 0.5
+		#The same share once the skill is mastered.
+		# Default: 0.75
+		# Range: 0.0 ~ 10.0
+		meTooShareMastered = 0.75
+		#Me Too!: the creature you look at within this many blocks is hit.
+		# Default: 16.0
+		# Range: 1.0 ~ 128.0
+		meTooRange = 16.0
+		#Me Too!: Magicules paid for each point of damage dealt. A copy you cannot fully pay is made smaller.
+		# Default: 20.0
+		# Range: 0.0 ~ 1000000.0
+		meTooMagiculesPerDamage = 20.0
+		#Me Too! is refused below this many current Magicules.
+		# Default: 100.0
+		# Range: 0.0 ~ 1.0E9
+		meTooMinimumMagicules = 100.0
+		#Seconds of cooldown after Me Too!.
+		# Default: 12
+		# Range: 0 ~ 3600
+		meTooCooldownSeconds = 12
+		#The same cooldown once the skill is mastered.
+		# Default: 8
+		# Range: 0 ~ 3600
+		meTooCooldownSecondsMastered = 8
+		#Just Like You needs at least this Likeness with your Idol.
+		# Default: 50
+		# Range: 0 ~ 100
+		justLikeYouLikeness = 50
+		#Just Like You costs this percent of your maximum Magicules, taken from current Magicules; refused with less.
+		# Default: 10.0
+		# Range: 0.0 ~ 100.0
+		justLikeYouCostPercent = 10.0
+		#Seconds Just Like You lasts.
+		# Default: 30
+		# Range: 1 ~ 3600
+		justLikeYouSeconds = 30
+		#The same once the skill is mastered.
+		# Default: 45
+		# Range: 1 ~ 3600
+		justLikeYouSecondsMastered = 45
+		#Seconds of cooldown after Just Like You.
+		# Default: 300
+		# Range: 0 ~ 86400
+		justLikeYouCooldownSeconds = 300
+		#The same cooldown once the skill is mastered.
+		# Default: 240
+		# Range: 0 ~ 86400
+		justLikeYouCooldownSecondsMastered = 240
+		#During Just Like You, Closing the Gap takes the whole gap, capped at this share of your own value.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		justLikeYouGapCap = 0.5
+		#The same cap once the skill is mastered.
+		# Default: 0.8
+		# Range: 0.0 ~ 10.0
+		justLikeYouGapCapMastered = 0.8
+		#Watch and Learn: mastery you gain on a skill your awake Idol has mastered is multiplied by this.
+		# Default: 2.0
+		# Range: 1.0 ~ 100.0
+		watchAndLearnMultiplier = 2.0
+		#Graduation: when you first choose an Idol whose lasting EP is at least this many times yours, their EP becomes your mark.
+		# Default: 1.5
+		# Range: 1.0 ~ 1000.0
+		graduationGap = 1.5
+		#Mastery points a Graduation gives (times your mastery gain).
+		# Default: 75.0
+		# Range: 0.0 ~ 100000.0
+		graduationMastery = 75.0
+		#Mastery points for each Me Too! that lands (times your mastery gain).
+		# Default: 1.0
+		# Range: 0.0 ~ 100000.0
+		masteryPerMeToo = 1.0
+		#Mastery points for each Just Like You (times your mastery gain).
+		# Default: 5.0
+		# Range: 0.0 ~ 100000.0
+		masteryPerJustLikeYou = 5.0
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.

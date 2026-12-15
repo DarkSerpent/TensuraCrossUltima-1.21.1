@@ -2829,5 +2829,74 @@
 			x: 2.5d
 			y: 31.5d
 		}
+		{
+			id: "766754D8C6C2B1B1"
+			tasks: [{
+				ability: "mysticism:captivator"
+				id: "4780D22B0AEF75F3"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.5d
+			y: 15.5d
+		}
+		{
+			id: "5C161BD92C0DA9E6"
+			tasks: [{
+				ability: "tensura:shadow_striker"
+				id: "3603361117BE4AEC"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 10.5d
+			y: 15.5d
+		}
+		{
+			id: "7B6349155143A9D1"
+			tasks: [{
+				ability: "mysticism:crasher"
+				id: "34BF203C2368DF0E"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 11.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["766754D8C6C2B1B1"]
+			id: "54B09A1469D0F99C"
+			tasks: [{
+				ability: "tcu_adjustments:ame_no_uzume_no_mikoto"
+				id: "535949B74A47EF97"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 9.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["5C161BD92C0DA9E6"]
+			id: "62050441B6D46231"
+			tasks: [{
+				ability: "tcu_adjustments:tsukuyomi"
+				id: "14990E239F2BF5E6"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 10.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["7B6349155143A9D1"]
+			id: "6424347CEB5A3AD3"
+			tasks: [{
+				ability: "tcu_adjustments:dionysus"
+				id: "00804AB313372BA0"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 11.5d
+			y: 17.5d
+		}
 	]
 }

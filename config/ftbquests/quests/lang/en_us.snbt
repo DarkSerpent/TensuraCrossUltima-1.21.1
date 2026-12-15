@@ -6469,7 +6469,7 @@
 		""
 		"&6N&r - Name the creature you are looking at. It must be your subordinate, badly hurt, terrified of you, or far weaker than you."
 		""
-		"&6Shift + N&r - Allow or forbid other players to name you."
+		"&6Shift + N&r - Cycle who can name you: &eAllowed&r (anyone), &eSelf-Naming Only&r (only yourself, through Self-Naming and infamy) or &eDisabled&r (no one)."
 		""
 		"&6Middle mouse button&r - Dodge Roll: a quick roll to slip out of an attack. You start with two charges."
 		""
@@ -11849,7 +11849,7 @@
 	quest.4E1D107A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D107A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Cook"
 	quest.4E1D117A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Shadow Striker&r. Mastered, it becomes Tsukiyomi, Lord of Moonshadow."
+		"Learn the Unique Skill &5Shadow Striker&r. Mastered, it becomes Tsukiyomi, Lord of Moonshadow, or Tsukuyomi, Lord of Moon Shadow (higher on this page)."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -13721,6 +13721,27 @@
 	quest.54A65C21C2F61A39.quest_subtitle: "A crystal for keeping an Ultimate Skill."
 	quest.54AA2FBE635E3746.quest_subtitle: "A &6Vault&r is a multi-block item storage that can't be accessed manually but with greater item density than vanilla storages"
 	quest.54AA2FBE635E3746.title: "Obtain Item Vault"
+	quest.54B09A1469D0F99C.quest_desc: [
+		"&e&lRequirements&r (either road)"
+		"- Awaken as a &eTrue Demon Lord&r or &eTrue Hero&r with Captivator &emastered&r."
+		"- Or, already awakened, &emaster&r both Captivator and the Unique Skill Bewilder."
+		"&4Captivator is consumed.&r Bewilder is kept."
+		""
+		"Either road makes it &eavailable to awaken&r."
+		""
+		"&e&lAt the altar&r"
+		"- A maximum Magicule above &e500,000&r. &4That much is taken from your maximum for good.&r"
+		"- &eAwakening cooldown&r: wait &e120 minutes&r after any awakening at the altar."
+		"- A free Ultimate Skill slot."
+		""
+		"Then awaken it at the &eAwakening Altar&r with an &eUltimate Catalyst&r."
+		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
+		"{@pagebreak}"
+		"&e&lWhat it does&r"
+		"&6Ame-no-Uzume-no-Mikoto, Lord of Entertainment&r is an entertainer's Ultimate with two stages, Acting and Idol. Its modes are Performance (mind control over a crowd, or its detonation), Encore, Spotlight and Ornate Star."
+	]
+	quest.54B09A1469D0F99C.quest_subtitle: "The dance that drew the sun from its cave."
+	quest.54B09A1469D0F99C.title: "&6【Advanced】&r Ultimate Skill: Ame-no-Uzume-no-Mikoto"
 	quest.54C6FF330A583A5E.quest_desc: [
 		"Mana-generating flowers turn nearby resources into usable mana. The Endoflame consumes burnable fuel; the Hydroangeas draws from water sources but eventually withers."
 		""
@@ -14814,6 +14835,13 @@
 	]
 	quest.5C0DEDA4FFFF60D2.quest_subtitle: "Versed in the profound arts of the talisman"
 	quest.5C0FD9054948A02E.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
+	quest.5C161BD92C0DA9E6.quest_desc: [
+		"Learn the Unique Skill &5Shadow Striker&r. Mastered, it can be awakened into Tsukuyomi, Lord of Moon Shadow at the Awakening Altar."
+		""
+		"&8Shadow Striker has a second road further down this page: Tensura Nightmares' Tsukiyomi, Lord of Moonshadow, a different skill. Both consume Shadow Striker.&r"
+	]
+	quest.5C161BD92C0DA9E6.quest_subtitle: "The seed of Tsukuyomi."
+	quest.5C161BD92C0DA9E6.title: "&6【Advanced】&r Unique Skill: Shadow Striker"
 	quest.5C1916C1CDFAD8A1.quest_desc: [
 		"&eRestores 10% of your maximum Magicule.&r"
 		""
@@ -15706,6 +15734,29 @@
 	quest.61E31805295A8739.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.61F362552518E85F.quest_subtitle: "&dCulinary Ordeal &8| &f+20,000 EP"
 	quest.61F59741E91D7921.quest_subtitle: "&bDemanding Dish &8| &f+12,000 EP"
+	quest.62050441B6D46231.quest_desc: [
+		"&e&lRequirements&r (either road)"
+		"- Awaken as a &eTrue Demon Lord&r or &eTrue Hero&r with Shadow Striker &emastered&r."
+		"- Or, already awakened, &emaster&r both Shadow Striker and the Extra Skill Body Double."
+		"&4Shadow Striker is consumed.&r Body Double is kept."
+		""
+		"Either road makes it &eavailable to awaken&r."
+		""
+		"&e&lAt the altar&r"
+		"- A maximum Magicule above &e300,000&r. &4That much is taken from your maximum for good.&r"
+		"- &eAwakening cooldown&r: wait &e120 minutes&r after any awakening at the altar."
+		"- A free Ultimate Skill slot."
+		""
+		"Then awaken it at the &eAwakening Altar&r with an &eUltimate Catalyst&r."
+		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
+		"{@pagebreak}"
+		"&e&lWhat it does&r"
+		"Perception, speed and shadows. Its modes are Eye of the Moon, Insta-kill, Lightspeed Acceleration and Parallel Existence. Learning it also teaches Multilayer Barrier, Spatial Manipulation and Spiritual Attack Nullification."
+		""
+		"&8Not Tensura Nightmares' Tsukiyomi, Lord of Moonshadow: a different skill from the same Unique.&r"
+	]
+	quest.62050441B6D46231.quest_subtitle: "A thousand shadows under one moon."
+	quest.62050441B6D46231.title: "&6【Advanced】&r Ultimate Skill: Tsukuyomi, Lord of Moon Shadow"
 	quest.621473885DA7E37A.quest_subtitle: "&aA Few More Steps &8| &f+6,000 EP"
 	quest.625D08B1D0C2D74A.quest_desc: [
 		"A King-Class Automaton raised a rank higher, from king to emperor among machines."
@@ -15857,6 +15908,26 @@
 	]
 	quest.640D2E31AC98288A.quest_subtitle: "Scylla's anchor, in your hands."
 	quest.640D2E31AC98288A.title: "Ceraunus"
+	quest.6424347CEB5A3AD3.quest_desc: [
+		"&e&lRequirements&r"
+		"- &eMaster&r Crasher. &4It is consumed.&r"
+		"- Be a &eTrue Demon Lord&r or a &eTrue Hero&r."
+		""
+		"That makes it &eavailable to awaken&r."
+		""
+		"&e&lAt the altar&r"
+		"- A maximum Magicule above &e500,000&r. &4That much is taken from your maximum for good.&r"
+		"- &eAwakening cooldown&r: wait &e120 minutes&r after any awakening at the altar."
+		"- A free Ultimate Skill slot."
+		""
+		"Then awaken it at the &eAwakening Altar&r with an &eUltimate Catalyst&r."
+		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
+		"{@pagebreak}"
+		"&e&lWhat it does&r"
+		"The destroyer's Ultimate. Its modes are Destroyer Haki, Dimension Hopper and Turn: Null, and it carries Crasher's two in-slot passives, Void Infusion and Unstable Transmitter. Learning it also teaches Multilayer Barrier."
+	]
+	quest.6424347CEB5A3AD3.quest_subtitle: "The destroyer's indomitable will."
+	quest.6424347CEB5A3AD3.title: "&6【Advanced】&r Ultimate Skill: Dionysus, Lord of Crashing"
 	quest.6436B5754C3C5C2F.quest_subtitle: "&bDemanding Dish &8| &f+12,000 EP"
 	quest.6448C9B8C49F8EE2.quest_desc: [
 		"A godly race born from the earth itself, possessing an immortal physical body that will never age."
@@ -17535,6 +17606,13 @@
 		"Press &eL&r to switch free flight on or off, like Creative flight. It costs nothing and stays on until you press the key again."
 	]
 	quest.76674C82EFB408B8.quest_subtitle: "Born nameless in the Daemon Realm"
+	quest.766754D8C6C2B1B1.quest_desc: [
+		"Learn the Unique Skill &5Captivator&r. Mastered, it can be awakened into Ame-no-Uzume-no-Mikoto, Lord of Entertainment at the Awakening Altar."
+		""
+		"&8A Tensura: Mysticism Unique. Uniques come from the Voice of the World's choice at the start of each life and from Unique Skill Study Books.&r"
+	]
+	quest.766754D8C6C2B1B1.quest_subtitle: "The seed of Ame-no-Uzume-no-Mikoto."
+	quest.766754D8C6C2B1B1.title: "&6【Advanced】&r Unique Skill: Captivator"
 	quest.7669DFFE9BEA88F6.quest_desc: [
 		"A branch of the Enroki line in which the ferocity of the ApeWolf is joined with the traits of an oni."
 		""
@@ -17727,6 +17805,13 @@
 		"&8Final evolution: nothing lies beyond this race.&r"
 	]
 	quest.7B2DE30BD7D025B7.quest_subtitle: "The wind's child, undying"
+	quest.7B6349155143A9D1.quest_desc: [
+		"Learn the Unique Skill &5Crasher&r. Mastered, it can be awakened into Dionysus, Lord of Crashing at the Awakening Altar."
+		""
+		"&8A Tensura: Mysticism Unique. Uniques come from the Voice of the World's choice at the start of each life and from Unique Skill Study Books.&r"
+	]
+	quest.7B6349155143A9D1.quest_subtitle: "The seed of Dionysus."
+	quest.7B6349155143A9D1.title: "&6【Advanced】&r Unique Skill: Crasher"
 	quest.7B69405397D281B9.quest_desc: [
 		"A food that grows back. Eat it from your hand; it is not worn."
 		""
@@ -21004,7 +21089,7 @@
 	quest.3D79E0A54A42A77D.title: "&6【Faction】&r The Faction Era"
 	quest.2A38AF4A71AE1F65.quest_desc: [
 		"Before the first council you may team with anyone. &cFrom the Faction Era on, the Holy and Majin Factions cannot share:&r"
-		"- an &eFTB Teams party&r (&e/tcu party&r),"
+		"- a &eTCU Teams party&r (&e/tcu party&r),"
 		"- an &eally link&r between teams,"
 		"- a &eTensura Guild party&r."
 		""
