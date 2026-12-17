@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "54EF69944E329DA4"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_elf.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "54EF69944E329DA4"
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/elf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "664B2F5D7D32BAD8"
 			invisible: true
 			rewards: [{
@@ -96,6 +108,12 @@
 				"2535ADD60C939014"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/enlightened_elf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0611938F8C8E7D5C"
 			rewards: [{
 				id: "6AC9BC4ECBAFE235"
@@ -129,6 +147,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "38364227AE616D0A"
+			invisible: true
 			rewards: [{
 				id: "62A4872BA69ADF90"
 				table_id: 313187697425120324L
@@ -161,6 +180,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "7CF127681072AEC9"
+			invisible: true
 			rewards: [{
 				id: "4C8CC609E4EDE325"
 				table_id: 313187697425120324L
@@ -191,6 +211,12 @@
 				"2535ADD60C939014"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/elf_saint.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "172B7F76CDA03681"
 			rewards: [{
 				id: "608238985DD855F8"
@@ -219,6 +245,7 @@
 		{
 			dependencies: ["38364227AE616D0A"]
 			id: "2664956DBB3E5A1E"
+			invisible: true
 			rewards: [{
 				id: "1E0B958B05813001"
 				table_id: 313187697425120324L
@@ -246,6 +273,7 @@
 		{
 			dependencies: ["7CF127681072AEC9"]
 			id: "2FB46AAB04A3A9AB"
+			invisible: true
 			rewards: [{
 				id: "48933A0AF71CEF6A"
 				table_id: 313187697425120324L
@@ -272,6 +300,12 @@
 		}
 		{
 			dependencies: ["172B7F76CDA03681"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_elf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7B2DE30BD7D025B7"
 			rewards: [{
 				count: 50
@@ -304,6 +338,7 @@
 		{
 			dependencies: ["172B7F76CDA03681"]
 			id: "23CF5D09EA8927ED"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "6FDEF74E47D4760A"
@@ -335,6 +370,7 @@
 		{
 			dependencies: ["172B7F76CDA03681"]
 			id: "74027129B17A5245"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "4AEFA14E29FF8EC1"
@@ -366,6 +402,7 @@
 		{
 			dependencies: ["2664956DBB3E5A1E"]
 			id: "131D0D8273C33CB3"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "088D8154E219776B"
@@ -397,6 +434,7 @@
 		{
 			dependencies: ["2FB46AAB04A3A9AB"]
 			id: "2315FCEB0DC9798C"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "367F6F9152F446AF"

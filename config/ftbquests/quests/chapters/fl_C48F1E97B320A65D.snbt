@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_C48F1E97B320A65D"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_small_lesser_taratect.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "7FD6B458D4EA3E79"
 	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/small_lesser_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3F72AD046B9E51C8"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"3F72AD046B9E51C8"
 				"622A845917527FA1"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6DEF83A9B2140C75"
 			rewards: [{
 				id: "3A26F51C1530E778"
@@ -69,6 +87,12 @@
 				"3F72AD046B9E51C8"
 				"622A845917527FA1"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/small_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2044C4C68C16D667"
 			rewards: [{
 				id: "44A2299B526349EE"
@@ -96,6 +120,12 @@
 		}
 		{
 			dependencies: ["6DEF83A9B2140C75"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_poison_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4BD59DD261312BE6"
 			rewards: [{
 				id: "2EACBF68E3F5A2CF"
@@ -123,6 +153,12 @@
 		}
 		{
 			dependencies: ["2044C4C68C16D667"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/small_poison_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2C5E8B40A1F793D6"
 			rewards: [{
 				id: "04D7B1955269CDD3"
@@ -150,6 +186,12 @@
 		}
 		{
 			dependencies: ["2044C4C68C16D667"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4F9B17B386A84943"
 			rewards: [{
 				id: "0261124BFE91D7DB"
@@ -182,6 +224,12 @@
 				"622A845917527FA1"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/poison_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4A8E0B51F7239CD6"
 			rewards: [{
 				id: "2A91F76529C68AAA"
@@ -209,6 +257,12 @@
 		}
 		{
 			dependencies: ["2C5E8B40A1F793D6"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/zoa_ele.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3E49B5521C52354F"
 			rewards: [{
 				id: "5C945E3508F69F2A"
@@ -236,6 +290,12 @@
 		}
 		{
 			dependencies: ["4A8E0B51F7239CD6"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/great_poison_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B49D7260FEC3A85"
 			rewards: [{
 				count: 50
@@ -271,6 +331,12 @@
 				"3E49B5521C52354F"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/orthocadinaht.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4BE26323EBBC3E2B"
 			rewards: [{
 				count: 50
@@ -302,6 +368,12 @@
 		}
 		{
 			dependencies: ["3E49B5521C52354F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ede_saine.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5E2C840A71F9BD36"
 			rewards: [{
 				id: "0AFEC470AE55AABB"
@@ -333,6 +405,12 @@
 				"3E49B5521C52354F"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/great_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "71D9C2E34F085BA6"
 			rewards: [{
 				id: "2F618A1C29A6C83A"
@@ -360,6 +438,12 @@
 		}
 		{
 			dependencies: ["5E2C840A71F9BD36"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/zana_horowa.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0D5E9B37A4F12C86"
 			rewards: [{
 				id: "0C791DF2BA2F5B5C"
@@ -387,6 +471,12 @@
 		}
 		{
 			dependencies: ["71D9C2E34F085BA6"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6DC37E8F535F0396"
 			rewards: [{
 				id: "39DFC104271E6734"
@@ -414,6 +504,12 @@
 		}
 		{
 			dependencies: ["0D5E9B37A4F12C86"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/arachne.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "036D122C22A0DCBA"
 			rewards: [{
 				count: 50
@@ -447,6 +543,12 @@
 		}
 		{
 			dependencies: ["6DC37E8F535F0396"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/arch_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2C22296EF4521041"
 			rewards: [{
 				id: "266DEC84CC49A3B9"
@@ -478,6 +580,12 @@
 				"5E2C840A71F9BD36"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/queen_taratect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "47AB8C6E291F30D5"
 			rewards: [{
 				count: 50

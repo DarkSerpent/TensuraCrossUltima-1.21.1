@@ -21,9 +21,9 @@ commonEngraving = ["tensura:crushing", "tensura:sturdy", "tensura:swift", "elite
 #The list of Uncommon engraving enchantments.
 uncommonEngraving = ["tensura:magic_weapon", "tensura:holy_weapon", "tensura:slotting", "tensura:breathing_support", "tensura:elemental_boost", "tensura:elemental_resistance", "tensura:severance_protection", "tensura:magicule_absorption", "elitetensura:magicule_conduit", "elitetensura:aura_conduit"]
 #The list of Rare engraving enchantments.
-rareEngraving = ["tensura:energy_steal", "tensura:slotting", "tensura:barrier_piercing", "tensura:energy_protection", "tensura:magicule_absorption"]
+rareEngraving = ["tensura:energy_steal", "tensura:slotting", "tensura:barrier_piercing", "tensura:energy_protection", "tensura:magicule_absorption", "tcu_adjustments:equalizer"]
 #The list of Epic engraving enchantments.
-epicEngraving = ["tensura:severance", "tensura:soul_eater", "tensura:slotting", "tensura:elemental_boost", "tensura:elemental_resistance", "tensura:intangibility", "tensura:spiritual_protection"]
+epicEngraving = ["tensura:severance", "tensura:soul_eater", "tensura:slotting", "tensura:elemental_boost", "tensura:elemental_resistance", "tensura:intangibility", "tensura:spiritual_protection", "tcu_adjustments:magicule_rounds", "tcu_adjustments:grapple"]
 #The percentage chance to obtain a Curse Engraving everytime gaining an engraving naturally.
 curseChance = 5.0
 #The list of Curse engraving enchantments can be obtained.

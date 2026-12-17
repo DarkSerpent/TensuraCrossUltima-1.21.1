@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_1A00000000000002"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_lesser_angel.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "1A00000000000002"
 	order_index: 28
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_angel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000001"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"1600000000000001"
 				"2836C9A14360D4EA"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_angel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000002"
 			rewards: [{
 				id: "536BAAE04BDC976A"
@@ -69,6 +87,12 @@
 				"1600000000000001"
 				"2836C9A14360D4EA"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fallen_lesser_angel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000006"
 			rewards: [{
 				id: "7FA7856B2A8E3CBC"
@@ -115,6 +139,12 @@
 				"2836C9A14360D4EA"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/phantom.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000010"
 			rewards: [{
 				id: "0D7CB321324F84B5"
@@ -142,6 +172,12 @@
 		}
 		{
 			dependencies: ["1600000000000002"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/arch_angel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000003"
 			rewards: [{
 				id: "204B0C57318276EE"
@@ -173,6 +209,12 @@
 				"1600000000000002"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fallen_greater_angel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000007"
 			rewards: [{
 				id: "58EC3F1EF23638BA"
@@ -200,6 +242,12 @@
 		}
 		{
 			dependencies: ["1600000000000006"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_fallen.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "59A9C1B800DC21AA"
 			rewards: [{
 				id: "67133A1AB9C28089"
@@ -227,6 +275,12 @@
 		}
 		{
 			dependencies: ["1600000000000010"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/field_officer.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000011"
 			rewards: [{
 				id: "6F3BE4684190DEC2"
@@ -258,6 +312,12 @@
 				"1600000000000002"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/tengu.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000015"
 			rewards: [{
 				id: "73103F38FAA40F21"
@@ -289,6 +349,12 @@
 				"2836C9A14360D4EA"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/cherub.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000004"
 			rewards: [{
 				id: "5A20F086FFFC89CC"
@@ -320,6 +386,12 @@
 				"1600000000000007"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fallen_arch_angel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000008"
 			rewards: [{
 				id: "16DF39D8274CEBEA"
@@ -351,6 +423,12 @@
 				"59A9C1B800DC21AA"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_fallen.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "373744259B4E6ABB"
 			rewards: [{
 				id: "4AD9277A72D745CB"
@@ -378,6 +456,12 @@
 		}
 		{
 			dependencies: ["1600000000000011"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/general.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000012"
 			rewards: [{
 				id: "4C8527967E950A1F"
@@ -405,6 +489,12 @@
 		}
 		{
 			dependencies: ["1600000000000015"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/tengu_saint.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000016"
 			rewards: [{
 				id: "6BD9B80147480842"
@@ -432,6 +522,12 @@
 		}
 		{
 			dependencies: ["1600000000000004"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/seraph.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000005"
 			rewards: [{
 				count: 50
@@ -467,6 +563,12 @@
 				"2836C9A14360D4EA"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fallen_cherub.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000009"
 			rewards: [{
 				id: "218C747EC23AADD8"
@@ -498,6 +600,12 @@
 				"373744259B4E6ABB"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/arch_fallen.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7F5FF1F5DFBA6C9F"
 			rewards: [{
 				id: "672D57E2FB400B79"
@@ -529,6 +637,12 @@
 				"2836C9A14360D4EA"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/staff_officer.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000013"
 			rewards: [{
 				id: "688E1D4B9A4BC569"
@@ -556,6 +670,12 @@
 		}
 		{
 			dependencies: ["1600000000000016"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_tengu.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000017"
 			rewards: [{
 				count: 50
@@ -587,6 +707,12 @@
 		}
 		{
 			dependencies: ["1600000000000009"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fallen_seraph.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "160000000000000A"
 			rewards: [{
 				id: "4F801842A39084A8"
@@ -619,6 +745,12 @@
 				"2836C9A14360D4EA"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fallen_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "11916AF387343DDD"
 			rewards: [{
 				id: "6EE4F0AD9ED95126"
@@ -646,6 +778,12 @@
 		}
 		{
 			dependencies: ["1600000000000013"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystic_angel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1600000000000014"
 			rewards: [{
 				count: 50
@@ -681,6 +819,12 @@
 				"160000000000000A"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fallen.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "212FEA2BD03C64FF"
 			rewards: [{
 				count: 50

@@ -156,7 +156,6 @@ key_key.cataclysm.chestplate_ability:key.keyboard.unknown:
 key_key.cataclysm.boots_ability:key.keyboard.unknown:
 key_hotKey.fxntstorage.oremine_any_block:key.keyboard.unknown:
 key_key.craftpresence.config_keycode.name:key.keyboard.unknown:
-key_keybind.name.EMOTE_WHEEL:key.keyboard.grave.accent:
 key_ftbultimine.change_shape.next:key.keyboard.unknown:
 key_ftbultimine.change_shape.prev:key.keyboard.unknown:
 key_key.ftbteams.open_gui:key.keyboard.unknown:
@@ -210,12 +209,6 @@ key_key.inventoryhud.toggleall:key.keyboard.unknown:
 key_key.entityculling.toggle:key.keyboard.unknown:
 key_key.pingwheel.ping_location:key.keyboard.p:
 key_key.ftbultimine:key.mouse.4:
-key_keybind.name.CHAT_PEEK:key.keyboard.unknown:
-key_keybind.name.ESSENTIAL_FRIENDS:key.keyboard.unknown:
-key_keybind.name.MENU_ACCESS:key.keyboard.unknown:
-key_keybind.name.COSMETIC_STUDIO:key.keyboard.unknown:
-key_keybind.name.SCREENSHOT_MANAGER:key.keyboard.unknown:
-key_keybind.name.ZOOM:key.keyboard.keypad.5:
 key_key.structurize.mirror:key.keyboard.unknown:
 key_key.voice_chat:key.keyboard.period:
 key_key.mute_microphone:key.keyboard.apostrophe:

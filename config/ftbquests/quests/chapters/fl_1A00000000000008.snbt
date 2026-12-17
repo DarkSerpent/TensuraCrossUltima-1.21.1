@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_1A00000000000008"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_restricted_human.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "3CA1011A043B899A"
 	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/restricted_human.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1C00000000000001"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"1C00000000000001"
 				"1798406A490EE522"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/restricted_saint.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1C00000000000002"
 			rewards: [{
 				id: "30001DEB223DCA7D"
@@ -70,6 +88,12 @@
 				"1798406A490EE522"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/bound_enlightenment.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1C00000000000003"
 			rewards: [{
 				id: "559053EBDEB67446"
@@ -97,6 +121,12 @@
 		}
 		{
 			dependencies: ["1C00000000000003"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/heavenly_restriction.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1C00000000000004"
 			rewards: [{
 				count: 50

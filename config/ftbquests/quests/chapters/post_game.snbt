@@ -6,7 +6,7 @@
 	group: "3535525D866EB536"
 	icon: {
 		components: {
-			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/post_game.png"
 		}
 		id: "ftbquests:custom_icon"
 	}
@@ -1458,6 +1458,91 @@
 			}]
 			x: 25.0d
 			y: 11.75d
+		}
+		{
+			dependencies: ["362BDFF4BFE79136"]
+			icon: {
+				id: "tcu_adjustments:void_serpent_scale"
+			}
+			id: "08258522D01F3E2F"
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [
+				{
+					id: "357FAB7E412259CD"
+					item: { count: 1, id: "tcu_adjustments:void_serpent_scale" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["08258522D01F3E2F"]
+			icon: {
+				id: "tcu_adjustments:void_serpent_helmet"
+			}
+			id: "6CA52DF73E2C9C8E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "499AD4994B0E053B"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2384788D1A01698F"
+					item: { count: 1, id: "tcu_adjustments:void_serpent_helmet" }
+					type: "item"
+				}
+				{
+					id: "245F8162B0E81C0D"
+					item: { count: 1, id: "tcu_adjustments:void_serpent_chestplate" }
+					type: "item"
+				}
+				{
+					id: "64A1AEFD0C2FBECE"
+					item: { count: 1, id: "tcu_adjustments:void_serpent_leggings" }
+					type: "item"
+				}
+				{
+					id: "191988F0D9563E77"
+					item: { count: 1, id: "tcu_adjustments:void_serpent_boots" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["08258522D01F3E2F"]
+			icon: {
+				id: "tcu_adjustments:void_serpent_bow"
+			}
+			id: "6A9BC903985DB226"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1ABB37CA877A1D67"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [
+				{
+					id: "354B288684D95898"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tcu_adjustments:short_void_serpent_bow)item(tcu_adjustments:void_serpent_bow)item(tcu_adjustments:long_void_serpent_bow)item(tcu_adjustments:war_void_serpent_bow)item(tcu_adjustments:void_serpent_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.25d
 		}
 	]
 }

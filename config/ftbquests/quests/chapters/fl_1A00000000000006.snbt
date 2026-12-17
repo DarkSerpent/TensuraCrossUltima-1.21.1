@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_1A00000000000006"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_attuned_wyrm.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "1A00000000000006"
 	order_index: 24
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/attuned_wyrm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3FF21DC7AE354130"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"3FF21DC7AE354130"
 				"7AD3BCCFC83B0970"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_glacier_wyrm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "650081EF44337BAE"
 			rewards: [{
 				id: "36A0457EA0199879"
@@ -69,6 +87,12 @@
 				"3FF21DC7AE354130"
 				"7AD3BCCFC83B0970"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_pyre_wyrm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1A00000000000009"
 			rewards: [{
 				id: "73C74055D76A78FE"
@@ -96,6 +120,12 @@
 		}
 		{
 			dependencies: ["650081EF44337BAE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_glacier_wyrm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "177359A9039746C6"
 			rewards: [{
 				id: "440DCDFF8582B81D"
@@ -123,6 +153,12 @@
 		}
 		{
 			dependencies: ["1A00000000000009"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_pyre_wyrm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1A0000000000000A"
 			rewards: [{
 				id: "6812A565EF361307"
@@ -150,6 +186,12 @@
 		}
 		{
 			dependencies: ["177359A9039746C6"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/rimefang_drake.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7DEDC4A7D4391D35"
 			rewards: [{
 				id: "6B8C33609F2D8E77"
@@ -181,6 +223,12 @@
 				"7AD3BCCFC83B0970"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/frostcoil_sea_serpent.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1A00000000000007"
 			rewards: [{
 				id: "1678AC869498B8E2"
@@ -208,6 +256,12 @@
 		}
 		{
 			dependencies: ["1A0000000000000A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/scorchtail_salamander.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1A0000000000000B"
 			rewards: [{
 				id: "65CAFA082F5762A9"
@@ -235,6 +289,12 @@
 		}
 		{
 			dependencies: ["1A0000000000000A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sunfire_lindwurm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1A0000000000000D"
 			rewards: [{
 				id: "773B038D9450DA8B"
@@ -262,6 +322,12 @@
 		}
 		{
 			dependencies: ["7DEDC4A7D4391D35"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/rimeblight_hydra.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5C0D9FFE288778B7"
 			rewards: [{
 				count: 50
@@ -293,6 +359,12 @@
 		}
 		{
 			dependencies: ["1A00000000000007"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/frostwrought_leviathan.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1A00000000000008"
 			rewards: [{
 				count: 50
@@ -324,6 +396,12 @@
 		}
 		{
 			dependencies: ["1A0000000000000B"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/scorchtalon_wyvern.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1A0000000000000C"
 			rewards: [{
 				count: 50
@@ -355,6 +433,12 @@
 		}
 		{
 			dependencies: ["1A0000000000000D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sundeity_loong.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1A0000000000000E"
 			rewards: [{
 				count: 50

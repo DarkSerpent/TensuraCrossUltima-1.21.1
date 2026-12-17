@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_elitetensura_saiyan"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_saiyan.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "63CDFAD5DD7E0410"
 	order_index: 57
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_saiyan.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "680DE4AFC65AEA1D"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"680DE4AFC65AEA1D"
 				"6472E63F0B9763FA"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/medium_saiyan.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7A3E0AF3891C6F95"
 			rewards: [{
 				id: "7C40A43784BE2BED"
@@ -70,6 +88,12 @@
 				"680DE4AFC65AEA1D"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/high_saiyan.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0B2C86A261BBE53A"
 			rewards: [{
 				id: "4979F00BF1BDD838"
@@ -97,6 +121,12 @@
 		}
 		{
 			dependencies: ["0B2C86A261BBE53A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_saiyan.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2496BCFBDEBCA4E2"
 			rewards: [{
 				count: 50

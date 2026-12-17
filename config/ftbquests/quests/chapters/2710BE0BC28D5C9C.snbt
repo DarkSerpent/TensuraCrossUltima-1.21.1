@@ -5,7 +5,7 @@
 	group: "13F20E01BC3FA737"
 	icon: {
 		components: {
-			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/create.png"
 		}
 		id: "ftbquests:custom_icon"
 	}

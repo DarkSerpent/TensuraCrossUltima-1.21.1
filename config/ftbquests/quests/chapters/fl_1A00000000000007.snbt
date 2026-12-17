@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_1A00000000000007"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_forgotten.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "18768EDBAFB9A7AA"
 	order_index: 23
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/forgotten.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B00000000000001"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"1B00000000000001"
 				"6EA57CF75A89516D"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/remnant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B00000000000002"
 			rewards: [{
 				id: "5A63D0C5341456C1"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["1B00000000000002"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/whole.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B00000000000003"
 			rewards: [{
 				id: "6A51174BDE8CBB9C"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["1B00000000000002"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/empty.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B00000000000006"
 			rewards: [{
 				id: "2F21D3BE8C4BF955"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["1B00000000000003"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ascended.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B00000000000004"
 			rewards: [{
 				id: "7381A746A32BDC02"
@@ -151,6 +187,12 @@
 				"6EA57CF75A89516D"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/revenant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B00000000000007"
 			rewards: [{
 				id: "558D716FBBEC539A"
@@ -178,6 +220,12 @@
 		}
 		{
 			dependencies: ["1B00000000000004"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_excelsius.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B00000000000005"
 			rewards: [{
 				count: 50
@@ -209,6 +257,12 @@
 		}
 		{
 			dependencies: ["1B00000000000007"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_inferius.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B00000000000008"
 			rewards: [{
 				count: 50

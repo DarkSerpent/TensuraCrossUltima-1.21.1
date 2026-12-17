@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_ex_machina.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "2247CAA96E890260"
 	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/machine.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6279B9683A2E0F9E"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"6279B9683A2E0F9E"
 				"2A474A0569A908FF"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/kampf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "17A0760E9EC2CD9F"
 			rewards: [{
 				count: 50
@@ -73,6 +91,12 @@
 				"6279B9683A2E0F9E"
 				"2A474A0569A908FF"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/befehler.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "44D65B7502BDA932"
 			rewards: [{
 				id: "7E05F83CAEB346CB"
@@ -103,6 +127,12 @@
 				"6279B9683A2E0F9E"
 				"2A474A0569A908FF"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/pruefer.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2F1727A74C358F6C"
 			rewards: [{
 				id: "76811F275D353AD6"
@@ -133,6 +163,12 @@
 				"6279B9683A2E0F9E"
 				"2A474A0569A908FF"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/zeichen.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1594EE53CAACA73A"
 			rewards: [{
 				count: 50
@@ -167,6 +203,12 @@
 				"6279B9683A2E0F9E"
 				"2A474A0569A908FF"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/seher.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "20678DFB4CE3C3F2"
 			rewards: [{
 				count: 50
@@ -198,6 +240,12 @@
 		}
 		{
 			dependencies: ["44D65B7502BDA932"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/einzeig.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "56F86D781B3AEBB7"
 			rewards: [{
 				id: "2561D02216F34154"
@@ -225,6 +273,12 @@
 		}
 		{
 			dependencies: ["44D65B7502BDA932"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/emir_eins.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "23F39A3649E3B26E"
 			rewards: [{
 				id: "6F53AB85210E548D"
@@ -252,6 +306,12 @@
 		}
 		{
 			dependencies: ["2F1727A74C358F6C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/hubie_dora.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2A359338A8462399"
 			rewards: [{
 				id: "68B9B2F81A673F41"
@@ -284,6 +344,12 @@
 				"2A359338A8462399"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/horou.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "46A7BAFA33943CFE"
 			rewards: [{
 				count: 50
@@ -315,6 +381,12 @@
 		}
 		{
 			dependencies: ["2A359338A8462399"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/puraiya.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "108A693F79A2096E"
 			rewards: [{
 				count: 50

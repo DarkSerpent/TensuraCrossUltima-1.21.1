@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "712F61A43FE01479"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_giant.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "712F61A43FE01479"
 	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/giant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "51043843B138DDBE"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"51043843B138DDBE"
 				"7D95F71D2BD9EA15"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ancient_giant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0DD33E70B7364DD7"
 			rewards: [{
 				id: "4EF9CDFE2CA1EFCA"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["0DD33E70B7364DD7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_giant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6448C9B8C49F8EE2"
 			rewards: [{
 				count: 50

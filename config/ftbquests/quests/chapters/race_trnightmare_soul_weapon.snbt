@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_trnightmare_soul_weapon"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_soul_weapon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "0627C6D6E67EAEE4"
 	order_index: 56
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/soul_weapon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "40829FC7883D0577"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"40829FC7883D0577"
 				"24C9D922385586DE"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/evolved_weapon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "506F31694FE8266F"
 			rewards: [{
 				id: "5BE30EBDF86672AE"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["506F31694FE8266F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/witch_hunter_weapon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2CCA7E5864A9FDDF"
 			rewards: [{
 				id: "4F8F8215F5790A1B"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["2CCA7E5864A9FDDF"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/death_scythe.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4B28A2CC7CACD295"
 			rewards: [{
 				count: 50

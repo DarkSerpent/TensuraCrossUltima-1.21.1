@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_2683027D36DF5680"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_lizardman.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "2683027D36DF5680"
 	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lizardman.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7333D83C9639E13B"
 			invisible: true
 			rewards: [{
@@ -40,6 +52,12 @@
 				"2475EC11E2AA982A"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/dragonewt.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "35337BAF9617DC92"
 			rewards: [{
 				id: "462D1CF5F3681D8E"
@@ -71,6 +89,12 @@
 				"2475EC11E2AA982A"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/true_dragonewt.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7C7BBE9CB120F8B0"
 			rewards: [{
 				id: "2244586C0264BB2A"
@@ -98,6 +122,12 @@
 		}
 		{
 			dependencies: ["7C7BBE9CB120F8B0"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_dragon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4712E44251983DD1"
 			rewards: [{
 				count: 50

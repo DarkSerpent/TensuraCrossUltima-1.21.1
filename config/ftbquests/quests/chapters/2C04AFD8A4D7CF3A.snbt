@@ -2363,7 +2363,7 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: 12.5d
+			x: 15.5d
 			y: 3.0d
 		}
 		{
@@ -2401,7 +2401,7 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
+			x: 15.5d
 			y: 5.0d
 		}
 		{
@@ -2487,7 +2487,7 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: 15.5d
+			x: 12.5d
 			y: 3.0d
 		}
 		{
@@ -2525,7 +2525,7 @@
 					type: "item"
 				}
 			]
-			x: 15.5d
+			x: 12.5d
 			y: 5.0d
 		}
 		{
@@ -2857,6 +2857,132 @@
 			}]
 			x: 16.95d
 			y: -3.15d
+		}
+		{
+			dependencies: ["5E173415DC087BC4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tcu_adjustments:ant_bow"
+			}
+			id: "061A824BD6D93F1D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5EA801A76B0A5892"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "0D446B94DDC6B71F"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tcu_adjustments:short_ant_bow)item(tcu_adjustments:ant_bow)item(tcu_adjustments:long_ant_bow)item(tcu_adjustments:war_ant_bow)item(tensura:ant_crossbow)item(tcu_adjustments:short_armorsaurus_bow)item(tcu_adjustments:armorsaurus_bow)item(tcu_adjustments:long_armorsaurus_bow)item(tcu_adjustments:war_armorsaurus_bow)item(tcu_adjustments:armorsaurus_crossbow)item(tensura:short_spider_bow)item(tensura:spider_bow)item(tensura:long_spider_bow)item(tensura:war_spider_bow)item(tcu_adjustments:spider_crossbow)item(tcu_adjustments:short_tempest_serpent_bow)item(tcu_adjustments:tempest_serpent_bow)item(tcu_adjustments:long_tempest_serpent_bow)item(tcu_adjustments:war_tempest_serpent_bow)item(tcu_adjustments:tempest_serpent_crossbow)item(tcu_adjustments:short_charybdis_bow)item(tcu_adjustments:charybdis_bow)item(tcu_adjustments:long_charybdis_bow)item(tcu_adjustments:war_charybdis_bow)item(tcu_adjustments:charybdis_crossbow)item(tcu_adjustments:short_void_serpent_bow)item(tcu_adjustments:void_serpent_bow)item(tcu_adjustments:long_void_serpent_bow)item(tcu_adjustments:war_void_serpent_bow)item(tcu_adjustments:void_serpent_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["061A824BD6D93F1D"]
+			icon: {
+				id: "tcu_adjustments:armorsaurus_bow"
+			}
+			id: "2893659DF7010E02"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "74240DE7CE9CDCC6"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "77E231C52932E805"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tcu_adjustments:short_armorsaurus_bow)item(tcu_adjustments:armorsaurus_bow)item(tcu_adjustments:long_armorsaurus_bow)item(tcu_adjustments:war_armorsaurus_bow)item(tcu_adjustments:armorsaurus_crossbow)item(tensura:short_spider_bow)item(tensura:spider_bow)item(tensura:long_spider_bow)item(tensura:war_spider_bow)item(tcu_adjustments:spider_crossbow)item(tcu_adjustments:short_tempest_serpent_bow)item(tcu_adjustments:tempest_serpent_bow)item(tcu_adjustments:long_tempest_serpent_bow)item(tcu_adjustments:war_tempest_serpent_bow)item(tcu_adjustments:tempest_serpent_crossbow)item(tcu_adjustments:short_charybdis_bow)item(tcu_adjustments:charybdis_bow)item(tcu_adjustments:long_charybdis_bow)item(tcu_adjustments:war_charybdis_bow)item(tcu_adjustments:charybdis_crossbow)item(tcu_adjustments:short_void_serpent_bow)item(tcu_adjustments:void_serpent_bow)item(tcu_adjustments:long_void_serpent_bow)item(tcu_adjustments:war_void_serpent_bow)item(tcu_adjustments:void_serpent_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2893659DF7010E02"]
+			icon: {
+				id: "tcu_adjustments:spider_crossbow"
+			}
+			id: "5CE69DCDF2BEC4DD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "52996F8D93FA6F7A"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "589C8FD9D2EEE46F"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tensura:short_spider_bow)item(tensura:spider_bow)item(tensura:long_spider_bow)item(tensura:war_spider_bow)item(tcu_adjustments:spider_crossbow)item(tcu_adjustments:short_tempest_serpent_bow)item(tcu_adjustments:tempest_serpent_bow)item(tcu_adjustments:long_tempest_serpent_bow)item(tcu_adjustments:war_tempest_serpent_bow)item(tcu_adjustments:tempest_serpent_crossbow)item(tcu_adjustments:short_charybdis_bow)item(tcu_adjustments:charybdis_bow)item(tcu_adjustments:long_charybdis_bow)item(tcu_adjustments:war_charybdis_bow)item(tcu_adjustments:charybdis_crossbow)item(tcu_adjustments:short_void_serpent_bow)item(tcu_adjustments:void_serpent_bow)item(tcu_adjustments:long_void_serpent_bow)item(tcu_adjustments:war_void_serpent_bow)item(tcu_adjustments:void_serpent_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5CE69DCDF2BEC4DD"]
+			icon: {
+				id: "tcu_adjustments:tempest_serpent_bow"
+			}
+			id: "093CADD8869D02CA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A882ADE2DC69054"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "076C6F14D7385E2F"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tcu_adjustments:short_tempest_serpent_bow)item(tcu_adjustments:tempest_serpent_bow)item(tcu_adjustments:long_tempest_serpent_bow)item(tcu_adjustments:war_tempest_serpent_bow)item(tcu_adjustments:tempest_serpent_crossbow)item(tcu_adjustments:short_charybdis_bow)item(tcu_adjustments:charybdis_bow)item(tcu_adjustments:long_charybdis_bow)item(tcu_adjustments:war_charybdis_bow)item(tcu_adjustments:charybdis_crossbow)item(tcu_adjustments:short_void_serpent_bow)item(tcu_adjustments:void_serpent_bow)item(tcu_adjustments:long_void_serpent_bow)item(tcu_adjustments:war_void_serpent_bow)item(tcu_adjustments:void_serpent_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["093CADD8869D02CA"]
+			icon: {
+				id: "tcu_adjustments:charybdis_bow"
+			}
+			id: "52AB4DBD0B63B333"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D39DF00BBFAC4CA"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "492E2055EFD82A80"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tcu_adjustments:short_charybdis_bow)item(tcu_adjustments:charybdis_bow)item(tcu_adjustments:long_charybdis_bow)item(tcu_adjustments:war_charybdis_bow)item(tcu_adjustments:charybdis_crossbow)item(tcu_adjustments:short_void_serpent_bow)item(tcu_adjustments:void_serpent_bow)item(tcu_adjustments:long_void_serpent_bow)item(tcu_adjustments:war_void_serpent_bow)item(tcu_adjustments:void_serpent_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 7.0d
 		}
 	]
 }

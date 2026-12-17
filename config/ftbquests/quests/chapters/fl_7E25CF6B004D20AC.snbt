@@ -3,6 +3,12 @@
 	default_quest_shape: "square"
 	filename: "fl_7E25CF6B004D20AC"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_lesser_dragonia.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "7E25CF6B004D20AC"
 	order_index: 15
 	quest_links: [ ]
@@ -40,6 +46,12 @@
 				"38088C830A57EA7B"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_dragonia.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "629D33E0177FA0B9"
 			rewards: [{
 				id: "69EF1721F53A6A92"
@@ -67,6 +79,12 @@
 		}
 		{
 			dependencies: ["629D33E0177FA0B9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/middle_dragonia.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7211A8F26AFEA482"
 			rewards: [{
 				id: "04EEAE175F5C0066"
@@ -94,6 +112,12 @@
 		}
 		{
 			dependencies: ["7211A8F26AFEA482"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/higher_dragonia.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7DC8DF5106F5D0D7"
 			rewards: [{
 				id: "7CE03D98AF2E659C"
@@ -121,6 +145,12 @@
 		}
 		{
 			dependencies: ["7DC8DF5106F5D0D7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/hartyleif.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1F0448748E9F5E8D"
 			rewards: [{
 				count: 50
@@ -152,6 +182,12 @@
 		}
 		{
 			dependencies: ["7DC8DF5106F5D0D7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/aranreivu.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2BE7EC91C01D3BC6"
 			rewards: [{
 				count: 50
@@ -183,6 +219,12 @@
 		}
 		{
 			dependencies: ["7DC8DF5106F5D0D7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/reginreivu.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "06C5A6E9A6DC5B48"
 			rewards: [{
 				count: 50

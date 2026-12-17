@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_trnightmare_lower_class_demon"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_lower_class_demon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "3D0904EAC586E612"
 	order_index: 46
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lower_class_demon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "41DA12AD476310FE"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"41DA12AD476310FE"
 				"6A91D207B3092440"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mid_class_demon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3420AD0A637C3291"
 			rewards: [{
 				id: "2335FB178C4AC6B5"
@@ -70,6 +88,12 @@
 				"6A91D207B3092440"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/high_class_demon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "56A2AD459B6FDEA4"
 			rewards: [{
 				id: "113BBE1674746CFD"
@@ -97,6 +121,12 @@
 		}
 		{
 			dependencies: ["56A2AD459B6FDEA4"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ten_commandments.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "15291A3D8C9995BB"
 			rewards: [{
 				count: 50
@@ -128,6 +158,12 @@
 		}
 		{
 			dependencies: ["56A2AD459B6FDEA4"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/royal_demon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "39C63231F7021AF9"
 			rewards: [{
 				id: "683B18B13EC0306B"
@@ -155,6 +191,12 @@
 		}
 		{
 			dependencies: ["56A2AD459B6FDEA4"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demon_knight.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4DFC9E96A6534CA0"
 			rewards: [{
 				id: "7B9161928E4F1DB7"
@@ -182,6 +224,12 @@
 		}
 		{
 			dependencies: ["56A2AD459B6FDEA4"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/hell_rizer.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6CA080EF40C2FCEE"
 			rewards: [{
 				count: 50
@@ -213,6 +261,12 @@
 		}
 		{
 			dependencies: ["39C63231F7021AF9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demon_prince.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "28F566646270EB8E"
 			rewards: [{
 				count: 50
@@ -244,6 +298,12 @@
 		}
 		{
 			dependencies: ["4DFC9E96A6534CA0"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/knight_black.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "24AB7B8F6233F066"
 			rewards: [{
 				count: 50

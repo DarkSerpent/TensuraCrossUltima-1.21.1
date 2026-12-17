@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_1A00000000000003"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_insect.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "1A00000000000003"
 	order_index: 26
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1C81FBA2FCF1634E"
 			invisible: true
 			rewards: [{
@@ -133,6 +145,12 @@
 				"1C81FBA2FCF1634E"
 				"357E05D15BF630EE"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000002"
 			rewards: [{
 				id: "74034E42D0EC89CB"
@@ -163,6 +181,12 @@
 				"1C81FBA2FCF1634E"
 				"357E05D15BF630EE"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/beetle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000000D"
 			rewards: [{
 				id: "025673DDDA7EB29B"
@@ -193,6 +217,12 @@
 				"1C81FBA2FCF1634E"
 				"357E05D15BF630EE"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/centipede.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000018"
 			rewards: [{
 				id: "5A75A49DDE202EE3"
@@ -223,6 +253,12 @@
 				"1C81FBA2FCF1634E"
 				"357E05D15BF630EE"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mantis.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000028"
 			rewards: [{
 				id: "2C1F2133D7F52A61"
@@ -253,6 +289,12 @@
 				"1C81FBA2FCF1634E"
 				"357E05D15BF630EE"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/scorpion.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000033"
 			rewards: [{
 				id: "5432E8C981663A80"
@@ -283,6 +325,12 @@
 				"1C81FBA2FCF1634E"
 				"357E05D15BF630EE"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/wasp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000003E"
 			rewards: [{
 				id: "12A1D583F7D6CD01"
@@ -310,6 +358,12 @@
 		}
 		{
 			dependencies: ["1700000000000002"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fire_ant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000003"
 			rewards: [{
 				id: "3571AF015EEC19DA"
@@ -337,6 +391,12 @@
 		}
 		{
 			dependencies: ["1700000000000002"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/hardshell_ant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000008"
 			rewards: [{
 				id: "346FF7B1C05C3673"
@@ -364,6 +424,12 @@
 		}
 		{
 			dependencies: ["170000000000000D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/drone_beetle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000000E"
 			rewards: [{
 				id: "46A8C505BDD2C267"
@@ -391,6 +457,12 @@
 		}
 		{
 			dependencies: ["170000000000000D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/stag_beetle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000013"
 			rewards: [{
 				id: "447EB959ADE81C60"
@@ -418,6 +490,12 @@
 		}
 		{
 			dependencies: ["1700000000000018"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/yellow_centipede.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000019"
 			rewards: [{
 				id: "1BF5D4FF50AAD7C3"
@@ -445,6 +523,12 @@
 		}
 		{
 			dependencies: ["1700000000000018"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/blue_centipede.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000001E"
 			rewards: [{
 				id: "4563BCAFD2213917"
@@ -472,6 +556,12 @@
 		}
 		{
 			dependencies: ["1700000000000018"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/purple_centipede.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000023"
 			rewards: [{
 				id: "3698AF46E4BFD9F6"
@@ -499,6 +589,12 @@
 		}
 		{
 			dependencies: ["1700000000000028"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/preying_mantis.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000029"
 			rewards: [{
 				id: "7F6B363F3B3EC7C7"
@@ -526,6 +622,12 @@
 		}
 		{
 			dependencies: ["1700000000000028"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lixivant_mantis.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000002E"
 			rewards: [{
 				id: "787FCBACC9A8B7A6"
@@ -553,6 +655,12 @@
 		}
 		{
 			dependencies: ["1700000000000033"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/singularity_scorpion.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000034"
 			rewards: [{
 				id: "26C746D04ACC2CC4"
@@ -580,6 +688,12 @@
 		}
 		{
 			dependencies: ["1700000000000033"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/loxodrome_scorpion.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000039"
 			rewards: [{
 				id: "0C90FDC9A6522A93"
@@ -607,6 +721,12 @@
 		}
 		{
 			dependencies: ["170000000000003E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/army_wasp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000003F"
 			rewards: [{
 				id: "435B0D984CC2B761"
@@ -634,6 +754,12 @@
 		}
 		{
 			dependencies: ["170000000000003E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/queen_wasp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000044"
 			rewards: [{
 				id: "04FB4FBCF339C25F"
@@ -661,6 +787,12 @@
 		}
 		{
 			dependencies: ["1700000000000003"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fire_ant_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000004"
 			rewards: [{
 				id: "18BAC8D434A201B5"
@@ -688,6 +820,12 @@
 		}
 		{
 			dependencies: ["1700000000000008"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/hardshell_ant_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000009"
 			rewards: [{
 				id: "5D7B59E50282D70A"
@@ -715,6 +853,12 @@
 		}
 		{
 			dependencies: ["170000000000000E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/drone_beetle_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000000F"
 			rewards: [{
 				id: "6367BC1183DC0E21"
@@ -742,6 +886,12 @@
 		}
 		{
 			dependencies: ["1700000000000013"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/stag_beetle_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000014"
 			rewards: [{
 				id: "6175515FF32C077C"
@@ -769,6 +919,12 @@
 		}
 		{
 			dependencies: ["1700000000000019"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/yellow_centipede_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000001A"
 			rewards: [{
 				id: "43682D3EB7630EF1"
@@ -796,6 +952,12 @@
 		}
 		{
 			dependencies: ["170000000000001E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/blue_centipede_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000001F"
 			rewards: [{
 				id: "1BBDDD2741202925"
@@ -823,6 +985,12 @@
 		}
 		{
 			dependencies: ["1700000000000023"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/purple_centipede_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000024"
 			rewards: [{
 				id: "6B7CA14357C403A1"
@@ -850,6 +1018,12 @@
 		}
 		{
 			dependencies: ["1700000000000029"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/preying_mantis_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000002A"
 			rewards: [{
 				id: "23A7E3D8ACC366BD"
@@ -877,6 +1051,12 @@
 		}
 		{
 			dependencies: ["170000000000002E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lixivant_mantis_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000002F"
 			rewards: [{
 				id: "71D16C5A0B171943"
@@ -904,6 +1084,12 @@
 		}
 		{
 			dependencies: ["1700000000000034"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/singularity_scorpion_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000035"
 			rewards: [{
 				id: "525E22B2033FCF5E"
@@ -931,6 +1117,12 @@
 		}
 		{
 			dependencies: ["1700000000000039"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/loxodrome_scorpion_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000003A"
 			rewards: [{
 				id: "699E663DC543BA51"
@@ -958,6 +1150,12 @@
 		}
 		{
 			dependencies: ["170000000000003F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/army_wasp_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000040"
 			rewards: [{
 				id: "2C9423D0E2ED3A18"
@@ -985,6 +1183,12 @@
 		}
 		{
 			dependencies: ["1700000000000044"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/queen_wasp_insectar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000045"
 			rewards: [{
 				id: "4EEA95D8506B86CD"
@@ -1012,6 +1216,12 @@
 		}
 		{
 			dependencies: ["1700000000000004"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fire_ant_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000005"
 			rewards: [{
 				id: "3EE1A24897497963"
@@ -1039,6 +1249,12 @@
 		}
 		{
 			dependencies: ["1700000000000004"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/flame_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000006"
 			rewards: [{
 				id: "19C9530B7B096B56"
@@ -1066,6 +1282,12 @@
 		}
 		{
 			dependencies: ["1700000000000009"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/hardshell_ant_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000000A"
 			rewards: [{
 				id: "7C2B9281396145FD"
@@ -1097,6 +1319,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/earth_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000000B"
 			rewards: [{
 				id: "0A4F3CA476EE2D3A"
@@ -1124,6 +1352,12 @@
 		}
 		{
 			dependencies: ["170000000000000F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/drone_beetle_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000010"
 			rewards: [{
 				id: "30FB9CF29C0D38BD"
@@ -1155,6 +1389,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lightning_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000011"
 			rewards: [{
 				id: "5DAF161712957937"
@@ -1182,6 +1422,12 @@
 		}
 		{
 			dependencies: ["1700000000000014"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/stag_beetle_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000015"
 			rewards: [{
 				id: "75D0AF0D48D875F5"
@@ -1213,6 +1459,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fantasy_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000016"
 			rewards: [{
 				id: "154D4475F6B76686"
@@ -1240,6 +1492,12 @@
 		}
 		{
 			dependencies: ["170000000000001A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/yellow_centipede_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000001B"
 			rewards: [{
 				id: "6F32AF2DC614A94C"
@@ -1271,6 +1529,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/paralysis_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000001C"
 			rewards: [{
 				id: "0AA3045D896A1682"
@@ -1298,6 +1562,12 @@
 		}
 		{
 			dependencies: ["170000000000001F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/blue_centipede_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000020"
 			rewards: [{
 				id: "22DA8854FC79868E"
@@ -1329,6 +1599,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/water_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000021"
 			rewards: [{
 				id: "37C8F4FF2FDB959A"
@@ -1356,6 +1632,12 @@
 		}
 		{
 			dependencies: ["1700000000000024"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/purple_centipede_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000025"
 			rewards: [{
 				id: "00AFBC73E82D75E1"
@@ -1387,6 +1669,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/spatial_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000026"
 			rewards: [{
 				id: "65635E4E213FD3D5"
@@ -1414,6 +1702,12 @@
 		}
 		{
 			dependencies: ["170000000000002A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/preying_mantis_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000002B"
 			rewards: [{
 				id: "7272229B01EFCAFF"
@@ -1445,6 +1739,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/steel_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000002C"
 			rewards: [{
 				id: "26A7B550D791AA39"
@@ -1472,6 +1772,12 @@
 		}
 		{
 			dependencies: ["170000000000002F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lixivant_mantis_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000030"
 			rewards: [{
 				id: "588E3CEAB3B8ABE7"
@@ -1503,6 +1809,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/corrosion_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000031"
 			rewards: [{
 				id: "2202FCEC5A9F561E"
@@ -1530,6 +1842,12 @@
 		}
 		{
 			dependencies: ["1700000000000035"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/singularity_scorpion_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000036"
 			rewards: [{
 				id: "725608E4819F1826"
@@ -1561,6 +1879,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/gravity_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000037"
 			rewards: [{
 				id: "636EE45B9A91DBF1"
@@ -1588,6 +1912,12 @@
 		}
 		{
 			dependencies: ["170000000000003A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/loxodrome_scorpion_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000003B"
 			rewards: [{
 				id: "2A0EA6D19966762A"
@@ -1619,6 +1949,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/poison_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000003C"
 			rewards: [{
 				id: "4E64859FB9571CB6"
@@ -1646,6 +1982,12 @@
 		}
 		{
 			dependencies: ["1700000000000040"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/army_wasp_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000041"
 			rewards: [{
 				id: "13F45DBB90365212"
@@ -1677,6 +2019,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/wind_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000042"
 			rewards: [{
 				id: "75C02B4CCB58E347"
@@ -1704,6 +2052,12 @@
 		}
 		{
 			dependencies: ["1700000000000045"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/queen_wasp_savant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000046"
 			rewards: [{
 				id: "5A5C5506C84BB812"
@@ -1735,6 +2089,12 @@
 				"357E05D15BF630EE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/star_soul_insect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000047"
 			rewards: [{
 				id: "7BF98974939197D9"
@@ -1766,6 +2126,12 @@
 				"1700000000000006"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_fire_ant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000007"
 			rewards: [{
 				count: 50
@@ -1801,6 +2167,12 @@
 				"170000000000000A"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_hardshell_ant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000000C"
 			rewards: [{
 				count: 50
@@ -1836,6 +2208,12 @@
 				"1700000000000011"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_drone_beetle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000012"
 			rewards: [{
 				count: 50
@@ -1871,6 +2249,12 @@
 				"1700000000000015"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_stag_beetle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000017"
 			rewards: [{
 				count: 50
@@ -1906,6 +2290,12 @@
 				"170000000000001B"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_yellow_centipede.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000001D"
 			rewards: [{
 				count: 50
@@ -1941,6 +2331,12 @@
 				"1700000000000021"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_blue_centipede.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000022"
 			rewards: [{
 				count: 50
@@ -1976,6 +2372,12 @@
 				"1700000000000026"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_purple_centipede.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000027"
 			rewards: [{
 				count: 50
@@ -2011,6 +2413,12 @@
 				"170000000000002C"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_preying_mantis.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000002D"
 			rewards: [{
 				count: 50
@@ -2046,6 +2454,12 @@
 				"1700000000000030"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_lixivant_mantis.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000032"
 			rewards: [{
 				count: 50
@@ -2081,6 +2495,12 @@
 				"1700000000000036"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_singularity_scorpion.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000038"
 			rewards: [{
 				count: 50
@@ -2116,6 +2536,12 @@
 				"170000000000003C"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_loxodrome_scorpion.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170000000000003D"
 			rewards: [{
 				count: 50
@@ -2151,6 +2577,12 @@
 				"1700000000000042"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_army_wasp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000043"
 			rewards: [{
 				count: 50
@@ -2186,6 +2618,12 @@
 				"1700000000000047"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_queen_wasp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1700000000000048"
 			rewards: [{
 				count: 50

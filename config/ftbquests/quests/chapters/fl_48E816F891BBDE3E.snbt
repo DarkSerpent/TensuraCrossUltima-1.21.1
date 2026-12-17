@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_48E816F891BBDE3E"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_monkey.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "48E816F891BBDE3E"
 	order_index: 20
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/monkey_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "067CC47623C53349"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"067CC47623C53349"
 				"465E15624D6739EB"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/spirit_monkey_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5A560978EAE38916"
 			rewards: [{
 				id: "7D215094FA996949"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["5A560978EAE38916"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demon_monkey_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1094A58DD6085052"
 			rewards: [{
 				id: "626FA689545B4C41"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["1094A58DD6085052"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/red_buttocked_horse_monkey_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "70F95B6C860A9222"
 			rewards: [{
 				id: "58713D4DED5D6776"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["70F95B6C860A9222"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/immortal_ape_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2A6A33536E5A8A34"
 			rewards: [{
 				id: "1C193D2E0AABCBA1"
@@ -147,6 +183,12 @@
 		}
 		{
 			dependencies: ["2A6A33536E5A8A34"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/enlightened_stone_monkey_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2C0213EA8B9EB618"
 			rewards: [{
 				id: "42FBFE13803239A9"
@@ -174,6 +216,12 @@
 		}
 		{
 			dependencies: ["2C0213EA8B9EB618"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sun_wukong_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "741F08C7B362DC69"
 			rewards: [{
 				id: "017BA7014E0EC22B"
@@ -201,6 +249,12 @@
 		}
 		{
 			dependencies: ["2C0213EA8B9EB618"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/six_eared_macaque_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "72DFAB8D88986544"
 			rewards: [{
 				id: "788DBF796179E999"
@@ -228,6 +282,12 @@
 		}
 		{
 			dependencies: ["741F08C7B362DC69"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sun_wukong_heavenly_equal_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7BA22D1439A5080A"
 			rewards: [{
 				id: "5C8040BD1D2468F3"
@@ -255,6 +315,12 @@
 		}
 		{
 			dependencies: ["72DFAB8D88986544"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/soundwave_immortal_ape_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "104D2BA08969789A"
 			rewards: [{
 				id: "7DDE5A44A5BB9521"
@@ -282,6 +348,12 @@
 		}
 		{
 			dependencies: ["7BA22D1439A5080A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sun_wukong_victorious_buddha_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5991FD755C90D05E"
 			rewards: [{
 				count: 50
@@ -313,6 +385,12 @@
 		}
 		{
 			dependencies: ["104D2BA08969789A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/cosmic_mind_ape_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "286AFAE35357FAB7"
 			rewards: [{
 				count: 50

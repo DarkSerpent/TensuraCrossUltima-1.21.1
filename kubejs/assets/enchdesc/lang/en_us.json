@@ -48,7 +48,6 @@
   "enchantment.xp_boost_enchantment.xp_boost.desc": "Increases experience gained from mining blocks and defeating mobs.",
   "enchantment.enchantencore.enchant_arrow_trail.desc": "Adds an enchantment-particle trail to arrows fired from the bow.",
   "enchantment.enchantencore.weakness_aspect.desc": "Melee hits apply Weakness to the target.",
-  "enchantment.enchantencore.weakness_splash.desc": "Arrow impacts create a cloud that applies Weakness to nearby entities.",
   "enchantment.netherexp.longshot.desc": "Increases the effective range of shotguns.",
   "enchantment.netherexp.volley.desc": "Fires additional projectiles with each shotgun shot."
 }

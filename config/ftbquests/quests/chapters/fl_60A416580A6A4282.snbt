@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_60A416580A6A4282"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_mole_dwarf.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "60A416580A6A4282"
 	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/tennogamenolife_dwarf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0310EB4EA74EF1B4"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"0310EB4EA74EF1B4"
 				"19C3E78B8185EE77"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/nii_tiruvirugu.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5ACE0B1A2C191006"
 			rewards: [{
 				id: "04407BF51CFF5B44"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["5ACE0B1A2C191006"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/veigu_dorauvuniru.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "56AA5B9E9263217D"
 			rewards: [{
 				id: "42790BC671C3F4A7"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["56AA5B9E9263217D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/roni_dorauvuniru.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4C3EF8594CFF3FAA"
 			rewards: [{
 				id: "7BE94BB876BB07CD"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["4C3EF8594CFF3FAA"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ocain.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4C4BDD82EE840E23"
 			rewards: [{
 				count: 50

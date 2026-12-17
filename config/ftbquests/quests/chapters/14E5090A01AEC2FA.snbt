@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "14E5090A01AEC2FA"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_beastfolk.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "14E5090A01AEC2FA"
 	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/beastfolk.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3EA753845BFCC63A"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"3EA753845BFCC63A"
 				"5DDBC190D8AB923D"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/beast_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "206E248AFDD9BD8F"
 			rewards: [{
 				id: "5644B1C91004D4FC"
@@ -70,6 +88,12 @@
 				"5DDBC190D8AB923D"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/spirit_beast.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5C4BF3E0EFF1330F"
 			rewards: [{
 				id: "4E26AAED97D0A1AE"
@@ -97,6 +121,12 @@
 		}
 		{
 			dependencies: ["5C4BF3E0EFF1330F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_beast.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3576C3A19502C1D2"
 			rewards: [{
 				count: 50

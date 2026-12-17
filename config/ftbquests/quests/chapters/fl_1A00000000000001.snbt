@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_1A00000000000001"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_direwolf.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "1A00000000000001"
 	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/direwolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000001"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/blue_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000005"
 			rewards: [{
 				id: "3D54FF0CA64685DF"
@@ -69,6 +87,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/brown_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000008"
 			rewards: [{
 				id: "4DFF564F96928372"
@@ -99,6 +123,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/green_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000000B"
 			rewards: [{
 				id: "2EE085672EB07169"
@@ -129,6 +159,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/purple_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000000E"
 			rewards: [{
 				id: "51FCF041B7F6D63C"
@@ -159,6 +195,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/red_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000011"
 			rewards: [{
 				id: "2739946B9CB7D301"
@@ -189,6 +231,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/darkness_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000014"
 			rewards: [{
 				id: "122EBF5181FC5E16"
@@ -219,6 +267,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/black_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000002"
 			rewards: [{
 				id: "6449F17AA702BE8D"
@@ -249,6 +303,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/light_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000017"
 			rewards: [{
 				id: "625A4BEAD3D2F190"
@@ -279,6 +339,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/guitar_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000001A"
 			rewards: [{
 				id: "0D39719A4E1F9570"
@@ -309,6 +375,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/star_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000001D"
 			rewards: [{
 				id: "75C996E99543A2E4"
@@ -339,6 +411,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/frost_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1C66EEFC675A6E34"
 			rewards: [{
 				id: "59B0D9A618C7828B"
@@ -369,6 +447,12 @@
 				"1500000000000001"
 				"6CA2C8335B118AE3"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/scorch_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "577F40312F69FCC2"
 			rewards: [{
 				id: "3A3F5EE1ABE72C2C"
@@ -396,6 +480,12 @@
 		}
 		{
 			dependencies: ["1500000000000005"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystical_blue_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000006"
 			rewards: [{
 				id: "3A3DE5AA29A8415A"
@@ -423,6 +513,12 @@
 		}
 		{
 			dependencies: ["1500000000000008"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystical_brown_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000009"
 			rewards: [{
 				id: "16F2D63D8096B5D2"
@@ -450,6 +546,12 @@
 		}
 		{
 			dependencies: ["150000000000000B"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystical_green_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000000C"
 			rewards: [{
 				id: "24A3B33E7B6A2CE3"
@@ -477,6 +579,12 @@
 		}
 		{
 			dependencies: ["150000000000000E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystical_purple_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000000F"
 			rewards: [{
 				id: "4165E22EEFC374BA"
@@ -504,6 +612,12 @@
 		}
 		{
 			dependencies: ["1500000000000011"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystical_red_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000012"
 			rewards: [{
 				id: "5EDB9F3D27E260E6"
@@ -531,6 +645,12 @@
 		}
 		{
 			dependencies: ["1500000000000014"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystical_darkness_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000015"
 			rewards: [{
 				id: "6E2B4914C1307CAF"
@@ -558,6 +678,12 @@
 		}
 		{
 			dependencies: ["1500000000000002"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystical_black_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000003"
 			rewards: [{
 				id: "6B88A4FB0D587325"
@@ -585,6 +711,12 @@
 		}
 		{
 			dependencies: ["1500000000000017"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystical_light_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000018"
 			rewards: [{
 				id: "3C555761356B172D"
@@ -612,6 +744,12 @@
 		}
 		{
 			dependencies: ["150000000000001A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/amped_guitar_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000001B"
 			rewards: [{
 				id: "1D66D603CCBD5D99"
@@ -639,6 +777,12 @@
 		}
 		{
 			dependencies: ["150000000000001D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/tempest_star_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000001E"
 			rewards: [{
 				id: "5AC8D6162C6BA80A"
@@ -666,6 +810,12 @@
 		}
 		{
 			dependencies: ["1C66EEFC675A6E34"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/nivalis_frost_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "33EF34F8C285209D"
 			rewards: [{
 				id: "165EC776947CD639"
@@ -693,6 +843,12 @@
 		}
 		{
 			dependencies: ["577F40312F69FCC2"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/blazing_scorch_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2C9947E7DA2B2D68"
 			rewards: [{
 				id: "7C961E921694BC31"
@@ -724,6 +880,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ocean_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000007"
 			rewards: [{
 				id: "4895E51086016A44"
@@ -755,6 +917,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mountain_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000000A"
 			rewards: [{
 				id: "14F9AD00FB124635"
@@ -786,6 +954,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/gale_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000000D"
 			rewards: [{
 				id: "5867B15CB599FB87"
@@ -817,6 +991,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/planet_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000010"
 			rewards: [{
 				id: "550E4F9F0C17CF00"
@@ -848,6 +1028,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/volcanic_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000013"
 			rewards: [{
 				id: "299D7126B0222104"
@@ -879,6 +1065,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/penumbra_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000016"
 			rewards: [{
 				id: "43D034E266695D81"
@@ -910,6 +1102,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/magic_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000004"
 			rewards: [{
 				id: "36B5DBB8AE3B9824"
@@ -941,6 +1139,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/antumbra_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000019"
 			rewards: [{
 				id: "00D35A11CCA13DA5"
@@ -972,6 +1176,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/string_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000001C"
 			rewards: [{
 				id: "22A72F47FCBE1553"
@@ -1003,6 +1213,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/storm_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "150000000000001F"
 			rewards: [{
 				id: "3CE995798B618E1F"
@@ -1034,6 +1250,12 @@
 				"6CA2C8335B118AE3"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/glacier_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "721841B51902C0C5"
 			rewards: [{
 				id: "3F15BF0342654403"
@@ -1061,6 +1283,12 @@
 		}
 		{
 			dependencies: ["2C9947E7DA2B2D68"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/molten_spirit_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "20332BB7C32DDBD1"
 			rewards: [{
 				id: "18381699D0C3A23B"
@@ -1102,6 +1330,12 @@
 				"1500000000000013"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_wolf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1500000000000020"
 			rewards: [{
 				count: 50
@@ -1130,6 +1364,287 @@
 			}]
 			x: 0.75d
 			y: 12.0d
+		}
+		{
+			dependencies: [
+				"1500000000000001"
+				"6CA2C8335B118AE3"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/mana_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7CF665C497A0CC26"
+			shape: "circle"
+			tasks: [{
+				id: "28EB08B3BBF136B8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/tide_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "61EF496BB66046F9"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:tide_fang"
+				id: "58FA36CEBDDD7149"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -8.25d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/stone_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6344284CCF7A5BE2"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:stone_fang"
+				id: "4FAF5E68A1626F8A"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -6.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/gale_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5CC1BE724499EE72"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:gale_fang"
+				id: "177294B933FF4FA1"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -5.25d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/rift_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "35282DABD285217D"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:rift_fang"
+				id: "003D49D1AC1CB647"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -3.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/flame_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6E87D926F63D0245"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:flame_fang"
+				id: "57D8DB3603687879"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -2.25d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/shade_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "44CB4EBD7C45DEE8"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:shade_fang"
+				id: "29D60D204F6B876E"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: -0.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/mana_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "36BA70869B9C36B9"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:mana_fang"
+				id: "6EC32D82B185502F"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/radiant_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "332FACEA3A9F24ED"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:radiant_fang"
+				id: "61177AAE3F2E6CF2"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 2.25d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/echo_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1FA7C3D5E07B455E"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:echo_fang"
+				id: "6ABF2D1CD331EC35"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 3.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/storm_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "406A9A80ADC9D529"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:storm_fang"
+				id: "5832E03D3854320B"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 5.25d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/frost_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "76C755FA2E81D3E7"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:frost_fang"
+				id: "5714F5D0AA7F2376"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 6.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CF665C497A0CC26"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/intrinsic/scorch_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "65B9E714D8C3AB9E"
+			shape: "circle"
+			tasks: [{
+				ability: "tcu_adjustments:scorch_fang"
+				id: "669DE7497E460616"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 8.25d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"61EF496BB66046F9"
+				"6344284CCF7A5BE2"
+				"5CC1BE724499EE72"
+				"35282DABD285217D"
+				"6E87D926F63D0245"
+				"44CB4EBD7C45DEE8"
+				"36BA70869B9C36B9"
+				"332FACEA3A9F24ED"
+				"1FA7C3D5E07B455E"
+				"406A9A80ADC9D529"
+				"76C755FA2E81D3E7"
+				"65B9E714D8C3AB9E"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tcu_adjustments:textures/skill/unique/god_fang.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "58D3A05A15228ED5"
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				ability: "tcu_adjustments:god_fang"
+				id: "61A9DE83370268B6"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 0.0d
+			y: -11.0d
 		}
 	]
 }

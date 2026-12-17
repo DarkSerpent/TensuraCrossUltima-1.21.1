@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_ascension_frog"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_green_grung.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "30BE911ED0EE487A"
 	order_index: 52
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/frog.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "44C3ED7586040B15"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"44C3ED7586040B15"
 				"26351009DC2FA16F"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/giant_frog.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "74769A2F3DAAA9B7"
 			rewards: [{
 				id: "5AC8BF37A522887C"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["74769A2F3DAAA9B7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/poison_toad.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2D1AAE7873C91767"
 			rewards: [{
 				id: "03702999FBE71C2F"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["2D1AAE7873C91767"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/swamp_sovereign.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "795CFB6A9233E8D8"
 			rewards: [{
 				id: "7CD1BBCAB54474A0"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["795CFB6A9233E8D8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/bog_ancient.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "22516916B3C8EF30"
 			rewards: [{
 				id: "7CB99DD9A5157582"
@@ -147,6 +183,12 @@
 		}
 		{
 			dependencies: ["795CFB6A9233E8D8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/venom_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5D722D8FF664AFAE"
 			rewards: [{
 				id: "6675C96DA1B7B879"
@@ -178,6 +220,12 @@
 				"5D722D8FF664AFAE"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/frog_monarch.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "38195079D5C49202"
 			rewards: [{
 				count: 50

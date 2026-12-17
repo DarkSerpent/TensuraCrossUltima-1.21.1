@@ -6,7 +6,7 @@
 	group: "3535525D866EB536"
 	icon: {
 		components: {
-			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/adventure.png"
 		}
 		id: "ftbquests:custom_icon"
 	}
@@ -3088,6 +3088,236 @@
 				type: "item"
 			}]
 			x: 20.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "tcu_adjustments:low_magisteel_flintlock"
+			}
+			id: "4DAA5D880329D6FD"
+			rewards: [{
+				id: "5E7275013D4713E0"
+				item: {
+					count: 1
+					id: "tcu_adjustments:flintlock_schematic"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3D92E7A5A341A783"
+				item: { count: 1, id: "irons_artifice:blackpowder" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 9.75d
+		}
+		{
+			id: "635DE54BF9EBDF35"
+			rewards: [
+				{
+					id: "5D51E77932823B3E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1510F693DE2C5F6E"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "01BED01A0BF24775"
+				item: { count: 1, id: "tcu_adjustments:flintlock_schematic" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 9.25d
+		}
+		{
+			id: "5E8BE665EE4E56DB"
+			rewards: [
+				{
+					id: "084FE7B349E5DB67"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7001449A2573478E"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "213BA64CEFC0361B"
+				item: { count: 1, id: "tcu_adjustments:musket_schematic" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 9.25d
+		}
+		{
+			id: "64C8AC7123397A16"
+			rewards: [
+				{
+					id: "3A92CC77D6697897"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06CCBA183E40E8BF"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4315164CA7742CDD"
+				item: { count: 1, id: "tcu_adjustments:blunderbuss_schematic" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 9.25d
+		}
+		{
+			id: "0B3627F7B27D7234"
+			rewards: [
+				{
+					id: "638B48803F2E00CC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "609645E1AFC47C08"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6B57A6173BA18AF3"
+				item: { count: 1, id: "tcu_adjustments:blackpowder_revolver_schematic" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 9.25d
+		}
+		{
+			id: "3C5406E55AA3B1CF"
+			rewards: [
+				{
+					id: "727A797850F03B14"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "65F7BFEC60167C9F"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4D297173CB47141E"
+				item: { count: 1, id: "tcu_adjustments:six_shooter_schematic" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 10.25d
+		}
+		{
+			id: "4471A5A7803B8A18"
+			rewards: [
+				{
+					id: "6F703CE03DD8C74C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35FDD13BB447AC52"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "42E23E35E81A8B8A"
+				item: { count: 1, id: "tcu_adjustments:arquebus_schematic" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 10.25d
+		}
+		{
+			id: "13225ADC00591698"
+			rewards: [
+				{
+					id: "22D784F3C7FF864D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79AA207AAF2BC00F"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0728C8B163E639F8"
+				item: { count: 1, id: "tcu_adjustments:clockwork_rifle_schematic" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 10.25d
+		}
+		{
+			id: "623369318B98697D"
+			rewards: [
+				{
+					id: "196AACB8AEF6CBED"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "094976BCBCD2593C"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3A0115E0DD225DAC"
+				item: { count: 1, id: "tcu_adjustments:void_serpent_gear_schematic" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.5d
+		}
+		{
+			id: "1821EDA501CFDD40"
+			rewards: [
+				{
+					id: "7122E5A9257E84DE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1AE61B9261D44ADA"
+					table_id: 313187697425120324L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4E8ED225728A4D30"
+				item: { count: 1, id: "tcu_adjustments:battle_rod_schematic" }
+				type: "item"
+			}]
+			x: -5.0d
 			y: 7.0d
 		}
 	]

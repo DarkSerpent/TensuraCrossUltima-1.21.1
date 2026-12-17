@@ -26,4 +26,4 @@
 	#The number of successful structure searches before the compass breaks and must be repaired. Set to 0 to disable durability.
 	# Default: 0
 	# Range: 0 ~ 10000
-	compassDurability = 35
+	compassDurability = 70

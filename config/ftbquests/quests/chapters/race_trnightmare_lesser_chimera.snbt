@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_trnightmare_lesser_chimera"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_lesser_chimera.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "591E1A74C6C22EAA"
 	order_index: 43
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_chimera.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1CD6F6AAEEC1E7A7"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"1CD6F6AAEEC1E7A7"
 				"7B14A1F44E3C94C2"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_chimera.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5DCCB1E8089ADD42"
 			rewards: [{
 				id: "71836454CB37E547"
@@ -70,6 +88,12 @@
 				"7B14A1F44E3C94C2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/golden_chimera.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "428E8D8C4820CA24"
 			rewards: [{
 				id: "5B55B839FFE18D19"
@@ -97,6 +121,12 @@
 		}
 		{
 			dependencies: ["428E8D8C4820CA24"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chimera_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "61979695BB2BAB38"
 			rewards: [{
 				id: "2DA52E478CD73EA6"
@@ -124,6 +154,12 @@
 		}
 		{
 			dependencies: ["61979695BB2BAB38"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_chimera.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B5808CC63129FCA"
 			rewards: [{
 				count: 50

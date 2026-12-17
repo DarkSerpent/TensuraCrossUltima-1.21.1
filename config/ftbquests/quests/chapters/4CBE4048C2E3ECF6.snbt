@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "4CBE4048C2E3ECF6"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_lesser_daemon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "4CBE4048C2E3ECF6"
 	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_daemon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "76674C82EFB408B8"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"76674C82EFB408B8"
 				"53F73205BE731275"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_daemon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "53286A815CCAD1A1"
 			rewards: [{
 				id: "24281181CCE60323"
@@ -81,6 +99,12 @@
 		}
 		{
 			dependencies: ["53286A815CCAD1A1"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_doll.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "10102B40B28DA9AB"
 			rewards: [{
 				id: "19DF93955A68E8A3"
@@ -109,6 +133,7 @@
 		{
 			dependencies: ["53286A815CCAD1A1"]
 			id: "4FB1606897725244"
+			invisible: true
 			rewards: [{
 				id: "699FC9804549F602"
 				table_id: 313187697425120324L
@@ -139,6 +164,12 @@
 				"53F73205BE731275"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/arch_daemon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7E9D02CC79FD8726"
 			rewards: [{
 				id: "650A1D0D69EC00DD"
@@ -171,6 +202,12 @@
 				"4FB1606897725244"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/arch_doll.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6E2C313B95C41F88"
 			rewards: [{
 				id: "522C560DA721C04D"
@@ -202,6 +239,12 @@
 				"4FB1606897725244"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/daemon_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1F5E96A41B2101EE"
 			rewards: [{
 				id: "4AEC3BD218110C9C"
@@ -229,6 +272,12 @@
 		}
 		{
 			dependencies: ["6E2C313B95C41F88"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chaos_doll.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "21C0B156B817F1A2"
 			rewards: [{
 				id: "169DD9D8EC8E3989"
@@ -260,6 +309,12 @@
 				"53F73205BE731275"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/daemon_doll.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "752CEC4FAEC179BC"
 			rewards: [{
 				id: "4E44F2F0CC103741"
@@ -287,6 +342,12 @@
 		}
 		{
 			dependencies: ["1F5E96A41B2101EE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/devil_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2FA847589173D2BE"
 			rewards: [{
 				count: 50
@@ -319,6 +380,7 @@
 		{
 			dependencies: ["1F5E96A41B2101EE"]
 			id: "4E85E85739AC7B71"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "4E5E8DCCE4DD0B10"
@@ -349,6 +411,12 @@
 		}
 		{
 			dependencies: ["21C0B156B817F1A2"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chaos_metalloid.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "14355A3BD3DC0833"
 			rewards: [{
 				count: 50
@@ -380,6 +448,12 @@
 		}
 		{
 			dependencies: ["752CEC4FAEC179BC"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/devil_doll.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5BD50C326289E308"
 			rewards: [{
 				count: 50

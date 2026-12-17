@@ -40,6 +40,7 @@
 				"7EC98CABE10E3959"
 			]
 			id: "7669DFFE9BEA88F6"
+			invisible: true
 			rewards: [{
 				id: "706D2B662225286B"
 				table_id: 313187697425120324L
@@ -67,6 +68,7 @@
 		{
 			dependencies: ["7669DFFE9BEA88F6"]
 			id: "15D3983FB3365501"
+			invisible: true
 			rewards: [{
 				id: "4456B9038C751761"
 				table_id: 313187697425120324L
@@ -94,6 +96,7 @@
 		{
 			dependencies: ["15D3983FB3365501"]
 			id: "398E27BDCBF125BE"
+			invisible: true
 			rewards: [{
 				id: "415B9E13FAABABA9"
 				table_id: 313187697425120324L
@@ -121,6 +124,7 @@
 		{
 			dependencies: ["398E27BDCBF125BE"]
 			id: "76C57A7DDE78D2DF"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "32DDB101D0A89926"

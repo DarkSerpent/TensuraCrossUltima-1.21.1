@@ -7,7 +7,7 @@
 	group: "3535525D866EB536"
 	icon: {
 		components: {
-			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/labyrinth.png"
 		}
 		id: "ftbquests:custom_icon"
 	}

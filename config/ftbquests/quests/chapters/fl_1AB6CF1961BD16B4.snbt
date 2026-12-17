@@ -40,6 +40,7 @@
 				"17689F2D6A4C34CD"
 			]
 			id: "4CAC1FC5FBBFC528"
+			invisible: true
 			rewards: [{
 				id: "1D352F073BB7F271"
 				table_id: 313187697425120324L
@@ -67,6 +68,7 @@
 		{
 			dependencies: ["4CAC1FC5FBBFC528"]
 			id: "65BAFF3323136375"
+			invisible: true
 			rewards: [{
 				id: "521DC8AEDBE00219"
 				table_id: 313187697425120324L
@@ -94,6 +96,7 @@
 		{
 			dependencies: ["65BAFF3323136375"]
 			id: "671038985D6DC044"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "62B60D01DF602DB6"

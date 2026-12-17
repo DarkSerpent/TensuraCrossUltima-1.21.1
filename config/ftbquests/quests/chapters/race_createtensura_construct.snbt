@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_createtensura_construct"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_construct.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "4A202DFD428CA135"
 	order_index: 30
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/construct.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "31874CEB8965E967"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"31874CEB8965E967"
 				"38D7A3C5C1C1155E"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/robot.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6698C1D8B723370B"
 			rewards: [{
 				id: "22D96787B5529D4E"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["6698C1D8B723370B"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/golem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4F8F793731910266"
 			rewards: [{
 				id: "57553D30ACF907A1"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["4F8F793731910266"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_golem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "625D08B1D0C2D74A"
 			rewards: [{
 				id: "37B5926708A479F4"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["625D08B1D0C2D74A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_golem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6CDE2D00904FEB89"
 			rewards: [{
 				count: 50

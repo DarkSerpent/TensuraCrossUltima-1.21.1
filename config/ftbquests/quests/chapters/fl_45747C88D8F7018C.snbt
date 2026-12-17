@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_45747C88D8F7018C"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_baby_spirit_fox.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "45747C88D8F7018C"
 	order_index: 29
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/baby_spirit_fox.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7597EDD5BA13933F"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"7597EDD5BA13933F"
 				"1482BB19FEBCDD32"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fox_spirit_envoy.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "232057215787C21D"
 			rewards: [{
 				id: "1844A145C676AB91"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["232057215787C21D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/spirit_fox_contract_master.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2735D224F962092B"
 			rewards: [{
 				id: "1737A51333B0F7F4"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["2735D224F962092B"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystic_fox_master.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "72E8C3504B6FF238"
 			rewards: [{
 				id: "2EF4B4C74E68129D"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["72E8C3504B6FF238"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/heavenly_fox_sovereign.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "51409C67BDBE3B36"
 			rewards: [{
 				count: 50

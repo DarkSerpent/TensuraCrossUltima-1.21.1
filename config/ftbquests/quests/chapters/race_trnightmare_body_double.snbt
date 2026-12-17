@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_trnightmare_body_double"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_body_double.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "7A5F4DDC42D270DF"
 	order_index: 40
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/body_double.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "638FD6DA79BAC2C0"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"638FD6DA79BAC2C0"
 				"22FABDCC57FBFB71"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/parallel_existence.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1F7A9872A53986DE"
 			rewards: [{
 				id: "71DEB6265416B456"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["1F7A9872A53986DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/einherjar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "36D168CAC3CAB896"
 			rewards: [{
 				id: "5B5170AF0D76B4C3"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["36D168CAC3CAB896"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/manas.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "688F2A68C5E58D14"
 			rewards: [{
 				count: 50

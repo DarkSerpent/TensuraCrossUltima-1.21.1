@@ -7,7 +7,7 @@
 	group: "78C5E38A2D65F821"
 	icon: {
 		components: {
-			"ftbquests:icon": "ftbteams:textures/chat.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/tutorials.png"
 		}
 		id: "ftbquests:custom_icon"
 	}
@@ -16,134 +16,188 @@
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/soul_energy.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0FDA8DE439A0FC25"
-			size: 1.0d
+			shape: "circle"
 			tasks: [{
 				id: "145D938B244B3643"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: -2.5d
+			x: 5.5d
+			y: -1.5d
 		}
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/status_menu.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "73C1BBF552AF3614"
 			tasks: [{
 				id: "0C12746767A8ACE4"
 				type: "checkmark"
 			}]
 			x: -2.5d
-			y: -2.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["73C1BBF552AF3614"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/race_evolution.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7D000AE461BC6886"
 			tasks: [{
 				id: "0F45E6E8C4FB665C"
 				type: "checkmark"
 			}]
-			x: -2.0d
-			y: -2.5d
+			x: -4.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["24A44C95A35D658D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/engravings.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6BF28FAF8EB4389A"
+			shape: "rsquare"
 			tasks: [{
 				id: "5F5DA5C34BEBA501"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -2.5d
-		}
-		{
-			id: "24A44C95A35D658D"
-			tasks: [{
-				id: "247EBEE3F73DC147"
-				type: "checkmark"
-			}]
-			x: 0.5d
-			y: -2.0d
-		}
-		{
-			dependencies: ["2E0D203C4166C35C"]
-			id: "166F39FFE1C98A63"
-			tasks: [{
-				id: "12F65F5369D8EE4C"
-				type: "checkmark"
-			}]
-			x: -3.5d
-			y: -2.0d
-		}
-		{
-			dependencies: ["73C1BBF552AF3614"]
-			id: "2E0D203C4166C35C"
-			tasks: [{
-				id: "0CE09CF449C94413"
-				type: "checkmark"
-			}]
-			x: -3.0d
-			y: -1.5d
+			x: 4.0d
+			y: 1.5d
 		}
 		{
 			icon: {
 				components: {
-					"ftbquests:icon": "tensuracrossultima:textures/ftb/button.png"
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/weapon_evolution.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
-			icon_scale: 0.8d
+			id: "24A44C95A35D658D"
+			shape: "rsquare"
+			tasks: [{
+				id: "247EBEE3F73DC147"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E0D203C4166C35C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/locking_skills.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "166F39FFE1C98A63"
+			shape: "hexagon"
+			tasks: [{
+				id: "12F65F5369D8EE4C"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["73C1BBF552AF3614"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/prestige.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2E0D203C4166C35C"
+			shape: "hexagon"
+			tasks: [{
+				id: "0CE09CF449C94413"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/keys.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "24A42438DA227224"
 			size: 1.5d
 			tasks: [{
 				id: "06DCCBF0E68C2A95"
 				type: "checkmark"
 			}]
-			x: -1.0d
-			y: -1.5d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2E0D203C4166C35C"]
 			icon: {
 				components: {
-					"ftbquests:icon": "stextras:textures/skill/ultimate/mammon_skill.png"
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/prestige_quests.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
 			id: "2C2C9E868AC963D5"
+			shape: "hexagon"
 			tasks: [{
 				id: "6E150E130A78A134"
 				type: "checkmark"
 			}]
-			x: -3.0d
-			y: -2.5d
+			x: -4.0d
+			y: 3.5d
 		}
 		{
 			icon: {
 				components: {
-					"ftbquests:icon": "tensura:item/skill_reset_scroll"
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/skills.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
 			id: "4205403C9223C4B7"
+			shape: "circle"
 			tasks: [{
 				id: "7109D42BE94E9F9C"
 				type: "checkmark"
 			}]
-			x: 0.5d
-			y: -3.0d
-		}
-		{
-			id: "565894017692BCC7"
-			tasks: [{
-				id: "0832F7E32B6C8C71"
-				type: "checkmark"
-			}]
-			x: 1.5d
-			y: -2.0d
+			x: 2.5d
+			y: -1.5d
 		}
 		{
 			icon: {
 				components: {
-					"ftbquests:icon": "tensura:textures/temp_textures/item/exclaimed_amethyst_rimuru.png"
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/resistances.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "565894017692BCC7"
+			shape: "circle"
+			tasks: [{
+				id: "0832F7E32B6C8C71"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/commands.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
@@ -152,8 +206,8 @@
 				id: "278E946657659469"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: -1.5d
+			x: 0.0d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -169,13 +223,14 @@
 				"0FDA8DE439A0FC25"
 				"565894017692BCC7"
 				"73C1BBF552AF3614"
+				"189459C7825E1561"
+				"5A5B4EEFEE9C40F5"
+				"4DB740093C0BA804"
 			]
 			hide_dependency_lines: true
-			hide_dependent_lines: true
-			hide_until_deps_complete: true
 			icon: {
 				components: {
-					"ftbquests:icon": "tensuracrossultima:textures/ftb/icon1.png"
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/tutorial_complete.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
@@ -214,30 +269,35 @@
 				}
 			]
 			shape: "octagon"
+			size: 2.0d
 			tasks: [{
 				id: "1D12F237F1CF868F"
 				type: "checkmark"
 			}]
-			x: -1.0d
+			x: 0.0d
 			y: -3.5d
 		}
 		{
 			icon: {
-				id: "ancient_artifacts:lion_emblem"
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/ancient_artifacts.png"
+				}
+				id: "ftbquests:custom_icon"
 			}
 			id: "4DB740093C0BA804"
+			shape: "rsquare"
 			tasks: [{
 				id: "27F0B1ABD64ABDC4"
 				type: "checkmark"
 			}]
-			x: -2.5d
-			y: -3.0d
+			x: 5.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7D000AE461BC6886"]
 			icon: {
 				components: {
-					"ftbquests:icon": "tensura:textures/gui/main/tdl_awakening.png"
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/awakening.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
@@ -246,20 +306,23 @@
 				id: "1978AE8702A3FF95"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: -3.0d
+			x: -5.5d
+			y: -1.5d
 		}
 		{
 			icon: {
-				id: "minecraft:name_tag"
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/tutorial_icons/naming.png"
+				}
+				id: "ftbquests:custom_icon"
 			}
 			id: "5A5B4EEFEE9C40F5"
 			tasks: [{
 				id: "12FEC64233035C1F"
 				type: "checkmark"
 			}]
-			x: -0.5d
-			y: -3.0d
+			x: -4.0d
+			y: -3.5d
 		}
 	]
 }

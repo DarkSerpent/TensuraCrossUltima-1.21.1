@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_mysticism_dragonoid"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_dragonoid.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "4F5FBFBEC827A6C4"
 	order_index: 31
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/dragonoid.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2F424DD84D23FC5A"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"2F424DD84D23FC5A"
 				"22A8DE3E7E05BCC6"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/true_dragonoid.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "68B060F6E1B61049"
 			rewards: [{
 				count: 50

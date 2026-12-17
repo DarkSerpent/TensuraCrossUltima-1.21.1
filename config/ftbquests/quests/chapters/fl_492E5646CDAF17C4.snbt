@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_492E5646CDAF17C4"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_flugel.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "492E5646CDAF17C4"
 	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/flugel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6469B81882078F9B"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"6469B81882078F9B"
 				"3FFBF1FB78A74E84"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/higher_flugel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4FA9DF2180438F58"
 			rewards: [{
 				id: "1270BC4875733417"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["4FA9DF2180438F58"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/jibril.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "566AF3D1CACBBEA6"
 			rewards: [{
 				id: "7F7BB124212BF6F6"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["566AF3D1CACBBEA6"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/raphael.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4C2F856D87336253"
 			rewards: [{
 				id: "350D4107E82CDE59"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["4C2F856D87336253"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/azril.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "462446C765A268DB"
 			rewards: [{
 				id: "058814816C7158D4"
@@ -147,6 +183,12 @@
 		}
 		{
 			dependencies: ["462446C765A268DB"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/arutoshu.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3363D67CBED40592"
 			rewards: [{
 				count: 50

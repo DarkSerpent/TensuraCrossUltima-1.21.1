@@ -13694,6 +13694,20 @@
       ]
     },
     {
+      "id": "mob_hunt_minecraft_warden_boss_5",
+      "title": "&6[Subjugator of the Warden]",
+      "description": "Defeated this boss 5 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 5,
+          "entity": "minecraft:warden"
+        }
+      ]
+    },
+    {
       "id": "mob_hunt_minecraft_witch_10",
       "title": "&7[Witch Hunter]",
       "description": "Defeated this creature 10 times.",
@@ -15860,6 +15874,342 @@
           "type": "kill_mob",
           "count": 100,
           "entity": "tcu_adjustments:lesser_darkness_spirit"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_sculk_worm_10",
+      "title": "&a[Sculk Worm Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:sculk_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_sculk_worm_50",
+      "title": "&9[Sculk Worm Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:sculk_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_sculk_worm_100",
+      "title": "&e[Sculk Worm Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:sculk_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_soul_shrieker_10",
+      "title": "&a[Soul Shrieker Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:soul_shrieker"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_soul_shrieker_50",
+      "title": "&9[Soul Shrieker Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:soul_shrieker"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_soul_shrieker_100",
+      "title": "&e[Soul Shrieker Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:soul_shrieker"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_molten_perforator_10",
+      "title": "&a[Molten Perforator Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:molten_perforator"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_molten_perforator_50",
+      "title": "&9[Molten Perforator Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:molten_perforator"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_molten_perforator_100",
+      "title": "&e[Molten Perforator Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:molten_perforator"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_charged_perforator_10",
+      "title": "&a[Charged Perforator Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:charged_perforator"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_charged_perforator_50",
+      "title": "&9[Charged Perforator Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:charged_perforator"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_charged_perforator_100",
+      "title": "&e[Charged Perforator Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:charged_perforator"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_magma_worm_10",
+      "title": "&9[Magma Worm Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:magma_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_magma_worm_50",
+      "title": "&e[Magma Worm Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:magma_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_magma_worm_100",
+      "title": "&6[Magma Worm Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:magma_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_overloading_worm_10",
+      "title": "&9[Overloading Worm Hunter]",
+      "description": "Defeated this creature 10 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 10,
+          "entity": "tcu_adjustments:overloading_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_overloading_worm_50",
+      "title": "&e[Overloading Worm Slayer]",
+      "description": "Defeated this creature 50 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 50,
+          "entity": "tcu_adjustments:overloading_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_overloading_worm_100",
+      "title": "&6[Overloading Worm Exterminator]",
+      "description": "Defeated this creature 100 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 100,
+          "entity": "tcu_adjustments:overloading_worm"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_soul_aberration_boss_5",
+      "title": "&6[Subjugator of the Soul Aberration]",
+      "description": "Defeated this boss 5 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 5,
+          "entity": "tcu_adjustments:soul_aberration"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_enflamed_aberration_boss_5",
+      "title": "&6[Subjugator of the Enflamed Aberration]",
+      "description": "Defeated this boss 5 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 5,
+          "entity": "tcu_adjustments:enflamed_aberration"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_lightning_aberration_boss_5",
+      "title": "&6[Subjugator of the Lightning Aberration]",
+      "description": "Defeated this boss 5 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 5,
+          "entity": "tcu_adjustments:lightning_aberration"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_reaper_aberration_boss_5",
+      "title": "&6[Subjugator of the Reaper Aberration]",
+      "description": "Defeated this boss 5 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 5,
+          "entity": "tcu_adjustments:reaper_aberration"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_violence_deity_boss_5",
+      "title": "&6[Subjugator of the Violence Deity]",
+      "description": "Defeated this boss 5 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 5,
+          "entity": "tcu_adjustments:violence_deity"
+        }
+      ]
+    },
+    {
+      "id": "mob_hunt_tcu_adjustments_dissonance_deity_boss_5",
+      "title": "&6[Subjugator of the Dissonance Deity]",
+      "description": "Defeated this boss 5 times.",
+      "unique": false,
+      "mode": "all_of",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "count": 5,
+          "entity": "tcu_adjustments:dissonance_deity"
         }
       ]
     },

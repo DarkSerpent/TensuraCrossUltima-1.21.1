@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_trnightmare_lesser_mystic_fox"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_lesser_mystic_fox.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "5F93FBD4F85AB7E1"
 	order_index: 45
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_mystic_fox.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "368DBC6FA5430614"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"368DBC6FA5430614"
 				"17B4ABE1C79C4611"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_mystic_fox.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3727E5BB0DC426D0"
 			rewards: [{
 				id: "3A0FBBE57F3CBAA4"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["3727E5BB0DC426D0"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ninehead.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3E20BDC05274E301"
 			rewards: [{
 				id: "67415D42901E260B"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["3E20BDC05274E301"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ninetail.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "64D0AE9A535AB5B7"
 			rewards: [{
 				id: "3417D4F66DE9E402"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["64D0AE9A535AB5B7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/soul_beast.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5E44CABC35F16134"
 			rewards: [{
 				id: "498EE4E0EF11E049"
@@ -147,6 +183,12 @@
 		}
 		{
 			dependencies: ["5E44CABC35F16134"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_fox.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6C71CA6D17CACD73"
 			rewards: [{
 				count: 50

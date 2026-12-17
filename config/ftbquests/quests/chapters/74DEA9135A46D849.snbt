@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "74DEA9135A46D849"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_slime.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "74DEA9135A46D849"
 	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/slime.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "224C89D395703D89"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"224C89D395703D89"
 				"4B74BBCADA670F3A"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/metal_slime.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5865EC3F97AC70E6"
 			rewards: [{
 				id: "2FB97B2C4FA1F081"
@@ -70,6 +88,12 @@
 				"224C89D395703D89"
 				"4B74BBCADA670F3A"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/serpent_slime.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4D625E88CEA59FC8"
 			rewards: [{
 				id: "09202FC21D793EDD"
@@ -101,6 +125,12 @@
 				"224C89D395703D89"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demon_slime.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7376B55F294C7B71"
 			rewards: [{
 				id: "3ADAB2180482330F"
@@ -128,6 +158,12 @@
 		}
 		{
 			dependencies: ["4D625E88CEA59FC8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/serpent_zinnia_slime.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "591486F679DF5EBA"
 			rewards: [{
 				count: 50
@@ -159,6 +195,12 @@
 		}
 		{
 			dependencies: ["7376B55F294C7B71"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/god_slime.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B87A99255FE69FD"
 			rewards: [{
 				count: 50

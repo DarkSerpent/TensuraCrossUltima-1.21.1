@@ -669,7 +669,7 @@
 		priority = 12000
 		persistence = 200
 		resource_matcher = "exact"
-		resource_name = [ "dev.dedek.greatsage.client.ReincarnationScene", "io.github.manasmods.tensura.client.screen.ReincarnationScreen", "com.tensuracrossultima.adjustments.client.GreatSageRaceSelectionOverlay" ]
+		resource_name = [ "dev.dedek.greatsage.client.ReincarnationScene", "io.github.manasmods.tensura.client.screen.ReincarnationScreen", "com.tensuracrossultima.adjustments.client.GreatSageRaceSelectionOverlay", "com.tensuracrossultima.adjustments.client.GreatSageNamingScreen", "com.tensuracrossultima.adjustments.client.GreatSageSubtypeSelectionScreen" ]
 	[[triggers.gui]]
 		identifier = "pause_menu"
 		priority = 22000
@@ -847,6 +847,8 @@
 		]
 		target_any_player = true
 	[[triggers.mob]]
+		detection_range = 48
+		detection_y_ratio = 1.0
 		identifier = "warden"
 		mob_targeting = true
 		persistence = 600

@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "138AE138C110958A"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_dwarf.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "138AE138C110958A"
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/tensura_dwarf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "44CBF2315DCD26D5"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"44CBF2315DCD26D5"
 				"199836E9B12191CF"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/enlightened_dwarf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "02F25E0BA9DBA32E"
 			rewards: [{
 				id: "196A143E063BE280"
@@ -70,6 +88,12 @@
 				"199836E9B12191CF"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/dwarf_saint.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4D501BDEDC2368D8"
 			rewards: [{
 				id: "42628D2E87996211"
@@ -97,6 +121,12 @@
 		}
 		{
 			dependencies: ["4D501BDEDC2368D8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_dwarf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "69B55B19AB523451"
 			rewards: [{
 				count: 50
@@ -129,6 +159,7 @@
 		{
 			dependencies: ["4D501BDEDC2368D8"]
 			id: "3D1CBBCDF1AE8361"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "4D91D0C5AFC8E46D"

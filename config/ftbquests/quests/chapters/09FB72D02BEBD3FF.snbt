@@ -1,5 +1,4 @@
 {
-	autofocus_id: "4D396C80A4183219"
 	default_hide_dependency_lines: false
 	default_min_width: 300
 	default_quest_shape: ""
@@ -7,7 +6,7 @@
 	group: "13F20E01BC3FA737"
 	icon: {
 		components: {
-			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/afterdark.png"
 		}
 		id: "ftbquests:custom_icon"
 	}
@@ -50,7 +49,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["725ACB877249552A"]
+			dependencies: [
+				"725ACB877249552A"
+				"014B37B4C9D3F9E9"
+			]
 			id: "2744BCD6400E9AFB"
 			shape: "hexagon"
 			size: 1.5d
@@ -121,6 +123,535 @@
 				type: "item"
 			}]
 			x: 9.0d
+			y: 2.0d
+		}
+		{
+			icon: { id: "minecraft:reinforced_deepslate" }
+			id: "443FBCB2D5015E67"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "541C516FB158235B"
+				table_id: 6682925850089026690L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				icon: { id: "minecraft:reinforced_deepslate" }
+				id: "2CE815D1AD72AF78"
+				structure: "minecraft:ancient_city"
+				type: "structure"
+			}]
+			x: -8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["443FBCB2D5015E67"]
+			icon: { id: "minecraft:sculk" }
+			id: "237C960C8625FF7D"
+			rewards: [{
+				count: 10
+				id: "6DE3EEDD0F5A9654"
+				item: { count: 1, id: "tensura:silver_coin" }
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "tcu_adjustments:sculk_worm"
+					icon: { id: "minecraft:sculk_vein" }
+					id: "4F6DF3B0686B2666"
+					type: "kill"
+					value: 5L
+				}
+				{
+					entity: "tcu_adjustments:soul_shrieker"
+					icon: { id: "minecraft:sculk_shrieker" }
+					id: "38A727115CC60C28"
+					type: "kill"
+					value: 2L
+				}
+			]
+			x: -5.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["443FBCB2D5015E67"]
+			icon: { id: "minecraft:magma_cream" }
+			id: "62CCD91583CAE867"
+			rewards: [{
+				count: 1
+				id: "5495B5E3308A8E1B"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "tcu_adjustments:molten_perforator"
+					icon: { id: "mysticism:flame_essence" }
+					id: "269BF0177E8E84A2"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tcu_adjustments:charged_perforator"
+					icon: { id: "mysticism:lightning_essence" }
+					id: "175D54EBE9217913"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -5.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["62CCD91583CAE867"]
+			icon: { id: "minecraft:magma_block" }
+			id: "2A21D169BB05634C"
+			optional: true
+			rewards: [{
+				count: 5
+				id: "15EECB419D30F530"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "tcu_adjustments:magma_worm"
+					icon: { id: "minecraft:magma_block" }
+					id: "70B69DC468CD1F8C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tcu_adjustments:overloading_worm"
+					icon: { id: "minecraft:lightning_rod" }
+					id: "02969EA142DC0549"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["237C960C8625FF7D", "62CCD91583CAE867"]
+			icon: { id: "minecraft:echo_shard" }
+			id: "06432A91C50C41E2"
+			tasks: [{
+				advancement: "tcu_adjustments:deep_dark/hunt"
+				criterion: ""
+				id: "6925F1C43DEF6BB0"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["06432A91C50C41E2"]
+			icon: { id: "tcu_adjustments:wardens_knell" }
+			id: "7144841D581FF561"
+			tasks: [{
+				id: "6BD31E6C9177B208"
+				item: { count: 1, id: "tcu_adjustments:wardens_knell" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["06432A91C50C41E2"]
+			icon: { id: "minecraft:warden_spawn_egg" }
+			id: "20B8A6EC7A6848F9"
+			rewards: [
+				{
+					count: 20
+					id: "691258452707F755"
+					item: { count: 1, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					existence: "MAX_EP"
+					id: "7A89629B5CB01AEB"
+					type: "tensura_ftb:existence_value"
+					value: 5000
+				}
+				{
+					command: "/rtitle grant {p} \"&e[Silencer of the Deep Dark]\" desc Silenced the Warden of the Silent City."
+					exclude_from_claim_all: true
+					id: "093C6B194C4651F1"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "tcu_adjustments:deep_dark/warden"
+				criterion: ""
+				id: "55E01CCDABD9201E"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["20B8A6EC7A6848F9"]
+			icon: { id: "minecraft:recovery_compass" }
+			id: "014B37B4C9D3F9E9"
+			tasks: [{
+				advancement: "tcu_adjustments:deep_dark/attuned"
+				criterion: ""
+				id: "7C08D9AF448CB9FF"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["20B8A6EC7A6848F9"]
+			icon: { id: "minecraft:sculk_catalyst" }
+			id: "3A54637D8598BD18"
+			optional: true
+			rewards: [{
+				count: 30
+				id: "78850423B9889409"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "tcu_adjustments:soul_aberration"
+					icon: { id: "minecraft:echo_shard" }
+					id: "0E00ECAA070B9D59"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tcu_adjustments:enflamed_aberration"
+					icon: { id: "mysticism:flame_essence" }
+					id: "430D724D2FF06422"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tcu_adjustments:lightning_aberration"
+					icon: { id: "mysticism:lightning_essence" }
+					id: "64F862958E7E8511"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3A54637D8598BD18"]
+			icon: { id: "minecraft:nether_star" }
+			id: "07621DF8FC3F003D"
+			optional: true
+			rewards: [
+				{
+					count: 100
+					id: "661F2915AF337D6E"
+					item: { count: 1, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					command: "/rtitle grant {p} \"&6[Godslayer of the Deep]\" desc Slew a Divinity risen in an Ancient City."
+					exclude_from_claim_all: true
+					id: "1F35C7937DE40001"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "tcu_adjustments:reaper_aberration"
+					icon: { id: "minecraft:echo_shard" }
+					id: "00FCB09C91EBCDFE"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tcu_adjustments:violence_deity"
+					icon: { id: "mysticism:flame_essence" }
+					id: "0AE6CF261C0932B0"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tcu_adjustments:dissonance_deity"
+					icon: { id: "mysticism:lightning_essence" }
+					id: "5BB8429619677114"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2744BCD6400E9AFB"]
+			icon: { id: "tensura:serpent_scale" }
+			id: "45CECF8636A6602D"
+			rewards: [{
+				count: 3
+				id: "6D51CCACBC4446C8"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "tensura:tempest_serpent"
+					icon: { id: "tensura:serpent_scale" }
+					id: "70190987B64FD5E7"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tensura:evil_centipede"
+					icon: { id: "tensura:centipede_stinger" }
+					id: "50574902E29418CF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tensura:black_spider"
+					icon: { id: "tensura:spider_fang" }
+					id: "1A7EDAAB02344E9F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "tensura:armorsaurus"
+					icon: { id: "tensura:armorsaurus_scale" }
+					id: "6C091E98848336CB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2744BCD6400E9AFB"]
+			icon: { id: "minecraft:sculk_vein" }
+			id: "642FF05FD8A0AF34"
+			rewards: [{
+				count: 2
+				id: "5318AD965051B134"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				entityTypeTag: "tcu_adjustments:sculk_dwellers"
+				icon: { id: "minecraft:sculk_vein" }
+				id: "0E20D612B63E1D95"
+				type: "kill"
+				value: 8L
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["642FF05FD8A0AF34"]
+			icon: { id: "minecraft:calibrated_sculk_sensor" }
+			id: "3BF0EB120C959C72"
+			rewards: [
+				{
+					count: 5
+					id: "6A0F728EFFF1D27C"
+					item: { count: 1, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5BDF8BD6873C6468"
+					table_id: 6682925850089026690L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				icon: { id: "minecraft:calibrated_sculk_sensor" }
+				id: "77B3BE0CED3700CD"
+				structure: "tcu_adjustments:sleepless_city"
+				type: "structure"
+			}]
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3BF0EB120C959C72"]
+			icon: { id: "tcu_adjustments:deepsculk_plate" }
+			id: "5D4A5424CFCFE240"
+			rewards: [{
+				count: 10
+				id: "6FD3F011B72BBE33"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "tcu_adjustments:magma_worm"
+					icon: { id: "minecraft:magma_block" }
+					id: "08A0A53B897CC569"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "tcu_adjustments:overloading_worm"
+					icon: { id: "minecraft:lightning_rod" }
+					id: "44BCC689A07AAFAE"
+					type: "kill"
+					value: 3L
+				}
+			]
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3BF0EB120C959C72"]
+			icon: { id: "tcu_adjustments:aberrant_heart" }
+			id: "5EB2427B254C8725"
+			rewards: [
+				{
+					count: 30
+					id: "1E459A030AF06B63"
+					item: { count: 1, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					command: "/rtitle grant {p} \"&9[Keeper's End]\" desc Slew the Keeper of the Frame in a Sleepless City."
+					exclude_from_claim_all: true
+					id: "54E40A48E1AABE9F"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				entityTypeTag: "tcu_adjustments:aberrations"
+				icon: { id: "minecraft:reinforced_deepslate" }
+				id: "2731A16562E7574C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3BF0EB120C959C72"]
+			icon: { id: "minecraft:sculk_shrieker" }
+			id: "63B2E54D0D5ECFC4"
+			rewards: [{
+				count: 15
+				id: "0730550FFDDB7B97"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "tcu_adjustments:deep_dark/breach"
+				criterion: ""
+				icon: { id: "minecraft:sculk_shrieker" }
+				id: "7627C91255725354"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["63B2E54D0D5ECFC4"]
+			icon: { id: "tcu_adjustments:divinity_core" }
+			id: "118BCFCB46A286B1"
+			optional: true
+			rewards: [
+				{
+					count: 100
+					id: "3B73E1155C9A5D98"
+					item: { count: 1, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					command: "/rtitle grant {p} \"&6[Breachwarden]\" desc Closed The Reaper's Descent."
+					exclude_from_claim_all: true
+					id: "2E5F12FE99C096FA"
+					permission_level: 4
+					type: "command"
+				}
+			]
+			tasks: [{
+				advancement: "tcu_adjustments:deep_dark/divine_descent"
+				criterion: ""
+				icon: { id: "tcu_adjustments:divinity_core" }
+				id: "6DD21FDA28594967"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["443FBCB2D5015E67"]
+			icon: { id: "tcu_adjustments:sculk_chitin_boots" }
+			id: "77D853225E04828A"
+			rewards: [{
+				count: 2
+				id: "561DB95D74CF3BB6"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [{
+				icon: { id: "tcu_adjustments:sculk_chitin_chestplate" }
+				id: "775D255C2ADF71F6"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tcu_adjustments:sculk_chitin_armor)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["77D853225E04828A"]
+			icon: { id: "tcu_adjustments:deepsculk_chestplate" }
+			id: "5DA636943266D562"
+			rewards: [{
+				count: 5
+				id: "27E8D18C1545D43A"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [{
+				id: "751F0D705770C6D1"
+				item: { count: 1, id: "tcu_adjustments:deepsculk_chestplate" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5DA636943266D562"]
+			icon: { id: "tcu_adjustments:aberrant_chestplate" }
+			id: "7E062A7A57F39B7E"
+			rewards: [{
+				count: 30
+				id: "3D78E19F76C7D3A9"
+				item: { count: 1, id: "tensura:gold_coin" }
+				type: "item"
+			}]
+			tasks: [{
+				id: "1C5EB1E04200EC8C"
+				item: { count: 1, id: "tcu_adjustments:aberrant_chestplate" }
+				type: "item"
+			}]
+			x: -8.0d
 			y: 2.0d
 		}
 	]

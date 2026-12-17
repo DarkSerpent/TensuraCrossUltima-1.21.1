@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_ascension_corrupted_dragonkin"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_bound_lesser_dragon.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "3FD1B9EBA127D810"
 	order_index: 55
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/corrupted_dragonkin.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "45DE9C840871EE3A"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"45DE9C840871EE3A"
 				"526CD1C400949EED"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/corrupted_dragon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "08B57F73A460E43C"
 			rewards: [{
 				id: "4CE74EC081B0F413"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["08B57F73A460E43C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/cursed_dragon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "35CA02FE6F68A7B7"
 			rewards: [{
 				id: "481EA447ACD6C860"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["35CA02FE6F68A7B7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_dragon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6D0EA02A8AAF6D3E"
 			rewards: [{
 				id: "0B6F7936D90AFF08"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["6D0EA02A8AAF6D3E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demon_dragon_god.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "275225C01BCF2F4F"
 			rewards: [{
 				count: 50

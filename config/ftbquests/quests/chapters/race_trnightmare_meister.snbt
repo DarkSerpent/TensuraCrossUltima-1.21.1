@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_trnightmare_meister"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_meister.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "546B99647F3278FB"
 	order_index: 47
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/meister.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "170844A89915B586"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"170844A89915B586"
 				"6B20ABCFD18FFF72"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/evolved_meister.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "21005251653EA572"
 			rewards: [{
 				id: "2246C71111B3AEBA"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["21005251653EA572"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/witch_hunter_meister.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "141A47494D08E316"
 			rewards: [{
 				id: "4C80047D399E266A"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["141A47494D08E316"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/death_meister.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "42C4542DA1783CCD"
 			rewards: [{
 				count: 50

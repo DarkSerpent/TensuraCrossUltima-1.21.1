@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_2EE38870DA1945B2"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_shardling.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "2EE38870DA1945B2"
 	order_index: 21
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/shardling.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7F2B81229C550251"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"7F2B81229C550251"
 				"10D3E8FEE35D4E3C"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/geode_golem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "320606A19DBAE9FB"
 			rewards: [{
 				id: "55B613185CB159D8"
@@ -70,6 +88,12 @@
 				"10D3E8FEE35D4E3C"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/prism_knight.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "343D8142FC4BCD86"
 			rewards: [{
 				id: "35FE60810DD0B1DF"
@@ -97,6 +121,12 @@
 		}
 		{
 			dependencies: ["343D8142FC4BCD86"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/diamond_sovereign.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "62D69F54AD32990B"
 			rewards: [{
 				count: 50

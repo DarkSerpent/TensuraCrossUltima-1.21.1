@@ -1,5 +1,5 @@
 # Welcome message sent in chat at login (and by /tcu welcome show). Lines starting with # are notes and are never sent.
-# Colours: &0-&f, formats &l bold, &o italic, &n underline, &m strikethrough, &r reset (the pack's & codes).
+# Colors: &0-&f, formats &l bold, &o italic, &n underline, &m strikethrough, &r reset (the pack's & codes).
 # Placeholders, filled for each player: {player} name, {playtime} total time played (e.g. 3d 4h 12m),
 #   {days_joined} days since they first joined, {race} current race, {prestige} prestige count,
 #   {rank} leaderboard place (#3 of 12, '(hidden)' after /tcu leaderboard hide, Unranked without a race),

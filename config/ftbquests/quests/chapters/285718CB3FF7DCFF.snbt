@@ -6,7 +6,7 @@
 	group: "3535525D866EB536"
 	icon: {
 		components: {
-			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/dwargon_stall.png"
 		}
 		id: "ftbquests:custom_icon"
 	}
@@ -160,7 +160,7 @@
 			shape: "none"
 			tasks: [{
 				consume_items: true
-				count: 100L
+				count: 30L
 				id: "3916323B6342962B"
 				item: { count: 1, id: "tensura:bronze_coin" }
 				type: "item"
@@ -182,7 +182,7 @@
 			shape: "none"
 			tasks: [{
 				consume_items: true
-				count: 100L
+				count: 30L
 				id: "63EDBAE77E216037"
 				item: { count: 1, id: "tensura:silver_coin" }
 				type: "item"

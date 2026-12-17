@@ -6,7 +6,7 @@
 	group: "13F20E01BC3FA737"
 	icon: {
 		components: {
-			"ftbquests:icon": "tensuracrossultima:textures/ftb/chapter_icon.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/food.png"
 		}
 		id: "ftbquests:custom_icon"
 	}
@@ -11027,6 +11027,12 @@
 					id: "37349F076CB3047B"
 					permission_level: 4
 					type: "command"
+				}
+				{
+					cosmetic: "tcu_adjustments:full_course"
+					exclude_from_claim_all: true
+					id: "3D243E7489F09F78"
+					type: "tcu_adjustments:cosmetic"
 				}
 			]
 			size: 2.0d

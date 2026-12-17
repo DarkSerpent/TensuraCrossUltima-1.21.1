@@ -9,7 +9,7 @@
 	disableManasCoreInventoryTabSwitcher = true
 	#Replace the Mojang logo on the loading screen with the animated Tensura Cross Ultima pixel logo.
 	replaceMojangLoadingLogo = true
-	#On the title screen, show "Tensura Cross Ultima - <pack version>" (the version from config/ymktn/ymktn-common.toml) in place of Tensura's version text, colour Mojang's copyright line aqua and add the pack's copyright line under it.
+	#On the title screen, show "Tensura Cross Ultima - <pack version>" (the version from config/ymktn/ymktn-common.toml) in place of Tensura's version text, color Mojang's copyright line aqua and add the pack's copyright line under it.
 	titleScreenBranding = true
 	#Draw TCU's tidied pixel-art version of Tensura's rune-circle earth background (on the title screen and the other menu screens that show it) in place of Tensura's own picture.
 	tcuMenuBackground = true
@@ -204,7 +204,7 @@
 		restrictedUniqueChoiceStudyBooksFix = true
 		#Allow players with Mysticism's Restricted skill to receive Heavenly Eye from Martial Master, including repairing a missing grant on login; Creator-created Martial Master does not grant Heavenly Eye.
 		restrictedMartialMasterEnhancements = true
-		#Restore Crasher's two in-slot passives that Mysticism's 1.21.1 port dropped: Void Infusion (Severance Blade while slotted, level 2 when mastered, and armour damage on physical hits) and Unstable Transmitter (at 10% health or less: absorption equal to 75% of max health and nearby enemies thrown away; 120 s cooldown).
+		#Restore Crasher's two in-slot passives that Mysticism's 1.21.1 port dropped: Void Infusion (Severance Blade while slotted, level 2 when mastered, and armor damage on physical hits) and Unstable Transmitter (at 10% health or less: absorption equal to 75% of max health and nearby enemies thrown away; 120 s cooldown).
 		crasherPassives = true
 		#Ame-no-Uzume-no-Mikoto's Spotlight (TCU's port of the 1.19.2 Mysticism Ultimate) also makes nearby players walk to and attack the spotlit target, as Mysticism's canAttackOtherPlayers option did. Off: only mobs are turned on it.
 		spotlightForcesPlayers = true
@@ -245,7 +245,7 @@
 		#Replace two Curios ring slots with two additional feet slots for Direwolf-line and Baby Spirit Fox-line races.
 		doggoFeetSlots = true
 		#Scale the foundational size of the TNO Slime player model independently of the Size Control skill.
-		# Default: 3.0
+		# Default: 2.9
 		# Range: 0.1 ~ 10.0
 		slimeModelBaseScale = 2.9
 
@@ -286,7 +286,7 @@
 		foodChainNerf = true
 		#Remove duplicate Ritual Scythes from player inventories while preserving one copy.
 		spiritualistFixes = true
-		#Validate Deal Maker/Pazuzu contracts before acceptance, restrict attribute deals to the fixed player-stat dropdown, apply attribute effects only to accepted contracts, keep each attribute share stable across player lifecycle changes, preserve unrelated and one-time modifiers, transfer maximum Magicules/Aura exactly within current limits, prevent duplicate acceptance, and make transferred Unique Skills free of Mysticism Soul Energy costs. Also (pack 1.1.12): check every contract term on the server against what the offerer's skill may use (Deal Maker or Pazuzu) when drafts are saved and finalised, templates saved and used, and contracts accepted or forced; take exactly the named items and soul points; run expiry, delayed and recurring payments from saved data; end signed contracts by opt-out or by both parties' consent; keep contract templates per player; record and return Devil Power loans; let Pazuzu hold lent skill modes and inherit Deal Maker's storage; execute Pazuzu's forced soul deals; and check Enter Mind's contract again when a player is picked.
+		#Validate Deal Maker/Pazuzu contracts before acceptance, restrict attribute deals to the fixed player-stat dropdown, apply attribute effects only to accepted contracts, keep each attribute share stable across player lifecycle changes, preserve unrelated and one-time modifiers, transfer maximum Magicules/Aura exactly within current limits, prevent duplicate acceptance, and make transferred Unique Skills free of Mysticism Soul Energy costs. Also (pack 1.1.12): check every contract term on the server against what the offerer's skill may use (Deal Maker or Pazuzu) when drafts are saved and finalized, templates saved and used, and contracts accepted or forced; take exactly the named items and soul points; run expiry, delayed and recurring payments from saved data; end signed contracts by opt-out or by both parties' consent; keep contract templates per player; record and return Devil Power loans; let Pazuzu hold lent skill modes and inherit Deal Maker's storage; execute Pazuzu's forced soul deals; and check Enter Mind's contract again when a player is picked.
 		dealMakerFixes = true
 		#Magicules Kumo Desu's Perseverance spends for each point of damage it turns aside when it leaves its holder at 1 health instead of dying (from a full hit's overkill to a whole hit while at 1 health). A holder who cannot pay takes the hit. 0 makes it free.
 		# Default: 10.0
@@ -378,7 +378,7 @@
 		# Default: 3
 		# Range: 0 ~ 100
 		studyGoldOrbPoints = 3
-		#With divineWisdomCoreFixes on, Unity on a player (Divine Wisdom Core or Conceptual Existence, including Host Management entering a player host) first asks that player to accept; a request not answered within this many seconds is cancelled, with no cost and no cooldown.
+		#With divineWisdomCoreFixes on, Unity on a player (Divine Wisdom Core or Conceptual Existence, including Host Management entering a player host) first asks that player to accept; a request not answered within this many seconds is canceled, with no cost and no cooldown.
 		# Default: 30
 		# Range: 5 ~ 300
 		unityRequestTimeoutSeconds = 30
@@ -426,10 +426,10 @@
 	[modules.prestigeQuestReset]
 		#Reset the listed FTB Quests quests and chapters when a player prestiges, so they can be completed and their rewards claimed again. Advancements checked by their advancement tasks are revoked too, so they don't complete again on their own.
 		enabled = true
-		#FTB Quests quest IDs to reset on prestige. Default: the Main Story EP quests from 200,000 to 2 Million EP.
-		quests = ["2DB4047F56352F3B", "7BD3A28C97D7CA72", "7200F3B7B5FD0B02", "76E9B499018DF134", "35289058F397A21C", "5DED91157DA1F45C"]
-		#FTB Quests chapter IDs whose quests all reset on prestige. Default: Hakuro's Relaxing Fishing Journey (07227A033A94E793) and Post Game (3EC0EAA2BB08D0DC).
-		chapters = ["07227A033A94E793", "3EC0EAA2BB08D0DC"]
+		#FTB Quests quest IDs to reset on prestige. Default: the Main Story EP quests from 200,000 to 2 Million EP, and the Post Game EP milestones from 5 Million to 100 Million EP (its boss quests stay complete).
+		quests = ["2DB4047F56352F3B", "7BD3A28C97D7CA72", "7200F3B7B5FD0B02", "76E9B499018DF134", "35289058F397A21C", "5DED91157DA1F45C", "7ECE504B19A06BA0", "524278BA8D2AB540", "09BB7E0AA0AA0120", "727FAE6A2E606442", "3BD1AE1D021BE31F", "25FD441190ACC7A9", "05C338667FC5FB8E"]
+		#FTB Quests chapter IDs whose quests all reset on prestige. Default: none. Fishing quests no longer reset (fish pay their EP on the catch, [modules.epFishingRewards]), and only Post Game's EP milestones reset, through the quest list.
+		chapters = []
 
 	[modules.characterResetScrollPrestigeRequirement]
 		#Require TR Beyond prestige eligibility before a Character Reset Scroll can be completed, and report unmet requirements in chat.
@@ -1480,7 +1480,7 @@
 		schematicLoot = true
 		#Remove Simply Swords' unique weapons and everything that only serves them: all 58 unique weapons (Emberblade, Stormbringer, the Lichblades, the Relics, Sword on a Stick and the rest), the Runic Forge, Runic Tablets, Runefused and Netherfused Gems, and the Empowered, Contained and Tampered Remnants. They lose their recipes and every loot source, leave the creative tabs and EMI, and their advancements are hidden. EXISTING ITEMS ARE DELETED, not converted: in player inventories (at login and about once a second), ender chests, any container a player opens, and dropped items. A Runic Forge can no longer be placed; one already in the world is removed, without a drop, when a player uses or breaks it. When false, the unique weapons, the Runic Forge and Runic Tablets work as in Simply Swords. Needs a restart.
 		removeUniqueWeapons = true
-		#Retire Simply Swords' Katana and Scythe in every tier (Iron, Gold, Diamond, Netherite and Runic) in favour of Tensura's own katanas and scythes. They lose their recipes, loot and EP evolutions and leave the creative tabs and EMI. Existing ones are CONVERTED, not deleted, into Tensura's katana or scythe of the same material (Gold becomes Tensura's Golden, Runic becomes Low Magisteel), keeping enchantments, name, damage and EP, wherever Runic weapons are converted: at login, in opened containers, in player inventories about once a second, and as dropped items. A Gold one loses its EP, because Tensura's golden weapons are not EP gear. When false, Simply Swords' Katana and Scythe work as in Simply Swords and end at Runic; they never get Tensura material tiers. Needs a restart.
+		#Retire Simply Swords' Katana and Scythe in every tier (Iron, Gold, Diamond, Netherite and Runic) in favor of Tensura's own katanas and scythes. They lose their recipes, loot and EP evolutions and leave the creative tabs and EMI. Existing ones are CONVERTED, not deleted, into Tensura's katana or scythe of the same material (Gold becomes Tensura's Golden, Runic becomes Low Magisteel), keeping enchantments, name, damage and EP, wherever Runic weapons are converted: at login, in opened containers, in player inventories about once a second, and as dropped items. A Gold one loses its EP, because Tensura's golden weapons are not EP gear. When false, Simply Swords' Katana and Scythe work as in Simply Swords and end at Runic; they never get Tensura material tiers. Needs a restart.
 		retireKatanaAndScythe = true
 
 	[modules.greatSageIntro]
@@ -1508,17 +1508,55 @@
 		# Default: 100
 		# Range: 1 ~ 1200
 		woundDurationTicks = 100
+		#Guard Villagers use the Skills, Magic and Battlewills they hold in combat: Water Blade and Voice Cannon at range (never through a villager, guard, golem or bystander player), Strength and Battlewill buffs when a fight starts, Healing on themselves or a hurt villager, guard or golem, Self-Regeneration while hurt, Paralysis on touch, Danger Sense sidesteps and Farsight for longer skill range. Costs come from the guard's own Magicules and Aura; skill cooldowns apply.
+		skillCombat = true
+		#Chance that a naturally placed Guard Villager (village generation or the daily village replenishment) is a Guard Villager Hero instead: always Named, 150,000 EP, Armorsaurus armor, a War Armorsaurus Bow and a Low Magisteel Claymore swapped by range, Battlewills, Luminous-style teleports, and skills that cannot be copied or plundered. 0 turns Heroes off.
+		# Default: 0.005
+		# Range: 0.0 ~ 1.0
+		heroSpawnChance = 0.005
+		#Blocks around the Village Hero (the Guard Villager Hero) within which players see his chat lines and hear his voice.
+		# Default: 32.0
+		# Range: 1.0 ~ 256.0
+		heroLineRange = 32.0
+		#Shortest wait, in seconds, before the same player can hear another idle line by right-clicking the Village Hero outside a fight. The wait is the line's voice length when that is longer.
+		# Default: 3.0
+		# Range: 0.0 ~ 600.0
+		heroIdleMinCooldownSeconds = 3.0
+		#Seconds between two of the Village Hero's Battlewill lines (spoken when he uses Heavy Slash, Aura Slash, Aura Sword or Ogre Sword Guillotine).
+		# Default: 10.0
+		# Range: 0.0 ~ 600.0
+		heroBattlewillLineCooldownSeconds = 10.0
+		#Golem Awakening: the first time the Village Hero targets a player in a fight (and the ability is off cooldown) he channels, then every naturally spawned Iron Golem within the radius whose metal is below the target metal evolves to it through the metal golems' own evolution. Player-built golems and golems at or above the target metal are left alone. Golems in chunks that have not loaded when the channel ends evolve once their chunks load.
+		heroGolemAwakening = true
+		#Radius, in blocks, of Golem Awakening around the Village Hero.
+		# Default: 48.0
+		# Range: 1.0 ~ 256.0
+		heroGolemAwakeningRadius = 48.0
+		#Ticks the Village Hero channels Golem Awakening before the golems evolve (20 ticks = 1 second). He stands still while channeling; the channel is not interrupted.
+		# Default: 40
+		# Range: 0 ~ 1200
+		heroGolemAwakeningChannelTicks = 40
+		#Magicules the Village Hero pays from his current Magicules when Golem Awakening starts. He does not start it without them, nor while [modules.metalGolems] is off or heroGolemAwakeningMetal is not a metal above iron (nothing could evolve).
+		# Default: 20000.0
+		# Range: 0.0 ~ 1.0E9
+		heroGolemAwakeningCost = 20000.0
+		#Seconds before the same Village Hero can use Golem Awakening again, counted from its start.
+		# Default: 300
+		# Range: 0 ~ 86400
+		heroGolemAwakeningCooldownSeconds = 300
+		#The metal Golem Awakening evolves golems to. Ids: low_magisteel, high_magisteel, mithril, orichalcum, pure_magisteel, adamantite, hihiirokane.
+		heroGolemAwakeningMetal = "high_magisteel"
 
 	[modules.pillagersTensura]
 		#Enable Tensura skills, EP targets 10% below Guard Villagers, Elite variants, and movement speed fixed to 5% above vanilla for Pillager-type enemies.
 		enabled = true
 
 	[modules.additionalMobSkills]
-		#Add suggested Tensura skills to selected vanilla mobs and provide additional compatibility for Friends & Foes, Mowzie's Mobs, and Bosses' Rise.
+		#Add suggested Tensura skills to selected vanilla mobs and provide additional compatibility for Friends & Foes, Mowzie's Mobs, and Bosses' Rise. Each is switched on where it can be, as for Tensura's own mobs. Strength, Steel Strength, Magic Sense, Poison and Corrosion, which Tensura switches on only once mastered, are given mastered so they are on too, and cost the mob no Magicules to keep on (mastered Poison inflicts Fatal Poison, and Corrosion inflicts Corrosion instead of Wither).
 		enabled = true
 
 	[modules.ironGolemPhysicalAttackResistance]
-		#Give Iron Golems the Tensura Physical Attack Resistance skill and keep movement speed 5% above vanilla.
+		#Teach every Iron Golem (metal golems included) Tensura's Physical Attack Resistance, switched on, and keep its base movement speed 5% above vanilla. As with any Resistance, physical hits under half the golem's current health are refused and larger ones halved (Tensura's resistance_config.toml).
 		enabled = true
 
 	[modules.apotheosisTensura]
@@ -1538,8 +1576,8 @@
 		epThreshold = 60000
 
 	[modules.emeraldToSilverCoinTrades]
-		#Replace emeralds used or given in vanilla Villager, Tensura Dwarf, and Lizardman trades with Silver Coins.
-		enabled = true
+		#Replace emeralds used or given in vanilla Villager, Tensura Dwarf, and Lizardman trades with Silver Coins. Off in the pack from 2026-12-16 (villagers trade emeralds): while off, villagers whose saved trades were switched to Silver Coins get emeralds back, once each.
+		enabled = false
 
 	[modules.villageSmithingSchematics]
 		#Add Tensura's smithing schematics (20% each, as in vanilla village chests) to the village chests this pack's villages actually place: CTOV's smithy chest (Great Sword, Shield, Long Sword) and Hobbit Hill Village's weapons (Great Sword), armorer (Shield), blacksmith (Long Sword), butcher (Hunting Knife), leatherworker (Short Sword) and arrows (Basic Bows) chests. Read when loot tables load: takes effect after /reload or a restart.
@@ -1608,6 +1646,8 @@
 		disableSpellcraft = true
 		#Disable Tensura Nightmares Soul Types and Soul Traits, clear existing soul data and soul bonuses on join while preserving Spiritual Magic supported by a matching spirit contract, the player's matching Transform skill, or current-race intrinsic skills.
 		disableSoulTypesAndTraits = true
+		#Disable Tensura Nightmares' Elemental Attunement: the random element rolled at a player's first login, which teaches that element's Manipulation and Resistance skills for free. New players keep no element. Players who already rolled one keep it and its skills.
+		disableElementalAttunement = true
 		#Allow players with Mysticism's Restricted skill to learn Tensura Nightmares battlewills, regardless of race.
 		allowRestrictedBattlewills = true
 		#Allow players with Mysticism's Restricted skill to learn and receive Tensura Nightmares' trnightmare:friendship Extra Skill, paying its acquisition cost with Aura instead of Magicules.
@@ -1644,13 +1684,11 @@
 		disableAdvancements = true
 		#Disable generation of the Enchantments Encore Rise structure.
 		disableStructure = true
-		#Enchantments Encore IDs to disable, including their Enchantment Book variants in EMI Enchanting; remove them from existing items and Godly Craftsman enchantment data when loaded.
-		disabledEnchantments = ["enchantencore:growth", "enchantencore:shrinkage", "enchantencore:pickpocket", "enchantencore:invisibility_cloak", "enchantencore:magma_walker", "enchantencore:path_speed", "enchantencore:poison_aspect", "enchantencore:swift_slash", "enchantencore:wither_aspect", "enchantencore:scholar_of_blocks", "enchantencore:yoink"]
 
 	[modules.tensuraEntityFeatures]
 		#Skip OBE's unscoped EMF rest-pose integration to prevent loading-screen compatibility issues.
 		oebLoadingFix = true
-		#Let EMF apply a resource pack's player model (player.jem / player_slim.jem, e.g. Detailed Animations) only to players. Mobs built on the player model (Goblins, Dwarves, Otherworlders, colony citizens and others) keep their vanilla model, so their overlay layers stay in place and they do not move like players.
+		#Let EMF apply a resource pack's player model (player.jem / player_slim.jem, e.g. Detailed Animations) only to players. Mobs built on the player model (Goblins, Dwarves, Otherworlders, colony citizens and others) keep their vanilla model, so their overlay layers stay in place and they do not move like players. The Manas NPCs (Auction, Spawn and Arena Manas, also when summoned through a Manas Contract) keep the player model and move like players.
 		playerModelAnimationsOnlyOnPlayers = true
 		#Restrict ETF and EMF to CEM models and supported texture assets found in the selected OpenLoader resource packs. Non-whitelisted EMF model layers return their vanilla model before EMF processes them.
 		enableWhitelist = false
@@ -1694,12 +1732,24 @@
 		enabled = true
 
 	[modules.tensuraCompass]
-		#Charge Magicules to start biome/structure searches and drain them while holding an actively tracking compass. Aura is used only when useAuraIfHigher is enabled.
+		#Charge Magicules to start Explorer's and Nature's Compass searches, and drain them every second while a compass is tracking a found structure or biome anywhere in the player's inventory or Curios slots, held or not. A player who cannot pay stops tracking. Aura is used instead when useAuraIfHigher or restrictedFix says so.
 		enabled = true
 		#When useAuraIfHigher is disabled, use Aura instead of Magicules for compass costs when the player has the Restricted Unique Skill.
 		restrictedFix = true
 		#Change the default compass cost resource from Magicules to whichever is higher between the player's maximum Aura and maximum Magicules. This takes priority over restrictedFix and does not fall back to the other resource when empty.
 		useAuraIfHigher = true
+		#Magicules (or Aura) charged to start a compass search.
+		# Default: 20000.0
+		# Range: 0.0 ~ 1.0E12
+		startCost = 20000.0
+		#Magicules (or Aura) drained every second from the player carrying a compass that is tracking a found structure or biome, per tracking compass, held or not. The player stops tracking when they cannot pay. 100 a second is paid back by the pack's regeneration at about 60,000 maximum Magicules.
+		# Default: 100.0
+		# Range: 0.0 ~ 1.0E12
+		upkeepPerSecond = 100.0
+		#A tracking compass loses 1 durability for every this many minutes it tracks a found structure or biome while carried, held or not; a compass worn out this way stops tracking. Only compasses whose mod gives them a durability wear (compassDurability in the explorerscompass and naturescompass configs, 70 each in the pack). 0 turns the wear off.
+		# Default: 10
+		# Range: 0 ~ 100000
+		wearMinutesPerDurability = 10
 
 	[modules.emojiPicker]
 		#Show the Allure-style emoji picker in chat and convert supported :shortcodes: when sending messages.
@@ -1927,7 +1977,7 @@
 		#Skill IDs that can never be used in Center of the World outside the arena, in addition to the ones found automatically. Example: "tensura:black_flame".
 		blockedSkills = ["trnightmare:asriel_dreemurr"]
 		#Skill IDs that are never blocked, even when the automatic checks would block them. The dimension still refuses any damage, block change or harmful effect they attempt.
-		allowedSkills = ["tcu_adjustments:auction_manas", "tcu_adjustments:spawn_manas", "tcu_adjustments:arena_manas"]
+		allowedSkills = ["tcu_adjustments:auction_manas", "tcu_adjustments:spawn_manas", "tcu_adjustments:arena_manas", "tcu_adjustments:shadow_manas"]
 		#Item IDs, or item tags written as #namespace:tag, that cannot be used (right-clicked) in Center of the World outside the arena, in addition to the built-in classes (blocks, buckets, projectiles and throwables, bows, spawn eggs, fire starters, bone meal, boats, minecarts, armor stands, item frames and so on).
 		blockedItems = []
 		#Entity type IDs that may exist in Center of the World outside the arena although they are not living creatures. Everything else that is not a mob, item, experience orb or display (projectiles, skill effects, barriers, vehicles, falling blocks, TNT) is removed there.
@@ -2083,6 +2133,118 @@
 			# Range: 0 ~ 64
 			finalVolleySkulls = 5
 
+		[modules.bossRework.warden]
+			#The Warden of the Silent City: every minecraft:warden becomes a three-phase boss. Its Existence Points (150,000), spiritual health and passive skills are data: data/minecraft/entity_existence/warden.json in TCU's jar. Only shrieker and Warden's Knell Wardens give the Mark of the Warden and start a Succession.
+			enabled = true
+			#Maximum health (vanilla 500). A Warden that already exists keeps the same share of its health.
+			# Default: 2400.0
+			# Range: 1.0 ~ 1000000.0
+			health = 2400.0
+			#Armor (vanilla 0). Sonic and spiritual hits ignore it.
+			# Default: 12.0
+			# Range: 0.0 ~ 30.0
+			armor = 12.0
+			#Armor toughness (vanilla 0).
+			# Default: 6.0
+			# Range: 0.0 ~ 20.0
+			toughness = 6.0
+			#Melee attack (vanilla 30; Hard difficulty adds half). It still disables shields.
+			# Default: 36.0
+			# Range: 0.0 ~ 10000.0
+			meleeDamage = 36.0
+			#Sonic Boom damage (vanilla 10). It ignores armor and walls, 15 blocks out and 20 up or down. Sound Manipulation or Sound Domination toggled halves it.
+			# Default: 20.0
+			# Range: 0.0 ~ 10000.0
+			sonicBoomDamage = 20.0
+			#Seconds between Sonic Booms (vanilla 2).
+			# Default: 8
+			# Range: 1 ~ 600
+			sonicBoomCooldown = 8
+			#Phase 2 (The City Answers) starts at this share of maximum health.
+			# Default: 0.65
+			# Range: 0.0 ~ 1.0
+			phase2At = 0.65
+			#Phase 3 (The Open Heart) starts at this share of maximum health.
+			# Default: 0.3
+			# Range: 0.0 ~ 1.0
+			phase3At = 0.3
+			#Each phase change is a roar of this many seconds in which the Warden takes no damage; one hit never carries it past a phase's threshold.
+			# Default: 3
+			# Range: 0 ~ 30
+			transitionSeconds = 3
+			#Dread Heartbeat: players within fearRange whose lasting EP is under this share of the Warden's EP are afraid (tensura:fear). Haki or immunity to Fear stops it. 0 turns it off.
+			# Default: 0.5
+			# Range: 0.0 ~ 10.0
+			fearEpRatio = 0.5
+			#Dread Heartbeat range in blocks.
+			# Default: 24
+			# Range: 0 ~ 128
+			fearRange = 24
+			#A player who damaged the Warden in the last this-many seconds can be targeted by it even while a sound skill hides them (Presence Concealment 2, Murderer, Sound Manipulation, Sound Domination). Those skills still keep it from noticing anyone who has not hurt it. 0 turns this off.
+			# Default: 30
+			# Range: 0 ~ 600
+			woundedSeconds = 30
+			#Seismic Slam: physical damage within 5 blocks, thrown upwards, when 2 or more players are within 6 blocks.
+			# Default: 24.0
+			# Range: 0.0 ~ 10000.0
+			seismicSlamDamage = 24.0
+			#Seismic Slam: seconds between slams.
+			# Default: 12
+			# Range: 1 ~ 600
+			seismicSlamInterval = 12
+			#Phase 2 and 3, The Chorus: seconds between risings of 4 Sculk Worms and 2 Soul Shriekers (no EP, no drops, no Hunt count), up to chorusMax alive.
+			# Default: 30
+			# Range: 1 ~ 600
+			chorusInterval = 30
+			#The Chorus: the most of its mobs alive at once.
+			# Default: 6
+			# Range: 0 ~ 32
+			chorusMax = 6
+			#Soul Tether: while a Chorus Soul Shrieker lives within 24 blocks, the Warden takes this share of damage, except spiritual and barrier-piercing damage.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			soulTetherMultiplier = 0.5
+			#Phase 2 and 3, Silencing Roar: seconds between roars (15 tensura:sound_blast and Silence within 16 blocks; wool between stops it).
+			# Default: 20
+			# Range: 1 ~ 600
+			silencingRoarInterval = 20
+			#Silencing Roar damage.
+			# Default: 15.0
+			# Range: 0.0 ~ 10000.0
+			silencingRoarDamage = 15.0
+			#Silencing Roar: seconds of tensura:silence.
+			# Default: 8
+			# Range: 0 ~ 120
+			silencingRoarSilenceSeconds = 8
+			#Phase 2 and 3, Burrow Ambush: seconds between ambushes under the farthest player who made a sound in the last 5 seconds.
+			# Default: 25
+			# Range: 1 ~ 600
+			burrowAmbushInterval = 25
+			#Burrow Ambush: physical damage within 3 blocks of where it rises (and to flyers in the 20-block column above).
+			# Default: 30.0
+			# Range: 0.0 ~ 10000.0
+			burrowAmbushDamage = 30.0
+			#Phase 3, Sonic Barrage: each of the three booms that replace the Sonic Boom.
+			# Default: 14.0
+			# Range: 0.0 ~ 10000.0
+			sonicBarrageDamage = 14.0
+			#Phase 3, Unbound Souls: seconds between volleys of 3 soul wisps.
+			# Default: 8
+			# Range: 1 ~ 600
+			unboundSoulsInterval = 8
+			#Unbound Souls: each wisp that reaches its target deals this share of the target's maximum spiritual health as spiritual damage.
+			# Default: 0.08
+			# Range: 0.0 ~ 1.0
+			unboundSoulsSpiritualShare = 0.08
+			#Final Shriek: tensura:sound_blast within 20 blocks when it dies; it also ends the Chorus.
+			# Default: 25.0
+			# Range: 0.0 ~ 10000.0
+			finalShriekDamage = 25.0
+			#Pursuit: it never chases or burrows more than this many blocks from where it rose.
+			# Default: 96
+			# Range: 16 ~ 512
+			leashRange = 96
+
 	[modules.copiedUniqueSkills]
 		#Unique Skills copied, stolen or plundered by an Ultimate Skill are Temporary Skills below the permanent prestige: no Magicule or Soul Energy cost, no Mastery, no Skill Lock, limited in number by prestige, removable with Release in the skill menu, and lost when the Ultimate that copied them is lost or the player prestiges. Learning the same Unique Skill another way makes it permanent. When false, copies are permanent and unlimited as the skill mods make them.
 		enabled = true
@@ -2094,13 +2256,13 @@
 		permanentCopiesFromPrestige = 10
 
 	[modules.auctionHouse]
-		#The Auction House, run by Auction Manas at her desk in the Shop hall of Center of the World. Players list items for Tensura coins, buy other players' listings and collect what they earned or got back. Prices are counted in bronze: a silver coin is 100 bronze, a gold coin 100 silver and a Stellar Gold coin 30 gold. When off, Auction Manas still stands at her desk and greets visitors, but right-clicking her does not open the Auction House; listings and holdings are kept.
+		#The Auction House, run by Auction Manas at her desk in the Shop hall of Center of the World. Players list items for Tensura coins, buy other players' listings and collect what they earned or got back. Prices are counted in bronze: a silver coin is 30 bronze, a gold coin 30 silver and a Stellar Gold coin 30 gold (the Trade chapter's rates). Prices, holdings and sales saved under the old 100:100:30 ladder are converted once at load, keeping every coin (a listing priced 1 Gold stays 1 Gold). When off, Auction Manas still stands at her desk and greets visitors, but right-clicking her does not open the Auction House; listings and holdings are kept.
 		enabled = true
-		#Listing fee in experience points (not levels) for each 24 hours a listing runs: 24h costs this, 48h twice this and 72h three times this. The fee is not refunded when a listing sells, times out or is cancelled.
-		# Default: 50
+		#Listing fee in experience points (not levels) for each 24 hours a listing runs: 24h costs this, 48h twice this and 72h three times this. The fee is not refunded when a listing sells, times out or is canceled. Auto Relist (a Named Pass benefit) charges it again for each renewal.
+		# Default: 100
 		# Range: 0 ~ 1000000
-		feePointsPer24Hours = 50
-		#Item slots each player has in the Auction House, so it cannot be used as a bank. Every running listing takes one slot, and so does every item stack waiting in the player's Collect (unsold, cancelled, or bought with a full inventory); coins waiting in Collect take none. A player with every slot in use cannot list until they collect or cancel something. Purchases are never refused because of this: a bought item that does not fit the inventory still waits in Collect, even past the limit.
+		feePointsPer24Hours = 100
+		#Item slots each player has in the Auction House, so it cannot be used as a bank. Every running listing takes one slot, and so does every item stack waiting in the player's Collect (unsold, canceled, or bought with a full inventory); coins waiting in Collect take none. A player with every slot in use cannot list until they collect or cancel something. Purchases are never refused because of this: a bought item that does not fit the inventory still waits in Collect, even past the limit.
 		# Default: 10
 		# Range: 1 ~ 1000
 		itemSlotsPerPlayer = 10
@@ -2334,7 +2496,7 @@
 		damageCapDuringProdigy = false
 
 	[modules.awakeningAltar]
-		#Every Ultimate Skill is awakened at Tensura Ascensions' Awakening Altar, where the player picks one of the Ultimates available to them. Each awakening costs one Ultimate Catalyst from the player's inventory, taken only once the Ultimate is learned (a cancelled awakening keeps it).
+		#Every Ultimate Skill is awakened at Tensura Ascensions' Awakening Altar, where the player picks one of the Ultimates available to them. Each awakening costs one Ultimate Catalyst from the player's inventory, taken only once the Ultimate is learned (a canceled awakening keeps it).
 		requireCatalyst = true
 		#Minutes a player must wait after awakening an Ultimate Skill at the Awakening Altar before awakening another, for every Ultimate whichever mod it comes from (Tensura Ascensions' own pairs included; this replaces Ascension's awakeningCooldownMinutes). Only altar awakenings start or check it: Skill Study Books, operator commands and quest or race grants never do. Stored in the player NBT ascension:last_awakening_tick, in game time. 0 turns it off.
 		# Default: 120
@@ -2392,7 +2554,7 @@
 		archive = true
 		#Show TCU's Skill Lock page (the skill list, the selected skill with one Lock or Unlock action, the Soul Lock slots, the Soul Grade and the rules) in place of Slime Throne Extras' Skill Lock Menu. It asks Slime Throne Extras' own rules and sends its own lock and unlock requests, so the server decides as before. Read by each client; false brings back Slime Throne Extras' own screen.
 		skillLock = true
-		#Every storage skill (Infinity Prison, Pazuzu, Gluttony, Researcher, Spatial Storage, Scholar, Babylon and the rest) opens as one page: all its slots in one scrolling grid with a search field, instead of pages of 27. Shift-clicking an item from the inventory puts it into a matching stack or the first free slot anywhere in the storage. The menu's other slots (water and lava, armour, crafting, furnace) and buttons stay beside the grid. Decided by the server (in singleplayer, by this file): each player's game is told at login and when the file is reloaded. false brings back the mods' own paged menus and screens.
+		#Every storage skill (Infinity Prison, Pazuzu, Gluttony, Researcher, Spatial Storage, Scholar, Babylon and the rest) opens as one page: all its slots in one scrolling grid with a search field, instead of pages of 27. Shift-clicking an item from the inventory puts it into a matching stack or the first free slot anywhere in the storage. The menu's other slots (water and lava, armor, crafting, furnace) and buttons stay beside the grid. Decided by the server (in singleplayer, by this file): each player's game is told at login and when the file is reloaded. false brings back the mods' own paged menus and screens.
 		storageSkills = true
 
 	[modules.arenaDuels]
@@ -2422,12 +2584,12 @@
 		# Default: 9
 		# Range: 0 ~ 9
 		maxStakeItems = 9
-		#How far from the arena's centre, in blocks, each fighter is placed (one to the west, one to the east, facing each other).
+		#How far from the arena's center, in blocks, each fighter is placed (one to the west, one to the east, facing each other).
 		# Default: 15.0
 		# Range: 2.0 ~ 19.0
 		startDistance = 15.0
 		#Skills a fighter cannot use during a duel. Only what teleports, opens a gate or portal, escapes, or moves someone to another dimension belongs here; nothing else is refused or weakened for fighters. An entry is a skill ID (every mode); a skill ID, a # and a mode number counted from 0 (that mode only), e.g. "tensura:traveler#1"; or a skill ID, an @ and an action: the part of a mode that moves someone (tensura:escape@escape is the escape to the mark, not placing it; trnightmare:azathoth@enter_imaginary_space is the sneak press, not the storage; tensura:unyielding@swap_to_backup, trnightmare:sariel@swap_to_backup and trnightmare:deluge@swap_to_mist_body are the swap into the spare body, not making it; trnightmare:astaroth@fallen_world_travel is Fallen World's Nightmares and Ruination, not Creation; tennogamenolife:heavenly_shift@return is Return, not Imprint) or a mode by its name for skills whose mode numbers move (trnightmare:divine_wisdom_core@imaginary_space and @enter_mind, whatever number the Ego gives them; Sever is never refused). tensuramoreskills:istaroth#7 (Temporal Banishment) is listed because it sends the opponent far away and brings it back later. The fighter gets an action bar message. Whatever is not listed is still caught: a fighter cannot change dimension during a duel, and any teleport that would land outside the arena ends at the nearest point inside it (the skill still goes on its cooldown).
-		blockedSkills = ["tensura:spatial_motion#1", "tensura:traveler#1", "tensura:suppressor#2", "tensura:warp_portal", "tensura:gate", "tensura:escape@escape", "tensura:unyielding@swap_to_backup", "trnightmare:belial#0", "trnightmare:samael#2", "trnightmare:astaroth@fallen_world_travel", "trnightmare:tempter#1", "trnightmare:tempter#2", "trnightmare:azazel#1", "trnightmare:azazel#3", "trnightmare:abaddon#1", "trnightmare:lilith#1", "trnightmare:livyatan#0", "trnightmare:king_in_yellow#0", "trnightmare:azathoth@enter_imaginary_space", "trnightmare:nodens@enter_imaginary_space", "trnightmare:draco#2", "trnightmare:inner_world#0", "trnightmare:domicile", "trnightmare:the_warden", "trnightmare:pazuzu#5", "trnightmare:sariel@swap_to_backup", "trnightmare:soul_determination#1", "trnightmare:deluge@swap_to_mist_body", "trnightmare:summoner#1", "trnightmare:world_map#1", "trnightmare:world_map#5", "trnightmare:divine_wisdom_core@enter_mind", "trnightmare:divine_wisdom_core@imaginary_space", "mysticism:phaser#1", "mysticism:crasher#1", "tensuramoreskills:asmoday#3", "tensuramoreskills:caedros_god_of_conquest#3", "tensuramoreskills:witch_of_vainglory#3", "tensuramoreskills:avalon_god_of_eternal_kingdom#1", "tensuramoreskills:istaroth#7", "ascension:hell_passage", "ascension:hyperbolic_passage", "trevolved:man_god_hitogami#2", "trevolved:man_god_hitogami#6", "tennogamenolife:heavenly_shift@return", "tno_tensura_extras:time_traveler#0", "tcu_adjustments:spawn", "tcu_adjustments:dionysus#1", "tcu_adjustments:tsukuyomi#2"]
+		blockedSkills = ["tensura:spatial_motion#1", "tensura:traveler#1", "tensura:suppressor#2", "tensura:warp_portal", "tensura:gate", "tensura:escape@escape", "tensura:unyielding@swap_to_backup", "trnightmare:belial#0", "trnightmare:samael#2", "trnightmare:astaroth@fallen_world_travel", "trnightmare:tempter#1", "trnightmare:tempter#2", "trnightmare:azazel#1", "trnightmare:azazel#3", "trnightmare:abaddon#1", "trnightmare:lilith#1", "trnightmare:livyatan#0", "trnightmare:king_in_yellow#0", "trnightmare:azathoth@enter_imaginary_space", "trnightmare:nodens@enter_imaginary_space", "trnightmare:draco#2", "trnightmare:inner_world#0", "trnightmare:domicile", "trnightmare:the_warden", "trnightmare:pazuzu#5", "trnightmare:sariel@swap_to_backup", "trnightmare:soul_determination#1", "trnightmare:deluge@swap_to_mist_body", "trnightmare:summoner#1", "trnightmare:world_map#1", "trnightmare:world_map#5", "trnightmare:divine_wisdom_core@enter_mind", "trnightmare:divine_wisdom_core@imaginary_space", "mysticism:phaser#1", "mysticism:crasher#1", "tensuramoreskills:asmoday#3", "tensuramoreskills:caedros_god_of_conquest#3", "tensuramoreskills:witch_of_vainglory#3", "tensuramoreskills:avalon_god_of_eternal_kingdom#1", "tensuramoreskills:istaroth#7", "ascension:hell_passage", "ascension:hyperbolic_passage", "trevolved:man_god_hitogami#2", "trevolved:man_god_hitogami#6", "tennogamenolife:heavenly_shift@return", "tno_tensura_extras:time_traveler#0", "tcu_adjustments:spawn", "tcu_adjustments:dionysus#1", "tcu_adjustments:tsukuyomi#2", "tcu_adjustments:shadow_manas#0"]
 		#Commands a fighter cannot run during a duel (the first word, without the slash): the pack's teleport and home commands.
 		blockedCommands = ["home", "homes", "back", "spawn", "rtp", "tpa", "tpahere", "tpaccept", "warp", "tp", "teleport", "tpx", "tpl", "waystones", "wild", "leave"]
 		#Best-of matches (pack 1.1.6): a challenge can be sent as best of 1, 3 or 5. A fighter who would die loses the round; both are put back on their marks with the health, spiritual health, Magicules and Aura they had when round 1 began (never more than their maximum), the opponent's harmful effects removed, cooldowns left as they are, and held for roundBreakSeconds. The first who can no longer be caught wins the match and the stakes. Off: only best of 1 can be sent.
@@ -2444,9 +2606,9 @@
 		# Default: 5
 		# Range: 1 ~ 60
 		roundTimeLimitMinutes = 5
-		#Wager matches (pack 1.1.6): a challenge can be sent "open to wagers". Once accepted, the match starts wagerWaitSeconds later, Arena Manas tells every online player, and anyone with a race but the two fighters can put Tensura coins on either fighter (one side per player, raised only, never taken back). The winners share the whole pool by the size of their bets after wagerFeePercent, which is destroyed with the bronze lost to rounding down; if nobody backed the winner, or the match is not decided (draw, cancelled, no-show, server stop), every bet is returned in full. Off: the option is gone and open pools are returned.
+		#Wager matches (pack 1.1.6): a challenge can be sent "open to wagers". Once accepted, the match starts wagerWaitSeconds later, Arena Manas tells every online player, and anyone with a race but the two fighters can put Tensura coins on either fighter (one side per player, raised only, never taken back). The winners share the whole pool by the size of their bets after wagerFeePercent, which is destroyed with the bronze lost to rounding down; if nobody backed the winner, or the match is not decided (draw, canceled, no-show, server stop), every bet is returned in full. Off: the option is gone and open pools are returned.
 		wagersEnabled = true
-		#Seconds between accepting a wager match and its start. The fighters may leave Center of the World meanwhile; one who is not back at the start is a no-show (match cancelled, stakes and bets returned). Her lines say "five minutes"; keep this at 300 unless they are changed.
+		#Seconds between accepting a wager match and its start. The fighters may leave Center of the World meanwhile; one who is not back at the start is a no-show (match canceled, stakes and bets returned). Her lines say "five minutes"; keep this at 300 unless they are changed.
 		# Default: 300
 		# Range: 60 ~ 1800
 		wagerWaitSeconds = 300
@@ -2458,14 +2620,14 @@
 		# Default: 5
 		# Range: 0 ~ 25
 		wagerFeePercent = 5
-		#The smallest wager a player can have on a match, in bronze (100 = 1 Silver).
-		# Default: 100
+		#The smallest wager a player can have on a match, in bronze (30 = 1 Silver).
+		# Default: 30
 		# Range: 1 ~ 100000000
-		wagerMinBronze = 100
-		#The most one player can wager on one match in total, in bronze (10,000 = 1 Gold).
-		# Default: 100000
+		wagerMinBronze = 30
+		#The most one player can wager on one match in total, in bronze (900 = 1 Gold).
+		# Default: 9000
 		# Range: 1 ~ 100000000
-		wagerMaxBronze = 100000
+		wagerMaxBronze = 9000
 		#Minutes after a wager match ends before the next one can be accepted. One wager match exists at a time.
 		# Default: 10
 		# Range: 0 ~ 1440
@@ -2482,7 +2644,7 @@
 		saiyanKiFlight = true
 
 	[modules.manasContracts]
-		#Manas Contracts: a player contracts one of the three Manas at Center of the World (Auction, Spawn or Arena Manas) on the Contracts page of the Tensura Cross Ultima hub. Doing what she likes raises her Affection (0-100%, then Bond), which switches on five tiers of boons and, at 100%, offers her Unique Skill, received in person. Off: no Affection, no boons, the contract skills are taken away by the next check; every record is kept.
+		#Manas Contracts: a player contracts one of the Manas (Auction, Spawn or Arena Manas at Center of the World, or Shadow Manas, who patrols the boundary) on the Contracts page of the Tensura Cross Ultima hub. Doing what she likes raises her Affection (0-100%, then Bond), which switches on five tiers of boons and, at 100%, offers her Unique Skill, received in person. Off: no Affection, no boons, the contract skills are taken away by the next check; every record is kept.
 		enabled = true
 		#The most Affection points (10 points = 1%) a player can gain in one day (UTC, the pack's daily clock), whatever they do and whichever Manas they are with.
 		# Default: 50
@@ -2498,7 +2660,7 @@
 		# Default: 24
 		# Range: 0 ~ 720
 		switchHours = 24
-		#How many times a player must have Prestiged (Tensura's reset counter, the count the Prestige menu shows) before they can form a first Contract. Until then the Contracts page and each Manas's panel still open, but Form a Contract is greyed out and says why. A player who already holds a Contract keeps it, and can still switch, whatever their count. Operator debug commands are not gated. 0 = no lock.
+		#How many times a player must have Prestiged (Tensura's reset counter, the count the Prestige menu shows) before they can form a first Contract. Until then the Contracts page and each Manas's panel still open, but Form a Contract is grayed out and says why. A player who already holds a Contract keeps it, and can still switch, whatever their count. Operator debug commands are not gated. 0 = no lock.
 		# Default: 1
 		# Range: 0 ~ 1000
 		prestigesToFormContract = 1
@@ -2514,7 +2676,7 @@
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
 		bossDamageShare = 0.1
-		#How close, in blocks, a player must stand to the Manas at Center of the World to receive her Unique Skill at 100%.
+		#How close, in blocks, a player must stand to the Manas at Center of the World to receive her Unique Skill at 100%. Shadow Manas has no body there: his skill is received anywhere at Center of the World outside the arena.
 		# Default: 8.0
 		# Range: 1.0 ~ 64.0
 		receiveRange = 8.0
@@ -2558,10 +2720,10 @@
 				# Default: 12
 				# Range: 0 ~ 1000
 				auctionSale = 12
-				#The lowest sale price, in bronze, that counts (100 = 1 silver).
-				# Default: 100
+				#The lowest sale price, in bronze, that counts (30 = 1 silver).
+				# Default: 30
 				# Range: > 0
-				auctionSaleMinBronze = 100
+				auctionSaleMinBronze = 30
 				#Counted sales with one other player per week.
 				# Default: 3
 				# Range: 0 ~ 100
@@ -2578,10 +2740,10 @@
 				# Default: 5
 				# Range: 0 ~ 1000
 				paidQuest = 5
-				#The coin value, in bronze, a quest must pay to count (100 = 1 silver).
-				# Default: 100
+				#The coin value, in bronze, a quest must pay to count (30 = 1 silver).
+				# Default: 30
 				# Range: > 0
-				paidQuestMinBronze = 100
+				paidQuestMinBronze = 30
 				#Completing one of gambleQuests (【Gamble】 Unique Skills).
 				# Default: 15
 				# Range: 0 ~ 1000
@@ -2647,16 +2809,49 @@
 				# Range: 0 ~ 1000
 				humanoidFoeDailyLimit = 25
 
+			#Shadow Manas: Gateways (breaches in the boundary), bosses beyond the Overworld and creatures of the dark (tag tcu_adjustments:contract/dark_creatures).
+			[modules.manasContracts.affection.shadow]
+				#A wave cleared in a random-event Gateway (one with a tier in [modules.factionSystem] renownGateTiers) you fought in: you hurt one of that wave's mobs and are in the Gateway's level and range when the wave ends. Waves cleared before a Gateway fails keep their points.
+				# Default: 3
+				# Range: 0 ~ 1000
+				gateWave = 3
+				#The most points Gateway waves give in one day.
+				# Default: 30
+				# Range: 0 ~ 1000
+				gateWaveDailyLimit = 30
+				#Closing (completing) such a Gateway, by tier: Rising, Veteran, Elite, Calamity. You hurt one of its mobs and are in its range at completion (the Faction Renown rule).
+				gateCompleted = [10, 15, 20, 30]
+				#Completed Gateways that count in one day.
+				# Default: 3
+				# Range: 0 ~ 100
+				gatesPerDay = 3
+				#Defeating a boundary boss (a hard boss by Spawn Manas's rule, defeated in any dimension but the Overworld and Center of the World, or a type in tcu_adjustments:contract/dark_bosses anywhere) of equal or higher EP. The same boss type again the same day gives half, then a quarter, then nothing.
+				# Default: 30
+				# Range: 0 ~ 1000
+				boundaryBossStronger = 30
+				#Defeating a comparable boundary boss (same halving).
+				# Default: 20
+				# Range: 0 ~ 1000
+				boundaryBossComparable = 20
+				#Killing a creature of the dark (not a boss) of comparable or higher EP with your own blow.
+				# Default: 2
+				# Range: 0 ~ 1000
+				darkCreature = 2
+				#The most points creatures of the dark give in one day.
+				# Default: 25
+				# Range: 0 ~ 1000
+				darkCreatureDailyLimit = 25
+
 		#Boons per tier: each list gives the value at tiers 1 to 5 (totals, not additions).
 		[modules.manasContracts.boons]
 			#Auction Manas: chance in percent that a hostile mob you kill drops coins.
 			coinDropChance = [10.0, 12.0, 15.0, 18.0, 20.0]
 			#Auction Manas: the most coin-drop value per day, in gold.
 			coinDropDailyGold = [2, 4, 6, 9, 12]
-			#Auction Manas: one coin drop is worth this many bronze times the square root of the mob's EP (10: a 10,000-EP mob drops 10 silver).
-			# Default: 10.0
+			#Auction Manas: one coin drop is worth this many bronze times the square root of the mob's EP (3: a 10,000-EP mob drops 10 silver).
+			# Default: 3.0
 			# Range: 0.0 ~ 10000.0
-			coinDropValueFactor = 10.0
+			coinDropValueFactor = 3.0
 			#Auction Manas: a radar boss always drops coins, worth this many times a normal drop.
 			# Default: 5
 			# Range: 0 ~ 1000
@@ -2677,7 +2872,7 @@
 			# Default: 3
 			# Range: 1 ~ 6
 			keepHandsTier = 3
-			#Spawn Manas: from this tier, worn armour also stays.
+			#Spawn Manas: from this tier, worn armor also stays.
 			# Default: 4
 			# Range: 1 ~ 6
 			keepArmourTier = 4
@@ -2701,8 +2896,28 @@
 			namingMaxLossFactor = [1.0, 1.0, 1.0, 0.75, 0.5]
 			#Arena Manas: percent fewer items a MineColonies tavern visitor asks to be recruited (never below 1).
 			recruitDiscount = [0.0, 0.0, 15.0, 25.0, 35.0]
+			#Shadow Manas: percent shorter that poisons, curses and fears last (effect tag tcu_adjustments:contract/impurities) when they land on you. Dark Sight (night vision while contracted, switched off with the checkbox on his panel) is on from tier 1.
+			impurityShorter = [10.0, 15.0, 20.0, 25.0, 30.0]
+			#Shadow Manas: percent shorter that binds last (effect tag tcu_adjustments:contract/binds: Spatial Blockade, Oppression, Movement and Magic Interference, Burden, Webbed). From tier 2 the effects in the tags tcu_adjustments:contract/shadow_immune_t2 .. _t5 (each tier adds its own tag) do not land at all; a bind is only shortened, never refused, when it comes from a player or a player's creature, within playerFightSeconds of a hit between you and a player, or in an arena duel. Tensura's Boss Area blockade (Spatial Blockade level 10) is never touched.
+			bindShorter = [10.0, 20.0, 30.0, 40.0, 50.0]
+			#Shadow Manas: whether his immunities apply inside a Feldway encounter. Off (the approved rule): none of them apply there, and his bind shortening is fed into that fight's own lock limiter as a Resistance is.
+			immunityInFeldwayFight = false
+			#Shadow Manas: levels added to your Magicule Poison resistance (Tensura gives +1 for a non-Neutral alignment and +2 with Magic Resistance on): a place must be this much denser before it poisons you.
+			poisonTolerance = [0, 0, 1, 1, 2]
+			#Shadow Manas: Void Return, real minutes between rescues (0 = none at that tier). Falling below the world sets you back on the last solid ground you stood on in that dimension. Works for Hardcore players too.
+			voidReturnMinutes = [0, 0, 60, 30, 15]
+			#Shadow Manas: "in a fight with a player" lasts this many seconds after you hurt a player or a player hurt you: no Void Return after a player's hit, and binds only shortened, never refused.
+			# Default: 30
+			# Range: 0 ~ 3600
+			playerFightSeconds = 30
+			#Shadow Manas: percent more damage to mobs (never players) while you stand where the light is darkLightLevel or lower.
+			darkDamage = [2.0, 3.0, 5.0, 6.0, 8.0]
+			#Shadow Manas: the light level (block light or sky light, whichever is higher, with the night sky counted dark) at or below which you stand in darkness. 7 is the level monsters spawn at.
+			# Default: 7
+			# Range: 0 ~ 15
+			darkLightLevel = 7
 
-		#The three Unique Skills (auction_manas, spawn_manas, arena_manas).
+		#The four Unique Skills (auction_manas, spawn_manas, arena_manas, shadow_manas).
 		[modules.manasContracts.skills]
 			#Auction Manas, Remote Counter: magicules to open the Auction House from anywhere (free when mastered).
 			# Default: 1000.0
@@ -2775,6 +2990,108 @@
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
 			arenaConscriptEpRatio = 0.5
+			#Shadow Manas, Harvest: percent of max Magicules and Aura given back by a kill with your own blow.
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			shadowHarvestPercent = 1.0
+			# Default: 2.0
+			# Range: 0.0 ~ 100.0
+			shadowHarvestMasteredPercent = 2.0
+			#Shadow Manas, Harvest: at most once per this many seconds.
+			# Default: 10
+			# Range: 0 ~ 3600
+			shadowHarvestCooldownSeconds = 10
+			#Shadow Manas, Harvest: the victim's EP must be at least this share of yours.
+			# Default: 0.05
+			# Range: 0.0 ~ 10.0
+			shadowHarvestMinEpRatio = 0.05
+			#Shadow Manas, Cursed Infons: the most stacks on one target.
+			# Default: 5
+			# Range: 1 ~ 100
+			shadowBrandStacks = 5
+			# Default: 8
+			# Range: 1 ~ 100
+			shadowBrandStacksMastered = 8
+			#Shadow Manas, Cursed Infons: seconds a stack lasts; every new hit refreshes all of them.
+			# Default: 8
+			# Range: 1 ~ 600
+			shadowBrandSeconds = 8
+			#Shadow Manas, Cursed Infons: Darkness damage a second per stack.
+			# Default: 12.0
+			# Range: 0.0 ~ 1000000.0
+			shadowBrandDamage = 12.0
+			#Shadow Manas, Cursed Infons: percent less healing the target receives per stack (at most 100).
+			# Default: 8.0
+			# Range: 0.0 ~ 100.0
+			shadowBrandHealCut = 8.0
+			#Shadow Manas, Cursed Infons: against bosses and players both the burn and the healing cut are multiplied by this.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			shadowBrandHardTargetFactor = 0.5
+			#Shadow Manas, Cursed Infons: Magicules per stack applied. When you cannot pay, the toggle switches itself off.
+			# Default: 100.0
+			# Range: 0.0 ~ 1.0E9
+			shadowBrandCost = 100.0
+			#Shadow Manas, Breach Step: Magicules to step to the open random-event Gateway (nothing is taken when no Gateway is open or the step is refused).
+			# Default: 20000.0
+			# Range: 0.0 ~ 1.0E9
+			shadowStepCost = 20000.0
+			#Shadow Manas, Breach Step: real hours between steps (kept in the contract record, so a switch does not reset it).
+			# Default: 20
+			# Range: 0 ~ 720
+			shadowStepCooldownHours = 20
+			# Default: 16
+			# Range: 0 ~ 720
+			shadowStepMasteredCooldownHours = 16
+			#Shadow Manas, Breach Step: the arrival is at least this many blocks from the Gateway...
+			# Default: 12
+			# Range: 0 ~ 256
+			shadowStepMinDistance = 12
+			#...and at most this many.
+			# Default: 20
+			# Range: 1 ~ 256
+			shadowStepMaxDistance = 20
+			#Shadow Manas, Genesis of Ending: Darkness damage to every enemy in the arc.
+			# Default: 200.0
+			# Range: 0.0 ~ 1000000.0
+			shadowReapDamage = 200.0
+			# Default: 350.0
+			# Range: 0.0 ~ 1000000.0
+			shadowReapMasteredDamage = 350.0
+			#Shadow Manas, Genesis of Ending: damage added for each Cursed Infons stack on the target, which the sweep consumes.
+			# Default: 50.0
+			# Range: 0.0 ~ 1000000.0
+			shadowReapPerStack = 50.0
+			#Shadow Manas, Genesis of Ending: reach in blocks.
+			# Default: 5.0
+			# Range: 1.0 ~ 64.0
+			shadowReapRange = 5.0
+			# Default: 7.0
+			# Range: 1.0 ~ 64.0
+			shadowReapMasteredRange = 7.0
+			#Shadow Manas, Genesis of Ending: the arc in degrees, centered on where you look.
+			# Default: 120.0
+			# Range: 1.0 ~ 360.0
+			shadowReapArc = 120.0
+			#Shadow Manas, Genesis of Ending: Magicules per sweep.
+			# Default: 6000.0
+			# Range: 0.0 ~ 1.0E9
+			shadowReapCost = 6000.0
+			#Shadow Manas, Genesis of Ending: seconds of cooldown.
+			# Default: 15
+			# Range: 0 ~ 3600
+			shadowReapCooldown = 15
+			# Default: 10
+			# Range: 0 ~ 3600
+			shadowReapMasteredCooldown = 10
+			#Shadow Manas, Genesis of Ending: percent more damage to Gateway wave mobs.
+			# Default: 25.0
+			# Range: 0.0 ~ 1000.0
+			shadowReapGateBonus = 25.0
+			#Shadow Manas, Boundless (passive while the skill is in a slot: Infinite Imprisonment, Five-Hundred-Year Closed Space, Prison Realm, Temptation World imprisonment and Temporal Banishment cannot take the holder): seconds the caster's refused mode rests. The caster is charged nothing.
+			# Default: 5
+			# Range: 0 ~ 3600
+			shadowSealRefusedCooldownSeconds = 5
 
 		#The Extra Skill Manas Contract's Summon: your Manas rises out of a magic circle and talks with you.
 		[modules.manasContracts.summon]
@@ -2964,7 +3281,7 @@
 		#Renown for a completed Gateway by tier: rising, veteran, elite, calamity. Paid to players inside the gate's range at its completion who hurt one of its wave mobs. Four numbers; any other list is ignored and the default used.
 		renownGate = [5, 10, 20, 30]
 		#Which Gateway is which tier, as '<gateway id>=<rising|veteran|elite|calamity>'. A gate not listed gives no Renown.
-		renownGateTiers = ["gateways:goblin_gateway=rising", "gateways:slime_gateway=rising", "gateways:dwarf_gateway=veteran", "gateways:orc_disaster_gateway=veteran", "gateways:otherworlder_gateway=veteran", "gateways:rimuru_ogre_fight_gateway=veteran", "gateways:lizardman_raid_gateway=veteran", "gateways:dwarf_alliance_gateway=elite", "gateways:hinata_gateway=elite", "gateways:carrion_gateway=elite", "gateways:falmuth_crusade_gateway=elite", "gateways:luminous_gateway=calamity", "gateways:charybdis_gateway=calamity", "gateways:guild_exam_gateway=rising", "gateways:direwolf_pack_gateway=rising", "gateways:orc_foragers_gateway=rising", "gateways:giant_ant_gateway=rising", "gateways:trade_road_gateway=rising", "gateways:sealed_cave_gateway=rising", "gateways:ogre_vengeance_gateway=rising", "gateways:old_battlefield_gateway=rising", "gateways:hive_gateway=rising", "gateways:marionette_gateway=rising", "gateways:magic_armor_gateway=rising", "gateways:frost_gateway=rising", "gateways:jura_stampede_gateway=rising", "gateways:botched_summoning_gateway=rising", "gateways:taratect_brood_gateway=rising", "gateways:labyrinth_floor_40_gateway=rising", "gateways:spirit_trial_gateway=veteran", "gateways:adalmann_gate_gateway=veteran", "gateways:tenma_war_gateway=elite", "gateways:labyrinth_nightmare_gateway=calamity"]
+		renownGateTiers = ["gateways:goblin_gateway=rising", "gateways:slime_gateway=rising", "gateways:dwarf_gateway=veteran", "gateways:orc_disaster_gateway=veteran", "gateways:otherworlder_gateway=veteran", "gateways:rimuru_ogre_fight_gateway=veteran", "gateways:lizardman_raid_gateway=veteran", "gateways:dwarf_alliance_gateway=elite", "gateways:hinata_gateway=elite", "gateways:carrion_gateway=elite", "gateways:falmuth_crusade_gateway=elite", "gateways:luminous_gateway=calamity", "gateways:charybdis_gateway=calamity", "gateways:guild_exam_gateway=rising", "gateways:direwolf_pack_gateway=rising", "gateways:orc_foragers_gateway=rising", "gateways:giant_ant_gateway=rising", "gateways:trade_road_gateway=rising", "gateways:sealed_cave_gateway=rising", "gateways:ogre_vengeance_gateway=rising", "gateways:old_battlefield_gateway=rising", "gateways:hive_gateway=rising", "gateways:marionette_gateway=rising", "gateways:magic_armor_gateway=rising", "gateways:frost_gateway=rising", "gateways:jura_stampede_gateway=rising", "gateways:botched_summoning_gateway=rising", "gateways:taratect_brood_gateway=rising", "gateways:labyrinth_floor_40_gateway=rising", "gateways:spirit_trial_gateway=veteran", "gateways:adalmann_gate_gateway=veteran", "gateways:tenma_war_gateway=elite", "gateways:labyrinth_nightmare_gateway=calamity", "gateways:sculk_brood_gateway=veteran", "gateways:deep_chorus_gateway=elite", "gateways:divine_descent_gateway=calamity"]
 		#How many Gateways a day give a member Renown.
 		# Default: 3
 		# Range: 0 ~ 1000
@@ -3209,10 +3526,6 @@
 		# Default: 0.4
 		# Range: 0.0 ~ 1.0
 		motionGatewayChaos = 0.4
-		#Free Market: the Auction House's listing fee in XP points per 24 hours while it is in force, in place of [modules.auctionHouse] feePointsPerDay (never more than that value).
-		# Default: 35
-		# Range: 0 ~ 1000000
-		motionAuctionFee = 35
 		#Festival of the World: Renown from the Daily Reward, the Commission quests, Prestige quests and TR Beyond missions is multiplied by this (the daily cap stays). An ordinary Daily Reward day also rolls its pouch twice.
 		# Default: 2.0
 		# Range: 1.0 ~ 10.0
@@ -3327,6 +3640,10 @@
 		# Default: 4
 		# Range: 1 ~ 5
 		epithetMinRank = 4
+		#Free Market: percent off the Auction House's listing fee ([modules.auctionHouse] feePointsPer24Hours) while it is in force, so it follows that fee (30: 100 XP points a day becomes 70).
+		# Default: 30
+		# Range: 0 ~ 100
+		motionAuctionFeeDiscountPercent = 30
 
 	[modules.ambientRegen]
 		#Ambient regen: a player's Magicules and Aura refill faster or slower depending on where they stand. It multiplies the base rate of the tcuMagiculeRegen / tcuAuraRegen game rules (empty to full in 10 minutes on ordinary land). Only players; mobs keep Tensura's own regen. Nothing is taken from the chunk or from Nature's Aura. false: regen is the same everywhere, and the regen attributes are not counted.
@@ -3349,7 +3666,7 @@
 		neutralDimensions = ["tcu_adjustments:tcu_spawn"]
 		#Count Tensura's Magicule and Aura regeneration multiplier attributes (Magicule Absorption, Magicule Conduit and Aura Conduit engravings, Sloth's Rest, Energy Blockade, Infinite Imprisonment and other skills) for players, capped at regenAttributeCap, in every dimension (neutralDimensions included). A value of 0 stops regen. false: they do nothing for players, as before 1.1.0.
 		countRegenAttributes = true
-		#The most a regeneration multiplier attribute can give a player (four armour pieces of Magicule Absorption II would reach x9 uncapped).
+		#The most a regeneration multiplier attribute can give a player (four armor pieces of Magicule Absorption II would reach x9 uncapped).
 		# Default: 2.0
 		# Range: 1.0 ~ 100.0
 		regenAttributeCap = 2.0
@@ -3367,11 +3684,11 @@
 		hudStep = 0.05
 
 	[modules.datapackTickPerformance]
-		#Better Fletching Tables' per-tick work (its bft:tick function: the look-at-a-fletching-table check, the menu, the minecart looks) runs in TCU's Java code, which does the same things without scanning every entity in every world several times per player per tick. false: TCU runs the mod's own tick function instead (the same behaviour, at the old cost). Takes effect at once.
+		#Better Fletching Tables' per-tick work (its bft:tick function: the look-at-a-fletching-table check, the menu, the minecart looks) runs in TCU's Java code, which does the same things without scanning every entity in every world several times per player per tick. false: TCU runs the mod's own tick function instead (the same behavior, at the old cost). Takes effect at once.
 		betterFletchingTables = true
-		#Enchantments Encore's scheduled work (arrow trails, Illumination light clean-up, the Red Moon sleep check every tick; Seeker every 10 ticks) runs in TCU's Java code, which does the same things without scanning every entity, or saving every player to NBT, every tick. false: TCU runs the mod's own functions instead (the same behaviour, at the old cost). Takes effect at once.
+		#Enchantments Encore's scheduled work (arrow trails, Illumination light clean-up, the Red Moon sleep check every tick; Seeker every 10 ticks) runs in TCU's Java code, which does the same things without scanning every entity, or saving every player to NBT, every tick. false: TCU runs the mod's own functions instead (the same behavior, at the old cost). Takes effect at once.
 		enchantmentsEncore = true
-		#Enchantments Expansion's per-tick work (Soulbound returns, Magnetic, Veinminer, Timber, Eternal, True Shot, Smelting and Double Hit; its nine tick functions) runs in TCU's Java code, which finds the same items, arrows and players without scanning every entity in every world each tick, and runs the mod's own functions on them. false: TCU runs the mod's own tick functions instead (the same behaviour, at the old cost). Takes effect at once.
+		#Enchantments Expansion's per-tick work (Soulbound returns, Magnetic, Veinminer, Timber, Eternal, True Shot, Smelting and Double Hit; its nine tick functions) runs in TCU's Java code, which finds the same items, arrows and players without scanning every entity in every world each tick, and runs the mod's own functions on them. false: TCU runs the mod's own tick functions instead (the same behavior, at the old cost). Takes effect at once.
 		enchantmentsExpansion = true
 
 	[modules.soulEater]
@@ -3443,7 +3760,7 @@
 		# Default: 100
 		# Range: 1 ~ 100000
 		abilityMasteryPoints = 100
-		#Soul Force damage at full charge by the Meister's stage 1..4 (ignores armour).
+		#Soul Force damage at full charge by the Meister's stage 1..4 (ignores armor).
 		soulForceDamage = [8.0, 16.0, 30.0, 50.0]
 		#Ticks of holding the Race Ability key for a full Soul Force charge. A release does half the full damage, plus the other half times the charge share.
 		# Default: 30
@@ -3565,7 +3882,7 @@
 		# Default: 7.0
 		# Range: 1.0 ~ 64.0
 		witchHunterRange = 7.0
-		#Witch Hunter's arc in degrees, centred on the look direction.
+		#Witch Hunter's arc in degrees, centered on the look direction.
 		# Default: 120.0
 		# Range: 1.0 ~ 360.0
 		witchHunterArc = 120.0
@@ -3721,7 +4038,7 @@
 		makersMark = [1.25, 1.35, 1.5, 1.65, 1.8]
 		#Spirit Armament: share of the held item's attack damage added to each melee hit, by stage 1..5.
 		armamentDamage = [0.15, 0.2, 0.25, 0.3, 0.4]
-		#Spirit Armament: armour toughness per worn armour piece, by stage 1..5.
+		#Spirit Armament: armor toughness per worn armor piece, by stage 1..5.
 		armamentToughness = [1.0, 1.5, 2.0, 2.5, 3.0]
 		#Spirit Armament's damage share is multiplied by this when the held item carries a Maker's Mark.
 		# Default: 1.5
@@ -3930,7 +4247,7 @@
 	[modules.lordSpiritualMagic]
 		#The thirteen spells can be cast, and a player with a Lord contract who lacks one of them gets it at login. false: they cannot be cast; players keep what they learned.
 		enabled = true
-		#How long these spells hold, seal, paralyse, blind or madden a player, as a share of the time for other creatures. Bosses never are.
+		#How long these spells hold, seal, paralyze, blind or madden a player, as a share of the time for other creatures. Bosses never are.
 		# Default: 0.5
 		# Range: 0.0 ~ 1.0
 		playerControlMultiplier = 0.5
@@ -3968,11 +4285,11 @@
 			# Default: 1.0
 			# Range: 0.0 ~ 1.0E9
 			warningSeconds = 1.0
-			#Seconds of Flashed Blindness II for those near the centre.
+			#Seconds of Flashed Blindness II for those near the center.
 			# Default: 6.0
 			# Range: 0.0 ~ 1.0E9
 			blindSeconds = 6.0
-			#How near the centre a target must be to be blinded, in blocks.
+			#How near the center a target must be to be blinded, in blocks.
 			blindRadius = [2.0, 2.0, 2.0, 2.0, 5.0]
 			#How high above the spot the pillar reaches, in blocks.
 			# Default: 32.0
@@ -4186,7 +4503,7 @@
 			chantSeconds = 3.0
 			#Seconds of cooldown.
 			cooldownSeconds = [15.0, 15.0, 15.0, 15.0, 12.0]
-			#Space damage to everything on the line. Armour does not reduce it.
+			#Space damage to everything on the line. Armor does not reduce it.
 			damage = [700.0, 740.0, 740.0, 780.0, 840.0]
 			#Length of the line, in blocks. Walls do not stop it.
 			range = [32.0, 32.0, 40.0, 40.0, 48.0]
@@ -4463,7 +4780,7 @@
 		playSeconds = 10
 
 	[modules.hostAssistEffect]
-		#Show when a Manas is really channelling energy into its Host (Divine Wisdom Core's Host Management: energy assist on, skill key held). While energy moves, the server tells the Host, the Manas and every player near the Host, and their game draws motes flowing into the Host, a soft aura on it and a ring at each one-second transfer, coloured by the pool chosen in the menu (Magicules blue, Aura gold, Holy Power white-gold, Nihility violet). It stops as soon as the key is let go, the assist is turned off, the Manas runs dry or the Host is full. Each player can turn the picture off in the client config ([hostAssistEffect]). False: the server sends nothing.
+		#Show when a Manas is really channeling energy into its Host (Divine Wisdom Core's Host Management: energy assist on, skill key held). While energy moves, the server tells the Host, the Manas and every player near the Host, and their game draws motes flowing into the Host, a soft aura on it and a ring at each one-second transfer, colored by the pool chosen in the menu (Magicules blue, Aura gold, Holy Power white-gold, Nihility violet). It stops as soon as the key is let go, the assist is turned off, the Manas runs dry or the Host is full. Each player can turn the picture off in the client config ([hostAssistEffect]). False: the server sends nothing.
 		enabled = true
 
 	#Tensura Nightmares' Unique Skill Plant without human SOULs (off in this pack): LOVE replaces Power of SOULs, SAVE and LOAD replace Soul Harvest, every Friendliness Pellet lands, and Asriel Dreemurr is reached at a LV instead of with seven SOULs.
@@ -4683,7 +5000,7 @@
 		# Default: 30
 		# Range: 0 ~ 200
 		cageTelegraphTicks = 30
-		#Ticks between Sun Judgement's warning circle and its first ray.
+		#Ticks between Sun Judgment's warning circle and its first ray.
 		# Default: 30
 		# Range: 0 ~ 200
 		sunJudgementGraceTicks = 30
@@ -4731,7 +5048,7 @@
 		enabled = true
 
 	[modules.spaceEmbodiment]
-		#Seconds before the same caster may use Asmoday's Space Embodiment (To a Player) on the same target again, counted from the choice and separate from the mode's own cooldown. The target shows as refused in the caster's list until then; a jump cancelled while its rift opens gives the time back. 0 turns it off.
+		#Seconds before the same caster may use Asmoday's Space Embodiment (To a Player) on the same target again, counted from the choice and separate from the mode's own cooldown. The target shows as refused in the caster's list until then; a jump canceled while its rift opens gives the time back. 0 turns it off.
 		# Default: 60
 		# Range: 0 ~ 3600
 		targetCooldownSeconds = 60
@@ -4876,6 +5193,1349 @@
 		# Default: 5.0
 		# Range: 0.0 ~ 100000.0
 		masteryPerJustLikeYou = 5.0
+
+	[modules.tensuraFirearms]
+		#Replace Iron's Arms 'n Artifice's seven guns and its Bullet with Tensura firearms: the Flintlock, Musket, Blunderbuss, Blackpowder Revolver, Six-Shooter, Arquebus and Clockwork Rifle in Low, High and Pure Magisteel, Mithril, Orichalcum, Adamantite and Hihi'irokane (49 guns), and seven Rounds, one per metal. A Low Magisteel gun has the original gun's stats; each better metal multiplies its damage by (6 + the metal's attack bonus) / 14, the curve of Tensura's long swords. Guns are forged at the Smithing Bench with the type's Schematic and the metal's Gear Schematic, gain EP from kills and evolve as Tensura's swords do (needs modules.epEvolution), and take Tensura engravings, Power, Punch, Flame, Infinity, Quick Charge, Piercing, Multishot, Unbreaking and Mending. The original guns and the Bullet lose their recipes and loot and leave the creative tab and EMI; Iron's Arms stays installed as the engine (firing, reloading, modifiers, Bullet Box, hats, mobs). When false the original guns work as before and TCU's guns, Rounds and Schematics cannot be obtained. Needs a restart.
+		enabled = true
+		#Turn every existing Iron's Arms gun into the Low Magisteel gun of the same type (keeping its modifiers, loaded rounds, enchantments and name) and every Bullet into Low Magisteel Rounds, loose or inside a Bullet Box. Checked when a player logs in, opens a container or picks an item up, about once a second in player inventories, for dropped items, and for a mob's hands when it joins the world.
+		convertOldGuns = true
+		#A damage multiplier per gun type, in this order: Flintlock, Musket, Blunderbuss, Blackpowder Revolver, Six-Shooter, Arquebus, Clockwork Rifle. 1.0 keeps the original mod's balance between types. A missing entry counts as 1.0.
+		damageScale = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+		#Damage lost per metal step when the weakest Round loaded since the magazine was last empty is of a lower metal than the gun (metal order: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane). Rounds of the gun's metal or better, and magazines loaded by creative players, mobs or before this module, count as matching.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		roundPenaltyPerStep = 0.1
+		#The lowest the Rounds penalty can bring a shot, as a share of its damage.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		roundPenaltyFloor = 0.5
+		#How many Rounds one Smithing Bench craft (one ingot of the metal and 2 Blackpowder) makes. Needs /reload.
+		# Default: 32
+		# Range: 1 ~ 64
+		roundsPerIngot = 32
+		#Durability a gun loses per shot (Unbreaking applies). A gun never breaks: at 1 durability it jams, plays the dry-fire sound and does not fire until repaired. Creative players use none.
+		# Default: 1
+		# Range: 0 ~ 100
+		durabilityPerShot = 1
+		#Shot damage added per level of Power, as a share (0.04 = +4% a level).
+		# Default: 0.04
+		# Range: 0.0 ~ 10.0
+		powerDamagePerLevel = 0.04
+		#Reload speed added per level of Quick Charge, as a share (0.10 = +10% a level).
+		# Default: 0.1
+		# Range: 0.0 ~ 10.0
+		quickChargeReloadPerLevel = 0.1
+		#Levels of Piercing for each extra target a bullet passes through.
+		# Default: 2
+		# Range: 1 ~ 100
+		piercingLevelsPerTarget = 2
+		#Knockback added per level of Punch, as a share (0.5 = +50% a level).
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		punchKnockbackPerLevel = 0.5
+		#Seconds a target hit by a gun with Flame burns.
+		# Default: 5
+		# Range: 0 ~ 600
+		flameSeconds = 5
+		#Chance (0 to 1) that a shot from a gun with Infinity uses no Round.
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		infinityFreeShotChance = 0.25
+		#The most Power, Apothic arrow damage and the engraving weapon multipliers (Crushing, Sturdy, Swift, Tsukumogami) may multiply a shot by, together. Gun modifiers and the projectile damage attributes are outside the cap.
+		# Default: 3.0
+		# Range: 1.0 ~ 100.0
+		bonusDamageCap = 3.0
+		#When false, the damage a bullet does to blocks (Breaching Shell, Blackpowder Charge) is the Low Magisteel gun's in every metal and with any Rounds. When true it follows the metal and the Rounds penalty.
+		metalScalesTerrainDamage = false
+		#Add the seven gun Schematics to chest loot: a 20% roll for one random gun Schematic in pillager outposts and Tensura's dwarf smithy; 10% in shipwreck treasure, buried treasure, woodland mansions, ancient cities, dungeons and mineshafts, and in village weaponsmith and toolsmith chests, CTOV village smithies and Hobbit Hill's weapons and blacksmith chests. Needs a restart or /reload.
+		schematicLoot = true
+		#Chance (0 to 1) that an Illificer killed by a player drops one random gun Schematic. Needs a restart or /reload.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		illificerSchematicChance = 0.1
+		#Chance (0 to 1) that a Drowned Pirate killed by a player drops the Flintlock or the Blunderbuss Schematic. Needs a restart or /reload.
+		# Default: 0.03
+		# Range: 0.0 ~ 1.0
+		drownedPirateSchematicChance = 0.03
+		#Deadeye (guns and the bow line): damage added per level to a shot that strikes the top part of the target's hitbox, as a share (0.09 = +9% a level). Counts inside the x3.0 bonus cap.
+		# Default: 0.09
+		# Range: 0.0 ~ 10.0
+		deadeyePerLevel = 0.09
+		#Deadeye: the share of the target's hitbox, from the top, that counts as a headshot.
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		deadeyeZone = 0.25
+		#Point Blank (guns): damage added per level to a target within pointBlankRange blocks of the shooter, as a share. Counts inside the x3.0 bonus cap.
+		# Default: 0.06
+		# Range: 0.0 ~ 10.0
+		pointBlankPerLevel = 0.06
+		#Point Blank: the range in blocks.
+		# Default: 5.0
+		# Range: 0.0 ~ 256.0
+		pointBlankRange = 5.0
+		#Marksman (guns and the bow line): damage added per level for every 10 blocks between shooter and target beyond marksmanStart, counted smoothly up to marksmanFull, as a share. Counts inside the x3.0 bonus cap.
+		# Default: 0.03
+		# Range: 0.0 ~ 10.0
+		marksmanPerLevelPerTenBlocks = 0.03
+		#Marksman: the distance in blocks where the bonus starts.
+		# Default: 10.0
+		# Range: 0.0 ~ 1024.0
+		marksmanStart = 10.0
+		#Marksman: the distance in blocks where the bonus is full.
+		# Default: 40.0
+		# Range: 0.0 ~ 1024.0
+		marksmanFull = 40.0
+		#Equalizer (guns and the bow line): damage added per level to a target whose lasting EP is higher than the shooter's, as a share. Counts inside the x3.0 bonus cap.
+		# Default: 0.1
+		# Range: 0.0 ~ 10.0
+		equalizerPerLevel = 0.1
+		#Steady Hand (guns): camera recoil removed per level, as a share.
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		steadyHandRecoilPerLevel = 0.15
+		#Steady Hand: share per level of the extra spread for firing while airborne that is removed.
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		steadyHandAirPerLevel = 0.15
+		#Choke (Blunderbusses): bullet spread removed per level, as a share.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		chokeSpreadPerLevel = 0.1
+		#Magicule Rounds (guns): Magicules a Round costs per point of the gun's base shot damage (type x metal x damageScale), rounded up, paid when the reload finishes.
+		# Default: 25.0
+		# Range: 0.0 ~ 1000000.0
+		magiculeRoundsCostPerDamage = 25.0
+		#Magicule Rounds: how many metal steps below the gun the Rounds count as, for levels I, II and III (never below Low Magisteel).
+		magiculeRoundsSteps = [3, 2, 1]
+		#Curse of Misfire (guns): chance (0 to 1) that a trigger pull is a dud that spends the Round and fires nothing.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		misfireChance = 0.1
+		#Curse of Kickback (guns): camera recoil multiplier.
+		# Default: 2.0
+		# Range: 1.0 ~ 100.0
+		kickbackRecoil = 2.0
+		#Curse of Kickback: backward push added to every shot (the Flintlock's own is 0.5).
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		kickbackBlowback = 0.5
+		#Chance (0 to 1) that a curse Tensura's engraving roll gives a gun is swapped for Curse of Misfire or Curse of Kickback (one the gun does not have yet).
+		# Default: 0.3333
+		# Range: 0.0 ~ 1.0
+		gunCurseShare = 0.3333
+		#Chance (0 to 1) that an Illificer killed by a player drops a book with one random firearm enchantment. Needs a restart or /reload.
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		illificerEnchantBookChance = 0.05
+		#Chance (0 to 1) that a Drowned Pirate killed by a player drops a book with one random firearm enchantment. Needs a restart or /reload.
+		# Default: 0.02
+		# Range: 0.0 ~ 1.0
+		drownedPirateEnchantBookChance = 0.02
+
+	[modules.bannedEnchantments]
+		#Enchantment IDs banned from the pack, from any mod. A banned enchantment is never loaded into the game, so nothing can roll, trade, craft, show (EMI included) or apply it; enchantment tags drop it; and it is stripped from existing items (inventories, containers, item entities, storage skills and any other saved item) and from the enchantment data of Researcher, Godly Craftsman and every other Researcher-style skill when they load. An id that another data pack entry names directly (an enchantment provider, for example) cannot be removed without stopping worlds loading, so it is loaded anyway with a warning in the log. Was [modules.tcuEnchantmentsEncore] disabledEnchantments before 1.2.0.
+		enchantments = ["enchantencore:growth", "enchantencore:shrinkage", "enchantencore:pickpocket", "enchantencore:invisibility_cloak", "enchantencore:magma_walker", "enchantencore:path_speed", "enchantencore:poison_aspect", "enchantencore:swift_slash", "enchantencore:wither_aspect", "enchantencore:scholar_of_blocks", "enchantencore:yoink", "enchantencore:cherry_leaves_trail", "enchantencore:cosy_smoke_trail", "enchantencore:dolphin_trail", "enchantencore:dripping_honey_trail", "enchantencore:dripping_lava_trail", "enchantencore:dripping_obsidian_tear_trail", "enchantencore:dripping_water_trail", "enchantencore:enchant_trail", "enchantencore:end_rod_trail", "enchantencore:firework_trail", "enchantencore:flame_trail", "enchantencore:happy_villager_trail", "enchantencore:heart_trail", "enchantencore:note_trail", "enchantencore:ominous_spawning_trail", "enchantencore:portal_trail", "enchantencore:raid_omen_trail", "enchantencore:scrape_trail", "enchantencore:sculk_soul_trail", "enchantencore:snowflake_trail", "enchantencore:soul_fire_flame_trail", "enchantencore:totem_trail", "enchantencore:trial_omen_trail", "enchantencore:wax_off_trail", "enchantencore:wax_on_trail", "enchantencore:witch_trail", "enchantencore:cherry_leaves_arrow_trail", "enchantencore:cosy_smoke_arrow_trail", "enchantencore:dolphin_arrow_trail", "enchantencore:dripping_honey_arrow_trail", "enchantencore:dripping_lava_arrow_trail", "enchantencore:dripping_obsidian_tear_arrow_trail", "enchantencore:dripping_water_arrow_trail", "enchantencore:enchant_arrow_trail", "enchantencore:end_rod_arrow_trail", "enchantencore:firework_arrow_trail", "enchantencore:flame_arrow_trail", "enchantencore:happy_villager_arrow_trail", "enchantencore:heart_arrow_trail", "enchantencore:note_arrow_trail", "enchantencore:ominous_spawning_arrow_trail", "enchantencore:portal_arrow_trail", "enchantencore:raid_omen_arrow_trail", "enchantencore:scrape_arrow_trail", "enchantencore:sculk_soul_arrow_trail", "enchantencore:snowflake_arrow_trail", "enchantencore:soul_fire_flame_arrow_trail", "enchantencore:totem_arrow_trail", "enchantencore:trial_omen_arrow_trail", "enchantencore:wax_off_arrow_trail", "enchantencore:wax_on_arrow_trail", "enchantencore:witch_arrow_trail", "veinminer_enchantment:veinminer"]
+
+	[modules.shadowManasLines]
+		#Shadow Manas stands on the north parapet of the cathedral's roof at Center of the World. A player who comes within this many blocks of him hears one of his mutters (the lines that do not address the player; never the same twice in a row), in chat that only they see and, once installed, as a voice take, as Auction Manas greets visitors. A line is said only once its text is written. His lines that address the player play on right-click.
+		# Default: 4.0
+		# Range: 1.0 ~ 32.0
+		approachRange = 4.0
+		#A player who heard a mutter must go further than this many blocks from Shadow Manas (or leave the dimension) before the next one when they come back, as Auction Manas's leaveRadius. Keep it larger than approachRange, so walking along the edge does not repeat the line.
+		# Default: 5.5
+		# Range: 1.0 ~ 48.0
+		leaveRange = 5.5
+
+	[modules.bowOverhaul]
+		#Tensura's bows and crossbows become one evolution line of six monster tiers: Ant, Armorsaurus, Knight Spider, Tempest Serpent, Charybdis and Void Serpent, each with a Short, standard, Long and War bow and a Crossbow (25 new weapons; Tensura's four Spider bows and its Ant Crossbow are the Knight Spider bows and the Ant crossbow). Every tier is forged at the Smithing Bench from its monster's drops with the monster's gear schematic (and the Basic Bows Schematic for a bow); a weapon's arrows hit harder as its EP rises, and at its tier's EP cap it becomes the same shape of the next tier, keeping enchantments, engravings, name and EP (needs modules.epEvolution). The Void Serpent drops Void Serpent Scales, Fangs and the Void Serpent Gear Schematic every kill, for the Void Serpent bows, crossbow and armor; every piece of Void Serpent gear carries Tsukumogami. false: the new items cannot be obtained (no recipes, no Void Serpent drops, out of the creative tabs) and Tensura's own bows and crossbow behave as in Tensura; new weapons players already own keep working. Recipes and gear data need a restart or /reload.
+		enabled = true
+		#Damage multiplier of each tier against the Knight Spider tier, in tier order (Ant, Armorsaurus, Knight Spider, Tempest Serpent, Charybdis, Void Serpent). The weapons' base damage is made at the defaults (a War bow's base: 9, 11, 14, 18, 28, 56); another value scales that tier's arrows by the new value over the default.
+		tierDamage = [0.65, 0.8, 1.0, 1.3, 2.0, 4.0]
+		#Percent of arrow damage a weapon gains from EP inside its tier, in tier order: x1.00 at the tier's starting EP rising in a straight line to this at its evolution EP (Ant 3,000 to 6,000; Armorsaurus 6,000 to 9,000; Knight Spider 9,000 to 18,000; Tempest Serpent 18,000 to 60,000; Charybdis 60,000 to 750,000; Void Serpent 750,000 to its 2,000,000 cap). At the defaults a fully grown weapon stays below a fresh one of the next tier.
+		tierGrowthPercent = [15, 15, 20, 30, 50, 25]
+		#Tensura's four Spider bows and its Ant Crossbow join the line: they get its EP entries (Ant Crossbow 3,000 to 6,000 EP, Spider bows 9,000 to 18,000), EP growth, evolution and the line's bonus rules, with today's stats at their starting EP. One a player already owns is placed in the tier its EP has earned the first time it is held or worn after the update (a Spider bow with 100,000 EP becomes the Charybdis bow of its shape), keeping its EP. false: those five keep Tensura's own EP data and behave as in Tensura, and the line's Armorsaurus weapons evolve into them and stop there.
+		existingBowsJoinLine = true
+		#Power on the line's weapons: the larger of vanilla's flat bonus (+0.5 base damage a level) and this share of the arrow's base damage a level (the firearms value, 0.04 = 4%).
+		# Default: 0.04
+		# Range: 0.0 ~ 1.0
+		powerDamagePerLevel = 0.04
+		#Tensura's weapon-multiplier engravings (Crushing +50%, Sturdy +30%, Swift +10% a level as Tensura gives them on melee) multiply the arrows of the line's weapons by the same amount. Tsukumogami's step (-10% an inactive step) applies to the arrow on its own, whatever this says.
+		engravingsScaleArrows = true
+		#Cap on Power x Apothic arrow damage x engraving multipliers x the Void Mantle's Resonance together, for the arrows of the line's weapons (the firearms cap). The weapon's own base, tier and EP growth are not part of it.
+		# Default: 3.0
+		# Range: 1.0 ~ 100.0
+		bonusDamageCap = 3.0
+		#The fewest ticks the line's crossbows take to load, whatever Quick Charge says (the pack allows Quick Charge V, -25 ticks, which loads any crossbow of 25 ticks or less at once). The crossbows load in their own time: 20 ticks through the Tempest Serpent tier, 25 for Charybdis and 30 for the Void Serpent, less 5 a Quick Charge level. 0 turns the floor off.
+		# Default: 8
+		# Range: 0 ~ 200
+		crossbowMinChargeTicks = 8
+		#Fewest Void Serpent Scales the Void Serpent drops each kill.
+		# Default: 12
+		# Range: 0 ~ 640
+		voidScaleMin = 12
+		#Most Void Serpent Scales the Void Serpent drops each kill, before Looting and extra fighters.
+		# Default: 18
+		# Range: 0 ~ 640
+		voidScaleMax = 18
+		#Each Looting level of the killing blow's weapon adds 0 to this many Scales. Fangs and the schematic do not scale.
+		# Default: 2
+		# Range: 0 ~ 64
+		voidScalePerLooting = 2
+		#Fewest Void Serpent Fangs the Void Serpent drops each kill.
+		# Default: 2
+		# Range: 0 ~ 640
+		voidFangMin = 2
+		#Most Void Serpent Fangs the Void Serpent drops each kill, before extra fighters.
+		# Default: 4
+		# Range: 0 ~ 640
+		voidFangMax = 4
+		#Extra Void Serpent Scales for each player beyond the first who dealt at least voidExtraFighterShare of the players' damage to the Serpent (at most voidExtraFightersMax players).
+		# Default: 6
+		# Range: 0 ~ 640
+		voidExtraFighterScales = 6
+		#Extra Void Serpent Fangs for each such extra player.
+		# Default: 1
+		# Range: 0 ~ 640
+		voidExtraFighterFangs = 1
+		#Most extra players counted for the extra drops. 0 turns the extra drops off.
+		# Default: 3
+		# Range: 0 ~ 64
+		voidExtraFightersMax = 3
+		#Share of all the damage players dealt to the Serpent that a player must have dealt to count as an extra fighter.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		voidExtraFighterShare = 0.1
+		#Void Mantle (all four Void Serpent Armor pieces worn and awake, none dormant by Tsukumogami): Weightless, no fall damage.
+		voidMantleNoFall = true
+		#Void Mantle: Starless, Endermen do not anger at the wearer's gaze (hitting one still angers it).
+		voidMantleEndermen = true
+		#Void Mantle: Resonance, percent more arrow damage from Void Serpent bows and crossbows, inside bonusDamageCap. 0 turns it off.
+		# Default: 10
+		# Range: 0 ~ 1000
+		voidMantleArrowBonus = 10
+
+	[modules.namedPass]
+		#The Named Pass: the official TCU server's monthly supporter pass, granted by operators with /tcu namedpass grant <player> <days>. While on, holders get the benefits below and the Named Pass icon before their name in chat, the tab list and on their nameplate. Off: nobody gets them (records are kept).
+		enabled = true
+		#Split the server's player slots into reserved pools. Each player takes a seat from their own pool first: players named in [modules.tcuChatEnhancements] lechugaStickerPlayers take a special seat, then a free pass seat, then a public one; Named Pass holders take a pass seat, then a public one; everyone else only a public seat. So players without a pass are limited by how many players without a reserved seat are online (15 holders and 5 others online: 15 more others may join). The server list and the tab list show publicSlots as the maximum. Operators who may bypass the player limit join as always. Set max-players in server.properties to publicSlots + passSlots + specialSlots. Off (the default): the server's own max-players alone decides, as without TCU; turn it on only on the official server.
+		serverSlots = false
+		#Public seats, the only ones players without the Named Pass may take; also the maximum the server list and the tab list show.
+		# Default: 20
+		# Range: 1 ~ 1000
+		publicSlots = 20
+		#Seats reserved for Named Pass holders (special-list players may take free ones too).
+		# Default: 15
+		# Range: 0 ~ 1000
+		passSlots = 15
+		#Seats reserved for players named in lechugaStickerPlayers.
+		# Default: 7
+		# Range: 0 ~ 1000
+		specialSlots = 7
+		#How many Outfits a Named Pass holder can save in the TCU Wardrobe (everyone else: [modules.tcuWardrobe] maxOutfits). The larger of the two applies.
+		# Default: 20
+		# Range: 1 ~ 100
+		outfitCap = 20
+		#Auction House item slots a Named Pass holder gets on top of their own ([modules.auctionHouse] itemSlotsPerPlayer, or Auction Manas's Contract boon when larger).
+		# Default: 20
+		# Range: 0 ~ 1000
+		auctionBonusSlots = 20
+		#Percent more EP a Named Pass holder gains from killing a mob (not a player). Added before Tensura's per-kill gain limits; it applies to the holder's own share when EP is shared.
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		mobKillEpPercent = 5.0
+		#How many times a Named Pass holder can use each kind of /tcu reroll (daily, weekly, prestige) within one cooldown period. The period starts at the first reroll of that kind. Everyone else: once.
+		# Default: 3
+		# Range: 1 ~ 100
+		rerollUses = 3
+		#At login, holders whose pass ends within this many days are told how many days are left. 0: never.
+		# Default: 3
+		# Range: 0 ~ 365
+		reminderDays = 3
+		#The Named Pass's monthly cosmetic: one line per period, FROM/TO=cosmetic, both days UTC and included (e.g. "2027-02-01/2027-02-28=tcu_adjustments:some_cosmetic"). Every player who holds the Named Pass at any time during a period gets its cosmetic for good, as a Premium cosmetic (shown only on the official server): at login, when the pass is granted, and once a minute for online holders. Each cosmetic is given to a player once. A cosmetic whose definition is not loaded yet is skipped and given later. /tcu namedpass rewards lists the periods and who got what.
+		monthlyCosmetics = ["2026-12-15/2027-01-31=tcu_adjustments:shadow_manas_wings"]
+
+	[modules.tcuWardrobe]
+		#How many Outfits each player can save in the TCU Wardrobe (Outfits tab), unless something raises it for them (WardrobeLimits). Outfits already saved are kept if this is lowered; only saving a new one is refused while a player has this many.
+		# Default: 5
+		# Range: 1 ~ 100
+		maxOutfits = 5
+		#Only for the official TCU server: the file (relative to the server folder, or absolute) holding the private key that proves to players' games that this is the official server, so Premium cosmetics show here. Keep the file outside the pack and outside config/. Empty: this is not the official server, and Premium cosmetics are drawn for nobody.
+		premiumPrivateKeyFile = ""
+
+	[modules.battlePass]
+		#The Battle Pass (the Premium page of the Status menu). It runs only on the official TCU server (the one holding [modules.tcuWardrobe] premiumPrivateKeyFile's key); anywhere else nothing is tracked, stored or shown. Off: no passes are granted, no task makes progress and the page is hidden; records are kept.
+		enabled = true
+		#The pass a player gets at their first login on the official server, or at their next login when they have no Battle Pass record yet (players from before the Battle Pass included). It becomes their active pass. Empty: no pass is given automatically.
+		firstJoinPass = "tcu_adjustments:genesis_of_the_center_world"
+		#Days per week of a pass: week N of a pass opens (N - 1) x this many days after the UTC day the player obtained it, at midnight UTC. Open weeks never close.
+		# Default: 7
+		# Range: 1 ~ 365
+		weekLengthDays = 7
+		#Daily Tasks per player per UTC day, drawn from Slime Throne Extras' daily quest pool with its own rarity weights for the player's Soul Grade (a separate draw from the Prestige Dailies). Unfinished progress is dropped at midnight UTC.
+		# Default: 3
+		# Range: 0 ~ 10
+		dailyTasks = 3
+		#Points a completed Daily Task pays to the player's active pass (nothing when the active pass is complete or the player has none).
+		# Default: 10
+		# Range: 0 ~ 10000
+		dailyTaskPoints = 10
+		#A kill by a player's subordinate counts for the owner's kill tasks when the owner is within this many blocks, in the same dimension.
+		# Default: 32.0
+		# Range: 0.0 ~ 512.0
+		subordinateKillRange = 32.0
+		#An Arena duel counts for the duel tasks (for both fighters, won, lost or drawn) only when its fight lasted at least this many seconds (round breaks not counted). Canceled and void duels never count.
+		# Default: 60
+		# Range: 0 ~ 3600
+		duelMinSeconds = 60
+		#The FTB Quests reward tables pass files name by key, as key=16-hex-digit table id. A pass reward {"table": key, "rolls": n} rolls that table n times.
+		rewardTables = ["magicule_cache=5CBE85A72AD4F482", "tempest_treasury=40479EE1924D40EA", "daily_pouch=6BA2368BB6FDD3D1"]
+		#While a player has the Premium page open, their Battle Pass progress is sent this often (ticks).
+		# Default: 20
+		# Range: 5 ~ 1200
+		syncTicks = 20
+
+	#The Ancient City overhaul (pack 1.2.0): the Sculk-born that live in every Ancient City, the Succession that follows a Warden's death, the Warden's Knell and the marks a player needs to enter the Afterdark. The Warden boss itself is [modules.bossRework.warden].
+	[modules.ancientCity]
+
+		#The Sculk-born roster of each Ancient City: Sculk Worms, Soul Shriekers, Molten and Charged Perforators (Dwellers) and the two Great Worms (Magma Worm, Overloading Worm). They are spawned by TCU inside the city's structure pieces, not by worldgen, so pre-generated worlds have them too. EP and learned skills are data: data/tcu_adjustments/entity_existence/<mob>.json.
+		[modules.ancientCity.mobs]
+			#Spawn the Sculk-born in Ancient Cities. Off: no roster, no alarm crawlers, no Succession, and the Mark of the Hunt counts as met.
+			enabled = true
+			#Dwellers alive per city at most (Great Worms and Successors are not counted).
+			# Default: 12
+			# Range: 0 ~ 64
+			dwellerCap = 12
+			#Dwellers placed at once when players arrive in a city that has none, so the city is populated on arrival.
+			# Default: 8
+			# Range: 0 ~ 64
+			initialDwellers = 8
+			#Chance that each Great Worm (Magma Worm, Overloading Worm) is already there at that first fill. One that is not rises after greatWormRespawnMinutes.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			initialGreatWormChance = 0.5
+			#Seconds between Dweller refills while the city is under dwellerCap, divided by the players inside (at most by refillPlayerDivisorMax).
+			# Default: 45
+			# Range: 1 ~ 3600
+			refillSeconds = 45
+			#The most players the refill interval is divided by.
+			# Default: 3
+			# Range: 1 ~ 20
+			refillPlayerDivisorMax = 3
+			#Spawn weights of the four Dwellers, in order: Sculk Worm (spawns in twos and threes), Soul Shrieker, Molten Perforator, Charged Perforator.
+			dwellerWeights = [40.0, 25.0, 17.5, 17.5]
+			#At most one Magma Worm and one Overloading Worm live in a city; each returns this many minutes after its death.
+			# Default: 30
+			# Range: 1 ~ 1440
+			greatWormRespawnMinutes = 30
+			#A roster mob spawns at least this many blocks from the nearest player.
+			# Default: 16
+			# Range: 0 ~ 128
+			spawnMinDistance = 16
+			#And at most this many blocks from the nearest player (Does It Tick freezes mobs more than 64 blocks from every player).
+			# Default: 64
+			# Range: 1 ~ 128
+			spawnMaxDistance = 64
+			#With no player within 96 blocks of a city for this many seconds, its living roster mobs are removed and the city fills again at the next arrival.
+			# Default: 120
+			# Range: 10 ~ 86400
+			idleStoreSeconds = 120
+			#A Sculk Shrieker's shriek inside a city calls the Dwellers within this many blocks to the shrieker.
+			# Default: 48
+			# Range: 0 ~ 128
+			alarmRange = 48
+			#Alarm crawlers (Sculk Worms) that rise at a shriek, by the Warden warning level it raised: level 1, 2, 3. They pay no EP, drop nothing and give no Hunt count.
+			alarmExtraByLevel = [2, 3, 4]
+			#An alarm crawler sinks back after this many seconds without a target.
+			# Default: 90
+			# Range: 5 ~ 3600
+			alarmExtraLifetimeSeconds = 90
+
+		#The Succession: after a Warden dies in a city, an Aberration rises at its center, dormant until a player makes a sound within 12 blocks or strikes it. Slain, its branch's Divinity may follow. Then the city rests. A Warden can always be raised; the rest only stops a new Successor.
+		[modules.ancientCity.succession]
+			#Raise Successors after a Warden's death.
+			enabled = true
+			#Minutes after a Warden's death before the Aberration rises (a player must be within 64 blocks of the city center then).
+			# Default: 10
+			# Range: 0 ~ 1440
+			successorDelayMinutes = 10
+			#An Aberration not woken within this many minutes of the Warden's death sinks back; a Divinity likewise from its own due time.
+			# Default: 60
+			# Range: 1 ~ 1440
+			windowMinutes = 60
+			#Weights of the Aberration that rises, in order: Soul Aberration, Enflamed Aberration, Lightning Aberration.
+			aberrationWeights = [40.0, 30.0, 30.0]
+			#Chance that a slain Aberration's Divinity descends (Soul -> Reaper Aberration, Flame -> Violence Deity, Lightning -> Dissonance Deity).
+			# Default: 0.35
+			# Range: 0.0 ~ 1.0
+			divinityChance = 0.35
+			#Minutes after the Aberration's death before the Divinity descends.
+			# Default: 10
+			# Range: 0 ~ 1440
+			divinityDelayMinutes = 10
+			#Minutes after a chain ends during which no new chain starts in that city.
+			# Default: 120
+			# Range: 0 ~ 10080
+			cityRestMinutes = 120
+
+		#The Warden's Knell: crafted from a Bell, 2 Echo Shards, 1 Flame Essence and 1 Lightning Essence; tolled at an Ancient City's center it raises the Warden there (spawn type EVENT, so Tensura pays kill EP for it).
+		[modules.ancientCity.knell]
+			#The Knell works inside the city's start piece or within this many blocks of it.
+			# Default: 24
+			# Range: 0 ~ 128
+			knellRange = 24
+			#Seconds of tolling (three tolls heard through the city) before the Warden rises; the Knell is used up at the last toll.
+			# Default: 5
+			# Range: 1 ~ 60
+			knellChannelSeconds = 5
+			#The Knell is refused for this many minutes after the city's last Warden left (died or dug away). It is also refused with a Warden within 48 blocks and in Peaceful.
+			# Default: 5
+			# Range: 0 ~ 1440
+			knellCityCooldownMinutes = 5
+
+		#The Afterdark gate: only an Attuned player (Marks of the City, the Hunt and the Warden) enters the_afterdark:afterdark, by the Teleport Altar or any other way. Leaving is never refused; creative and spectator players pass. A bound partner (a Named Manas, a Soul Pact's Weapon, a contracted Elemental) also passes while the player it is bound to is Attuned.
+		[modules.ancientCity.afterdarkGate]
+			#Check the gate. Off: anyone enters as before.
+			enabled = true
+			#Counted Sculk-born kills for the Mark of the Hunt (roster mobs only, by the killer or the owner of the killing subordinate).
+			# Default: 12
+			# Range: 1 ~ 1000
+			huntKills = 12
+			#The Mark of the Hunt also needs one kill from each branch (Soul, Flame, Lightning).
+			huntEachBranch = true
+			#Mark of the Warden: a player must have dealt this share of the Warden's maximum health, or have been hit by it, and be online within wardenCreditRange blocks at its death. Only shrieker and Knell Wardens count.
+			# Default: 0.05
+			# Range: 0.0 ~ 1.0
+			wardenDamageShare = 0.05
+			#Mark of the Warden: blocks from the Warden at its death.
+			# Default: 64
+			# Range: 1 ~ 512
+			wardenCreditRange = 64
+			#The marks are kept through a Prestige. Off: a Prestige clears them.
+			keepThroughPrestige = true
+
+	[modules.titleChips]
+		#Show titles as Cardinal World TRPG shows them: the name without its brackets, in pale text on a navy plate framed in the title's rarity color (gems from Rare up, corner hooks for Mythic), in chat, above the name on nameplates and under the name in the TCU player list. False: titles show as before (colored text in brackets above the name).
+		enabled = true
+
+	#Metal Golems: Iron Golems in Tensura's seven metals. A golem villagers summoned or a village placed tempers itself by its kills (Tempering) and turns into the next metal of evolutionChain; players build any metal from four of its blocks in the Iron Golem shape with a carved pumpkin on top. A metal golem stays minecraft:iron_golem (Guard Villagers, villagers' golem count and raids see an Iron Golem). Iron Golems themselves are unchanged. Drops: loot tables tcu_adjustments:entities/metal_golem/<metal>_village and <metal>_built.
+	[modules.metalGolems]
+		#Off: no building and no Tempering. Golems that already have a metal keep it, with its stats and abilities.
+		enabled = true
+		#Maximum health. Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		health = [150.0, 220.0, 300.0, 380.0, 500.0, 800.0, 1200.0]
+		#Armor. Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		armor = [4.0, 8.0, 10.0, 12.0, 15.0, 22.0, 30.0]
+		#Armor toughness. Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		armorToughness = [0.0, 0.0, 2.0, 2.0, 4.0, 8.0, 12.0]
+		#Attack damage; one hit is half of it plus a random whole number below it, once a second (vanilla's golem rule; the Iron Golem has 15). Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		attackDamage = [22.0, 30.0, 38.0, 44.0, 50.0, 70.0, 100.0]
+		#Movement speed above the Iron Golem's, in percent (an attribute modifier). Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		speedBonusPercent = [0.0, 4.0, 12.0, 6.0, 8.0, 4.0, 15.0]
+		#Sight: how far it finds and follows targets, in blocks (the Iron Golem has 16). Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		followRange = [16.0, 16.0, 20.0, 20.0, 20.0, 24.0, 24.0]
+		#Tensura maximum Magicules (its EP): set to this when built or evolved, and raised to it whenever it is lower; never lowered. Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		magicules = [12000.0, 25000.0, 45000.0, 70000.0, 100000.0, 250000.0, 750000.0]
+		#Tensura maximum spiritual health. Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		spiritualHealth = [300.0, 440.0, 900.0, 760.0, 1000.0, 1600.0, 3000.0]
+		#The metals a naturally spawned golem tempers through, in order, starting with iron. Metals not listed (by default Mithril and Orichalcum) are built only. Ids: iron, low_magisteel, high_magisteel, mithril, orichalcum, pure_magisteel, adamantite, hihiirokane.
+		evolutionChain = ["iron", "low_magisteel", "high_magisteel", "pure_magisteel", "adamantite", "hihiirokane"]
+		#Tempering each step of evolutionChain needs (one value per step, so one fewer than the chain). A kill adds the victim's Tensura kill EP (EnergyHelper.getEPGain) times the epGainMultiplier game rule.
+		temperingNeeded = [25000.0, 75000.0, 200000.0, 600000.0, 1500000.0]
+		#Worthy foe: on each step of evolutionChain, only victims of at least this much kill EP add Tempering (one value per step).
+		worthyFoeEp = [500.0, 1000.0, 2000.0, 5000.0, 20000.0]
+		#One kill adds at most this share of the current step's need, in percent.
+		# Default: 25.0
+		# Range: 0.1 ~ 100.0
+		temperingPerKillCapPercent = 25.0
+		#Whether killing a player-built metal golem pays Tensura kill EP (and weapon EP). Off: it pays none, as it cost its builder 36 ingots.
+		builtGolemsGiveKillEp = false
+		#Self-repair: share of maximum health a metal golem heals each second, in percent, once it has taken no damage for selfRepairDelaySeconds.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		selfRepairPercentPerSecond = 1.0
+		#Self-repair: seconds without taking damage before it starts.
+		# Default: 10
+		# Range: 0 ~ 3600
+		selfRepairDelaySeconds = 10
+		#An ingot of a golem's own metal heals this share of its maximum health, in percent (an iron ingot still heals 25 on any golem).
+		# Default: 25.0
+		# Range: 0.0 ~ 100.0
+		ingotRepairPercent = 25.0
+		#A metal golem drops a target it has not reached or hit for this many seconds, and ignores it for as long.
+		# Default: 10
+		# Range: 1 ~ 600
+		giveUpSeconds = 10
+		#Ground Slam (High Magisteel and up): damage to each hostile in the radius, in percent of one rolled hit. Used when two or more hostiles are in the radius.
+		# Default: 60.0
+		# Range: 0.0 ~ 1000.0
+		slamDamagePercent = 60.0
+		#Ground Slam: ticks with both arms raised before it lands.
+		# Default: 12
+		# Range: 1 ~ 200
+		slamWindupTicks = 12
+		#Ground Slam: seconds between slams.
+		# Default: 8
+		# Range: 0 ~ 3600
+		slamCooldownSeconds = 8
+		#Ground Slam radius in blocks (0 = no slam; Low Magisteel has none). Seven values: Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane.
+		slamRadius = [0.0, 3.5, 4.0, 4.0, 4.0, 4.5, 5.0]
+		#Ground Slam: upward push given to each hostile hit (scaled by its knockback resistance).
+		# Default: 0.5
+		# Range: 0.0 ~ 5.0
+		slamLift = 0.5
+		#Holy Coat (Mithril): extra damage, in percent, to what Tensura's Holy Coat affects (the tensura:monster tag and holy-affected alignments).
+		# Default: 50.0
+		# Range: 0.0 ~ 1000.0
+		holyCoatDamagePercent = 50.0
+		#Holy Coat (Mithril): less damage taken from those, in percent.
+		# Default: 20.0
+		# Range: 0.0 ~ 100.0
+		holyCoatDefencePercent = 20.0
+		#Conductive Ward (Orichalcum): share of non-physical damage it takes, in percent (damage that bypasses invulnerability is never reduced).
+		# Default: 60.0
+		# Range: 0.0 ~ 100.0
+		wardMagicTakenPercent = 60.0
+		#Conductive Ward (Orichalcum): each of its melee hits and slams adds this share as magic damage, in percent.
+		# Default: 30.0
+		# Range: 0.0 ~ 1000.0
+		wardBonusMagicPercent = 30.0
+		#Adaptive Plating (Pure Magisteel and up): each hit of a kind (physical or non-physical) makes the next of that kind this much weaker, in percent.
+		# Default: 8.0
+		# Range: 0.0 ~ 100.0
+		adaptiveStepPercent = 8.0
+		#Adaptive Plating: most stacks of one kind.
+		# Default: 5
+		# Range: 0 ~ 100
+		adaptiveMaxStacks = 5
+		#Adaptive Plating: a kind's stacks end this many seconds after its last hit.
+		# Default: 10
+		# Range: 1 ~ 3600
+		adaptiveMemorySeconds = 10
+		#Unyielding (Adamantite and up): no hit takes more than this share of maximum health, after armor, in percent. Damage that bypasses invulnerability is not capped.
+		# Default: 25.0
+		# Range: 1.0 ~ 100.0
+		unyieldingHitCapPercent = 25.0
+		#Bulwark (Adamantite and up): monsters within this many blocks that are after a villager, a Guard Villager or a golem of a lesser metal turn on this golem. Never bosses; never a monster after a player.
+		# Default: 12.0
+		# Range: 0.0 ~ 64.0
+		bulwarkRadius = 12.0
+		#Bulwark: seconds between checks.
+		# Default: 5
+		# Range: 1 ~ 600
+		bulwarkIntervalSeconds = 5
+		#Scarlet Ray (Hihi'irokane): magic damage to its target, in percent of one rolled hit.
+		# Default: 80.0
+		# Range: 0.0 ~ 1000.0
+		rayDamagePercent = 80.0
+		#Scarlet Ray: nearest a target may be, in blocks.
+		# Default: 4.0
+		# Range: 0.0 ~ 64.0
+		rayMinRange = 4.0
+		#Scarlet Ray: farthest a target may be, in blocks (in sight).
+		# Default: 20.0
+		# Range: 1.0 ~ 128.0
+		rayRange = 20.0
+		#Scarlet Ray: ticks the core glows before the beam.
+		# Default: 20
+		# Range: 1 ~ 400
+		rayChargeTicks = 20
+		#Scarlet Ray: seconds between rays.
+		# Default: 10
+		# Range: 0 ~ 3600
+		rayCooldownSeconds = 10
+
+	[modules.epFishingRewards]
+		#Pay one-time EP the first time a player catches each kind of fish: any real catch (a vanilla rod, Tide's rods), never a fish bought, crafted, given or picked up. The amounts are data: data/<namespace>/tcu_fishing_ep/*.json (needs /reload).
+		enabled = true
+		#Reset the record of fish already paid after a Prestige, so each fish pays its EP again in the new life (as the food EP does).
+		resetOnPrestige = true
+
+	[modules.battleRods]
+		#Battle Rods: a fishing rod forged as a weapon in eight metals (Iron, Low and High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane). Right click throws a metal hook that hits the first creature it touches (the cast hit) and sets in it; right click again reels: a second, harder hit (the reel hit) and the target is dragged towards you. Sneak while reeling to rip the hook out without dragging. Left click swings the rod as a light one-handed weapon. Sneak + right click with no hook out is Tide's own fishing cast. Forged at the Smithing Bench with the Battle Rod Schematic and the metal's Gear Schematic; rods gain EP and evolve as Tensura's long swords do (needs modules.epEvolution). false: no recipes, Schematic loot, fishing entry, Drowned drop or Dwarf offers, and the items leave the creative tabs; rods players already own keep working. Recipes and loot need a restart or /reload.
+		enabled = true
+		#A rod's Attack Damage, as a share of the hit of Tensura's long sword in its metal (6 + the metal's attack bonus; Iron's long sword hits for 8), rounded to 0.5. It is the swing's damage and the base of both hook hits. At 0.40: Iron 3, Low Magisteel 5.5, High Magisteel 9, Mithril 11, Orichalcum 13, Pure Magisteel 14.5, Adamantite 21, Hihi'irokane 33. The swing and both hook hits follow a change at once (a rod already in hand shows the new swing once it is put away and taken out again).
+		# Default: 0.4
+		# Range: 0.0 ~ 10.0
+		attackDamageShare = 0.4
+		#The cast hit, as a multiple of the rod's Attack Damage.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		castHitFactor = 1.0
+		#The reel hit, as a multiple of the rod's Attack Damage.
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		reelHitFactor = 2.0
+		#The most the rod ratio (the rod's Attack Damage with its engravings, Tsukumogami and Apotheosis affixes, over its plain value) and Barbed may multiply a hook hit by, together: the cap of the firearms and the bow line. The swing has no cap.
+		# Default: 3.0
+		# Range: 1.0 ~ 100.0
+		bonusDamageCap = 3.0
+		#Ticks before any Battle Rod can be cast again after a reel that hit (or a hook that let go of a creature it had hit). One timer per player for all eight rods; the item's cooldown sweep shows it. Fast Retrieve shortens it.
+		# Default: 24
+		# Range: 0 ~ 1200
+		recastTicks = 24
+		#Ticks before any Battle Rod can be cast again after bringing back a hook that hit no creature.
+		# Default: 8
+		# Range: 0 ~ 1200
+		missRecastTicks = 8
+		#Speed the hook leaves at, in blocks a tick (a vanilla bobber leaves at about 1.1). It then falls like a vanilla bobber.
+		# Default: 1.6
+		# Range: 0.1 ~ 10.0
+		castSpeed = 1.6
+		#Blocks between the wielder and the hook at which the line snaps and the hook comes back.
+		# Default: 32.0
+		# Range: 4.0 ~ 256.0
+		lineLength = 32.0
+		#Ticks a hook may fly without touching anything before it comes back by itself.
+		# Default: 60
+		# Range: 1 ~ 1200
+		hookFlightTicks = 60
+		#Seconds a hook stays set in a creature before it lets go.
+		# Default: 30
+		# Range: 1 ~ 3600
+		hookHoldSeconds = 30
+		#Blocks a reel drags the hooked creature towards the wielder, per metal in this order: Iron, Low Magisteel, High Magisteel, Mithril, Orichalcum, Pure Magisteel, Adamantite, Hihi'irokane. A missing entry uses the last one. Walls and ledges still stop or drop the creature.
+		dragBlocks = [3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 10.0, 12.0]
+		#A dragged creature (or a Grapple's wielder) stops this many blocks short of the other end of the line.
+		# Default: 2.0
+		# Range: 0.0 ~ 32.0
+		dragStopShort = 2.0
+		#Cast and reel hits of a hook thrown from the off hand deal this share of their damage. The drag is full.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		offHandHookFactor = 0.5
+		#Durability a cast hit costs (Unbreaking applies). A cast that hits nothing is free.
+		# Default: 1
+		# Range: 0 ~ 100
+		wearPerCastHit = 1
+		#Durability a reel hit costs (Unbreaking applies).
+		# Default: 1
+		# Range: 0 ~ 100
+		wearPerReelHit = 1
+		#Durability a swing that hits costs (Unbreaking applies).
+		# Default: 1
+		# Range: 0 ~ 100
+		wearPerSwing = 1
+		#Tide's durability loss of a fishing cast (1 for a catch) is multiplied by this on a Battle Rod.
+		# Default: 10
+		# Range: 0 ~ 100
+		wearPerCatch = 10
+		#Sneak + right click with no hook out casts Tide's fishing line (hold to charge, one bait slot, Tide's loot and minigame). false: a sneak cast is a battle cast too, and the rod never fishes.
+		fishes = true
+		#The drag is shortened by the creature's knockback resistance: x (1 - knockback resistance), so an Iron Golem, a Warden or a player in full boss-metal armor (1.0) is not moved.
+		weightReducesDrag = true
+		#Bosses (the pack's one boss rule: the tcu_adjustments:bosses tag, the Ender Dragon, the Wither, Nightmares' sentient bosses and Apotheosis invaders) are never dragged. The reel still hits.
+		bossesHoldGround = true
+		#Another player is dragged only when the reel hit hurt them, so party members, allies and players where PvP is off are never towed.
+		playerDragNeedsHit = true
+		#Barbed: cast and reel hit damage added per level, inside the bonus cap (0.07 = +7% a level).
+		# Default: 0.07
+		# Range: 0.0 ~ 10.0
+		barbedPerLevel = 0.07
+		#Fast Retrieve: share of the recast after a reel that hit taken off per level (0.05 = 5% a level).
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		fastRetrievePerLevel = 0.05
+		#Undertow: drag distance added per level (0.15 = +15% a level).
+		# Default: 0.15
+		# Range: 0.0 ~ 10.0
+		undertowPerLevel = 0.15
+		#Grapple: how far a sneaking reel pulls the wielder to the target, as a multiple of the rod's drag (with Undertow). The wielder's own weight does not shorten it.
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		grappleDistanceFactor = 2.0
+		#Curse of Tangling: chance (0 to 1) that a reel on a set hook snags: no reel hit, no drag, the hook comes back and the full recast runs.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		tanglingChance = 0.1
+		#Chance (0 to 1) that the curse Tensura's engraving roll adds to a Battle Rod is swapped for the Curse of Tangling (when the rod does not have it yet).
+		# Default: 0.3333
+		# Range: 0.0 ~ 1.0
+		rodCurseShare = 0.3333
+		#Add the Battle Rod Schematic to loot: 20% in Tide's fishing boat chests; 10% in shipwreck treasure, buried treasure, village fisher chests, Hobbit Hill's fisherman chests and Tensura's dwarf smithy; a fishing entry in open Overworld water (about 1 catch in 210 with no luck); and the Drowned drop below. Needs a restart or /reload.
+		schematicLoot = true
+		#Gold Coins the Dwarf weaponsmith and fisherman ask for the Battle Rod Schematic (times Tensura's price multiplier of that profession). Each always has it in stock.
+		# Default: 5
+		# Range: 1 ~ 64
+		schematicPriceGold = 5
+		#Chance (0 to 1) that a Drowned killed by a player drops the Battle Rod Schematic. Needs a restart or /reload.
+		# Default: 0.02
+		# Range: 0.0 ~ 1.0
+		drownedSchematicChance = 0.02
+		#Chance (0 to 1) instead of the above when the Drowned holds a fishing rod in its main hand. Needs a restart or /reload.
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		drownedAnglerSchematicChance = 0.25
+
+	[modules.partyRadar]
+		#How often, in ticks (20 = once a second), the server sends each player the places of the party markers on their minimap and world map: the players who share their FTB team or are allied with them (both sides must have added each other as allies; anywhere in the same dimension, unless that player turned it off with /tcu party hide), the Manas of Center of the World and Summoned Manas. A player the client already sees moves smoothly in between; one further away moves once per update.
+		# Default: 20
+		# Range: 5 ~ 200
+		updateIntervalTicks = 20
+		#How close, in blocks across (x/z), a player must be to a Manas of Center of the World (Spawn, Auction, Arena and Shadow Manas) to see her on the minimap and world map. A Summoned Manas shows to her summoner, and to everyone who sees her summoner, at any distance.
+		# Default: 128.0
+		# Range: 16.0 ~ 4096.0
+		manasRangeBlocks = 128.0
+
+	#The Afterdark overhaul (lane afterdarksculk): the Sleepless Cities' Sculk-born and their Keeper of the Frame, and the Sculk Breaches. The dimension's Magicule density (5,000) and the Sealed Cave monsters are data; wild Sculk-born spawn in the Deep Afterdark by a biome modifier.
+	[modules.afterdark]
+
+		#Sleepless Cities (structure tcu_adjustments:sleepless_city in the Afterdark's Deep Afterdark): the same roster code as an Ancient City with these numbers. Spawn distance, store-again and alarm use [modules.ancientCity.mobs]. A Warden's death in a Sleepless City starts no Succession: the Keeper of the Frame takes that place.
+		[modules.afterdark.sleeplessCity]
+			#Spawn the Sculk-born roster and the Keeper in Sleepless Cities. Off: the cities stay empty (their chests still roll their loot).
+			enabled = true
+			#Dwellers alive per city at most (Great Worms and the Keeper are not counted).
+			# Default: 14
+			# Range: 0 ~ 64
+			dwellerCap = 14
+			#Dwellers placed at once when players arrive in a city that has none.
+			# Default: 10
+			# Range: 0 ~ 64
+			initialDwellers = 10
+			#Chance that each Great Worm is already there at that first fill (1.0 = both always). One that is not rises after greatWormRespawnMinutes.
+			# Default: 1.0
+			# Range: 0.0 ~ 1.0
+			initialGreatWormChance = 1.0
+			#Seconds between Dweller refills while the city is under dwellerCap, divided by the players inside (at most by [modules.ancientCity.mobs] refillPlayerDivisorMax).
+			# Default: 45
+			# Range: 1 ~ 3600
+			refillSeconds = 45
+			#Spawn weights, in order: Sculk Worm pack, Soul Shrieker, Molten Perforator, Charged Perforator.
+			dwellerWeights = [15.0, 25.0, 30.0, 30.0]
+			#Sculk Worms in one pack, at least.
+			# Default: 3
+			# Range: 1 ~ 16
+			wormPackMin = 3
+			#Sculk Worms in one pack, at most.
+			# Default: 4
+			# Range: 1 ~ 16
+			wormPackMax = 4
+			#A Magma Worm or Overloading Worm returns to its arena this many minutes after its death (whatever spawnMinDistance and spawnMaxDistance say; elsewhere in the city only when its pit has no room).
+			# Default: 8
+			# Range: 1 ~ 1440
+			greatWormRespawnMinutes = 8
+			#Raise a Keeper of the Frame: an Aberration risen dormant on the great frame at the center the first time a player comes within 64 blocks (and again after each rest). It wakes at a sound within 12 blocks or a blow.
+			keeperEnabled = true
+			#Weights of the Keeper's Aberration, in order: Soul Aberration, Enflamed Aberration, Lightning Aberration.
+			keeperWeights = [40.0, 30.0, 30.0]
+			#Chance that a slain Keeper's Divinity descends (Soul -> Reaper Aberration, Flame -> Violence Deity, Lightning -> Dissonance Deity), dormant in the same way. It descends only with a player within 64 blocks of the center; otherwise the city rests.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			divinityChance = 0.5
+			#Minutes after the Keeper's death before the Divinity descends.
+			# Default: 10
+			# Range: 0 ~ 1440
+			divinityDelayMinutes = 10
+			#Minutes a city rests after its chain ends; the next Keeper rises when a player is next within 64 blocks of the center after that.
+			# Default: 120
+			# Range: 0 ~ 10080
+			cityRestMinutes = 120
+			#A Keeper or Divinity with no target for this many seconds goes dormant again and heals to full.
+			# Default: 60
+			# Range: 5 ~ 3600
+			keeperIdleSeconds = 60
+
+		#Sculk Breaches: a Gateway of Sculk-born that opens near a player in the Afterdark. Its clock runs only while a living, non-spectator player is in the Afterdark (game time, never day time).
+		[modules.afterdark.breach]
+			#Open Sculk Breaches.
+			enabled = true
+			#Minutes of Afterdark time (with a player there) between two breaches.
+			# Default: 60
+			# Range: 1 ~ 10080
+			minutesBetween = 60
+			#A breach opens at least this many blocks from the player it is drawn for.
+			# Default: 150
+			# Range: 16 ~ 2000
+			minDistance = 150
+			#And at most this many blocks from that player.
+			# Default: 400
+			# Range: 16 ~ 4000
+			maxDistance = 400
+			#A breach never opens within this many blocks of any player.
+			# Default: 96
+			# Range: 0 ~ 1000
+			clearRange = 96
+			#A breach closes by itself after this many minutes (a fight already under way there is finished first).
+			# Default: 20
+			# Range: 1 ~ 1440
+			openMinutes = 20
+			#When no place with room for the Gateway is found, the clock tries again after this many minutes.
+			# Default: 5
+			# Range: 1 ~ 120
+			retryMinutes = 5
+			#The Gateways a breach is drawn from, as "id=weight" (Teeth in the Sculk, What Answers the Shriek, The Reaper's Descent).
+			pool = ["gateways:sculk_brood_gateway=60", "gateways:deep_chorus_gateway=30", "gateways:divine_descent_gateway=10"]
+
+	#The Sculk Armor (Sculk Carapace -> Deepsculk -> Aberrant) and its set bonus, the Hush. Pieces of any form count; a line that scales reads the weakest form worn, and a piece put to sleep by Tsukumogami (inactive 0.5 or more) does not count.
+	[modules.sculkArmor]
+		#Muffled: with this many pieces worn, the wearer's steps, landings, swimming, shots and item use make no vibration (vanilla's #minecraft:ignore_vibrations_sneaking list). 0 = off.
+		# Default: 2
+		# Range: 0 ~ 4
+		muffledPieces = 2
+		#Dark-Adapted: with four pieces worn, Darkness cannot be put on the wearer.
+		lightless = true
+		#Dampened: with four pieces worn, sonic and sound damage taken is multiplied by this, by the weakest form worn: Sculk Carapace, Deepsculk, Aberrant.
+		dampened = [0.85, 0.7, 0.5]
+		#Tremor Sense: four pieces of Deepsculk or Aberrant count as Presence Sense 1 (never added to a level a skill already gives).
+		tremorSense = true
+		#Resounding: with four pieces worn, Tensura's sound damage multiplier (sound_boost) is raised to this, by the weakest form: Sculk Carapace, Deepsculk, Aberrant.
+		resounding = [1.0, 1.15, 1.3]
+		#Answering Shriek (four Aberrant pieces): sound damage dealt to enemies near the wearer when a hit takes shriekBackHealthShare of their max health or more.
+		# Default: 40.0
+		# Range: 0.0 ~ 10000.0
+		shriekBackDamage = 40.0
+		#Answering Shriek: blocks around the wearer.
+		# Default: 5.0
+		# Range: 0.0 ~ 32.0
+		shriekBackRange = 5.0
+		#Answering Shriek: seconds between two (kept with each wearer, so a relog does not reset it).
+		# Default: 20
+		# Range: 0 ~ 3600
+		shriekBackCooldownSeconds = 20
+		#Answering Shriek: the share of the wearer's max health one hit must take.
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		shriekBackHealthShare = 0.15
+		#An Aberration or Divinity Successor (a Keeper too) drops one more Aberrant Heart or Divinity Core for each player beyond the first who dealt at least this share of its max health.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		extraContributorShare = 0.1
+		#At most this many extra players count, for those drops and the Warden's Plates.
+		# Default: 3
+		# Range: 0 ~ 16
+		extraContributorsMax = 3
+		#Deepsculk Plates a reworked Warden killed by a player drops, at least.
+		# Default: 4
+		# Range: 0 ~ 64
+		wardenPlatesMin = 4
+		#And at most.
+		# Default: 6
+		# Range: 0 ~ 64
+		wardenPlatesMax = 6
+		#More Plates for each extra player who earned the Mark of the Warden's credit at its death (its damage share or a hit from it, within range).
+		# Default: 2
+		# Range: 0 ~ 64
+		wardenPlatesPerContributor = 2
+
+	#The Fang of each Direwolf line and the Divine Wolf's God Fang. A Fang is learned with the line's Fang stage and Mastered only by evolving past it.
+	[modules.direwolfFangs]
+		#Direwolf races teach their Fangs, and a Divine Wolf all twelve and God Fang; wolves from before get theirs at login. false: nothing new is taught; nobody loses a skill.
+		enabled = true
+		#A Scorch Wolf or Blazing Scorch Wolf that awakens becomes a Molten Spirit Wolf, its own line. false: a Storm Spirit Wolf, as Mysticism has it.
+		scorchWolfAwakensToMolten = true
+		#Damage of a Fang's bite before armor and elemental boosts.
+		# Default: 20.0
+		# Range: 0.0 ~ 1.0E9
+		damage = 20.0
+		#The same for a Mastered Fang.
+		# Default: 60.0
+		# Range: 0.0 ~ 1.0E9
+		damageMastered = 60.0
+		#Share of the wolf's Attack Damage added to the bite.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0E9
+		attackShare = 0.5
+		#The same for a Mastered Fang.
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0E9
+		attackShareMastered = 1.0
+		#Mana Fang's bite is multiplied by this: no Manipulation or Domination strengthens Magic damage.
+		# Default: 1.5
+		# Range: 0.0 ~ 1.0E9
+		manaMultiplier = 1.5
+		#The same Mastered.
+		# Default: 2.0
+		# Range: 0.0 ~ 1.0E9
+		manaMultiplierMastered = 2.0
+		#Reach of a bite in blocks. Gale Fang and Rift Fang have their own.
+		# Default: 4.0
+		# Range: 0.0 ~ 1.0E9
+		reach = 4.0
+		#Magicules a bite costs.
+		# Default: 100.0
+		# Range: 0.0 ~ 1.0E9
+		magiculeCost = 100.0
+		#The same for a Mastered Fang.
+		# Default: 500.0
+		# Range: 0.0 ~ 1.0E9
+		magiculeCostMastered = 500.0
+		#Cooldown of a Fang in seconds.
+		# Default: 5
+		# Range: 0 ~ 100000
+		cooldownSeconds = 5
+		#The same for a Mastered Fang.
+		# Default: 4
+		# Range: 0 ~ 100000
+		cooldownSecondsMastered = 4
+		#Ticks every Fang waits after any Fang bites (20 a second).
+		# Default: 30
+		# Range: 0 ~ 100000
+		sharedRecoveryTicks = 30
+		#How long Frost Fang and Frost God Fang freeze a player, as a share of the time for other creatures. Bosses are never frozen.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0E9
+		playerFreezeShare = 0.5
+
+		[modules.direwolfFangs.mana]
+			#Magicules taken from the target for each point of damage dealt.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			drainPerDamage = 5.0
+			#The same Mastered.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			drainPerDamageMastered = 10.0
+			#Mastered: seconds of Silence.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			silenceSeconds = 3.0
+
+		[modules.direwolfFangs.tide]
+			#How far behind the target the wave runs, in blocks.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			waveLength = 4.0
+			#The same Mastered.
+			# Default: 8.0
+			# Range: 0.0 ~ 1.0E9
+			waveLengthMastered = 8.0
+			#What the wave deals, as a share of the bite.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0E9
+			waveShare = 0.5
+			#The same Mastered.
+			# Default: 1.0
+			# Range: 0.0 ~ 1.0E9
+			waveShareMastered = 1.0
+			#About how far everyone hit is pushed. Never a boss.
+			# Default: 2.0
+			# Range: 0.0 ~ 1.0E9
+			pushBlocks = 2.0
+			#Mastered: level of Slowness.
+			# Default: 2
+			# Range: 0 ~ 100000
+			slownessLevel = 2
+			#Mastered: seconds of Slowness.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			slownessSeconds = 4.0
+
+		[modules.direwolfFangs.flame]
+			#Seconds the target burns.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			fireSeconds = 5.0
+			#The same Mastered.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			fireSecondsMastered = 10.0
+			#Mastered: extra damage to a target that already burns, as a share.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0E9
+			burningBonusMastered = 0.5
+
+		[modules.direwolfFangs.gale]
+			#Reach of the leap in blocks.
+			# Default: 8.0
+			# Range: 0.0 ~ 1.0E9
+			reach = 8.0
+			#The same Mastered.
+			# Default: 12.0
+			# Range: 0.0 ~ 1.0E9
+			reachMastered = 12.0
+			#Mastered: what everything passed through takes, as a share of the bite.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0E9
+			passShareMastered = 0.5
+
+		[modules.direwolfFangs.stone]
+			#Level of Fragility: 20% more damage taken for each.
+			# Default: 1
+			# Range: 0 ~ 100000
+			fragilityLevel = 1
+			#The same Mastered.
+			# Default: 2
+			# Range: 0 ~ 100000
+			fragilityLevelMastered = 2
+			#Seconds of Fragility.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			fragilitySeconds = 4.0
+			#The same Mastered.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			fragilitySecondsMastered = 3.0
+			#Mastered: level of Burden.
+			# Default: 3
+			# Range: 0 ~ 100000
+			burdenLevel = 3
+			#Mastered: seconds of Burden.
+			# Default: 6.0
+			# Range: 0.0 ~ 1.0E9
+			burdenSeconds = 6.0
+
+		[modules.direwolfFangs.rift]
+			#Reach in blocks, through walls.
+			# Default: 8.0
+			# Range: 0.0 ~ 1.0E9
+			reach = 8.0
+			#The same Mastered. A Mastered Rift Fang ignores armor.
+			# Default: 16.0
+			# Range: 0.0 ~ 1.0E9
+			reachMastered = 16.0
+			#Mastered: seconds of Spatial Blockade (no teleports).
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			blockadeSeconds = 4.0
+
+		[modules.direwolfFangs.radiant]
+			#Seconds of Blindness.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			blindSeconds = 3.0
+			#Mastered: every enemy within this many blocks of the target is blinded.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			flashRadius = 5.0
+			#Mastered: the wolf heals this share of the damage dealt.
+			# Default: 0.25
+			# Range: 0.0 ~ 1.0E9
+			healShare = 0.25
+
+		[modules.direwolfFangs.shade]
+			#Extra damage to a target that isn't fighting the wolf or faces away from it, as a share.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0E9
+			ambushBonus = 0.5
+			#The same Mastered.
+			# Default: 1.0
+			# Range: 0.0 ~ 1.0E9
+			ambushBonusMastered = 1.0
+			#Seconds of Darkness.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			darknessSeconds = 4.0
+			#Mastered: seconds the wolf is invisible after the bite.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			invisibleSeconds = 3.0
+
+		[modules.direwolfFangs.storm]
+			#Enemies the lightning jumps to.
+			# Default: 2
+			# Range: 0 ~ 100000
+			jumps = 2
+			#The same Mastered.
+			# Default: 4
+			# Range: 0 ~ 100000
+			jumpsMastered = 4
+			#How far it jumps, in blocks from the target.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			jumpRadius = 5.0
+			#What a jump deals, as a share of the bite.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0E9
+			jumpShare = 0.5
+			#The same Mastered.
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0E9
+			jumpShareMastered = 0.75
+			#Mastered: level of Paralysis.
+			# Default: 2
+			# Range: 0 ~ 100000
+			paralysisLevel = 2
+			#Mastered: seconds of Paralysis.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			paralysisSeconds = 3.0
+
+		[modules.direwolfFangs.scorch]
+			#Extra damage for each earlier bite on the same target, as a share.
+			# Default: 0.2
+			# Range: 0.0 ~ 1.0E9
+			bonusPerBite = 0.2
+			#The same Mastered.
+			# Default: 0.3
+			# Range: 0.0 ~ 1.0E9
+			bonusPerBiteMastered = 0.3
+			#The most it adds.
+			# Default: 0.6
+			# Range: 0.0 ~ 1.0E9
+			bonusMost = 0.6
+			#The same Mastered.
+			# Default: 1.2
+			# Range: 0.0 ~ 1.0E9
+			bonusMostMastered = 1.2
+			#Seconds after a bite within which the next one counts.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			windowSeconds = 10.0
+
+		[modules.direwolfFangs.frost]
+			#Level of Chill.
+			# Default: 2
+			# Range: 0 ~ 100000
+			chillLevel = 2
+			#The same Mastered.
+			# Default: 3
+			# Range: 0 ~ 100000
+			chillLevelMastered = 3
+			#Seconds of Chill.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			chillSeconds = 5.0
+			#Mastered: seconds a target that was already Chilled is frozen solid.
+			# Default: 1.5
+			# Range: 0.0 ~ 1.0E9
+			freezeSeconds = 1.5
+			#Mastered: seconds before the same target can be frozen again.
+			# Default: 10.0
+			# Range: 0.0 ~ 1.0E9
+			freezeWaitSeconds = 10.0
+
+		[modules.direwolfFangs.echo]
+			#Seconds until the bite sounds again.
+			# Default: 1.0
+			# Range: 0.0 ~ 1.0E9
+			delaySeconds = 1.0
+			#What the echo deals, as a share of the bite.
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0E9
+			share = 0.5
+			#Mastered: the echo hits every enemy within this many blocks of the target.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			radiusMastered = 4.0
+			#Mastered: seconds of Confusion.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			confusionSeconds = 3.0
+
+		[modules.direwolfFangs.godFang]
+			#Damage of God Fang before armor and elemental boosts.
+			# Default: 300.0
+			# Range: 0.0 ~ 1.0E9
+			damage = 300.0
+			#The same Mastered.
+			# Default: 450.0
+			# Range: 0.0 ~ 1.0E9
+			damageMastered = 450.0
+			#Share of the wolf's Attack Damage added to it.
+			# Default: 3.0
+			# Range: 0.0 ~ 1.0E9
+			attackShare = 3.0
+			#The same Mastered.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			attackShareMastered = 4.0
+			#Magicules God Fang costs.
+			# Default: 60000.0
+			# Range: 0.0 ~ 1.0E9
+			magiculeCost = 60000.0
+			#Cooldown in seconds.
+			# Default: 60
+			# Range: 0 ~ 100000
+			cooldownSeconds = 60
+			#The same Mastered.
+			# Default: 45
+			# Range: 0 ~ 100000
+			cooldownSecondsMastered = 45
+			#Ticks between the jaws opening and closing (20 a second).
+			# Default: 20
+			# Range: 0 ~ 100000
+			windupTicks = 20
+			#Blocks around the target within which every enemy is bitten.
+			# Default: 4.0
+			# Range: 0.0 ~ 1.0E9
+			radius = 4.0
+			#How far away the jaws can open, in blocks. Rift has its own.
+			# Default: 20.0
+			# Range: 0.0 ~ 1.0E9
+			range = 20.0
+			#Mastery points for a use that hits. A Unique Skill is Mastered at 1,000.
+			# Default: 5.0
+			# Range: 0.0 ~ 1.0E9
+			masteryPerHit = 5.0
+
+			[modules.direwolfFangs.godFang.mana]
+				#The bite is multiplied by this: no Manipulation or Domination strengthens Magic damage.
+				# Default: 2.0
+				# Range: 0.0 ~ 1.0E9
+				multiplier = 2.0
+				#Share of each target's maximum Magicules the wolf takes.
+				# Default: 0.05
+				# Range: 0.0 ~ 1.0E9
+				drainShare = 0.05
+				#The most one use takes from all targets together.
+				# Default: 200000.0
+				# Range: 0.0 ~ 1.0E9
+				drainMost = 200000.0
+				#Seconds of Silence.
+				# Default: 6.0
+				# Range: 0.0 ~ 1.0E9
+				silenceSeconds = 6.0
+
+			[modules.direwolfFangs.godFang.tide]
+				#Every enemy within this many blocks is dragged into the jaws before they close. Never a boss.
+				# Default: 10.0
+				# Range: 0.0 ~ 1.0E9
+				pullRadius = 10.0
+				#Level of Slowness.
+				# Default: 3
+				# Range: 0 ~ 100000
+				slownessLevel = 3
+				#Seconds of Slowness.
+				# Default: 6.0
+				# Range: 0.0 ~ 1.0E9
+				slownessSeconds = 6.0
+
+			[modules.direwolfFangs.godFang.flame]
+				#Seconds everyone bitten burns.
+				# Default: 10.0
+				# Range: 0.0 ~ 1.0E9
+				fireSeconds = 10.0
+				#Share of the bite everyone bitten takes again each second.
+				# Default: 0.1
+				# Range: 0.0 ~ 1.0E9
+				burnShare = 0.1
+				#For how many seconds.
+				# Default: 5
+				# Range: 0 ~ 100000
+				burnSeconds = 5
+
+			[modules.direwolfFangs.godFang.gale]
+				#Further bites after the first.
+				# Default: 2
+				# Range: 0 ~ 100000
+				extraBites = 2
+				#What each deals, as a share of the first.
+				# Default: 0.25
+				# Range: 0.0 ~ 1.0E9
+				extraShare = 0.25
+				#About how high the bitten are thrown. Never a boss.
+				# Default: 6.0
+				# Range: 0.0 ~ 1.0E9
+				throwBlocks = 6.0
+
+			[modules.direwolfFangs.godFang.stone]
+				#Level of Fragility: 20% more damage taken for each.
+				# Default: 3
+				# Range: 0 ~ 100000
+				fragilityLevel = 3
+				#Level of Burden.
+				# Default: 5
+				# Range: 0 ~ 100000
+				burdenLevel = 5
+				#Seconds of both.
+				# Default: 6.0
+				# Range: 0.0 ~ 1.0E9
+				seconds = 6.0
+
+			[modules.direwolfFangs.godFang.rift]
+				#How far away the jaws can open, in blocks, through walls. Rift ignores armor.
+				# Default: 40.0
+				# Range: 0.0 ~ 1.0E9
+				range = 40.0
+				#Seconds of Spatial Blockade (no teleports).
+				# Default: 8.0
+				# Range: 0.0 ~ 1.0E9
+				blockadeSeconds = 8.0
+
+			[modules.direwolfFangs.godFang.radiant]
+				#The wolf and its allies within this many blocks of it are healed.
+				# Default: 10.0
+				# Range: 0.0 ~ 1.0E9
+				healRadius = 10.0
+				#Share of the damage dealt each of them heals.
+				# Default: 0.25
+				# Range: 0.0 ~ 1.0E9
+				healShare = 0.25
+				#The most it heals, as a share of the creature's maximum health.
+				# Default: 0.3
+				# Range: 0.0 ~ 1.0E9
+				healMost = 0.3
+				#Seconds of Flashed Blindness.
+				# Default: 6.0
+				# Range: 0.0 ~ 1.0E9
+				blindSeconds = 6.0
+
+			[modules.direwolfFangs.godFang.shade]
+				#Share of the damage dealt that also strikes Spiritual Health.
+				# Default: 0.5
+				# Range: 0.0 ~ 1.0E9
+				spiritualShare = 0.5
+				#Seconds of True Blindness.
+				# Default: 5.0
+				# Range: 0.0 ~ 1.0E9
+				blindSeconds = 5.0
+
+			[modules.direwolfFangs.godFang.storm]
+				#Further enemies the lightning jumps to.
+				# Default: 8
+				# Range: 0 ~ 100000
+				jumps = 8
+				#How far it jumps, in blocks from the middle of the bite.
+				# Default: 12.0
+				# Range: 0.0 ~ 1.0E9
+				jumpRadius = 12.0
+				#What a jump deals, as a share of the bite.
+				# Default: 0.5
+				# Range: 0.0 ~ 1.0E9
+				jumpShare = 0.5
+				#Level of Paralysis.
+				# Default: 3
+				# Range: 0 ~ 100000
+				paralysisLevel = 3
+				#Seconds of Paralysis.
+				# Default: 4.0
+				# Range: 0.0 ~ 1.0E9
+				paralysisSeconds = 4.0
+
+			[modules.direwolfFangs.godFang.scorch]
+				#Blocks around the bite where the ground stays molten. No block changes.
+				# Default: 4.0
+				# Range: 0.0 ~ 1.0E9
+				groundRadius = 4.0
+				#Seconds it stays molten.
+				# Default: 6
+				# Range: 0 ~ 100000
+				groundSeconds = 6
+				#Share of the bite enemies on it take each second.
+				# Default: 0.08
+				# Range: 0.0 ~ 1.0E9
+				groundShare = 0.08
+
+			[modules.direwolfFangs.godFang.frost]
+				#Seconds everyone bitten is frozen solid. Never a boss.
+				# Default: 3.0
+				# Range: 0.0 ~ 1.0E9
+				freezeSeconds = 3.0
+				#Level of Chill after the freeze.
+				# Default: 3
+				# Range: 0 ~ 100000
+				chillLevel = 3
+				#Seconds of Chill.
+				# Default: 8.0
+				# Range: 0.0 ~ 1.0E9
+				chillSeconds = 8.0
+
+			[modules.direwolfFangs.godFang.echo]
+				#Seconds until the bite sounds again.
+				# Default: 1.0
+				# Range: 0.0 ~ 1.0E9
+				delaySeconds = 1.0
+				#What the echo deals, as a share of the bite.
+				# Default: 0.5
+				# Range: 0.0 ~ 1.0E9
+				share = 0.5
+				#Blocks around the bite the echo reaches.
+				# Default: 8.0
+				# Range: 0.0 ~ 1.0E9
+				radius = 8.0
+				#Seconds of Confusion.
+				# Default: 6.0
+				# Range: 0.0 ~ 1.0E9
+				confusionSeconds = 6.0
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.

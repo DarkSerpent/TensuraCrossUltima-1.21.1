@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_ascension_ender_dragonewt"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_voidborn_dragonewt.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "6E02AC8E8FE656FA"
 	order_index: 54
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ender_dragonewt.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5B7023D09413DED7"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"5B7023D09413DED7"
 				"1A77A1F0D2FAB0BF"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/void_dragonewt.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2472F582BA6A8423"
 			rewards: [{
 				id: "578EF93B7495D6E0"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["2472F582BA6A8423"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/abyssal_dragonewt.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3FB8B90BD4ADB522"
 			rewards: [{
 				id: "242C317C34138804"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["3FB8B90BD4ADB522"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chaos_dragon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "78FD1F6DD76CD931"
 			rewards: [{
 				count: 50

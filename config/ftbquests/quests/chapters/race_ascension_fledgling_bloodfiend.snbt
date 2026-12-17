@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_ascension_fledgling_bloodfiend"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_thin_blood_kindred.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "0CC7F2F08BB4673F"
 	order_index: 53
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/fledgling_bloodfiend.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2DF1A0A882B0502B"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"2DF1A0A882B0502B"
 				"6A107C8BA6E9F8A7"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/kindred_bloodfiend.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "79207E975EA14B01"
 			rewards: [{
 				id: "68E4224FB9669709"
@@ -66,6 +84,12 @@
 		}
 		{
 			dependencies: ["79207E975EA14B01"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/blood_noble.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "35EA816A654676FD"
 			rewards: [{
 				id: "4AFF91D9BF8C39CE"
@@ -93,6 +117,12 @@
 		}
 		{
 			dependencies: ["35EA816A654676FD"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/elder_bloodfiend.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "128DA2BA20AEA83C"
 			rewards: [{
 				id: "6A3BE8D2B901CF12"
@@ -120,6 +150,12 @@
 		}
 		{
 			dependencies: ["128DA2BA20AEA83C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/progenitor_bloodfiend.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "23D603A2FF657E7D"
 			rewards: [{
 				id: "61DAF65992D384C7"
@@ -147,6 +183,12 @@
 		}
 		{
 			dependencies: ["23D603A2FF657E7D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/caine.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "69BBCE9D8BF408D4"
 			rewards: [{
 				count: 50

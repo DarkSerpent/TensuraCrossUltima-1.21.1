@@ -3,10 +3,22 @@
 	default_quest_shape: "square"
 	filename: "race_trnightmare_god_man"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_god_man.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "7FFF66EB750C8371"
 	order_index: 42
 	quest_links: [ ]
 	quests: [{
+		icon: {
+			components: {
+				"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/god_man.png"
+			}
+			id: "ftbquests:custom_icon"
+		}
 		id: "3FA02402ED568FA6"
 		invisible: true
 		rewards: [{

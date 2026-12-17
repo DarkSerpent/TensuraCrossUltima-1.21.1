@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_6A23E206B99A9E46"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_orc.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "6A23E206B99A9E46"
 	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/orc.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6C9799A9B0ECB9DA"
 			invisible: true
 			rewards: [{
@@ -40,6 +52,12 @@
 				"13A0558D6D9D1848"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/high_orc.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0F514026F7BA831A"
 			rewards: [{
 				id: "052211E4D123D254"
@@ -67,6 +85,12 @@
 		}
 		{
 			dependencies: ["0F514026F7BA831A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/orc_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "56968724B1D67513"
 			rewards: [{
 				id: "3E0AB27D67FFAD00"
@@ -94,6 +118,12 @@
 		}
 		{
 			dependencies: ["56968724B1D67513"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/orc_disaster.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "602692B1BCD9204F"
 			rewards: [{
 				id: "0BB9B2B4D91CF4EF"
@@ -126,6 +156,12 @@
 				"13A0558D6D9D1848"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/spirit_boar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "64572978F184C0DC"
 			rewards: [{
 				id: "395CEEFAF453039A"
@@ -153,6 +189,12 @@
 		}
 		{
 			dependencies: ["64572978F184C0DC"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_boar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "51F0941B1B9B1817"
 			rewards: [{
 				count: 50

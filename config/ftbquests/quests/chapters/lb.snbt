@@ -6,7 +6,7 @@
 	group: ""
 	icon: {
 		components: {
-			"ftbquests:icon": "tensuracrossultima:textures/ftb/logo32.png"
+			"ftbquests:icon": "tensuracrossultima:textures/chapter_icons/welcome.png"
 		}
 		id: "ftbquests:custom_icon"
 	}

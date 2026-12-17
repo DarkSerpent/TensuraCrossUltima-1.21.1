@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "race_mysticism_sculk_worm"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_sculk_worm.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "402181A0B4755C65"
 	order_index: 32
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sculk_worm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3C7632D043DD2032"
 			invisible: true
 			rewards: [{
@@ -39,6 +51,12 @@
 				"3C7632D043DD2032"
 				"7A011EC73C4897D9"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/charged_perforator.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2CC39472BD8B7757"
 			rewards: [{
 				id: "19DF1284D4250BEF"
@@ -69,6 +87,12 @@
 				"3C7632D043DD2032"
 				"7A011EC73C4897D9"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/molten_perforator.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "65E8729ED59DEF66"
 			rewards: [{
 				id: "78B234FCA60D8838"
@@ -99,6 +123,12 @@
 				"3C7632D043DD2032"
 				"7A011EC73C4897D9"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/soul_shrieker.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "71A935E8B3F4749A"
 			rewards: [{
 				id: "284113384ADC99D9"
@@ -126,6 +156,12 @@
 		}
 		{
 			dependencies: ["2CC39472BD8B7757"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/overloading_worm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "44942635696199D8"
 			rewards: [{
 				id: "7E7D79BF6D1FAE6A"
@@ -153,6 +189,12 @@
 		}
 		{
 			dependencies: ["65E8729ED59DEF66"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/magma_worm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6C490998CCC4EDEE"
 			rewards: [{
 				id: "4D7410C78BB1AA24"
@@ -180,6 +222,12 @@
 		}
 		{
 			dependencies: ["71A935E8B3F4749A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/warden.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2F429C89A24E2AA8"
 			rewards: [{
 				id: "378E28C7A84942A4"
@@ -211,6 +259,12 @@
 				"7A011EC73C4897D9"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lightning_aberration.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "274A16C537877C99"
 			rewards: [{
 				id: "4DABCDE6ADB40DE1"
@@ -242,6 +296,12 @@
 				"7A011EC73C4897D9"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/enflamed_aberration.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "487099C29B4CCC2C"
 			rewards: [{
 				id: "4618EF94A69311E4"
@@ -273,6 +333,12 @@
 				"7A011EC73C4897D9"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/soul_aberration.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "790E40879D340D4F"
 			rewards: [{
 				id: "032EEE8DB1B2FE8C"
@@ -300,6 +366,12 @@
 		}
 		{
 			dependencies: ["274A16C537877C99"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/dissonance_deity.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "36C8444C7C44207C"
 			rewards: [{
 				count: 50
@@ -331,6 +403,12 @@
 		}
 		{
 			dependencies: ["487099C29B4CCC2C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/violence_deity.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "44B9D490761EE7DB"
 			rewards: [{
 				count: 50
@@ -362,6 +440,12 @@
 		}
 		{
 			dependencies: ["790E40879D340D4F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/reaper_aberration.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5D975FDF5BBDB53D"
 			rewards: [{
 				count: 50

@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "1C09D62FA4B93049"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_human.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "1C09D62FA4B93049"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/wight.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7F0B3A26E178BBB4"
 			invisible: true
 			rewards: [{
@@ -35,6 +47,12 @@
 			y: 0.0d
 		}
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/wastelander_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5F15A947B4F4E8AF"
 			invisible: true
 			rewards: [{
@@ -62,6 +80,12 @@
 			y: 0.0d
 		}
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ghoul.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "37B9BEFB995A9AF8"
 			invisible: true
 			rewards: [{
@@ -93,6 +117,12 @@
 				"7F0B3A26E178BBB4"
 				"2E17F811A1DEF5D2"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/wight_king.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0DBE3E0156F5FA62"
 			rewards: [{
 				id: "730CB851AB55C27D"
@@ -125,6 +155,12 @@
 				"2E17F811A1DEF5D2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/human.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1B867B9B5FFA62BB"
 			rewards: [{
 				id: "229216B46B984B86"
@@ -156,6 +192,12 @@
 				"2E17F811A1DEF5D2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/spirit_skeleton.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7F0DC830B8944441"
 			rewards: [{
 				id: "01EC8EB0CE2D1F17"
@@ -183,6 +225,12 @@
 		}
 		{
 			dependencies: ["1B867B9B5FFA62BB"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/foundation_establishment_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2B40902E17F81207"
 			rewards: [{
 				id: "4E562DF7C39EFF43"
@@ -210,6 +258,12 @@
 		}
 		{
 			dependencies: ["1B867B9B5FFA62BB"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/enlightened_human.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "72490CA1186663CB"
 			rewards: [{
 				id: "1D85BE92E5B7A110"
@@ -237,6 +291,12 @@
 		}
 		{
 			dependencies: ["1B867B9B5FFA62BB"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_next_generation.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "19A786E6ED920D28"
 			rewards: [{
 				id: "28E42F42495FC342"
@@ -264,6 +324,12 @@
 		}
 		{
 			dependencies: ["7F0DC830B8944441"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_skeleton.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "41BEF2BD1C23276A"
 			rewards: [{
 				count: 50
@@ -296,6 +362,7 @@
 		{
 			dependencies: ["7F0DC830B8944441"]
 			id: "139ECB3BD11FB77B"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "0E5E2173B71D9DED"
@@ -327,6 +394,7 @@
 		{
 			dependencies: ["7F0DC830B8944441"]
 			id: "2B96BAF1CC7C3726"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "4B17895A01138979"
@@ -377,6 +445,12 @@
 		}
 		{
 			dependencies: ["2B40902E17F81207"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/talisman_apprentice_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7B94E2CB1A399EA7"
 			rewards: [{
 				id: "4DA775DF7D98A6EE"
@@ -404,6 +478,12 @@
 		}
 		{
 			dependencies: ["2B40902E17F81207"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_foundation_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3D1299CD744C0888"
 			rewards: [{
 				id: "6D010A9F5F560BB8"
@@ -435,6 +515,12 @@
 				"2E17F811A1DEF5D2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/human_saint.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6277B5701D149823"
 			rewards: [{
 				id: "37E3C8A3A4FA2986"
@@ -468,6 +554,12 @@
 				"2E17F811A1DEF5D2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/vampire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0E6BE9BB40F83D74"
 			rewards: [{
 				id: "16E447F23BFDCF7B"
@@ -495,6 +587,12 @@
 		}
 		{
 			dependencies: ["19A786E6ED920D28"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_next_generation.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5C8658E33111606D"
 			rewards: [{
 				id: "4B4714C28D25EEBA"
@@ -522,6 +620,12 @@
 		}
 		{
 			dependencies: ["7B94E2CB1A399EA7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/talisman_master_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7496E1197E61B6DC"
 			rewards: [{
 				id: "56703D034988116E"
@@ -549,6 +653,12 @@
 		}
 		{
 			dependencies: ["3D1299CD744C0888"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_golden_core_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "28F108991258A978"
 			rewards: [{
 				id: "06DB5ACE70EF4410"
@@ -576,6 +686,12 @@
 		}
 		{
 			dependencies: ["6277B5701D149823"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_human.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7F7D843547680E04"
 			rewards: [{
 				count: 50
@@ -608,6 +724,7 @@
 		{
 			dependencies: ["6277B5701D149823"]
 			id: "4DAF4CA725ECA615"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "308FF689A14199AA"
@@ -639,6 +756,7 @@
 		{
 			dependencies: ["6277B5701D149823"]
 			id: "7BC43E5B48E95D42"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "3A1BAF1660597F60"
@@ -669,6 +787,12 @@
 		}
 		{
 			dependencies: ["0E6BE9BB40F83D74"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/vampire_overcomer.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "514EED697021E411"
 			rewards: [{
 				id: "5C62887BC94BEA4F"
@@ -700,6 +824,12 @@
 				"2E17F811A1DEF5D2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonoid.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6E80D1B1D5B5B063"
 			rewards: [{
 				id: "1BA65FE1AD15D7E2"
@@ -727,6 +857,12 @@
 		}
 		{
 			dependencies: ["7496E1197E61B6DC"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sigil_master_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5C0DEDA4FFFF60D2"
 			rewards: [{
 				id: "2A8FDE69C546FC46"
@@ -754,6 +890,12 @@
 		}
 		{
 			dependencies: ["28F108991258A978"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_nascent_soul_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0354826BEC9A4B63"
 			rewards: [{
 				id: "3FC796C59BC26C44"
@@ -785,6 +927,12 @@
 				"2E17F811A1DEF5D2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/vampire_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "26D8DC34A4C6EDEB"
 			rewards: [{
 				id: "474BB2CD7D367D7F"
@@ -812,6 +960,12 @@
 		}
 		{
 			dependencies: ["6E80D1B1D5B5B063"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_demonoid.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "67002B4EF8E0F10E"
 			rewards: [{
 				count: 50
@@ -843,6 +997,12 @@
 		}
 		{
 			dependencies: ["5C0DEDA4FFFF60D2"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sigil_saint_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2A39372FE311A60B"
 			rewards: [{
 				id: "316F9752DCF483C8"
@@ -874,6 +1034,12 @@
 				"5C0DEDA4FFFF60D2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/golden_core_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0AE28763CF548E8E"
 			rewards: [{
 				id: "7106896B94524A5B"
@@ -901,6 +1067,12 @@
 		}
 		{
 			dependencies: ["0354826BEC9A4B63"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_spirit_transformation_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "32E9C2917EA7BCB9"
 			rewards: [{
 				id: "64B5EA7E31772709"
@@ -928,6 +1100,12 @@
 		}
 		{
 			dependencies: ["26D8DC34A4C6EDEB"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_vampire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3B4DEC7925040470"
 			rewards: [{
 				count: 50
@@ -960,6 +1138,7 @@
 		{
 			dependencies: ["26D8DC34A4C6EDEB"]
 			id: "2B5A9DC64FF99C3D"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "126BB3C421D8AD07"
@@ -991,6 +1170,7 @@
 		{
 			dependencies: ["26D8DC34A4C6EDEB"]
 			id: "79E62DDE3F878B78"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "109E69D8875E55FF"
@@ -1021,6 +1201,12 @@
 		}
 		{
 			dependencies: ["2A39372FE311A60B"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/sigil_immortal_realm_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "4F13B85436D75930"
 			rewards: [{
 				id: "6CF8ECE6ECB51973"
@@ -1048,6 +1234,12 @@
 		}
 		{
 			dependencies: ["0AE28763CF548E8E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/nascent_soul_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0915DE16CC59D673"
 			rewards: [{
 				id: "16A67F7E61C3B67E"
@@ -1075,6 +1267,12 @@
 		}
 		{
 			dependencies: ["32E9C2917EA7BCB9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_void_refinement_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "38E921B0A52F46B9"
 			rewards: [{
 				id: "4B7D039A8B2B3D6D"
@@ -1102,6 +1300,12 @@
 		}
 		{
 			dependencies: ["0915DE16CC59D673"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/spirit_transformation_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6A6D6E858A6FE083"
 			rewards: [{
 				id: "0EB0ABD85D8E7D85"
@@ -1129,6 +1333,12 @@
 		}
 		{
 			dependencies: ["38E921B0A52F46B9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_unity_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7CA77F23F4EA3C5A"
 			rewards: [{
 				id: "0AD6C179E8E0E535"
@@ -1156,6 +1366,12 @@
 		}
 		{
 			dependencies: ["6A6D6E858A6FE083"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/void_refinement_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "15B1EF7CB4C91CC1"
 			rewards: [{
 				id: "2EC08F06D4154424"
@@ -1183,6 +1399,12 @@
 		}
 		{
 			dependencies: ["7CA77F23F4EA3C5A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_great_ascension_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "202137FAC6A49B4A"
 			rewards: [{
 				id: "40940D1366899440"
@@ -1210,6 +1432,12 @@
 		}
 		{
 			dependencies: ["15B1EF7CB4C91CC1"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/unity_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0B0760069A2B0E64"
 			rewards: [{
 				id: "34D3F260BB834100"
@@ -1237,6 +1465,12 @@
 		}
 		{
 			dependencies: ["202137FAC6A49B4A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_tribulation_transcendence_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7E3175669222B0FA"
 			rewards: [{
 				id: "44FE1594E48A8FC4"
@@ -1264,6 +1498,12 @@
 		}
 		{
 			dependencies: ["0B0760069A2B0E64"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/great_ascension_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "47354111CE6CFC9D"
 			rewards: [{
 				id: "41EAFA0117FEF3EA"
@@ -1291,6 +1531,12 @@
 		}
 		{
 			dependencies: ["7E3175669222B0FA"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_true_immortal_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "743F683A161F8A1D"
 			rewards: [{
 				id: "458EC225AF44E7D9"
@@ -1318,6 +1564,12 @@
 		}
 		{
 			dependencies: ["47354111CE6CFC9D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/tribulation_transcendence_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "56E921A391B1727D"
 			rewards: [{
 				id: "00189E9F50E1F3AE"
@@ -1345,6 +1597,12 @@
 		}
 		{
 			dependencies: ["743F683A161F8A1D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/demonic_void_return_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7FC3E43F57BFE5E6"
 			rewards: [{
 				count: 50
@@ -1376,6 +1634,12 @@
 		}
 		{
 			dependencies: ["56E921A391B1727D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/true_immortal_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "05B71D210DA748E0"
 			rewards: [{
 				id: "72683DC5E68A2AC6"
@@ -1407,6 +1671,12 @@
 				"05B71D210DA748E0"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/heavenly_dao_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "13F8607CAAFAE69E"
 			rewards: [{
 				id: "6BAC7D9315CD9444"
@@ -1434,6 +1704,12 @@
 		}
 		{
 			dependencies: ["13F8607CAAFAE69E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/dao_breaking_race.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "716F22AE88E70A30"
 			rewards: [{
 				count: 50

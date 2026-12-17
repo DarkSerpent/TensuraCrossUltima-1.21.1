@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_1A00000000000004"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_lesser_elemental.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "1A00000000000004"
 	order_index: 25
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/lesser_elemental.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1800000000000001"
 			invisible: true
 			rewards: [{
@@ -54,6 +66,12 @@
 				"1800000000000001"
 				"234B4E07D8B5E602"
 			]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/medium_elemental.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1800000000000002"
 			rewards: [{
 				id: "6FD4D38BB6959E1F"
@@ -81,6 +99,12 @@
 		}
 		{
 			dependencies: ["1800000000000002"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/greater_elemental.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1800000000000003"
 			rewards: [{
 				id: "35DACA517EE95FDD"
@@ -112,6 +136,12 @@
 				"234B4E07D8B5E602"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/elemental_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1800000000000004"
 			rewards: [{
 				id: "1A2EFC918D3CD128"
@@ -139,6 +169,12 @@
 		}
 		{
 			dependencies: ["1800000000000003"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/majin_lord.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1800000000000006"
 			rewards: [{
 				id: "2C589CD4F5D5A235"
@@ -166,6 +202,12 @@
 		}
 		{
 			dependencies: ["1800000000000004"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_elemental.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1800000000000005"
 			rewards: [{
 				count: 50
@@ -197,6 +239,12 @@
 		}
 		{
 			dependencies: ["1800000000000006"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_majin_elemental.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "1800000000000007"
 			rewards: [{
 				count: 50

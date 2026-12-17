@@ -3,11 +3,23 @@
 	default_quest_shape: "square"
 	filename: "fl_63D77F4F95DC09D3"
 	group: "5B307D448551FC61"
+	icon: {
+		components: {
+			"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/chapter_goblin.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
 	id: "63D77F4F95DC09D3"
 	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/goblin.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7A8A7A636200089A"
 			invisible: true
 			rewards: [{
@@ -40,6 +52,12 @@
 				"1FDFD13085108895"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/hobgoblin.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "74CB27CBB8660128"
 			rewards: [{
 				id: "12CFCE71ACC74954"
@@ -71,6 +89,12 @@
 				"1FDFD13085108895"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/ogre.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5287363A937252A3"
 			rewards: [{
 				id: "1D6C8A2F607102FC"
@@ -98,6 +122,12 @@
 		}
 		{
 			dependencies: ["74CB27CBB8660128"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/enlightened_hobgoblin.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3C6B742D209AE0E4"
 			rewards: [{
 				id: "4B8C258C338F2404"
@@ -126,6 +156,7 @@
 		{
 			dependencies: ["5287363A937252A3"]
 			id: "3C7A14F8B09D5E62"
+			invisible: true
 			rewards: [{
 				id: "5CDAF953E7F6AC85"
 				table_id: 313187697425120324L
@@ -152,6 +183,12 @@
 		}
 		{
 			dependencies: ["5287363A937252A3"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/enlightened_ogre.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "2035D57B3A798844"
 			rewards: [{
 				id: "4E7A97A0F830B14A"
@@ -180,6 +217,12 @@
 		}
 		{
 			dependencies: ["5287363A937252A3"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/kijin.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7CD55F86127725B2"
 			rewards: [{
 				id: "4E500FB7A9734889"
@@ -212,6 +255,12 @@
 				"1FDFD13085108895"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/hobgoblin_saint.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5E0681E7364ADBA3"
 			rewards: [{
 				id: "7717BF8CA30C8CFE"
@@ -240,6 +289,7 @@
 		{
 			dependencies: ["3C7A14F8B09D5E62"]
 			id: "7F05CA218BD34E96"
+			invisible: true
 			rewards: [{
 				id: "4AD2274CC349B85F"
 				table_id: 313187697425120324L
@@ -270,6 +320,12 @@
 				"7CD55F86127725B2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/mystic_oni.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "3E93BB9A16D6CA4F"
 			rewards: [{
 				id: "5320FD989A8AC4A5"
@@ -301,6 +357,12 @@
 				"7CD55F86127725B2"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/wicked_oni.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "6E65D7A9CDF154BB"
 			rewards: [{
 				id: "1E838C9BEFAB4DC2"
@@ -329,6 +391,7 @@
 		{
 			dependencies: ["7F05CA218BD34E96"]
 			id: "5B8DE63140A79C2F"
+			invisible: true
 			rewards: [{
 				id: "6DC8523C7B4B211A"
 				table_id: 313187697425120324L
@@ -359,6 +422,12 @@
 				"1FDFD13085108895"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/spirit_oni.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "17AF777874713751"
 			rewards: [{
 				id: "348A0B65967BF33F"
@@ -386,6 +455,12 @@
 		}
 		{
 			dependencies: ["6E65D7A9CDF154BB"]
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/death_oni.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "0D57D38A259B3457"
 			rewards: [{
 				id: "66B71BFAC0CC8A84"
@@ -418,6 +493,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "5E1A2D89983A0A6B"
+			invisible: true
 			rewards: [{
 				id: "7C59803D2180475F"
 				table_id: 313187697425120324L
@@ -449,6 +525,7 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "6672765FAB956D3C"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "349E5956F1A0636E"
@@ -484,6 +561,12 @@
 				"17AF777874713751"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_oni.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "5CD729F1DBDABD45"
 			rewards: [{
 				count: 50
@@ -516,6 +599,7 @@
 		{
 			dependencies: ["5E1A2D89983A0A6B"]
 			id: "6D1843AEF02BC795"
+			invisible: true
 			rewards: [{
 				count: 50
 				id: "69E4C1FB313A05CD"
@@ -550,6 +634,12 @@
 				"5E1A2D89983A0A6B"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "tensuracrossultima:textures/ftb/race_icons/divine_fighter.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "256BDEB62C11C44E"
 			rewards: [{
 				count: 50
