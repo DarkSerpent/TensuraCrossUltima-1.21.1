@@ -4,5 +4,23 @@
     },
     "com.tensuracrossultima.adjustments.auction.AuctionHouseMenu": {
         "ignore": true
+    },
+    "com.tensuracrossultima.adjustments.client.imitatorgui.TcuImitatorScreen": {
+        "ignore": true
+    },
+    "com.tensuracrossultima.adjustments.client.imitatorgui.TcuArtistScreen": {
+        "ignore": true
+    },
+    "com.tensuracrossultima.adjustments.client.imitatorgui.TcuSoulMimicryScreen": {
+        "ignore": true
+    },
+    "com.github.hvnbael.trnightmare.menu.ImitatorMenu": {
+        "ignore": true
+    },
+    "com.github.hvnbael.trnightmare.menu.ArtistMenu": {
+        "ignore": true
+    },
+    "com.github.hvnbael.trnightmare.menu.TenebrosumMimicryMenu": {
+        "ignore": true
     }
 }

@@ -407,7 +407,7 @@
 			dependency_requirement: "one_completed"
 			id: "7C0112271677EE1D"
 			rewards: [{
-				command: "/rtitle grant {p} \"&6[Storm Dragon's Vessel]\" desc Learned the Ultimate Skill Veldora, Lord of Storm."
+				command: "/rtitle grant {p} \"&6[Storm Dragon's Vessel]\" desc Learned the Ultimate Skill Veldora, Lord of Storms."
 				exclude_from_claim_all: true
 				id: "1240E42B0E11BDAD"
 				permission_level: 4

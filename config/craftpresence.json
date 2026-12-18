@@ -222,6 +222,7 @@
     },
     "dynamicIcons": {
       "217.217.79.2": "https://api.mcsrvstat.us/icon/217.217.79.2",
+      "play.tensuracrossultima.online": "https://api.mcsrvstat.us/icon/play.tensuracrossultima.online",
       "tcu_logo": "https://raw.githubusercontent.com/DarkSerpent/TensuraCrossUltima-1.21.1/main/config/fancymenu/assets/icon.png"
     },
     "dynamicVariables": {

@@ -259,9 +259,9 @@
 	quest.01A2A02A26E4E44E.quest_desc: [
 		"Learn &eWind Domination&r. It is offered once you have mastered Wind Manipulation and have more than 400,000 EP."
 		""
-		"&8Veldora needs this skill or Wind Manipulation, mastered. You only need one of the two quests.&r"
+		"&8Veldora, Lord of Storms needs this skill or Wind Manipulation, mastered. You only need one of the two quests.&r"
 	]
-	quest.01A2A02A26E4E44E.quest_subtitle: "The other road to Veldora."
+	quest.01A2A02A26E4E44E.quest_subtitle: "The other road to Veldora, Lord of Storms."
 	quest.01A2A02A26E4E44E.title: "&6【Advanced】&r Wind Domination"
 	quest.01AAA5D33720CE80.quest_subtitle: "The &6Blaze Enchanter&r is a smart enchanting table&r and the &6Blaze Forger&r functions as a smart anvil. "
 	quest.01AAA5D33720CE80.title: "&6Craft Blaze Enchanter and Blaze Forger"
@@ -2237,6 +2237,7 @@
 		"&6Thunder Lance&r is a Lightning magic that hurls lances of thunder. A Saiyan must master it before Kamehameha can come."
 		""
 		"&eGetting it&r"
+		"- Every Saiyan starts with it in the Magic list as &elearning&r: cast it to learn it."
 		"- A &6Magic Tome&r of Thunder Lance teaches it: hold use on the tome, then let go. Dwarf &eMagic Trainers&r can offer one."
 		"- Anyone who has mastered it can bind a tome of it at a &6Spellbinding Table&r."
 		""
@@ -4684,9 +4685,9 @@
 	quest.182068714BF79ADB.quest_desc: [
 		"Learn &eWind Manipulation&r. It is offered once you hold a spirit of Wind of any rank."
 		""
-		"&8Veldora needs this skill or Wind Domination, mastered. You only need one of the two quests.&r"
+		"&8Veldora, Lord of Storms needs this skill or Wind Domination, mastered. You only need one of the two quests.&r"
 	]
-	quest.182068714BF79ADB.quest_subtitle: "One of two roads to Veldora."
+	quest.182068714BF79ADB.quest_subtitle: "One of two roads to Veldora, Lord of Storms."
 	quest.182068714BF79ADB.title: "&6【Advanced】&r Wind Manipulation"
 	quest.1821EDA501CFDD40.quest_desc: [
 		"It forges the &eBattle Rod&r in Iron and in Tensura's seven metals, from Low Magisteel to Hihi'Irokane. Each recipe also needs that metal's Gear Schematic."
@@ -7052,7 +7053,7 @@
 		""
 		"You come out in the dimension you entered from, near the same X and Z."
 		""
-		"&eA miner's trick:&r put a &eWaystone&r at your base before you leave and carry a second one to place where you land. Waystones can warp between dimensions for 3 experience levels."
+		"&eA miner's trick:&r put a &eWaystone&r at your base before you leave and carry a second one to place where you land. Waystones can warp between dimensions: a warp into the Nether costs 2 levels, the Elemental Realm 3, the End or Hell 4, the Paths 5 and any other dimension 3. A warp within a dimension or back to the Overworld costs 1 level per 2,000 blocks (at most 5)."
 	]
 	quest.2744BCD6400E9AFB.quest_subtitle: "A sunless world of caves under the world."
 	quest.2744BCD6400E9AFB.title: "Into the Afterdark"
@@ -16363,7 +16364,7 @@
 	quest.611D3F3AB58223FA.quest_subtitle: "Chosen, studied or traded for."
 	quest.611D3F3AB58223FA.title: "&6【Advanced】&r Unique Skill: Infinity Prison"
 	quest.612A9812A7FB9DC8.quest_desc: [
-		"Hold all four Ultimate Skills: &5Raphael&r, &5Beelzebuth&r, &5Velgrynd&r and &5Veldora&r. Azathoth asks for each of them &emastered&r, and Manas · Ciel counts as Raphael."
+		"Hold all four Ultimate Skills: &5Raphael&r, &5Beelzebuth&r, &5Velgrynd&r and &5Veldora, Lord of Storms&r. Azathoth asks for each of them &emastered&r, and Manas · Ciel counts as Raphael."
 		""
 		"&4Four Ultimate Skills need Soul Grade Greater. Azathoth is the fifth, so it needs Grand.&r"
 	]
@@ -17253,7 +17254,7 @@
 		"Press &eL&r to fly; press it again to stop flying."
 		""
 		"&eSkill:&r Absorb \\& Dissolve"
-		"&eMagic:&r Earth Lock, Liquidize, Fire, Water, Drainage, Wind Gust, Escape and Freeze start in your Magic list as &elearning&r."
+		"&eMagic:&r Thunder Lance, Thunder, Wind Cutter, Strength, Agility, Protection and Magic Wall start in your Magic list as &elearning&r."
 		"[ { \"text\": \"Tutorial: Learning and Using Skills\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4205403C9223C4B7\" } } ]"
 	]
 	quest.680DE4AFC65AEA1D.quest_subtitle: "A low-born warrior from another universe"
@@ -17359,7 +17360,7 @@
 	quest.6951357AE395D30E.title: "Agricarnation"
 	quest.69516959ACE8B646.quest_desc: [
 		"&e&lRequirements&r"
-		"- &eMaster&r Raphael (or Ciel), Beelzebuth, Velgrynd and Veldora. All four are kept."
+		"- &eMaster&r Raphael (or Ciel), Beelzebuth, Velgrynd and Veldora, Lord of Storms. All four are kept."
 		"- 500,000 Magicule, which is spent."
 		"- &4A fifth Ultimate Skill needs Soul Grade Grand.&r"
 		""
@@ -20077,12 +20078,12 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 		"&4Learning it takes 400,000 from your maximum Magicule.&r Your wind skill is kept."
 		""
-		"&8Veldora can take a skill lock as soon as you hold it.&r"
+		"&8Veldora, Lord of Storms can take a skill lock as soon as you hold it.&r"
 		""
 		"&8Live checklist: /foxablazeultimate debug requirements veldora&r"
 	]
 	quest.7C0112271677EE1D.quest_subtitle: "The Storm Dragon's power."
-	quest.7C0112271677EE1D.title: "&6【Advanced】&r Ultimate Skill: Veldora"
+	quest.7C0112271677EE1D.title: "&6【Advanced】&r Ultimate Skill: Veldora, Lord of Storms"
 	quest.7C06DCFBEAD7C0DA.quest_subtitle: "&aA Few More Steps &8| &f+6,000 EP"
 	quest.7C26D6CEC3139342.quest_subtitle: "A &6Mechanical Bearing&r allows for contraptions that rotate around a point in space, particularly useful for farms"
 	quest.7C26D6CEC3139342.title: "Obtain Mechanical Bearing"
@@ -21470,7 +21471,7 @@
 	quest.09BB7E0AA0AA0120.title: "&6【Post Game】&r EP Reaches 25 Million"
 	quest.11804ABFAED4914F.quest_desc: [
 		"&e&lWhere&r"
-		"The &eNether&r and &eHell&r. About 1 in every 500 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
+		"The &eNether&r and &eHell&r. About 1 in every 400 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
 		"&8Those demons spawn in Nether Wastes, Soul Sand Valley and Basalt Deltas, and across Hell. There is no summoning ritual, and no Commandment appears within 256 blocks of another of the same name.&r"
 		""
 		"&e&lThe enemy&r"
@@ -21522,7 +21523,7 @@
 	quest.25FD441190ACC7A9.title: "&6【Post Game】&r EP Reaches 75 Million"
 	quest.2D540CDCD2114DBB.quest_desc: [
 		"&e&lWhere&r"
-		"The &eNether&r and &eHell&r. About 1 in every 500 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
+		"The &eNether&r and &eHell&r. About 1 in every 400 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
 		"&8Those demons spawn in Nether Wastes, Soul Sand Valley and Basalt Deltas, and across Hell. There is no summoning ritual, and no Commandment appears within 256 blocks of another of the same name.&r"
 		""
 		"&e&lThe enemy&r"
@@ -21541,7 +21542,7 @@
 	quest.2D540CDCD2114DBB.title: "&6【Boss Hunt】&r Derieri of Purity"
 	quest.2DFDDE951924FB8A.quest_desc: [
 		"&e&lWhere&r"
-		"The &eNether&r and &eHell&r. About 1 in every 500 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
+		"The &eNether&r and &eHell&r. About 1 in every 400 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
 		"&8Those demons spawn in Nether Wastes, Soul Sand Valley and Basalt Deltas, and across Hell. There is no summoning ritual, and no Commandment appears within 256 blocks of another of the same name.&r"
 		""
 		"&e&lThe enemy&r"
@@ -21668,7 +21669,7 @@
 	quest.3F6F09DC13856565.title: "&6【Boss Hunt】&r The Drago Warden"
 	quest.4A24D628D724C015.quest_desc: [
 		"&e&lWhere&r"
-		"The &eNether&r and &eHell&r. About 1 in every 500 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
+		"The &eNether&r and &eHell&r. About 1 in every 400 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
 		"&8Those demons spawn in Nether Wastes, Soul Sand Valley and Basalt Deltas, and across Hell. There is no summoning ritual, and no Commandment appears within 256 blocks of another of the same name.&r"
 		""
 		"&e&lThe enemy&r"
@@ -21709,7 +21710,7 @@
 	quest.524278BA8D2AB540.title: "&6【Post Game】&r EP Reaches 10 Million"
 	quest.56B21E123D66A0C8.quest_desc: [
 		"&e&lWhere&r"
-		"The &eNether&r and &eHell&r. About 1 in every 500 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
+		"The &eNether&r and &eHell&r. About 1 in every 400 &eRed Demons&r and &eGrey Demons&r that spawn there naturally is replaced by a Commandment, picked at random from the five: Galand, Grayroad, Derieri, Drole and Fraudrin."
 		"&8Those demons spawn in Nether Wastes, Soul Sand Valley and Basalt Deltas, and across Hell. There is no summoning ritual, and no Commandment appears within 256 blocks of another of the same name.&r"
 		""
 		"&e&lThe enemy&r"

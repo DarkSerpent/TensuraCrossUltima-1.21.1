@@ -47,7 +47,7 @@
 	[modules.tcuChatEnhancements]
 		#Add chat channel tabs that filter the local chat display without changing server chat delivery.
 		channelsEnabled = true
-		#Add a TCU tab containing messages from The Voice of the World.
+		#Add an NPC tab to the chat channels, holding every NPC line (the Voice of the World, the Manas, Milim, Yuuki and every other TCU NPC). The key keeps its old name so a saved choice carries over.
 		voiceOfWorldChannelEnabled = true
 		#Prefix player chat, whispers, and stickers with the receiving client's local 12-hour time.
 		playerMessageTimestamps = true
@@ -1458,6 +1458,68 @@
 		enableMitamaFaithIcon = true
 		#Replace the I Want to Be Just Like You! icon from Tensura More Skills (tensuramoreskills:i_want_to_be_just_like_you).
 		enableIWantToBeJustLikeYouIcon = true
+		#Replace the missing Fourth Wall icon from Tensura Mysticism (mysticism:fourth_wall).
+		enableFourthWallIcon = true
+		#Replace the missing Photon Blade icon from TR Addon (traddon:photon_blade).
+		enablePhotonBladeIcon = true
+		#Replace the missing Refractive Shell icon from TR Addon (traddon:refractive_shell).
+		enableRefractiveShellIcon = true
+		#Replace the missing Burning Breath icon from Tensura Nightmares (trnightmare:burning_breath).
+		enableBurningBreathIcon = true
+		#Replace the missing Burning Embrace icon from Tensura Nightmares (trnightmare:burning_embrace).
+		enableBurningEmbraceIcon = true
+		#Replace the missing Cardinal Cage icon from Tensura Nightmares (trnightmare:cardinal_cage).
+		enableCardinalCageIcon = true
+		#Replace the missing Crimson Lightning icon from Tensura Nightmares (trnightmare:crimson_lightning).
+		enableCrimsonLightningIcon = true
+		#Replace the missing Daemon Army icon from Tensura Nightmares (trnightmare:daemon_army).
+		enableDaemonArmyIcon = true
+		#Replace the missing Dark Lightning icon from Tensura Nightmares (trnightmare:dark_lightning).
+		enableDarkLightningIcon = true
+		#Replace the missing Destruction Storm icon from Tensura Nightmares (trnightmare:destruction_storm).
+		enableDestructionStormIcon = true
+		#Replace the missing Devastation Storm icon from Tensura Nightmares (trnightmare:devastating_storm).
+		enableDevastatingStormIcon = true
+		#Replace the missing Divine Smite icon from Tensura Nightmares (trnightmare:divine_smite).
+		enableDivineSmiteIcon = true
+		#Replace the missing Drago Buster icon from Tensura Nightmares (trnightmare:drago_buster).
+		enableDragoBusterIcon = true
+		#Replace the missing Drago Nova icon from Tensura Nightmares (trnightmare:drago_nova).
+		enableDragoNovaIcon = true
+		#Replace the missing Fighting Styles icon from Tensura Nightmares (trnightmare:fighting_styles).
+		enableFightingStylesIcon = true
+		#Replace the missing Hidden Void icon from Tensura Nightmares (trnightmare:hidden_void).
+		enableHiddenVoidIcon = true
+		#Replace the missing Invisible Barrier icon from Tensura Nightmares (trnightmare:invisible_barrier).
+		enableInvisibleBarrierIcon = true
+		#Replace the missing Life-Exorcising Wind icon from Tensura Nightmares (trnightmare:life_exorcising_wind).
+		enableLifeExorcisingWindIcon = true
+		#Replace the missing Magic Shield icon from Tensura Nightmares (trnightmare:magic_shield).
+		enableMagicShieldIcon = true
+		#Replace the missing Mental Taunt icon from Tensura Nightmares (trnightmare:mental_taunt).
+		enableMentalTauntIcon = true
+		#Replace the missing Meteor Drop icon from Tensura Nightmares (trnightmare:meteor_drop).
+		enableMeteorDropIcon = true
+		#Replace the missing Night Cloak icon from Tensura Nightmares (trnightmare:night_cloak).
+		enableNightCloakIcon = true
+		#Replace the missing Ruin Tempest icon from Tensura Nightmares (trnightmare:ruin_tempest).
+		enableRuinTempestIcon = true
+		#Replace the missing Sky Dash icon from Tensura Nightmares (trnightmare:sky_dash).
+		enableSkyDashIcon = true
+		#Replace the missing Stardust Production icon from Tensura Nightmares (trnightmare:stardust_production).
+		enableStardustProductionIcon = true
+		#Replace the missing Summon Pegasus icon from Tensura Nightmares (trnightmare:summon_pegasus).
+		enableSummonPegasusIcon = true
+		#Replace the missing Tectonic Quake icon from Tensura Nightmares (trnightmare:tectonic_quake).
+		enableTectonicQuakeIcon = true
+		#Replace the missing Blizzard icon from Tensura Nightmares (trnightmare:true_dragon_blizzard).
+		enableTrueDragonBlizzardIcon = true
+		#Replace the Velzard, Lord of Frost icon from Tensura Nightmares (trnightmare:velzard_lord_of_frost).
+		enableVelzardLordOfFrostIcon = true
+		#Replace the Veldora, Lord of Tempests icon from Tensura Nightmares (trnightmare:veldora_lord_of_storms).
+		enableVeldoraLordOfTempestsIcon = true
+		#Replace the Veldora, Lord of Storms icon from FoxABlaze Ultimate (foxablazeultimate:veldora).
+		enableFoxVeldoraLordOfStormsIcon = true
 
 	[modules.individualQuestProgress]
 		#Keep FTB Quests progress individual instead of sharing it with FTB Teams members.
@@ -1630,14 +1692,14 @@
 		friendshipPackMilimAndYuuki = true
 		#Race IDs to prevent from being assigned or evolved into. Remove an ID to enable that race; Body Double/Manas races and the Demon Clan (trnightmare:lower_class_demon and its evolutions) are not included. The race menu hides these races; keep the list the same on the server and on every client.
 		disableSevenDeadlySinsRaces = ["trnightmare:scholar", "trnightmare:axolotl", "trnightmare:lesser_dragon", "trnightmare:lesser_fairy", "trnightmare:higher_fairy", "trnightmare:dark_fairy", "trnightmare:slayer_fairy", "trnightmare:lost_fairy", "trnightmare:fairy_prince", "trnightmare:sacred_tree_child", "trnightmare:true_fairy_king", "trnightmare:fairy_druid", "trnightmare:fairy_princess", "trnightmare:guardian_of_the_tree", "trnightmare:lesser_giant", "trnightmare:giant_warrior", "trnightmare:giant_dancer", "trnightmare:mutant_giant", "trnightmare:one_eyed_god", "trnightmare:god_of_earth", "trnightmare:big_cutie", "trnightmare:earthshaker_dancer", "trnightmare:giant_queen", "trnightmare:giant_elder", "trnightmare:giant_king", "trnightmare:fang_of_earth", "trnightmare:lesser_goddess", "trnightmare:medium_class_goddess", "trnightmare:higher_class_goddess", "trnightmare:wingless_goddess", "trnightmare:nameless_goddess", "trnightmare:brother_of_chaos", "trnightmare:princess_of_goddess", "trnightmare:daughter_of_light", "trnightmare:accursed_goddess", "trnightmare:lance_corporal", "trnightmare:divine_soldier", "trnightmare:archangel"]
-		#Disable these duplicate Tensura Nightmares skills: Raphael Knowledge (trnightmare:raphael_knowledge), Raphael Wisdom (trnightmare:raphael_wisdom), Beelzebuth (trnightmare:beelzebuth), Veldora Lord of Storms (trnightmare:veldora_lord_of_storms), Samael (trnightmare:samael), and Witch's Envy (trnightmare:witches_envy). Applies to learning, grants, and prerequisite-based unlocks.
+		#Disable these duplicate Tensura Nightmares skills: Raphael Knowledge (trnightmare:raphael_knowledge), Raphael Wisdom (trnightmare:raphael_wisdom), Beelzebuth (trnightmare:beelzebuth), Samael (trnightmare:samael), and Witch's Envy (trnightmare:witches_envy). Applies to learning, grants, and prerequisite-based unlocks.
 		disableDuplicateUltimateSkills = true
 		#Ten Commandment bosses appear only as a rare replacement for demons: each natural Red Demon (trnightmare:red_demon) or Grey Demon (trnightmare:grey_demon) spawn in the Nether (minecraft:the_nether) or Hell (tensura:hell) can instead become one random Commandment - Truth (Galand), Pacifism (Grayroad), Purity (Derieri), Patience (Drole) or Selflessness (Fraudrin). Tensura Nightmares' own natural Commandment spawns are switched off in every dimension. Spawners, spawn eggs, commands and summons are not affected. Set to false to leave Commandment spawning entirely to Tensura Nightmares' own rules.
 		rareTenCommandmentBossSpawns = true
-		#Chance denominator for the demon replacement: 500 means 1 in every 500 natural Red Demon or Grey Demon spawns in the Nether or Hell becomes a Ten Commandment boss. Smaller values make them more common. The demon spawns as usual if another Commandment is within the boss's spawnSpacing from config/nightmare/mob (256 blocks) or the boss does not fit at the spot.
-		# Default: 500
+		#Chance denominator for the demon replacement: 400 means 1 in every 400 natural Red Demon or Grey Demon spawns in the Nether or Hell becomes a Ten Commandment boss. Smaller values make them more common. The demon spawns as usual if another Commandment is within the boss's spawnSpacing from config/nightmare/mob (256 blocks) or the boss does not fit at the spot.
+		# Default: 400
 		# Range: 1 ~ 1000000
-		tenCommandmentBossSpawnRarity = 500
+		tenCommandmentBossSpawnRarity = 400
 		#Remove the Great Sage ego from Tensura Nightmares' Ego Management menu and existing player ego data on join, without removing the normal Great Sage skill.
 		disableGreatSageEgo = true
 		#Disable Tensura Nightmares' trnightmare:day_night_inversion skill and remove it from players when they join.
@@ -2246,7 +2308,7 @@
 			leashRange = 96
 
 	[modules.copiedUniqueSkills]
-		#Unique Skills copied, stolen or plundered by an Ultimate Skill are Temporary Skills below the permanent prestige: no Magicule or Soul Energy cost, no Mastery, no Skill Lock, limited in number by prestige, removable with Release in the skill menu, and lost when the Ultimate that copied them is lost or the player prestiges. Learning the same Unique Skill another way makes it permanent. When false, copies are permanent and unlimited as the skill mods make them.
+		#Unique Skills copied, stolen or plundered by an Ultimate Skill are Temporary Skills below the permanent prestige: no Magicule or Soul Energy cost, no Mastery, no Skill Lock, limited in number by prestige, removable with Release in the skill menu, and lost when the Ultimate that copied them is lost or the player prestiges. Learning the same Unique Skill another way makes it permanent. The Unique Skills Lucifer, Nodens and Ultimate Arroganz copy into themselves follow the same rule and count in the same cap; a Unique Skill the player holds for real is never copied into them, and their copies are released on the Status menu's Skills page or through their copy menu. When false, copies are permanent and unlimited as the skill mods make them.
 		enabled = true
 		#How many copied Unique Skills a player may hold at once, by number of prestiges: the first entry is for 0 prestiges, the second for 1, and so on. A prestige count past the end of the list uses the last entry.
 		copiesByPrestige = [0, 0, 2, 3, 4, 5, 6, 7, 8, 9]
@@ -2518,6 +2580,8 @@
 		giftLoadout = true
 		#Show TCU's Deal Making screens in place of Tensura Nightmares' Deal Maker and Pazuzu screens: Deal Creation, the Contract Book and End Deal (both skills), Skill Crystallize and Enter Mind (Pazuzu), and a contract screen for Pazuzu's Deal mode in place of its Book & Quill. Every action is checked by the server against what the player's skill may put in a contract. Read by each client; false brings back Nightmares' own screens and Pazuzu's Book & Quill.
 		dealMaking = true
+		#Show TCU's transformation archive in place of Tensura Nightmares' Imitator screen: Imitator and Mimicry (the hand-mirror look), Universal Shapeshift and Artist's Actor and Gallery Fake (the Artist look), and Tenebrosum's Soul Mimicry (the soul look), with search, filters, sorting, favorites (saved on this computer), a variant picker and the skills a pick really lends. It sends the same picks to the server as Nightmares' screen; Gallery Fake asks to confirm its Magicule cost first. Read by each client; false brings back Nightmares' own screens.
+		imitator = true
 
 	[modules.voidSerpentSummon]
 		#Minutes between Void Serpent summons, for the whole world (not per player, so friends or alts cannot chain summons). It starts when Tensura Nightmares' offering ritual begins (four Elemental Prisms laid in the End), or when a Void Dragon Core summons the Serpent; while it runs, a Prism on the ritual's bedrock or a charged Void Dragon Core is refused before anything is used, with the time left. Operator commands and spawn eggs stay free. Kept in the overworld's saved data, in game time. 0 turns it off.
@@ -2642,6 +2706,16 @@
 		kamehamehaSaiyanOnly = true
 		#Ki Flight: every stage of the Saiyan line (Lesser, Medium, High and Divine Saiyan) toggles flight on and off with the Race Ability key, as the pack's other flying races (Lesser Daemon, Lower Class Demon, Flügel) do: no cost, no cooldown, no time limit. It ends when the race stops being a Saiyan, and Tensura's resets and Magic Interference end it as they end every race-key flight; a dimension change, a death and a relog keep it (see [modules.raceFlight]). false: the key does nothing for Saiyans, and Ki flight in use ends within a second.
 		saiyanKiFlight = true
+		#Lesser Saiyan (elitetensura:lesser_saiyan). [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		lesserSaiyanStats = [2000.0, 3000.0, 5000.0, 6000.0, 5.0, 10.0, 0.5, 0.0, 0.0, 0.0, 0.0]
+		#Medium Saiyan. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		mediumSaiyanStats = [6000.0, 10000.0, 12000.0, 20000.0, 60.0, 200.0, 2.0, 0.5, 0.01, 0.0, 0.0]
+		#High Saiyan. [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		highSaiyanStats = [40000.0, 40000.0, 100000.0, 100000.0, 380.0, 2340.0, 3.75, 1.0, 0.02, 0.0, 0.0]
+		#Divine Saiyan (its +1.0 swim speed stays Elite Tensura's). [minAura, maxAura, minMagicule, maxMagicule, health, spiritualHealth, attack, attackSpeed, movement, knockbackResistance, size], each added to the player's base value (Tensura's race offsets). Applied at start-up; players who hold the race get the new values at their next login.
+		divineSaiyanStats = [1000000.0, 1000000.0, 1000000.0, 1000000.0, 980.0, 6000.0, 10.0, 3.0, 0.05, 1.0, 0.0]
+		#The racial magic of the Saiyan line, in place of Elite Tensura's own list (a copy of the Lesser Daemon's). Each spell goes into the Magic list as learning (practice it by casting) when a Saiyan race is set and at each Saiyan evolution. Spells a character already has, from the old list or anywhere else, are kept. Thunder Lance is the spell Kamehameha needs mastered. Unknown ids and spells the pack switches off (config/skill_blacklist.json) are skipped.
+		saiyanMagics = ["tensura:thunder_lance", "tensura:thunder", "tensura:wind_cutter", "tensura:strength_aspectual", "tensura:agility", "tensura:protection", "tensura:magic_wall"]
 
 	[modules.manasContracts]
 		#Manas Contracts: a player contracts one of the Manas (Auction, Spawn or Arena Manas at Center of the World, or Shadow Manas, who patrols the boundary) on the Contracts page of the Tensura Cross Ultima hub. Doing what she likes raises her Affection (0-100%, then Bond), which switches on five tiers of boons and, at 100%, offers her Unique Skill, received in person. Off: no Affection, no boons, the contract skills are taken away by the next check; every record is kept.
@@ -4216,6 +4290,14 @@
 		musicTriggersSharedScans = true
 		#Tensura Nightmares counts every entry of every biome spawn list the game draws from, for its operator command /trnightmare dev checkspawnlog. With this on it counts those entries (the report's "listed" numbers) only for 30 minutes after the command or clearspawnlog was last used; the rest of the report is always counted. false: always, as Nightmares does.
 		nightmaresSpawnLogOnDemand = true
+		#Sable runs its physics engine in every dimension twice a tick, also in a dimension where nobody is and nothing physical exists. With this on Sable's physics step is skipped in a dimension that has had no players and no force-loaded chunks for emptyLevelSeconds and holds no sub-levels (ships, assembled builds) and no other physics objects. It steps again on the tick a player or a force-loaded chunk arrives, or a sub-level appears. Center of the World and the Overworld always step. false: Sable steps every dimension.
+		skipSablePhysicsInEmptyLevels = true
+		#How long a dimension must be without players and force-loaded chunks before skipSablePhysicsInEmptyLevels skips its physics step, in seconds.
+		# Default: 30
+		# Range: 1 ~ 3600
+		emptyLevelSeconds = 30
+		#Architectury looks up the method of an event listener again by reflection for every listener at every event (each level tick, each block break ...). With this on the lookup is done once per event method and kept. The listeners run the same way. false: Architectury's own lookup every time.
+		architecturyEventHandleCache = true
 
 	[modules.autoToggleSkills]
 		#The skills listed below switch themselves on once when a player gains them fully learned: a new skill, a half-learned skill that completes, or one gained by an evolution. After that the toggle is the player's: a skill they switch off stays off through a relog, a death, a dimension change and being stored and created again, until their next character or skill reset. A skill gained in Center of the World that does not work there switches on when the player leaves; one that cannot be switched on yet (asleep, silenced) is tried again for a minute, then left off. Resistances and Nullifications are switched on by their own mod (TensuraAutoResist), not by this list.
@@ -5439,10 +5521,6 @@
 		# Default: 20
 		# Range: 0 ~ 1000
 		auctionBonusSlots = 20
-		#Percent more EP a Named Pass holder gains from killing a mob (not a player). Added before Tensura's per-kill gain limits; it applies to the holder's own share when EP is shared.
-		# Default: 5.0
-		# Range: 0.0 ~ 1000.0
-		mobKillEpPercent = 5.0
 		#How many times a Named Pass holder can use each kind of /tcu reroll (daily, weekly, prestige) within one cooldown period. The period starts at the first reroll of that kind. Everyone else: once.
 		# Default: 3
 		# Range: 1 ~ 100
@@ -5452,7 +5530,29 @@
 		# Range: 0 ~ 365
 		reminderDays = 3
 		#The Named Pass's monthly cosmetic: one line per period, FROM/TO=cosmetic, both days UTC and included (e.g. "2027-02-01/2027-02-28=tcu_adjustments:some_cosmetic"). Every player who holds the Named Pass at any time during a period gets its cosmetic for good, as a Premium cosmetic (shown only on the official server): at login, when the pass is granted, and once a minute for online holders. Each cosmetic is given to a player once. A cosmetic whose definition is not loaded yet is skipped and given later. /tcu namedpass rewards lists the periods and who got what.
-		monthlyCosmetics = ["2026-12-15/2027-01-31=tcu_adjustments:shadow_manas_wings"]
+		monthlyCosmetics = ["2026-12-15/2027-01-31=tcu_adjustments:shadow_manas_wings", "2026-12-15/2027-01-31=tcu_adjustments:boundary_storm"]
+		#The Named Pass's monthly title: one line per period, FROM/TO=title, both days UTC and included (e.g. "2027-02-01/2027-02-28=&5&l[Some Title]"). Every player who holds the Named Pass (or the Master Pass or the Owner rank) at any time during a period gets its title for good. Monthly titles are Mythic: a title written in another rarity is given as Mythic (bold dark purple). Given at login, when the pass is granted and once a minute for online holders, to every holder who earned it and does not hold it, so a title lost to the Hardcore Mode wipe comes back at the next login. Listed under Special in the title list once its period has started.
+		monthlyTitles = ["2026-12-15/2027-01-31=&5&l[Nothing to Say, Sorry]"]
+		#Banked Daily Reward claims: a Named Pass holder who missed days of the Daily Rewards calendar may claim up to this many of them later, on top of today's claim (each claim still pays the calendar's next day). Only days on which the player held the pass count; days missed while the pass had lapsed are not banked, and the bank is used only while the player holds the pass. 0: off.
+		# Default: 2
+		# Range: 0 ~ 30
+		bankedDailyClaims = 2
+		#How many emote wheels a Named Pass holder has (everyone else: 3). When the pass ends, the extra wheels are hidden with their emotes kept, and come back with the next pass.
+		# Default: 5
+		# Range: 3 ~ 5
+		emoteWheels = 5
+		#Battle Pass head start: each week of a Battle Pass (after the first) opens this many days early for a Named Pass holder. A week opened early stays open when the pass ends. 0: off.
+		# Default: 2
+		# Range: 0 ~ 6
+		battlePassHeadStartDays = 2
+		#Whether Named Pass holders warp with Waystones for free (no experience levels). Everyone else pays the costs set in [modules.waystoneCosts].
+		freeWaystoneWarps = true
+		#The Arrival Flourish: while a player holds the Named Pass (or the Master Pass or the Owner rank), a short Named Pass effect plays where they arrive, at login and when the Spawn skill brings them to the Center of the World, seen by players within 64 blocks. A holder can turn their own off with /tcu flourish off; anyone can hide other players' flourishes in the client config ([namedPass] showOthersArrivalFlourish). It plays at most once per player per arrivalFlourishCooldownSeconds.
+		arrivalFlourish = true
+		#Seconds before the same player's Arrival Flourish can play again (relogging does not repeat it).
+		# Default: 30
+		# Range: 0 ~ 3600
+		arrivalFlourishCooldownSeconds = 30
 
 	[modules.tcuWardrobe]
 		#How many Outfits each player can save in the TCU Wardrobe (Outfits tab), unless something raises it for them (WardrobeLimits). Outfits already saved are kept if this is lowered; only saving a new one is refused while a player has this many.
@@ -6536,6 +6636,189 @@
 				# Default: 6.0
 				# Range: 0.0 ~ 1.0E9
 				confusionSeconds = 6.0
+
+	[modules.innerWorldManage]
+		#Tensura Nightmares' Inner World skill gets a last mode, Manage, after Enter and the True Dragon modes. Using it (from anywhere) opens a screen where the holder chooses their own Inner World's sky (Default, Overworld with the real day/night cycle, always day, always sunset or always night, Nether or End) and ground (24 blocks). Everyone inside sees the owner's sky; the server's time never changes, and the ground stays evenly lit at night. A chosen sky replaces the Unlimited Void sky of a Boundless holder; Default keeps it. With shaders on, Nether and End change only the fog and color. A new ground replaces only the top floor layer, a few chunks a tick, and only blocks still equal to the old ground (builds, holes and blocks players placed stay); a new choice restarts the change. The changed floor drops nothing when broken; blocks players place there still drop. Off: no Manage mode, every Inner World draws its default sky and no ground changes.
+		enabled = true
+
+	[modules.namingScreen]
+		#Show TCU's Naming screen in place of Tensura's (the N key, King's Authority, Nemesis): each rite's cost, EP gain and risk, whether the target submits, both Magicule checks in plain words, and the result after Name. It sends the same Naming to the server as Tensura's screen and refuses nothing more. The server also opens it, to explain why, for a target that will not submit and for a player in Self-Naming Only or with Naming Disabled; the server still refuses those Namings as before. Read by the server (preview and those openings) and by each client (the screen); false on either side brings back Tensura's screen and chat lines.
+		enabled = true
+
+	[modules.nightmaresSkillForge]
+		#How the Inkblot Test of Tensura Nightmares' Skill Forge (Designer, Astarte, Hand of Creation and Akashic Records' Skill Evolution) picks a result. top_two: the four answers add up Will, Empathy, Insight and Ferocity, and your strongest and second-strongest trait choose the result from the line's table (data/<namespace>/inkblot_readings/*.json); a tie goes to the trait chosen in the later question, then Will, Empathy, Insight, Ferocity; a result you already own is skipped for the next pair, so every listed result can be reached. nightmares: Nightmares' own reading (a fixed match against each result's hidden trait profile, which never gives 11 of the 29 results). Sent to every client so the reveal shows the result the server grants.
+		inkblotReading = "top_two"
+		#How many times a player may read the ink again at the Inkblot Test's reveal. -1 = no limit. Nothing is paid before Manifest, so a limit only slows the player down. Sent to every client.
+		# Default: -1
+		# Range: -1 ~ 100
+		inkblotRetakes = -1
+		#true: pressing Escape or closing the Skill Forge while the Inkblot Test shows its result manifests that result (Nightmares' own rule). false: closing only closes the test and nothing is paid; the reveal also gets Close and Back buttons. Sent to every client.
+		inkblotCloseManifests = false
+		#Show bars of Will, Empathy, Insight and Ferocity on the Inkblot Test while you answer and on the reveal, and the trait pairs beside each possible result in the Skill Forge. Sent to every client.
+		inkblotTraitBars = true
+		#Keep the Skill Forge's record of used evolutions (each evolution can be used once per owner skill) through death. Nightmares keeps it in data a death clears, so a death made every evolution usable again. true: once per owner skill per life (cleared at Prestige when evolutionAttemptsResetOnPrestige is on). false: the record stays where Nightmares keeps it and a death clears it.
+		evolutionAttemptsSurviveDeath = true
+		#Clear the Skill Forge's record of used evolutions at each Prestige, so each life can use every evolution once per owner skill again.
+		evolutionAttemptsResetOnPrestige = true
+
+	[modules.activationRange]
+		#ServerCore's activation range (config/servercore/config.yml) runs a mob with no target that is far from every player at about 1/20 speed. With this on, TCU gives ServerCore's exemption tag (exclude_ear) to bosses, to creatures with an owner (Tensura subordinates and summons, tamed animals, shadows), to Gateway wave mobs and to TCU's NPCs, so they keep their full speed everywhere: idle boss bars and regeneration, armies and pets at home, and waves behave as without activation range. Checked when a creature appears and every 5 seconds; a creature that stops qualifying (a released subordinate) loses the tag again. false takes TCU's tags off within 5 seconds. Exempts only; it does nothing without ServerCore.
+		exemptions = true
+
+	#Loot Piles: loose items that have lain still for a while, several stacks close together, are gathered into one Loot Pile entity to save server work. Walking onto a pile hands its stacks over one at a time. Each stack keeps its own despawn time. Items a player drops (Q, dragging out of a window, closing a crafting grid, overflow, death) never join a pile. Operators switch it live with /tcu lootpiles on|off; that choice is saved with the world and wins over 'enabled'. Activity is written to logs/tcu_loot_piles.log.
+	[modules.lootPiles]
+		#Whether Loot Piles form, until an operator runs /tcu lootpiles on|off (saved with the world, it then wins over this value). Off: no new piles form; existing piles keep working until they are empty. /tcu lootpiles release spills every loaded pile back into loose items.
+		enabled = false
+		#Seconds a loose item must have lain on the ground before it can join a pile.
+		# Default: 15
+		# Range: 5 ~ 120
+		minAgeSeconds = 15
+		#Blocks sideways within which loose items join one pile.
+		# Default: 2.5
+		# Range: 0.5 ~ 8.0
+		range = 2.5
+		#Blocks up or down within which loose items join one pile.
+		# Default: 1.0
+		# Range: 0.0 ~ 4.0
+		verticalRange = 1.0
+		#Loose stacks that must lie within range of each other before a new pile forms. An existing pile takes any number.
+		# Default: 6
+		# Range: 2 ~ 64
+		minStacksToForm = 6
+		#The most stacks one pile holds; the next items start a pile of their own.
+		# Default: 128
+		# Range: 8 ~ 1024
+		maxStacks = 128
+		#Ticks between two stacks a player takes from a pile (2 = ten stacks a second).
+		# Default: 2
+		# Range: 1 ~ 20
+		pickupIntervalTicks = 2
+		#Only items in the pile's own chunk join it, so an item and its pile are always saved together.
+		sameChunkOnly = true
+		#Only items with no block between them and the pile join it.
+		requireLineOfSight = true
+		#Ticks between two gathering passes in each dimension.
+		# Default: 20
+		# Range: 5 ~ 1200
+		scanIntervalTicks = 20
+		#The most loose items gathered in one pass per dimension.
+		# Default: 256
+		# Range: 1 ~ 100000
+		maxAbsorbsPerScan = 256
+		#The most new piles formed in one pass per dimension.
+		# Default: 16
+		# Range: 1 ~ 10000
+		maxNewPilesPerScan = 16
+		#A pile beside a hopper, container or hopper minecart whose top stack has not been taken for this many seconds brings its next stack to the top.
+		# Default: 5
+		# Range: 1 ~ 600
+		retryCollectorSeconds = 5
+		#After a player took nothing from a whole round of a pile's stacks, seconds before that player is offered them again (sooner when their inventory changes).
+		# Default: 1
+		# Range: 1 ~ 60
+		fullInventoryRetrySeconds = 1
+		#Items that always stay loose: item IDs, item tags written as #namespace:tag, or whole mods written as @modid. The item tag tcu_adjustments:never_piled works too.
+		neverPiled = ["@tensura_skill_books"]
+		#Every this many minutes, one line per dimension in logs/tcu_loot_piles.log with the loose item count, how many are old enough to join, and how many entities gathering would leave (0 = off).
+		# Default: 0
+		# Range: 0 ~ 1440
+		sampleMinutes = 0
+		#Seconds between summary lines in logs/tcu_loot_piles.log (only written when something happened).
+		# Default: 60
+		# Range: 10 ~ 3600
+		logSummarySeconds = 60
+		#Size in kilobytes at which logs/tcu_loot_piles.log is rotated.
+		# Default: 5120
+		# Range: 64 ~ 1048576
+		logMaxFileKilobytes = 5120
+		#Log files kept, the current one included; the oldest is deleted.
+		# Default: 3
+		# Range: 1 ~ 20
+		logFilesKept = 3
+
+	[modules.waystoneCosts]
+		#Waystone warps within one dimension, or into a dimension in distanceDimensions, cost 1 experience level per this many blocks to the destination (rounded down, so a shorter warp is free). Applied through config/waystones-common.toml's warpRequirements line scaled_add_level_cost(tcu_adjustments:warp_level_cost, 1). Named Pass holders warp for free ([modules.namedPass] freeWaystoneWarps).
+		# Default: 2000
+		# Range: 1 ~ 1000000
+		blocksPerLevel = 2000
+		#The most levels a distance-priced warp costs (5: from 10,000 blocks on at 2,000 blocks per level).
+		# Default: 5
+		# Range: 0 ~ 1000
+		maxDistanceLevels = 5
+		#Warps into another dimension cost a fixed number of levels by how hard the destination dimension is to reach: one line per dimension, dimension id=levels. Dimensions not listed cost defaultDimensionCost; dimensions in distanceDimensions are priced by distance instead.
+		dimensionCosts = ["minecraft:the_nether=2", "mysticism:elemental_realm=3", "minecraft:the_end=4", "tensura:hell=4", "tensuramoreskills:paths=5"]
+		#Levels for a warp into another dimension that dimensionCosts does not list (and that is not in distanceDimensions).
+		# Default: 3
+		# Range: 0 ~ 1000
+		defaultDimensionCost = 3
+		#Destination dimensions priced by distance even when the warp comes from another dimension (the distance is then measured to the destination's coordinates).
+		distanceDimensions = ["minecraft:overworld", "tcu_adjustments:tcu_spawn"]
+
+	[modules.webExport]
+		#Write the official website's live files: status.json (server status and the players online, with their shown names, titles, pass and faction icons) and factions.json (the public Factions page: phase, seats, Balance, Edicts, World Motions, most renowned). Off: nothing is written. Only dedicated servers write them.
+		enabled = false
+		#The folder the files are written to, absolute or relative to the server folder (created when missing). Blank: nothing is written.
+		folder = ""
+		#Seconds between writes of status.json. The website reads the server as offline when this file is older than three times this.
+		# Default: 10
+		# Range: 2 ~ 300
+		statusSeconds = 10
+		#Seconds between writes of factions.json. The file stays as it was while the server is down, so the website keeps showing the last Factions page.
+		# Default: 60
+		# Range: 10 ~ 3600
+		factionSeconds = 60
+		#Seconds between writes of accounts.json, the store's private record of every account (last name, last seen, owned Battle Passes with their bought Premium and Mastered Paths, rank). The website's store reads it to check a name while the server is down and never shows it. It is also written after each store grant.
+		# Default: 60
+		# Range: 10 ~ 3600
+		accountsSeconds = 60
+
+	[modules.premiumStore]
+		#The Store (the Status menu's Store tab, right of Premium) and its currency, Infons. Purchases run only on the official TCU server; Infons are counted on any server (plain bookkeeping). Off: nothing can be bought and the tab is hidden; balances and grants are kept and grants still accrue.
+		enabled = true
+		#Infons paid at once for each Named Pass purchase: every grant of grantDays days (/tcu namedpass grant, the website's purchase path) pays this immediately, stacked purchases each pay. A grant with 'noinfons' pays nothing. The Master Pass and the Owner rank earn none (a Master Pass holder who also buys a Named Pass earns from those purchases).
+		# Default: 200
+		# Range: 0 ~ 100000
+		grantAmount = 200
+		#Infons paid for every UTC day of purchased Named Pass time, on top of grantAmount: each purchase of grantDays days adds that many daily payments, paid one a day (never more than one a day, however many purchases are stacked) while the pass covers the day. Banked: days that passed while the player was away are all paid at their next login, with one notice.
+		# Default: 10
+		# Range: 0 ~ 100000
+		dailyAmount = 10
+		#Days of one Named Pass purchase: each whole grantDays days granted with Infons pay grantAmount at once and add grantDays daily payments.
+		# Default: 30
+		# Range: 1 ~ 3650
+		grantDays = 30
+		#The price in Infons of a Store piece by its rarity: Common, Uncommon, Rare, Super Rare, Legendary, Mythic. A Store entry may carry its own price instead.
+		rarityPrices = [50, 100, 200, 300, 600, 900]
+		#Days after its period ends that a past monthly cosmetic of the Named Pass ([modules.namedPass] monthlyCosmetics) returns to the Store, at its rarity's price. -1: never. Monthly titles never return.
+		# Default: 180
+		# Range: -1 ~ 36500
+		monthlyReturnDays = 180
+		#Days a Store piece wears the New tag after it first appears in the Store on this server.
+		# Default: 30
+		# Range: 0 ~ 3650
+		newTagDays = 30
+		#Ticks a player waits between two purchases (stops double clicks).
+		# Default: 20
+		# Range: 0 ~ 1200
+		purchaseCooldownTicks = 20
+		#Ledger entries kept per player in the wallet (for /tcu store history). Every entry is also written to the server log and to <world>/data/tcu_adjustments/store_ledger/<yyyy-MM>.log, which is never trimmed.
+		# Default: 200
+		# Range: 10 ~ 10000
+		ledgerEntriesKept = 200
+		#Minutes after a purchase that the player may undo it (the Infons come back and the piece goes), as long as the piece was never worn, equipped or played. 0: no Undo.
+		# Default: 10
+		# Range: 0 ~ 1440
+		undoMinutes = 10
+
+	[modules.egoDialog]
+		#Send what an Ego says (its remarks, personality lines and notices) to the Ego dialog box beside the Great Sage's orb, with the Ego's name and its skill's icon, instead of the action bar. Players with an older TCU, or with the client option [egoDialog] enabled off, see the action bar as before. Lines Egos send to chat stay in chat. Off: every Ego line goes to the action bar.
+		enabled = true
+		#An Ego comments on a status effect only when it is newly gained: not when the effect is applied again while still active, and not when it comes back within regainWindowTicks of being lost. Covers the Ego's generic status-effect remark and Sloth's reactions to effects. How often Egos speak otherwise (mute, chance, cooldown) is unchanged. Off: Egos comment on every application, as Tensura Nightmares does.
+		newEffectsOnly = true
+		#Ticks after losing an effect during which getting it back counts as the same effect, so no Ego comments on it (20 ticks = 1 second).
+		# Default: 100
+		# Range: 0 ~ 72000
+		regainWindowTicks = 100
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.

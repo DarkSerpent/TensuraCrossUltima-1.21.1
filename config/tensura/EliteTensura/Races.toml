@@ -51,7 +51,7 @@
 	movementSpeed = 0.0
 	#Bonus Swimming Speed Multiplier.
 	swimSpeed = 0.0
-	learnableMagics = ["tensura:earth_lock", "tensura:liquidize", "tensura:fire_aspectual", "tensura:water_aspectual", "tensura:drainage", "tensura:wind_gust", "tensura:escape", "tensura:freeze"]
+	learnableMagics = ["tensura:thunder_lance", "tensura:thunder", "tensura:wind_cutter", "tensura:strength_aspectual", "tensura:agility", "tensura:protection", "tensura:magic_wall"]
 
 [mediumSaiyan]
 	#Minimal aura.
@@ -65,9 +65,9 @@
 	#Bonus Size.
 	size = 0.0
 	#Bonus Max Health.
-	maxHealth = 12.0
+	maxHealth = 60.0
 	#Bonus Max Spiritual Health.
-	maxSpiritualHealth = 5.0
+	maxSpiritualHealth = 200.0
 	#Bonus Attack Damage.
 	attack = 2.0
 	#Bonus Attack Speed.
@@ -92,9 +92,9 @@
 	#Bonus Size.
 	size = 0.0
 	#Bonus Max Health.
-	maxHealth = 25.0
+	maxHealth = 380.0
 	#Bonus Max Spiritual Health.
-	maxSpiritualHealth = 10.0
+	maxSpiritualHealth = 2340.0
 	#Bonus Attack Damage.
 	attack = 3.75
 	#Bonus Attack Speed.
