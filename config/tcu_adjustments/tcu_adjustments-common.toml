@@ -1394,6 +1394,8 @@
 		enableKronairosIcon = true
 		#Replace the Caedros, God of Conquest icon from Tensura More Skills (tensuramoreskills:caedros_god_of_conquest).
 		enableCaedrosIcon = true
+		#Replace the Symbiote icon from Tensura More Skills (tensuramoreskills:symbiote).
+		enableSymbioteIcon = true
 		#Replace the Great Mage icon from Tensura Ascensions (ascension:great_mage).
 		enableAscensionGreatMageIcon = true
 		#Replace the Eye of Mind icon from Tensura Ascensions (ascension:eye_of_mind).
@@ -2582,6 +2584,8 @@
 		dealMaking = true
 		#Show TCU's transformation archive in place of Tensura Nightmares' Imitator screen: Imitator and Mimicry (the hand-mirror look), Universal Shapeshift and Artist's Actor and Gallery Fake (the Artist look), and Tenebrosum's Soul Mimicry (the soul look), with search, filters, sorting, favorites (saved on this computer), a variant picker and the skills a pick really lends. It sends the same picks to the server as Nightmares' screen; Gallery Fake asks to confirm its Magicule cost first. Read by each client; false brings back Nightmares' own screens.
 		imitator = true
+		#Show TCU's copy manager in place of Tensura Nightmares' copied-skill menus: Lucifer, Nodens and Ultimate Arroganz (copied skills and their modes, grouped by skill, with search, a type filter, sorting, the loadout, the copied Unique Skill count against your Prestige's cap, Forget and Release, both asking to confirm), Tempter and Azazel (solicited skills), and Killing Arts Style (known and locked arts with their requirements and costs). It sends the same actions to the server as Nightmares' menus. Read by each client; false brings back Nightmares' own menus.
+		lucifer = true
 
 	[modules.voidSerpentSummon]
 		#Minutes between Void Serpent summons, for the whole world (not per player, so friends or alts cannot chain summons). It starts when Tensura Nightmares' offering ritual begins (four Elemental Prisms laid in the End), or when a Void Dragon Core summons the Serpent; while it runs, a Prism on the ritual's bedrock or a charged Void Dragon Core is refused before anything is used, with the time left. Operator commands and spawn eggs stay free. Kept in the overworld's saved data, in game time. 0 turns it off.
@@ -2620,6 +2624,8 @@
 		skillLock = true
 		#Every storage skill (Infinity Prison, Pazuzu, Gluttony, Researcher, Spatial Storage, Scholar, Babylon and the rest) opens as one page: all its slots in one scrolling grid with a search field, instead of pages of 27. Shift-clicking an item from the inventory puts it into a matching stack or the first free slot anywhere in the storage. The menu's other slots (water and lava, armor, crafting, furnace) and buttons stay beside the grid. Decided by the server (in singleplayer, by this file): each player's game is told at login and when the file is reloaded. false brings back the mods' own paged menus and screens.
 		storageSkills = true
+		#Show TCU's enchanting screen in place of the Enchanting tab of Researcher and Godly Craftsman (Tensura) and the Enchanting and Skill Engrave tabs of Amatsumara (Tensura Nightmares): one page with search, a Name, Level or Gear sort, gear filters, a Fits filter for the item in the Item slot, minus and plus keys for each level, the XP cost and what is left, and Max all, which raises every enchantment already on the item to the highest level the skill allows. Every action is the original's request, so the server decides as before. Read by each client; false brings back the mods' own screens.
+		researcherEnchanting = true
 
 	[modules.arenaDuels]
 		#Duels at the arena of Center of the World, run by Arena Manas (she stands behind the railing over the arena's west gate). A player right-clicks her, picks another player who is in Center of the World and sets a stake for each side (coins, items, Subordination); the challenged player sees both stakes and accepts or declines. An accepted duel is announced, the arena is cleared, both fighters are held for a moment, and the loser's stake goes to the winner. Nobody dies: a fighter who would die loses. When off, Arena Manas still stands there and greets visitors, but right-clicking her opens nothing, and running or waiting duels are called off with nothing paid.
@@ -5128,6 +5134,12 @@
 	[modules.mobSniper]
 		#Creatures that hold Tensura's Unique Skill Sniper (Glenda as a boss, a shadow or a subordinate, any subordinate or NPC that learned it) fight with its Walther P99. While a creature with Sniper has a target within 30 blocks and an empty hand, it draws the pistol for Sniper's weapon cost (100 Magicules), as Create Weapon does. It then fires at its target while it can see it within 30 blocks: the same bullet, damage and Aura or Magicule cost as a player's shot, a physical bullet when it can pay the Aura, else a magic one; the pistol's cooldown after each shot (3 seconds after a magic bullet unless Sniper is mastered) and never less than one use of the pistol (13 ticks) between shots; a mastery point per shot. The shot is the creature's own (kill credit). It never fires at its owner or an ally, nor while one stands in the line of fire, nor without a target. false: creatures with Sniper never draw or fire the pistol on their own, as in Tensura.
 		enabled = true
+
+	[modules.massGauntlet]
+		#The most damage More Relics' Mass Gauntlet (Heavy Hitter: a share of the wearer's max health added to every hit) may add to one hit, as a multiple of that hit's own damage before the bonus. It counts every worn gauntlet together, so two gauntlets share one limit. 1.0: the bonus is at most the hit's own damage (a hit at most doubles), so a multi-pellet gun or a very large health pool no longer turns each pellet into thousands of damage. 0 turns the limit off (More Relics' own rule: no limit).
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		maxBonusOfHit = 1.0
 
 	[modules.spaceEmbodiment]
 		#Seconds before the same caster may use Asmoday's Space Embodiment (To a Player) on the same target again, counted from the choice and separate from the mode's own cooldown. The target shows as refused in the caster's list until then; a jump canceled while its rift opens gives the time back. 0 turns it off.
