@@ -12,6 +12,8 @@
     {
       "id": "trnightmare:agni",
       "required": false
-    }
+    },
+    { "id": "tensura:engorger", "required": false },
+    { "id": "tcu_adjustments:jumpman", "required": false }
   ]
 }

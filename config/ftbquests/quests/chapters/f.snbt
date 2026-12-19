@@ -2898,5 +2898,28 @@
 			x: 11.5d
 			y: 17.5d
 		}
+		{
+			id: "4431B9594FDE5C2C"
+			tasks: [{
+				ability: "tensura:engorger"
+				id: "4BA9D2CC9A22E6FD"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 12.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["4431B9594FDE5C2C"]
+			id: "501706B6E0C0DC65"
+			tasks: [{
+				ability: "tcu_adjustments:jumpman"
+				id: "7A594C6E4F3CE546"
+				status: "LEARNT"
+				type: "tensura_ftb:ability"
+			}]
+			x: 12.5d
+			y: 17.5d
+		}
 	]
 }

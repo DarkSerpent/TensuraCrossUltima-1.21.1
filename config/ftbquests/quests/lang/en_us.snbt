@@ -205,7 +205,7 @@
 		"&8Live checklist: /foxablazeultimate debug requirements satanael&r"
 	]
 	quest.0112B2610FEAE051.quest_subtitle: "Rage given a crown."
-	quest.0112B2610FEAE051.title: "&6【Advanced】&r Ultimate Skill: Wrath King · Satanael"
+	quest.0112B2610FEAE051.title: "&6【Advanced】&r Ultimate Skill: Satanael, Lord of Wrath"
 	quest.0118A7FF17F3482B.quest_desc: [
 		"A colorful snail of the ocean floor, much less sluggish than its relatives."
 		""
@@ -465,7 +465,7 @@
 	quest.042E37FB53A715D5.quest_subtitle: "80 Soul Points."
 	quest.042E37FB53A715D5.title: "Soul Grade: Greater"
 	quest.043E80CA9C59B5FB.quest_desc: [
-		"Learn the Unique Skill &5Albis Vina&r. Mastered, it becomes Elfaria, The Hallowed Icemaiden."
+		"Learn the Unique Skill &5Albis Vina&r. Mastered, it becomes Elfaria, the Hallowed Icemaiden."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -495,7 +495,7 @@
 		"- Adds mastery to Raphael, and more to Great Sage and Sage."
 		""
 		"&e&lSkill lock&r"
-		"Fortune King · Fortuna needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
+		"Fortuna, Lord of Misfortune needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 		"&8Each crystal also adds a little mastery to Fortuna while you hold it.&r"
 	]
 	quest.04AB969794B55A42.quest_subtitle: "Crystals that feed Fortuna."
@@ -555,7 +555,7 @@
 		"Adds mastery to Wrath."
 		""
 		"&e&lSkill lock&r"
-		"Wrath King · Satanael needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
+		"Satanael, Lord of Wrath needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
 	quest.0500D8F45231086A.quest_subtitle: "Crystals that feed Satanael."
 	quest.0500D8F45231086A.title: "&6【Advanced】&r Wrath Crystal"
@@ -624,7 +624,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.057552A8551732B6.quest_subtitle: "Albis Vina, at its peak."
-	quest.057552A8551732B6.title: "&6【Advanced】&r Ultimate Skill: Elfaria, The Hallowed Icemaiden"
+	quest.057552A8551732B6.title: "&6【Advanced】&r Ultimate Skill: Elfaria, the Hallowed Icemaiden"
 	quest.057EDB04B54A28DF.quest_desc: [
 		"The &eStarlight Golem&r never leaves its spot, and while it fights its armor stops every attack. Do not waste your strength on it then."
 		""
@@ -652,7 +652,7 @@
 		"- Adds mastery to Raphael, and more to Great Sage and Sage."
 		""
 		"&e&lSkill lock&r"
-		"Raphael (or Manas · Ciel) needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
+		"Raphael (or Manas: Ciel) needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
 	quest.05966C3C01F23D2A.quest_subtitle: "Crystals that feed Raphael."
 	quest.05966C3C01F23D2A.title: "&6【Advanced】&r Wisdom Crystal"
@@ -1483,7 +1483,7 @@
 	quest.09F332C3F3CA7E81.quest_subtitle: "&9Rare"
 	quest.09F332C3F3CA7E81.title: "Catch Nephrosilu"
 	quest.0A032BF14B496525.quest_desc: [
-		"Learn the Unique Skill &5Satella&r. Mastered, it becomes Witch of Envy, Satella."
+		"Learn the Unique Skill &5Satella&r. Mastered, it becomes Satella, Witch of Envy."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -1942,7 +1942,7 @@
 	quest.0F3837446F0DD23F.title: "&6The Endless Void"
 	quest.0F409DACBEB7BBF8.quest_desc: ["Depending on the pack style you choose, supply ships may need to be placed in water, or in the air. Clear an area large enough to fit your supply ship. This may include digging under water, depending on where you place your ship. The supply ship will not place if there are objects in the way. Right clicking the supply ship on the ground will show a 3D preview of the ship. Using the placement arrows, position the ship in your clearing, then click the green checkmark to finalize the placement. If it won’t place, then the terrain is in the way, and you may need to clear the area more. Red lines will appear showing you the areas that need to be cleared."]
 	quest.0F4B54C71BF36F07.quest_desc: [
-		"Learn the Unique Skill &5Wrath&r. It is the seed of Wrath King · Satanael."
+		"Learn the Unique Skill &5Wrath&r. It is the seed of FoxABlaze's Satanael, Lord of Wrath."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -2526,7 +2526,7 @@
 		"&8Live checklist: /foxablazeultimate debug requirements fortuna&r"
 	]
 	quest.139C40496643C9CC.quest_subtitle: "Numbers and theft, made one."
-	quest.139C40496643C9CC.title: "&6【Advanced】&r Ultimate Skill: Fortune King · Fortuna"
+	quest.139C40496643C9CC.title: "&6【Advanced】&r Ultimate Skill: Fortuna, Lord of Misfortune"
 	quest.139ECB3BD11FB77B.quest_desc: [
 		"A being of the death line, grown from the Spirit Skeleton. The authority of a Grim Reaper lies in the harvesting of souls."
 		""
@@ -2545,7 +2545,7 @@
 		"&e&lWhat this grade gives&r"
 		"- 5 skill lock slots."
 		"- Room for 2 Ultimate Skills."
-		"&8Raphael, Manas · Ciel, Shub-Niggurath and Witch of Envy, Satella need this grade.&r"
+		"&8Raphael, Manas: Ciel, Shub-Niggurath and Satella, Witch of Envy need this grade.&r"
 		""
 		"[ { \"text\": \"Tutorial: Prestige Quests and Soul Grade\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2C2C9E868AC963D5\" } } ]"
 	]
@@ -5071,7 +5071,7 @@
 		"&e&lWhere it drops&r"
 		"A 1% chance on any kill where the killer or the victim is under the Rampage effect."
 		""
-		"&8Wrath King · Satanael can take a skill lock without any crystals.&r"
+		"&8FoxABlaze's Satanael, Lord of Wrath can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0500D8F45231086A\" } } ]"
 	]
 	quest.1A3F6434B2919A16.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -5124,7 +5124,7 @@
 		"&8Live checklist: /foxablazeultimate debug requirements shub_niggurath&r"
 	]
 	quest.1AECBCFE5C2CD2C7.quest_subtitle: "The fourth pillar of a True Demon Lord."
-	quest.1AECBCFE5C2CD2C7.title: "&6【Advanced】&r Ultimate Skill: Harvest King · Shub-Niggurath"
+	quest.1AECBCFE5C2CD2C7.title: "&6【Advanced】&r Ultimate Skill: Shub-Niggurath, Lord of Abundance"
 	quest.1AF9B2AEF4CA630F.quest_desc: [
 		"&e&lHow it starts&r"
 		"Place the &eAbyssal Sacrifice&r on the &eAltar of Abyss&r, low in the center of the Sunken City. The Leviathan comes six seconds later."
@@ -9413,7 +9413,7 @@
 		"A 1% chance each time you harvest a fully grown crop, &4and only while you already hold Shub-Niggurath&r."
 		""
 		"&e&lTen crystals&r"
-		"Eat &e10&r and Harvest King · Shub-Niggurath becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
+		"Eat &e10&r and FoxABlaze's Shub-Niggurath, Lord of Abundance becomes &eeligible for a skill lock&r. You still have to lock it yourself, and it still takes a lock slot."
 		"&8Without them Shub-Niggurath can never be locked.&r"
 	]
 	quest.395C303A0B300171.quest_subtitle: "Keep Shub-Niggurath through your next life."
@@ -9722,7 +9722,7 @@
 		"Adds a quarter of the mastery bar to &5Time Traveler&r while it is unmastered, so four crystals master it. It also teleports you a short way, like a Chorus Fruit."
 		""
 		"&e&lSkill lock&r"
-		"Time-Space Lord · Yog-Sothoth needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
+		"Yog-Sothoth, Lord of Time needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 		"&8The crystals do not unlock the skill itself.&r"
 	]
 	quest.3B9FAA9A2B1AE6A4.quest_subtitle: "Crystals that feed Yog-Sothoth."
@@ -10402,7 +10402,7 @@
 		"The Wither, 20%."
 		""
 		"&e&lSkill lock&r"
-		"Azathoth, God of the Void needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
+		"Azathoth, Lord of the Void needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
 	quest.40B67AE14F3BEE69.quest_subtitle: "Crystals that feed Azathoth."
 	quest.40B67AE14F3BEE69.title: "&6【Advanced】&r Void Crystal"
@@ -10431,7 +10431,7 @@
 	quest.412E9C827B7BB94E.quest_subtitle: "&aA Few More Steps &8| &f+6,000 EP"
 	quest.413526DA9AF92A22.quest_desc: [
 		"&e&lRequirements&r"
-		"- Hold Raphael or Manas · Ciel."
+		"- Hold Raphael or Manas: Ciel."
 		"- &eMaster&r Infinity Prison."
 		""
 		"&e&lHow to evolve&r"
@@ -11384,7 +11384,7 @@
 		""
 		"Eating one makes you learn and master skills faster for 10 minutes."
 		""
-		"&8Raphael, or Fortune King · Fortuna can take a skill lock without any crystals.&r"
+		"&8Raphael, or Fortuna, Lord of Misfortune can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"05966C3C01F23D2A\" } } ]"
 	]
 	quest.4876462A04B3094B.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -12285,7 +12285,7 @@
 	quest.4E1D017A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D017A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Lust"
 	quest.4E1D027A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Pride&r. It is the seed of Lucifer, Lord of Pride, and it need not be mastered first."
+		"Learn the Unique Skill &5Pride&r. It is the seed of Lucifer, Lord of Arrogance, and it need not be mastered first."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12301,7 +12301,7 @@
 	quest.4E1D047A5E3C19B0.quest_desc: [
 		"Learn the Unique Skill &5Wrath&r. Mastered, it becomes Satanael, Lord of Wrath."
 		""
-		"&8Two Ultimate Skills grow from Wrath: this section's Satanael, Lord of Wrath, and Wrath King · Satanael in the first row. Whichever you awaken consumes it.&r"
+		"&8Two Ultimate Skills grow from Wrath, and both are named Satanael, Lord of Wrath: this section's, from Tensura Nightmares, and FoxABlaze's in the first row. Whichever you awaken consumes it.&r"
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12315,7 +12315,7 @@
 	quest.4E1D057A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D057A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Envy"
 	quest.4E1D067A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Cadence&r. Mastered, it becomes Gabriel, Lord of Patience."
+		"Learn the Unique Skill &5Cadence&r. Mastered, it becomes Gabriel, Lord of Endurance."
 		""
 		"&8The Voice of the World does not offer this one. It comes from Unique Skill Study Books and from the Dwargon stall.&r"
 	]
@@ -12329,7 +12329,7 @@
 	quest.4E1D077A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D077A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Sloth"
 	quest.4E1D087A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Designer&r. Mastered, it becomes Astarte, Lord of Heaven."
+		"Learn the Unique Skill &5Designer&r. Mastered, it becomes Astarte, Lord of High Heaven."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12366,7 +12366,7 @@
 	quest.4E1D0C7A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D0C7A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Saint"
 	quest.4E1D0D7A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Murderer&r. Mastered, it becomes Sandalphon, Lord of Judgement."
+		"Learn the Unique Skill &5Murderer&r. Mastered, it becomes Sandalphon, Lord of Judgment."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12380,21 +12380,21 @@
 	quest.4E1D0E7A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D0E7A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Glorious"
 	quest.4E1D0F7A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Villain&r. Mastered, it becomes Tantalous, King of Evil."
+		"Learn the Unique Skill &5Villain&r. Mastered, it becomes Tantalus, Lord of Evil."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
 	quest.4E1D0F7A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D0F7A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Villain"
 	quest.4E1D107A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Cook&r. Mastered, it becomes Susanoo, Lord of Tyranny."
+		"Learn the Unique Skill &5Cook&r. Mastered, it becomes Susanoo, Lord of Atrocity."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
 	quest.4E1D107A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D107A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Cook"
 	quest.4E1D117A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Shadow Striker&r. Mastered, it becomes Tsukiyomi, Lord of Moonshadow, or Tsukuyomi, Lord of Moon Shadow (higher on this page)."
+		"Learn the Unique Skill &5Shadow Striker&r. Mastered, it becomes Tsukiyomi, Lord of Moonshade, or Tsukuyomi, Lord of Moonshade (higher on this page)."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12408,7 +12408,7 @@
 	quest.4E1D127A5E3C19B0.quest_subtitle: "Studied or traded for."
 	quest.4E1D127A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Godly Craftsman"
 	quest.4E1D137A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Chosen One&r. Mastered, it becomes True Hero, King of Champions."
+		"Learn the Unique Skill &5Chosen One&r. Mastered, it becomes True Hero, Lord of Champions."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12436,7 +12436,7 @@
 	quest.4E1D177A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D177A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Investigator"
 	quest.4E1D187A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Freezing Flame&r. Mastered, it becomes Belial, Lord of The Dead."
+		"Learn the Unique Skill &5Freezing Flame&r. Mastered, it becomes Belial, Lord of the Underworld."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12462,7 +12462,7 @@
 	quest.4E1D1A7A5E3C19B0.quest_subtitle: "Grown from Seeker."
 	quest.4E1D1A7A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Tempter"
 	quest.4E1D1B7A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Imitator&r. Mastered, it becomes Artist, Authentic Writer."
+		"Learn the Unique Skill &5Imitator&r. Mastered, it becomes Artist, Lord of Authenticity."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12476,21 +12476,21 @@
 	quest.4E1D1C7A5E3C19B0.quest_subtitle: "Studied or traded for."
 	quest.4E1D1C7A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Deal Maker"
 	quest.4E1D1D7A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Gourmet&r. Mastered together with Guardian, it becomes Beelzebub, Lord of Gourmet."
+		"Learn the Unique Skill &5Gourmet&r. Mastered together with Guardian, it becomes Beelzebub, Lord of Gastronomy."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
 	quest.4E1D1D7A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D1D7A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Gourmet"
 	quest.4E1D1E7A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Guardian&r. Mastered together with Gourmet, it becomes Beelzebub, Lord of Gourmet."
+		"Learn the Unique Skill &5Guardian&r. Mastered together with Gourmet, it becomes Beelzebub, Lord of Gastronomy."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
 	quest.4E1D1E7A5E3C19B0.quest_subtitle: "Chosen, studied or traded for."
 	quest.4E1D1E7A5E3C19B0.title: "&6【Advanced】&r Unique Skill: Guardian"
 	quest.4E1D1F7A5E3C19B0.quest_desc: [
-		"Learn the Unique Skill &5Lemegeton&r. It is the seed of Solomon, King of the Ars Goetia."
+		"Learn the Unique Skill &5Lemegeton&r. It is the seed of Solomon, Lord of the Ars Goetia."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -12529,10 +12529,10 @@
 		"It analyses the skills it sees and reproduces them. Its modes include Mass Analysis, Total Analysis, Perfect Reproduction and Countermeasure."
 	]
 	quest.4E1D217A5E3C19B0.quest_subtitle: "Whatever it sees, it can do."
-	quest.4E1D217A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Lucifer, Lord of Pride"
+	quest.4E1D217A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Lucifer, Lord of Arrogance"
 	quest.4E1D227A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
-		"- &eHold&r Lucifer, Lord of Pride. &4It is consumed.&r"
+		"- &eHold&r Lucifer, Lord of Arrogance. &4It is consumed.&r"
 		"- A maximum EP of &e40,000,000&r."
 		"- Master &e150&r skills."
 		"- Lucifer must hold &e8&r analyzed Ultimate Skills."
@@ -12547,7 +12547,7 @@
 		"A God-Class skill born from the collapse of Pride. Its modes include Heavenly Abyss, Soul Gluttony, Absolute Barrier and Catastrophic Eclipse."
 	]
 	quest.4E1D227A5E3C19B0.quest_subtitle: "What Pride becomes when it breaks."
-	quest.4E1D227A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Nodens, God of Abyss"
+	quest.4E1D227A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Nodens, God of the Abyss"
 	quest.4E1D237A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Greed. &4It is consumed.&r"
@@ -12582,7 +12582,7 @@
 		"&e&lWhat it does&r"
 		"It turns rage into a reactor and pushes Wrath's Rampage past its limits."
 		""
-		"&8A different skill from Wrath King · Satanael in the first row. Both grow from Wrath.&r"
+		"&8A different skill from FoxABlaze's Satanael, Lord of Wrath in the first row. Both grow from Wrath.&r"
 	]
 	quest.4E1D247A5E3C19B0.quest_subtitle: "Rage, burning like a reactor."
 	quest.4E1D247A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Satanael, Lord of Wrath"
@@ -12604,7 +12604,7 @@
 	quest.4E1D257A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Leviathan, Lord of Envy"
 	quest.4E1D267A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
-		"- &eMaster&r Gabriel, Lord of Patience and Leviathan, Lord of Envy. &4Both are consumed.&r"
+		"- &eMaster&r Gabriel, Lord of Endurance and Leviathan, Lord of Envy. &4Both are consumed.&r"
 		"- Kill &e15,000&r mobs."
 		"- Be under &eInsanity IV&r or stronger."
 		"- A maximum Magicule above &e3,000,000&r. &4That much is taken from your maximum for good.&r"
@@ -12618,7 +12618,7 @@
 		"Gabriel and Leviathan fused: envy frozen into eternity. Its modes include Heat Death, Eternal World, Complete Fixation and Whiteout Absorb."
 	]
 	quest.4E1D267A5E3C19B0.quest_subtitle: "Envy, waiting under the ice."
-	quest.4E1D267A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Cthulhu, King of Divine Ice"
+	quest.4E1D267A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Cthulhu, Lord of Divine Ice"
 	quest.4E1D277A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Cadence. &4It is consumed.&r"
@@ -12635,7 +12635,7 @@
 		"Fixation and stillness. Its modes include Time Control, Time Freeze, White Lock and Eternal World."
 	]
 	quest.4E1D277A5E3C19B0.quest_subtitle: "What moves, stops."
-	quest.4E1D277A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Gabriel, Lord of Patience"
+	quest.4E1D277A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Gabriel, Lord of Endurance"
 	quest.4E1D287A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Sloth. &4It is consumed.&r"
@@ -12656,7 +12656,7 @@
 	quest.4E1D287A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Belphegor, Lord of Sloth"
 	quest.4E1D297A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
-		"- &eMaster&r Astarte, Lord of Heaven and Belphegor, Lord of Sloth. &4Both are consumed.&r"
+		"- &eMaster&r Astarte, Lord of High Heaven and Belphegor, Lord of Sloth. &4Both are consumed.&r"
 		"- Open Astarte's &eRecycle&r 10 times and its &eSkill Evolution&r 10 times."
 		"- Store &e100,000&r Magicule in Belphegor with True Sleep."
 		"- A maximum EP of &e15,000,000&r."
@@ -12671,7 +12671,7 @@
 		"Astarte and Belphegor made one. Its modes include Fallen World, Fallen Edge, Fallen Thanatos and Fallen Sleep."
 	]
 	quest.4E1D297A5E3C19B0.quest_subtitle: "Heaven and sloth, fallen together."
-	quest.4E1D297A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Astaroth, King of Fallen"
+	quest.4E1D297A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Astaroth, Lord of the Fallen"
 	quest.4E1D2A7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Designer. &4It is consumed.&r"
@@ -12688,7 +12688,7 @@
 		"Heaven's administration over skills. Its modes include Skill Evolution, Recycle, Magicule Furnace and Divine Darkness."
 	]
 	quest.4E1D2A7A5E3C19B0.quest_subtitle: "Skills, redesigned from above."
-	quest.4E1D2A7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Astarte, Lord of Heaven"
+	quest.4E1D2A7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Astarte, Lord of High Heaven"
 	quest.4E1D2B7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Infinity Prison. &4It is consumed.&r"
@@ -12725,10 +12725,10 @@
 		"&e&lWhat it does&r"
 		"It harvests every skill you have owned: stored skills can be recreated, new ones crafted, and analyzed ones gifted to allies."
 		""
-		"&8A different skill from Harvest King · Shub-Niggurath in the first row.&r"
+		"&8A different skill from FoxABlaze's Shub-Niggurath, Lord of Abundance in the first row.&r"
 	]
 	quest.4E1D2C7A5E3C19B0.quest_subtitle: "It reaps everything you ever learned."
-	quest.4E1D2C7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Shub-Niggurath, King of Harvest"
+	quest.4E1D2C7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Shub-Niggurath, Lord of Abundance"
 	quest.4E1D2D7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Dominator. &4It is consumed.&r"
@@ -12798,7 +12798,7 @@
 		"Absolute authority over Holy magic and spiritron particles."
 	]
 	quest.4E1D307A5E3C19B0.quest_subtitle: "Holy light, absolute."
-	quest.4E1D307A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Surya, King of Brilliance"
+	quest.4E1D307A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Surya, Lord of Brilliance"
 	quest.4E1D317A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Asmodeus, Lord of Lust. It is kept."
@@ -12815,7 +12815,7 @@
 	quest.4E1D317A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Lust Manas"
 	quest.4E1D327A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
-		"- &eHold&r Lucifer, Lord of Pride. It is kept."
+		"- &eHold&r Lucifer, Lord of Arrogance. It is kept."
 		"- An &eEgo&r of Pride at its &efourth stage&r, grown in Pride (it follows Pride into Lucifer) or in Lucifer itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4It takes 3,400,000 from your base maximum Magicule, for good.&r"
 		""
@@ -12871,7 +12871,7 @@
 	quest.4E1D357A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Envy Manas"
 	quest.4E1D367A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
-		"- &eHold&r Gabriel, Lord of Patience. It is kept."
+		"- &eHold&r Gabriel, Lord of Endurance. It is kept."
 		"- An &eEgo&r of Cadence at its &efourth stage&r, grown in Cadence (it follows Cadence into Gabriel) or in Gabriel itself."
 		"- &eName&r that Ego: /trnightmare ego name <ego> <name>. &4It takes 3,000,000 from your base maximum Magicule, for good.&r"
 		""
@@ -12969,7 +12969,7 @@
 		"The executioner's skill: silent, and without appeal. Its modes are Remove, Dispel, Eraser, Necrosis and Judgment."
 	]
 	quest.4E1D3C7A5E3C19B0.quest_subtitle: "Judgment without appeal."
-	quest.4E1D3C7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Sandalphon, Lord of Judgement"
+	quest.4E1D3C7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Sandalphon, Lord of Judgment"
 	quest.4E1D3D7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Glorious. &4It is consumed.&r"
@@ -13008,7 +13008,7 @@
 		"Its modes are Evil Charisma, Soul Crushing Haki and Soul Destruction."
 	]
 	quest.4E1D3E7A5E3C19B0.quest_subtitle: "No remorse, no love, no shame."
-	quest.4E1D3E7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Tantalous, King of Evil"
+	quest.4E1D3E7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Tantalus, Lord of Evil"
 	quest.4E1D3F7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Cook. &4It is consumed.&r"
@@ -13025,7 +13025,7 @@
 		"Cook's Chaotic Fate, evolved. Its modes are True Chaotic Fate, Multidimensional Barrier and Minus Break."
 	]
 	quest.4E1D3F7A5E3C19B0.quest_subtitle: "Fate, cooked to order."
-	quest.4E1D3F7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Susanoo, Lord of Tyranny"
+	quest.4E1D3F7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Susanoo, Lord of Atrocity"
 	quest.4E1D407A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Shadow Striker. &4It is consumed.&r"
@@ -13042,7 +13042,7 @@
 		"The assassin's skill. Its modes include Instant Kill, Assassinate, Thousand Shadow Deaths and Parallel Existence."
 	]
 	quest.4E1D407A5E3C19B0.quest_subtitle: "From the dark side of the moon."
-	quest.4E1D407A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Tsukiyomi, Lord of Moonshadow"
+	quest.4E1D407A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Tsukiyomi, Lord of Moonshade"
 	quest.4E1D417A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Godly Craftsman. &4It is consumed.&r"
@@ -13083,7 +13083,7 @@
 		"No hero who fought beside you is ever lost. Its modes are Banner of the Supreme King, Lucky Field, Hero's Haki, Hero's Charisma and Einherjar."
 	]
 	quest.4E1D427A5E3C19B0.quest_subtitle: "They march on beneath your banner."
-	quest.4E1D427A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: True Hero, King of Champions"
+	quest.4E1D427A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: True Hero, Lord of Champions"
 	quest.4E1D447A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Coffin of Darkness. &4It is consumed.&r"
@@ -13135,10 +13135,10 @@
 		"Supreme discernment, the sky gate, and the authority of the mystic code."
 	]
 	quest.4E1D467A5E3C19B0.quest_subtitle: "The king takes his throne."
-	quest.4E1D467A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Gilgamesh, King of Uruk"
+	quest.4E1D467A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Gilgamesh, Lord of Uruk"
 	quest.4E1D477A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
-		"- &eMaster&r Gilgamesh, King of Uruk, with Gilgamesh, Lord of Treasure mastered too. &4Both are consumed.&r"
+		"- &eMaster&r Gilgamesh, Lord of Uruk, with Gilgamesh, Lord of Treasure mastered too. &4Both are consumed.&r"
 		"- A maximum Magicule above &e2,000,000&r. &4That much is taken from your maximum for good.&r"
 		"- A free Ultimate Skill slot."
 		""
@@ -13186,7 +13186,7 @@
 		"It controls the odds of anything happening. Its modes are Parallel Existence and Multidimensional Barrier."
 	]
 	quest.4E1D497A5E3C19B0.quest_subtitle: "Nothing happens without its say."
-	quest.4E1D497A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Nyarlathotep, King of Chaos"
+	quest.4E1D497A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Nyarlathotep, Lord of Chaos"
 	quest.4E1D4A7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Freezing Flame. &4It is consumed.&r"
@@ -13205,7 +13205,7 @@
 		"The white flame of the underworld. Its modes are Nihilistic World, White Flare, Nihility Supply and Nihilistic End."
 	]
 	quest.4E1D4A7A5E3C19B0.quest_subtitle: "A flame that leaves nothing."
-	quest.4E1D4A7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Belial, Lord of The Dead"
+	quest.4E1D4A7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Belial, Lord of the Underworld"
 	quest.4E1D4B7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Seeker and Tempter. &4Both are consumed.&r"
@@ -13240,7 +13240,7 @@
 		"It acts any target, Ultimate Skills, Battlewills and Magic included. Its modes are Actor, Stage Crew and Gallery Fake."
 	]
 	quest.4E1D4C7A5E3C19B0.quest_subtitle: "Any role, played perfectly."
-	quest.4E1D4C7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Artist, Authentic Writer"
+	quest.4E1D4C7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Artist, Lord of Authenticity"
 	quest.4E1D4D7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Deal Maker. &4It is consumed.&r"
@@ -13273,7 +13273,7 @@
 		"&8Not Beelzebuth of the first row: that one grows from Gluttony.&r"
 	]
 	quest.4E1D4E7A5E3C19B0.quest_subtitle: "Devour all in your path."
-	quest.4E1D4E7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Beelzebub, Lord of Gourmet"
+	quest.4E1D4E7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Beelzebub, Lord of Gastronomy"
 	quest.4E1D4F7A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eHold&r Lemegeton. &4It is consumed.&r"
@@ -13292,7 +13292,7 @@
 		"The king who holds the key commands every demon that answered a seal. Its modes are Goetic Seal and Key of Demons."
 	]
 	quest.4E1D4F7A5E3C19B0.quest_subtitle: "He who holds the key."
-	quest.4E1D4F7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Solomon, King of the Ars Goetia"
+	quest.4E1D4F7A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Solomon, Lord of the Ars Goetia"
 	quest.4E1D507A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- Travel &e20,000&r blocks in the Overworld."
@@ -13347,7 +13347,7 @@
 		"Its modes are Carcosa and Yellow Sign, Mind-Control."
 	]
 	quest.4E1D527A5E3C19B0.quest_subtitle: "Have you seen the Yellow Sign?"
-	quest.4E1D527A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: King in Yellow, Faith of Carcosa"
+	quest.4E1D527A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: King in Yellow, Lord of Carcosa"
 	quest.4E1D537A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Holy Demonic Inversion, having changed &eLegion&r and &eAlignment&r with it more than 50 times each. &4It is consumed.&r"
@@ -13365,7 +13365,7 @@
 		"A forbidden tome of duality and dominion over death, the final form of Holy Demonic Inversion."
 	]
 	quest.4E1D537A5E3C19B0.quest_subtitle: "Its pages remember every soul."
-	quest.4E1D537A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Necronomicon, Book of Magic"
+	quest.4E1D537A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Necronomicon"
 	quest.4E1D547A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- Kill &e15,000&r humanoids."
@@ -13385,7 +13385,7 @@
 		"The Book of Magic, for those who would master all of it. Its modes are Knowledge Browsing and Concept Sharing."
 	]
 	quest.4E1D547A5E3C19B0.quest_subtitle: "All of magic, in one book."
-	quest.4E1D547A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Grimoire, Book of Magic"
+	quest.4E1D547A5E3C19B0.title: "&6【Advanced】&r Ultimate Skill: Grimoire"
 	quest.4E1D557A5E3C19B0.quest_desc: [
 		"&e&lRequirements&r"
 		"- Find &eAncient Grimoires&r. Wizard tower chests sometimes hold one."
@@ -14693,7 +14693,7 @@
 		"{@pagebreak}"
 		"&e&lUltimate Skills in this pack&r"
 		"- &4You need a Soul Grade.&r Without a prestige you cannot hold an Ultimate Skill. Low Grade holds 1, Medium 2, High 3, Greater 4, Grand 5, Supreme any number."
-		"- &5Raphael&r, &5Ciel&r, &5Shub-Niggurath&r, &5Witch of Envy, Satella&r, &5Mammon, Lord of Greed&r, &5Dragon God&r, &5Astral Light&r and &5Akashic Records&r also need Medium Grade."
+		"- &5Raphael&r, &5Ciel&r, &5Shub-Niggurath&r, &5Satella, Witch of Envy&r, &5Mammon, Lord of Greed&r, &5Dragon God&r, &5Astral Light&r and &5Akashic Records&r also need Medium Grade."
 		"- Almost every Ultimate Skill is gained at the &eAwakening Altar&r. Most are listed there with a checklist as soon as you hold the skill they grow from, and you choose which to awaken. Each awakening starts a &e120-minute&r cooldown before the next. Study Books, quest rewards, race skills and naming an Ego teach theirs directly."
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 		"- Several players may hold the same Ultimate Skill here."
@@ -15151,7 +15151,7 @@
 		""
 		"Eating one adds a quarter of the mastery bar to Time Traveler and teleports you a short way, like a Chorus Fruit."
 		""
-		"&8Time-Space Lord · Yog-Sothoth can take a skill lock without any crystals.&r"
+		"&8Yog-Sothoth, Lord of Time can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3B9FAA9A2B1AE6A4\" } } ]"
 	]
 	quest.59F847D65743536C.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -15385,7 +15385,7 @@
 		"&e&lWhere it drops&r"
 		"The Wither, 20%."
 		""
-		"&8Azathoth, God of the Void can take a skill lock without any crystals.&r"
+		"&8Azathoth, Lord of the Void can take a skill lock without any crystals.&r"
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"40B67AE14F3BEE69\" } } ]"
 	]
 	quest.5BC16D805F2BC6FA.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -15467,9 +15467,9 @@
 	quest.5C0DEDA4FFFF60D2.quest_subtitle: "Versed in the profound arts of the talisman"
 	quest.5C0FD9054948A02E.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.5C161BD92C0DA9E6.quest_desc: [
-		"Learn the Unique Skill &5Shadow Striker&r. Mastered, it can be awakened into Tsukuyomi, Lord of Moon Shadow at the Awakening Altar."
+		"Learn the Unique Skill &5Shadow Striker&r. Mastered, it can be awakened into Tsukuyomi, Lord of Moonshade at the Awakening Altar."
 		""
-		"&8Shadow Striker has a second road further down this page: Tensura Nightmares' Tsukiyomi, Lord of Moonshadow, a different skill. Both consume Shadow Striker.&r"
+		"&8Shadow Striker has a second road further down this page: Tensura Nightmares' Tsukiyomi, Lord of Moonshade, a different skill. Both consume Shadow Striker.&r"
 	]
 	quest.5C161BD92C0DA9E6.quest_subtitle: "The seed of Tsukuyomi."
 	quest.5C161BD92C0DA9E6.title: "&6【Advanced】&r Unique Skill: Shadow Striker"
@@ -16313,7 +16313,7 @@
 		"&8Live checklist: /foxablazeultimate debug requirements ciel&r"
 	]
 	quest.60C0471AB7032E82.quest_subtitle: "Raphael, awakened."
-	quest.60C0471AB7032E82.title: "&6【Advanced】&r Ultimate Skill: Manas · Ciel"
+	quest.60C0471AB7032E82.title: "&6【Advanced】&r Ultimate Skill: Manas: Ciel"
 	quest.60CAD3547CAF1AE2.quest_desc: [
 		"&e&lWhere it drops&r"
 		"Hinata Sakaguchi, 80%."
@@ -16364,7 +16364,7 @@
 	quest.611D3F3AB58223FA.quest_subtitle: "Chosen, studied or traded for."
 	quest.611D3F3AB58223FA.title: "&6【Advanced】&r Unique Skill: Infinity Prison"
 	quest.612A9812A7FB9DC8.quest_desc: [
-		"Hold all four Ultimate Skills: &5Raphael&r, &5Beelzebuth&r, &5Velgrynd&r and &5Veldora, Lord of Storms&r. Azathoth asks for each of them &emastered&r, and Manas · Ciel counts as Raphael."
+		"Hold all four Ultimate Skills: &5Raphael&r, &5Beelzebuth&r, &5Velgrynd&r and &5Veldora, Lord of Storms&r. Azathoth asks for each of them &emastered&r, and Manas: Ciel counts as Raphael."
 		""
 		"&4Four Ultimate Skills need Soul Grade Greater. Azathoth is the fifth, so it needs Grand.&r"
 	]
@@ -16466,10 +16466,10 @@
 		"&e&lWhat it does&r"
 		"Perception, speed and shadows. Its modes are Eye of the Moon, Insta-kill, Lightspeed Acceleration and Parallel Existence. Learning it also teaches Multilayer Barrier, Spatial Manipulation and Spiritual Attack Nullification."
 		""
-		"&8Not Tensura Nightmares' Tsukiyomi, Lord of Moonshadow: a different skill from the same Unique.&r"
+		"&8Not Tensura Nightmares' Tsukiyomi, Lord of Moonshade: a different skill from the same Unique.&r"
 	]
 	quest.62050441B6D46231.quest_subtitle: "A thousand shadows under one moon."
-	quest.62050441B6D46231.title: "&6【Advanced】&r Ultimate Skill: Tsukuyomi, Lord of Moon Shadow"
+	quest.62050441B6D46231.title: "&6【Advanced】&r Ultimate Skill: Tsukuyomi, Lord of Moonshade"
 	quest.621473885DA7E37A.quest_subtitle: "&aA Few More Steps &8| &f+6,000 EP"
 	quest.623369318B98697D.quest_desc: [
 		"&eDefeat the Void Serpent&r: it drops one every time it dies. See the Post Game."
@@ -17135,7 +17135,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.669B57F2D05B7884.quest_subtitle: "Satella, at its peak."
-	quest.669B57F2D05B7884.title: "&6【Advanced】&r Ultimate Skill: Witch of Envy, Satella"
+	quest.669B57F2D05B7884.title: "&6【Advanced】&r Ultimate Skill: Satella, Witch of Envy"
 	quest.66C1B50BA984539A.quest_desc: [
 		"Pitch Elves are hybrid spirits descended from the elements of wind and darkness. Innate creatures of magic, they lean toward the dark, and their growth is unstable yet runs high."
 		""
@@ -17371,7 +17371,7 @@
 		"&8Live checklist: /foxablazeultimate debug requirements azathoth&r"
 	]
 	quest.69516959ACE8B646.quest_subtitle: "The end of every road."
-	quest.69516959ACE8B646.title: "&6【Advanced】&r Ultimate Skill: Azathoth, God of the Void"
+	quest.69516959ACE8B646.title: "&6【Advanced】&r Ultimate Skill: Azathoth, Lord of the Void"
 	quest.696BDC29ACCBBE29.quest_desc: ["Just make sure you have unlocked the research \"Raising the Dead\"..."]
 	quest.696BDC29ACCBBE29.quest_subtitle: "Give the Undertaker a Totem"
 	quest.6985BDDEBC97AD23.quest_desc: [
@@ -18868,7 +18868,7 @@
 		"&e&lWhere it drops&r"
 		"A 1% chance when you harvest a fully grown crop, and only while you hold Shub-Niggurath."
 		""
-		"Eat &e10&r and Harvest King · Shub-Niggurath becomes eligible for a skill lock."
+		"Eat &e10&r and FoxABlaze's Shub-Niggurath, Lord of Abundance becomes eligible for a skill lock."
 		"[ { \"text\": \"More in the Skill chapter\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"395C303A0B300171\" } } ]"
 	]
 	quest.6CAEB3F499FD5877.quest_subtitle: "A crystal for keeping an Ultimate Skill."
@@ -19769,7 +19769,7 @@
 	quest.77AC5A45ED5AE5AF.quest_subtitle: "&aA Few More Steps &8| &f+6,000 EP"
 	quest.77DAE84C2DA918B8.quest_desc: [
 		"&e&lRequirements&r"
-		"- Hold Raphael or Manas · Ciel."
+		"- Hold Raphael or Manas: Ciel."
 		"- &eMaster&r Infinity Prison, Absolute Severance, Usurper and Time Traveler. &4All four are consumed.&r"
 		"- A maximum Magicule of &e5,000,000&r or more. &4That much is taken from your maximum for good.&r"
 		"- A free Ultimate Skill slot. &8Beside Raphael that means Soul Grade Medium at least.&r"
@@ -19785,7 +19785,7 @@
 		"&8Live checklist: /foxablazeultimate debug requirements yog_sothoth&r"
 	]
 	quest.77DAE84C2DA918B8.quest_subtitle: "Master of when and where."
-	quest.77DAE84C2DA918B8.title: "&6【Advanced】&r Ultimate Skill: Time-Space Lord · Yog-Sothoth"
+	quest.77DAE84C2DA918B8.title: "&6【Advanced】&r Ultimate Skill: Yog-Sothoth, Lord of Time"
 	quest.77E51FE4F14F8905.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.77E8AB152FCD0AA9.quest_subtitle: "&7Simple Fare &8| &f+2,000 EP"
 	quest.7826031A16D82432.quest_subtitle: "A &6Display Board&r is basically an advanced sign that updates faster if provided with higher &6RPM&r. It's like the bulletin boards you see in train stations"
@@ -23562,7 +23562,7 @@
 		"&8Ascension's Uniques come from the Voice of the World's choice at the start of each life and from random Unique Skill rewards, such as the Random Unique Skill Study Book.&r"
 	]
 	quest.5AF1B45E9776D6CA.title: "&6【Advanced】&r Ultimate Skill: Timeless Mage"
-	quest.5AF1B45E9776D6CA.quest_subtitle: "Eternal Grimoire of the Frozen Hour."
+	quest.5AF1B45E9776D6CA.quest_subtitle: "Lord of the Frozen Hour."
 	quest.5AF1B45E9776D6CA.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Great Mage. &4It is consumed.&r"
@@ -23577,7 +23577,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.39B3400213C8B68D.title: "&6【Advanced】&r Ultimate Skill: Truth Seeker"
-	quest.39B3400213C8B68D.quest_subtitle: "Eye Beyond the Veil of Fate."
+	quest.39B3400213C8B68D.quest_subtitle: "Lord of Fate's Veil."
 	quest.39B3400213C8B68D.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Eye of Mind. &4It is consumed.&r"
@@ -23590,7 +23590,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.61C9315E52943A07.title: "&6【Advanced】&r Ultimate Skill: Cursed King"
-	quest.61C9315E52943A07.quest_subtitle: "Requiem of the Heian Era."
+	quest.61C9315E52943A07.quest_subtitle: "Lord of the Heian Era."
 	quest.61C9315E52943A07.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r King of Curses. &4It is consumed.&r"
@@ -23603,7 +23603,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.1CA843FBFE8EEE9B.title: "&6【Advanced】&r Ultimate Skill: Evil Majin"
-	quest.1CA843FBFE8EEE9B.quest_subtitle: "Sweet Calamity of the Candied Abyss."
+	quest.1CA843FBFE8EEE9B.quest_subtitle: "Lord of the Candied Abyss."
 	quest.1CA843FBFE8EEE9B.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Bubble Majin. &4It is consumed.&r"
@@ -23618,7 +23618,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.2EE484AE78C22744.title: "&6【Advanced】&r Ultimate Skill: Sealing One"
-	quest.2EE484AE78C22744.quest_subtitle: "Warden of the Silent Vault."
+	quest.2EE484AE78C22744.quest_subtitle: "Lord of the Silent Vault."
 	quest.2EE484AE78C22744.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Sealer. &4It is consumed.&r"
@@ -23633,7 +23633,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.5DD03FBE77B42FB5.title: "&6【Advanced】&r Ultimate Skill: Slayer of Dragons"
-	quest.5DD03FBE77B42FB5.quest_subtitle: "Scourge of the Wyrm Throne."
+	quest.5DD03FBE77B42FB5.quest_subtitle: "Lord of the Wyrm Throne."
 	quest.5DD03FBE77B42FB5.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Dragon Slayer. &4It is consumed.&r"
@@ -23647,7 +23647,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.74E7521D88A513D9.title: "&6【Advanced】&r Ultimate Skill: Unbound Jester"
-	quest.74E7521D88A513D9.quest_subtitle: "Curtain Call of the Endless Carnival."
+	quest.74E7521D88A513D9.quest_subtitle: "Lord of the Endless Carnival."
 	quest.74E7521D88A513D9.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Imprisoned Jester. &4It is consumed.&r"
@@ -23661,7 +23661,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.0805105BBB819027.title: "&6【Advanced】&r Ultimate Skill: Blood Sovereign"
-	quest.0805105BBB819027.quest_subtitle: "Crimson Crown of the Eternal Night."
+	quest.0805105BBB819027.quest_subtitle: "Lord of the Eternal Night."
 	quest.0805105BBB819027.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Deus Sanguis. &4It is consumed.&r"
@@ -23674,7 +23674,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.4D06652E284BF20A.title: "&6【Advanced】&r Ultimate Skill: Fortune Gamer"
-	quest.4D06652E284BF20A.quest_subtitle: "Jackpot of the Thousand Fates."
+	quest.4D06652E284BF20A.quest_subtitle: "Lord of a Thousand Fates."
 	quest.4D06652E284BF20A.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Trash Gamer. &4It is consumed.&r"
@@ -23687,7 +23687,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.1D3B4C9B85F3D8E6.title: "&6【Advanced】&r Ultimate Skill: Shadow Monarch"
-	quest.1D3B4C9B85F3D8E6.quest_subtitle: "Sovereign of the Eternal Legion."
+	quest.1D3B4C9B85F3D8E6.quest_subtitle: "Lord of the Eternal Legion."
 	quest.1D3B4C9B85F3D8E6.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Shadow Necromancer: reach System &elevel 100&r. &4It is consumed.&r"
@@ -23700,7 +23700,7 @@
 		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
 	]
 	quest.65258906FCC467E5.title: "&6【Advanced】&r Ultimate Skill: Apocalypse Bird"
-	quest.65258906FCC467E5.quest_subtitle: "Requiem of the Black Forest."
+	quest.65258906FCC467E5.quest_subtitle: "Lord of the Black Forest."
 	quest.65258906FCC467E5.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Big Bird, Punishing Bird and Judgement Bird. &4All three are consumed.&r"
@@ -23735,7 +23735,7 @@
 		"&e&lThe Awakening screen&r"
 		"{image:tensuracrossultima:textures/ftb/awakening_altar_gui.png width:200 height:112 align:center}"
 		""
-		"&8Witch of Envy, Satella is ready here: everything it needs is ticked, and Begin Awakening is lit.&r"
+		"&8Satella, Witch of Envy is ready here: everything it needs is ticked, and Begin Awakening is lit.&r"
 		"{@pagebreak}"
 		"&e&lAwakening&r"
 		"Right-click the altar in the finished build &ewith an empty hand&r. Its screen lists every Ultimate you can awaken: its Unique, then the Ultimate and its name. One you cannot awaken yet is dimmed, with the reason in &cred&r."
@@ -24829,7 +24829,7 @@
 	quest.11FFA3FA191D7782.quest_subtitle: "Creation, written in light."
 	quest.11FFA3FA191D7782.title: "&6【Advanced】&r Ultimate Skill: Astral Light, Lord of Creation"
 	quest.3A66E25DE290FDB8.quest_desc: [
-		"Learn the Unique Skill &5Infinity&r. Mastered, it becomes Aldan, The Morning Star."
+		"Learn the Unique Skill &5Infinity&r. Mastered, it becomes Aldan, Lord of the Morning Star."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -24853,9 +24853,9 @@
 		"Learning it teaches you every Aspectual Magic, every crafting recipe and every smithing schematic."
 	]
 	quest.6CD72CAFF71877C9.quest_subtitle: "A magic of all creation."
-	quest.6CD72CAFF71877C9.title: "&6【Advanced】&r Ultimate Skill: Aldan, The Morning Star"
+	quest.6CD72CAFF71877C9.title: "&6【Advanced】&r Ultimate Skill: Aldan, Lord of the Morning Star"
 	quest.27AE662F08A61383.quest_desc: [
-		"Learn the Unique Skill &5Commander&r. Mastered, it becomes Amaterasu, Lord of Shimmering Flames."
+		"Learn the Unique Skill &5Commander&r. Mastered, it becomes Amaterasu, Lord of Shimmering Flame."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -24878,9 +24878,9 @@
 		"The sun goddess's authority: light, heat and flame woven into every step, until you move at the speed of light."
 	]
 	quest.5F076D3FFCF0BE58.quest_subtitle: "Light, heat and flame in every step."
-	quest.5F076D3FFCF0BE58.title: "&6【Advanced】&r Ultimate Skill: Amaterasu, Lord of Shimmering Flames"
+	quest.5F076D3FFCF0BE58.title: "&6【Advanced】&r Ultimate Skill: Amaterasu, Lord of Shimmering Flame"
 	quest.6A142BA26F84E45D.quest_desc: [
-		"Learn the Unique Skill &5Sunshine&r. Mastered, it becomes Galatine, Sword of the Sun."
+		"Learn the Unique Skill &5Sunshine&r. Mastered, it becomes Galatine, Lord of the Sun."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -24904,9 +24904,9 @@
 		"A sword of the sun whose strength follows the sun across the sky: greatest at noon, weakest at night."
 	]
 	quest.75BBA0BC7E06704D.quest_subtitle: "A blade that follows the sun."
-	quest.75BBA0BC7E06704D.title: "&6【Advanced】&r Ultimate Skill: Galatine, Sword of the Sun"
+	quest.75BBA0BC7E06704D.title: "&6【Advanced】&r Ultimate Skill: Galatine, Lord of the Sun"
 	quest.7B79117866060C92.quest_desc: [
-		"Learn the Unique Skill &5Breaker&r. Mastered, it becomes Abaddon, King of Destruction."
+		"Learn the Unique Skill &5Breaker&r. Mastered, it becomes Abaddon, Lord of Destruction."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -24930,7 +24930,7 @@
 		"An Ultimate of destruction and space. Learning it also grants Multidimensional Barrier and Spacetime Manipulation."
 	]
 	quest.4DD007619868FED6.quest_subtitle: "Destruction given a throne."
-	quest.4DD007619868FED6.title: "&6【Advanced】&r Ultimate Skill: Abaddon, King of Destruction"
+	quest.4DD007619868FED6.title: "&6【Advanced】&r Ultimate Skill: Abaddon, Lord of Destruction"
 	quest.7B0BA454169E822D.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Astral Light. &4It is consumed.&r"
@@ -24950,11 +24950,11 @@
 	quest.7B0BA454169E822D.quest_subtitle: "Every skill, on record."
 	quest.7B0BA454169E822D.title: "&6【Advanced】&r Ultimate Skill: Akashic Records, God of Origin"
 	quest.06994304855452A7.quest_desc: [
-		"Learn the Unique Skill &5Greed&r. It is the seed of Greed King · Mammon."
+		"Learn the Unique Skill &5Greed&r. It is the seed of FoxABlaze's Mammon, Lord of Greed."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
-	quest.06994304855452A7.quest_subtitle: "The seed of Greed King · Mammon."
+	quest.06994304855452A7.quest_subtitle: "The seed of FoxABlaze's Mammon, Lord of Greed."
 	quest.06994304855452A7.title: "&6【Advanced】&r Unique Skill: Greed"
 	quest.755445890C3867E1.quest_desc: [
 		"&e&lRequirements&r"
@@ -24973,9 +24973,9 @@
 		"It steals skills and lives, and takes control of hearts."
 	]
 	quest.755445890C3867E1.quest_subtitle: "Greed, crowned."
-	quest.755445890C3867E1.title: "&6【Advanced】&r Ultimate Skill: Greed King · Mammon"
+	quest.755445890C3867E1.title: "&6【Advanced】&r Ultimate Skill: Mammon, Lord of Greed"
 	quest.1A698AC018A64F31.quest_desc: [
-		"Learn the Unique Skill &5Merciless&r. Mastered together with the Common Skill Poison, it is the seed of Samael, Lord of Death Poison."
+		"Learn the Unique Skill &5Merciless&r. Mastered together with the Common Skill Poison, it is the seed of Samael, Lord of Deathly Poison."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -25000,7 +25000,7 @@
 		"It reads a creature's weaknesses and brews a poison for it. Its modes are Weakness Identification and Death World."
 	]
 	quest.73668E1E57F4B54A.quest_subtitle: "A poison brewed for each foe."
-	quest.73668E1E57F4B54A.title: "&6【Advanced】&r Ultimate Skill: Samael, Lord of Death Poison"
+	quest.73668E1E57F4B54A.title: "&6【Advanced】&r Ultimate Skill: Samael, Lord of Deathly Poison"
 	quest.0002261E17027DED.quest_desc: [
 		"&e&lWhere it drops&r"
 		"A 2% chance when you kill an Aqua Frog, Army Wasp, Giant Ant, Hell Moth, Hound Dog, Landfish, Leech Lizard, Phantaspore, Tempest Serpent or Undine; 1% from a Bee, Bogged, Cave Spider, Pufferfish or Witch."
@@ -25009,7 +25009,7 @@
 		"Adds a tenth of Samael's mastery, until it is mastered. It also poisons you for a moment."
 		""
 		"&e&lSkill lock&r"
-		"Samael, Lord of Death Poison needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
+		"Samael, Lord of Deathly Poison needs no crystals for a &eskill lock&r: you can lock it as soon as you hold it. It takes one lock slot."
 	]
 	quest.0002261E17027DED.quest_subtitle: "Crystals that feed Samael."
 	quest.0002261E17027DED.title: "&6【Advanced】&r Poison Crystal"
@@ -25027,21 +25027,21 @@
 	quest.60DAEC26CD71A8DD.quest_subtitle: "One of Feldway's five authorities."
 	quest.60DAEC26CD71A8DD.title: "&6【Advanced】&r Ultimate Skill: Caedros, God of Conquest"
 	quest.5AA039C25564B2B3.quest_desc: [
-		"Learn the Unique Skill &5Endorse&r. Mastered, it becomes Raguel, Lord of Charity."
+		"Learn the Unique Skill &5Endorse&r. Mastered, it becomes Raguel, Lord of Relief."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
 	quest.5AA039C25564B2B3.quest_subtitle: "Chosen, studied or traded for."
 	quest.5AA039C25564B2B3.title: "&6【Advanced】&r Unique Skill: Endorse"
 	quest.0E7AC440AA6AB4BF.quest_desc: [
-		"Learn the Unique Skill &5Analyst&r. Together with Manufacturer, it becomes Yaoyorozu, Shrine Maiden of Guidance."
+		"Learn the Unique Skill &5Analyst&r. Together with Manufacturer, it becomes Yaoyorozu, Lord of Guidance."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
 	quest.0E7AC440AA6AB4BF.quest_subtitle: "Chosen, studied or traded for."
 	quest.0E7AC440AA6AB4BF.title: "&6【Advanced】&r Unique Skill: Analyst"
 	quest.710EF23D89022B73.quest_desc: [
-		"Learn the Unique Skill &5Manufacturer&r. Together with Analyst, it becomes Yaoyorozu, Shrine Maiden of Guidance."
+		"Learn the Unique Skill &5Manufacturer&r. Together with Analyst, it becomes Yaoyorozu, Lord of Guidance."
 		""
 		"&8Unique Skills come from the Voice of the World's choice at the start of each life, from Unique Skill Study Books, and from the Dwargon stall.&r"
 	]
@@ -25064,7 +25064,7 @@
 		"Mastered, it can grow into Cthugha or Agni."
 	]
 	quest.5081844CD32D06D4.quest_subtitle: "Charity given a crown."
-	quest.5081844CD32D06D4.title: "&6【Advanced】&r Ultimate Skill: Raguel, Lord of Charity"
+	quest.5081844CD32D06D4.title: "&6【Advanced】&r Ultimate Skill: Raguel, Lord of Relief"
 	quest.49C1C76A266CAAA6.quest_desc: [
 		"&e&lRequirements&r"
 		"- &eMaster&r Raguel. &4It is consumed.&r"
@@ -25081,7 +25081,7 @@
 		"Raguel's abilities with a stronger Encore, plus Scorch Excitation. Learning it also grants Multidimensional Barrier and Spacetime Manipulation."
 	]
 	quest.49C1C76A266CAAA6.quest_subtitle: "The divine flame of charity."
-	quest.49C1C76A266CAAA6.title: "&6【Advanced】&r Ultimate Skill: Cthugha, King of Divine Flame"
+	quest.49C1C76A266CAAA6.title: "&6【Advanced】&r Ultimate Skill: Cthugha, Lord of the Fire God"
 	quest.163C4BB67C6C4637.quest_desc: [
 		"&e&lRequirements&r"
 		"- Hold Raguel. &4It is consumed.&r"
@@ -25100,7 +25100,7 @@
 		"An Ultimate of blazing flame. None of its abilities cost Magicules or have a cooldown."
 	]
 	quest.163C4BB67C6C4637.quest_subtitle: "Flame without end."
-	quest.163C4BB67C6C4637.title: "&6【Advanced】&r Ultimate Skill: Agni, Lord of Blaze"
+	quest.163C4BB67C6C4637.title: "&6【Advanced】&r Ultimate Skill: Agni, Lord of Blazes"
 	quest.59539408D5930622.quest_desc: [
 		"&e&lRequirements&r"
 		"- Hold Analyst and Manufacturer. &4Both are consumed.&r"
@@ -25118,5 +25118,35 @@
 		"Learning it teaches you every Aspectual Magic at no Magicule cost, every crafting recipe and every smithing schematic."
 	]
 	quest.59539408D5930622.quest_subtitle: "Guidance for every craft."
-	quest.59539408D5930622.title: "&6【Advanced】&r Ultimate Skill: Yaoyorozu, Shrine Maiden of Guidance"
+	quest.59539408D5930622.title: "&6【Advanced】&r Ultimate Skill: Yaoyorozu, Lord of Guidance"
+	quest.4431B9594FDE5C2C.quest_desc: [
+		"Learn the Unique Skill &5Engorger&r. Mastered, it can be awakened into Jumpman, Lord of the Seven Stars at the Awakening Altar."
+		""
+		"Use its &eGround Pound&r on every boss you meet, even before you master it: each new kind of boss that falls after one counts toward Jumpman."
+		""
+		"&8Uniques come from the Voice of the World's choice at the start of each life and from Unique Skill Study Books.&r"
+	]
+	quest.4431B9594FDE5C2C.quest_subtitle: "The seed of Jumpman."
+	quest.4431B9594FDE5C2C.title: "&6【Advanced】&r Unique Skill: Engorger"
+	quest.501706B6E0C0DC65.quest_desc: [
+		"&e&lRequirements&r"
+		"- &eMaster&r Engorger. &4It is consumed.&r"
+		"- Be a &eTrue Demon Lord&r or a &eTrue Hero&r."
+		"- &eSeven Stars&r: see &e7&r different kinds of boss defeated after your &eGround Pound&r landed on them. The altar shows your count."
+		""
+		"That makes it &eavailable to awaken&r."
+		""
+		"&e&lAt the altar&r"
+		"- A maximum Magicule above &e500,000&r. &4That much is taken from your maximum for good.&r"
+		"- &eAwakening cooldown&r: wait &e120 minutes&r after any awakening at the altar."
+		"- A free Ultimate Skill slot."
+		""
+		"Then awaken it at the &eAwakening Altar&r with an &eUltimate Catalyst&r."
+		"[ { \"text\": \"The Awakening Altar\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7102B65E55A412C0\" } } ]"
+		"{@pagebreak}"
+		"&e&lWhat it does&r"
+		"The jumper's Ultimate. Drop on heads, bounce off them and bank up to &e7 Stars&r. Its modes are Ground Pound, Power-Up (a Star buys Ember Bloom, Sky Feather or Iron Mallet for 60 seconds) and Star Rush (7 Stars for 10 seconds in which no hit lands on you). It keeps Engorger's growth with no time limit, and 7 unspent Stars save you from a killing blow once every 10 minutes."
+	]
+	quest.501706B6E0C0DC65.quest_subtitle: "The ground is only for landing."
+	quest.501706B6E0C0DC65.title: "&6【Advanced】&r Ultimate Skill: Jumpman, Lord of the Seven Stars"
 }

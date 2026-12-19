@@ -724,29 +724,29 @@
 		enableSentientIcon = true
 		#Replace the Command Golem icon from Tensura Nightmares (trnightmare:command_golem).
 		enableCommandGolemIcon = true
-		#Replace the Abaddon, King of Destruction icon from Tensura Nightmares (trnightmare:abaddon).
+		#Replace the Abaddon, Lord of Destruction icon from Tensura Nightmares (trnightmare:abaddon).
 		enableAbaddonIcon = true
-		#Replace the Agni, Lord of Blaze icon from Tensura Nightmares (trnightmare:agni).
+		#Replace the Agni, Lord of Blazes icon from Tensura Nightmares (trnightmare:agni).
 		enableAgniIcon = true
 		#Replace the Akashic Records, God of Origin icon from Tensura Nightmares (trnightmare:akashic_records).
 		enableAkashicRecordsIcon = true
-		#Replace the Astaroth, King of Fallen icon from Tensura Nightmares (trnightmare:astaroth).
+		#Replace the Astaroth, Lord of the Fallen icon from Tensura Nightmares (trnightmare:astaroth).
 		enableAstarothIcon = true
-		#Replace the Astarte, Lord of Heaven icon from Tensura Nightmares (trnightmare:astarte).
+		#Replace the Astarte, Lord of High Heaven icon from Tensura Nightmares (trnightmare:astarte).
 		enableAstarteIcon = true
 		#Replace the Azazel, Lord of Temptation icon from Tensura Nightmares (trnightmare:azazel).
 		enableAzazelIcon = true
-		#Replace the Beelzebub, Lord of Gourmet icon from Tensura Nightmares (trnightmare:beelzebub).
+		#Replace the Beelzebub, Lord of Gastronomy icon from Tensura Nightmares (trnightmare:beelzebub).
 		enableBeelzebubIcon = true
-		#Replace the Belial, Lord of The Dead icon from Tensura Nightmares (trnightmare:belial).
+		#Replace the Belial, Lord of the Underworld icon from Tensura Nightmares (trnightmare:belial).
 		enableBelialIcon = true
-		#Replace the Cthugha, King of Divine Flame icon from Tensura Nightmares (trnightmare:cthugha).
+		#Replace the Cthugha, Lord of the Fire God icon from Tensura Nightmares (trnightmare:cthugha).
 		enableCthughaIcon = true
-		#Replace the Cthulhu, King of Divine Ice icon from Tensura Nightmares (trnightmare:cthulhu).
+		#Replace the Cthulhu, Lord of Divine Ice icon from Tensura Nightmares (trnightmare:cthulhu).
 		enableCthulhuIcon = true
 		#Replace the Faust, Lord of Investigation icon from Tensura Nightmares (trnightmare:faust).
 		enableFaustIcon = true
-		#Replace the Gabriel, Lord of Patience icon from Tensura Nightmares (trnightmare:gabriel).
+		#Replace the Gabriel, Lord of Endurance icon from Tensura Nightmares (trnightmare:gabriel).
 		enableGabrielIcon = true
 		#Replace the Hastur, Lord of Starwind icon from Tensura Nightmares (trnightmare:hastur).
 		enableHasturIcon = true
@@ -754,45 +754,45 @@
 		enableHiveKingIcon = true
 		#Replace the Joyful Manas icon from Tensura Nightmares (trnightmare:joyful_manas).
 		enableJoyfulManasIcon = true
-		#Replace the King in Yellow, Faith of Carcosa icon from Tensura Nightmares (trnightmare:king_in_yellow).
+		#Replace the King in Yellow, Lord of Carcosa icon from Tensura Nightmares (trnightmare:king_in_yellow).
 		enableKingInYellowIcon = true
 		#Replace the Lilith, Lord of Heresy icon from Tensura Nightmares (trnightmare:lilith).
 		enableLilithIcon = true
 		#Replace the Mood Maker, Lord of Psychology icon from Tensura Nightmares (trnightmare:mood_maker).
 		enableMoodMakerIcon = true
-		#Replace the Necronomicon, Book of Magic icon from Tensura Nightmares (trnightmare:necronomicon).
+		#Replace the Necronomicon icon from Tensura Nightmares (trnightmare:necronomicon).
 		enableNecronomiconIcon = true
-		#Replace the Nyarlathotep, King of Chaos icon from Tensura Nightmares (trnightmare:nyarlathotep).
+		#Replace the Nyarlathotep, Lord of Chaos icon from Tensura Nightmares (trnightmare:nyarlathotep).
 		enableNyarlathotepIcon = true
 		#Replace the Pride Manas icon from Tensura Nightmares (trnightmare:pride_manas).
 		enablePrideManasIcon = true
-		#Replace the Raguel, Lord of Charity icon from Tensura Nightmares (trnightmare:raguel).
+		#Replace the Raguel, Lord of Relief icon from Tensura Nightmares (trnightmare:raguel).
 		enableRaguelIcon = true
-		#Replace the Samael, Lord of Deadly Poison icon from Tensura Nightmares (trnightmare:samael).
+		#Replace the Samael, Lord of Deathly Poison icon from Tensura Nightmares (trnightmare:samael).
 		enableSamaelIcon = true
-		#Replace the Sandalphon, Lord of Judgement icon from Tensura Nightmares (trnightmare:sandalphon_judgment).
+		#Replace the Sandalphon, Lord of Judgment icon from Tensura Nightmares (trnightmare:sandalphon_judgment).
 		enableSandalphonJudgmentIcon = true
 		#Replace the Sandalphon, Lord of Punishment icon from Tensura Nightmares (trnightmare:sandalphon_punishment).
 		enableSandalphonPunishmentIcon = true
-		#Replace the Shub-Niggurath, King of Harvest icon from Tensura Nightmares (trnightmare:shub_niggurath).
+		#Replace the Shub-Niggurath, Lord of Abundance icon from Tensura Nightmares (trnightmare:shub_niggurath).
 		enableShubNiggurathIcon = true
-		#Replace the Solomon, King of the Ars Goetia icon from Tensura Nightmares (trnightmare:solomon).
+		#Replace the Solomon, Lord of the Ars Goetia icon from Tensura Nightmares (trnightmare:solomon).
 		enableSolomonIcon = true
-		#Replace the Tantalous, King of Evil icon from Tensura Nightmares (trnightmare:tantalus).
+		#Replace the Tantalus, Lord of Evil icon from Tensura Nightmares (trnightmare:tantalus).
 		enableTantalusIcon = true
 		#Replace the Tenebrosum, God of Souls icon from Tensura Nightmares (trnightmare:tenebrosum).
 		enableTenebrosumIcon = true
-		#Replace the True Hero, King of Champions icon from Tensura Nightmares (trnightmare:true_hero).
+		#Replace the True Hero, Lord of Champions icon from Tensura Nightmares (trnightmare:true_hero).
 		enableTrueHeroIcon = true
 		#Replace the Velgaia, Lord of Earth-Star icon from Tensura Nightmares (trnightmare:velgaia_lord_of_earth).
 		enableVelgaiaLordOfEarthIcon = true
 		#Replace the Velgrynd, Lord of Scorch icon from Tensura Nightmares (trnightmare:velgrynd_lord_of_scorch).
 		enableVelgryndLordOfScorchIcon = true
-		#Replace the Yaoyorozu, Shrine Maiden of Guidance icon from Tensura Nightmares (trnightmare:yaoyorozu).
+		#Replace the Yaoyorozu, Lord of Guidance icon from Tensura Nightmares (trnightmare:yaoyorozu).
 		enableYaoyorozuIcon = true
-		#Replace the Yog-Sotohort, God of Space-Time icon from Tensura Nightmares (trnightmare:yog-sotohort).
+		#Replace the Yog-Sotohort, God of Time icon from Tensura Nightmares (trnightmare:yog-sotohort).
 		enableYogSotohortIcon = true
-		#Replace the Yog-Sothoth, Lord of Space-Time icon from Tensura Nightmares (trnightmare:yog_sothoth).
+		#Replace the Yog-Sothoth, Lord of Time icon from Tensura Nightmares (trnightmare:yog_sothoth).
 		enableYogSothothIcon = true
 		#Replace the Spirit Dragon Haki icon from Tensura Nightmares (trnightmare:axolotl_haki).
 		enableAxolotlHakiIcon = true
@@ -856,7 +856,7 @@
 		enableEndorseIcon = true
 		#Replace the Forest Guardian icon from Tensura Nightmares (trnightmare:forest_guardian).
 		enableForestGuardianIcon = true
-		#Replace the Lord of Magewolves icon from Tensura Nightmares (trnightmare:lord_of_magewolves).
+		#Replace the Alpha icon from Tensura Nightmares (trnightmare:lord_of_magewolves, its Lord of Magewolves).
 		enableLordOfMagewolvesIcon = true
 		#Replace the Manufacturer icon from Tensura Nightmares (trnightmare:manufacturer).
 		enableManufacturerIcon = true
@@ -1366,7 +1366,7 @@
 		enableDayNightInversionIcon = true
 		#Replace the Satella icon from Tensura More Skills (tensuramoreskills:satella).
 		enableSatellaIcon = true
-		#Replace the Witch of Envy, Satella icon from Tensura More Skills (tensuramoreskills:witch_of_envy_satella).
+		#Replace the Satella, Witch of Envy icon from Tensura More Skills (tensuramoreskills:witch_of_envy_satella).
 		enableWitchOfEnvySatellaIcon = true
 		#Replace the Authority of Greed icon from Tensura More Skills (tensuramoreskills:authority_of_greed).
 		enableAuthorityOfGreedIcon = true
@@ -1424,27 +1424,27 @@
 		enableAscensionTheSystemIcon = true
 		#Replace the Shadow Necromancer icon from Tensura Ascensions (ascension:shadow_necromancer).
 		enableAscensionShadowNecromancerIcon = true
-		#Replace the Eternal Grimoire of the Frozen Hour, Timeless Mage icon from Tensura Ascensions (ascension:timeless_mage).
+		#Replace the Timeless Mage, Lord of the Frozen Hour icon from Tensura Ascensions (ascension:timeless_mage).
 		enableAscensionTimelessMageIcon = true
-		#Replace the Eye Beyond the Veil of Fate, Truth Seeker icon from Tensura Ascensions (ascension:all_seeing_truth).
+		#Replace the Truth Seeker, Lord of Fate's Veil icon from Tensura Ascensions (ascension:all_seeing_truth).
 		enableAscensionAllSeeingTruthIcon = true
-		#Replace the Requiem of the Heian Era, Cursed King icon from Tensura Ascensions (ascension:ruler_of_death).
+		#Replace the Cursed King, Lord of the Heian Era icon from Tensura Ascensions (ascension:ruler_of_death).
 		enableAscensionRulerOfDeathIcon = true
-		#Replace the Sweet Calamity of the Candied Abyss, Evil Majin icon from Tensura Ascensions (ascension:evil_majin).
+		#Replace the Evil Majin, Lord of the Candied Abyss icon from Tensura Ascensions (ascension:evil_majin).
 		enableAscensionEvilMajinIcon = true
-		#Replace the Warden of the Silent Vault, Sealing One icon from Tensura Ascensions (ascension:one_who_seals).
+		#Replace the Sealing One, Lord of the Silent Vault icon from Tensura Ascensions (ascension:one_who_seals).
 		enableAscensionOneWhoSealsIcon = true
-		#Replace the Scourge of the Wyrm Throne, Slayer of Dragons icon from Tensura Ascensions (ascension:slayer_of_dragons).
+		#Replace the Slayer of Dragons, Lord of the Wyrm Throne icon from Tensura Ascensions (ascension:slayer_of_dragons).
 		enableAscensionSlayerOfDragonsIcon = true
-		#Replace the Curtain Call of the Endless Carnival, Unbound Jester icon from Tensura Ascensions (ascension:unbound_jester).
+		#Replace the Unbound Jester, Lord of the Endless Carnival icon from Tensura Ascensions (ascension:unbound_jester).
 		enableAscensionUnboundJesterIcon = true
-		#Replace the Crimson Crown of the Eternal Night, Blood Sovereign icon from Tensura Ascensions (ascension:blood_sovereign).
+		#Replace the Blood Sovereign, Lord of the Eternal Night icon from Tensura Ascensions (ascension:blood_sovereign).
 		enableAscensionBloodSovereignIcon = true
-		#Replace the Jackpot of the Thousand Fates, Fortune Gamer icon from Tensura Ascensions (ascension:god_of_fortune).
+		#Replace the Fortune Gamer, Lord of a Thousand Fates icon from Tensura Ascensions (ascension:god_of_fortune).
 		enableAscensionGodOfFortuneIcon = true
-		#Replace the Requiem of the Black Forest, Apocalypse Bird icon from Tensura Ascensions (ascension:apocalypse_bird).
+		#Replace the Apocalypse Bird, Lord of the Black Forest icon from Tensura Ascensions (ascension:apocalypse_bird).
 		enableAscensionApocalypseBirdIcon = true
-		#Replace the Sovereign of the Eternal Legion, Shadow Monarch icon from Tensura Ascensions (ascension:shadow_monarch).
+		#Replace the Shadow Monarch, Lord of the Eternal Legion icon from Tensura Ascensions (ascension:shadow_monarch).
 		enableAscensionShadowMonarchIcon = true
 		#Replace the Kaioken icon from Elite Tensura (elitetensura:kaioken).
 		enableEliteTensuraKaiokenIcon = true
@@ -1522,6 +1522,14 @@
 		enableVeldoraLordOfTempestsIcon = true
 		#Replace the Veldora, Lord of Storms icon from FoxABlaze Ultimate (foxablazeultimate:veldora).
 		enableFoxVeldoraLordOfStormsIcon = true
+		#Replace the Acnologia, Lord of Ancient Times icon from Tensura Nightmares (trnightmare:acnologia_lord_of_ancient_times).
+		enableAcnologiaIcon = true
+		#Replace the Astraea, Lord of Gifts icon from Tensura Nightmares (trnightmare:astraea).
+		enableAstraeaIcon = true
+		#Replace the Reason-Destroying Sword, Venuzdonoa icon from Great Sage (greatsage:venuzdonoa).
+		enableVenuzdonoaIcon = true
+		#Replace the Fungus Infection icon from Tensura More Skills (tensuramoreskills:fungus_infection).
+		enableFungusInfectionIcon = true
 
 	[modules.individualQuestProgress]
 		#Keep FTB Quests progress individual instead of sharing it with FTB Teams members.
@@ -1678,9 +1686,9 @@
 		disableDemonDragonHybrid = true
 		#Remove character aliases from Isekai Evolved Ultimate God skill names.
 		simplifyUltimateGodNames = true
-		#Add Isekai Evolved's enabled Unique Skills to TCU's Great Sage rollThreePickOne pool.
+		#Count Isekai Evolved's Unique Skills below as a first Unique (a player who already has one is not offered the first Unique choice). Since pack 1.2.3 the choice offers every Unique Skill that skill_reward_blacklist.toml and skill_blacklist.json leave in, these included, whatever this is set to.
 		addUniqueSkillsToGreatSage = true
-		#Isekai Evolved Unique Skills to include in Great Sage's three-choice pool.
+		#The Isekai Evolved Unique Skills that count as a first Unique.
 		greatSageUniqueSkills = ["trevolved:quagmire", "trevolved:dragon_king", "trevolved:manipulator", "trevolved:originator", "trevolved:demonic_soul", "trevolved:trickster", "trevolved:fencer", "trevolved:undead", "trevolved:golden_shell", "trevolved:water_saint"]
 		#Rename Isekai Evolved's Flight Magic to Parabolic Flight.
 		renameFlightSkill = true
@@ -2316,7 +2324,7 @@
 			leashRange = 96
 
 	[modules.copiedUniqueSkills]
-		#Unique Skills copied, stolen or plundered by an Ultimate Skill are Temporary Skills below the permanent prestige: no Magicule or Soul Energy cost, no Mastery, no Skill Lock, limited in number by prestige, removable with Release in the skill menu, and lost when the Ultimate that copied them is lost or the player prestiges. Learning the same Unique Skill another way makes it permanent. The Unique Skills Lucifer, Nodens and Ultimate Arroganz copy into themselves follow the same rule and count in the same cap; a Unique Skill the player holds for real is never copied into them, and their copies are released on the Status menu's Skills page or through their copy menu. When false, copies are permanent and unlimited as the skill mods make them.
+		#Unique Skills copied, stolen or plundered by an Ultimate Skill are Temporary Skills below the permanent prestige: no Magicule or Soul Energy cost, no Mastery, no Skill Lock, limited in number by prestige, removable with Release in the skill menu, and lost when the Ultimate that copied them is lost or the player prestiges. Learning the same Unique Skill another way makes it permanent. Unique Skills Technique God and Magic God create with Technique Creation count as copies too. So do those Astarte, Astaroth, Hand of Creation and Akashic Records make with Skill Evolution (what the evolution used up comes back when one is released or lost with its maker) and those Astarte's and Astaroth's creation menu makes. Those gained through Designer are no copies, but they are lost when the player no longer has Designer or the Ultimate it grew into. When the Ultimate that made a copy is used up to awaken one that also copies or creates Unique Skills, such as Technique God for Magic God, the copy passes to that one. The Unique Skills Lucifer, Nodens and Ultimate Arroganz copy into themselves follow the same rule and count in the same cap; a Unique Skill the player holds for real is never copied into them, and their copies are released on the Status menu's Skills page or through their copy menu. When false, copies are permanent and unlimited as the skill mods make them.
 		enabled = true
 		#How many copied Unique Skills a player may hold at once, by number of prestiges: the first entry is for 0 prestiges, the second for 1, and so on. A prestige count past the end of the list uses the last entry.
 		copiesByPrestige = [0, 0, 2, 3, 4, 5, 6, 7, 8, 9]
@@ -6894,6 +6902,538 @@
 		# Default: 100
 		# Range: 0 ~ 72000
 		regainWindowTicks = 100
+
+	#The Unique Skill Ending of Tensura Nightmares: No Escape, Death's Door, Last Word and The End. What it costs to learn is mpAcquirement in config/nightmare/ability/skill/nightmare_unique.toml, section Ending; that section's other numbers are no longer read.
+	[modules.endingRework]
+		#Magicules No Escape costs. Nothing is charged without a target.
+		# Default: 444.0
+		# Range: 0.0 ~ 1.0E9
+		noEscapeCost = 444.0
+		#Damage No Escape deals.
+		# Default: 144.0
+		# Range: 0.0 ~ 1.0E9
+		noEscapeDamage = 144.0
+		#Damage No Escape deals when Ending is mastered.
+		# Default: 244.0
+		# Range: 0.0 ~ 1.0E9
+		noEscapeDamageMastered = 244.0
+		#Blocks No Escape and Last Word reach.
+		# Default: 14.0
+		# Range: 0.0 ~ 128.0
+		noEscapeRange = 14.0
+		#How many blocks in front of the holder No Escape sets its target down.
+		# Default: 2.5
+		# Range: 0.0 ~ 64.0
+		noEscapeDistance = 2.5
+		#Cooldown of No Escape in seconds.
+		# Default: 14
+		# Range: 0 ~ 86400
+		noEscapeCooldown = 14
+		#Seconds a target stays Sentenced and under Spatial Blockade.
+		# Default: 14.0
+		# Range: 0.0 ~ 3600.0
+		sentenceSeconds = 14.0
+		#The same when Ending is mastered.
+		# Default: 24.0
+		# Range: 0.0 ~ 3600.0
+		sentenceSecondsMastered = 24.0
+		#How long a player stays Sentenced, as a share of the time for other creatures.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		playerHoldFactor = 0.5
+		#Magicules Death's Door costs. Nothing is charged with both hands full.
+		# Default: 444.0
+		# Range: 0.0 ~ 1.0E9
+		deathsDoorCost = 444.0
+		#Cooldown of Death's Door in seconds.
+		# Default: 4
+		# Range: 0 ~ 86400
+		deathsDoorCooldown = 4
+		#The hit with the Blade of The End on a Sentenced target that brings The End. Each hit before it writes a page.
+		# Default: 4
+		# Range: 1 ~ 100
+		pagesForTheEnd = 4
+		#Ticks between two pages (20 = 1 second).
+		# Default: 10
+		# Range: 0 ~ 1200
+		pageIntervalTicks = 10
+		#The End kills a creature at or below this share of its maximum health, if it is no boss and no player and its EP is not above the holder's.
+		# Default: 0.24
+		# Range: 0.0 ~ 1.0
+		theEndHealthLine = 0.24
+		#Share of the target's maximum health The End deals otherwise.
+		# Default: 0.14
+		# Range: 0.0 ~ 1.0
+		theEndPercent = 0.14
+		#The most damage that share can be.
+		# Default: 444.0
+		# Range: 0.0 ~ 1.0E9
+		theEndCap = 444.0
+		#The same when Ending is mastered.
+		# Default: 844.0
+		# Range: 0.0 ~ 1.0E9
+		theEndCapMastered = 844.0
+		#Seconds The End takes off No Escape's cooldown.
+		# Default: 4
+		# Range: 0 ~ 86400
+		theEndCooldownCut = 4
+		#Solitude holds while no ally (subordinate, party member or FTB ally) is within this many blocks. Checked every 5 seconds.
+		# Default: 14.0
+		# Range: 0.0 ~ 128.0
+		solitudeRadius = 14.0
+		#In Solitude the cooldowns of No Escape and Last Word are multiplied by this.
+		# Default: 0.75
+		# Range: 0.0 ~ 1.0
+		solitudeCooldownFactor = 0.75
+		#In Solitude The End's damage is multiplied by this.
+		# Default: 1.24
+		# Range: 0.0 ~ 100.0
+		solitudeEndFactor = 1.24
+		#Magicules Last Word costs. Nothing is charged when it has nothing to end.
+		# Default: 4444.0
+		# Range: 0.0 ~ 1.0E9
+		lastWordCost = 4444.0
+		#Cooldown of Last Word in seconds.
+		# Default: 44
+		# Range: 0 ~ 86400
+		lastWordCooldown = 44
+		#The same when Ending is mastered.
+		# Default: 24
+		# Range: 0 ~ 86400
+		lastWordCooldownMastered = 24
+		#How many effects Last Word ends. All of them when Ending is mastered.
+		# Default: 4
+		# Range: 1 ~ 1000
+		lastWordEffects = 4
+		#How many beneficial effects Last Word ends on a boss, mastered or not.
+		# Default: 1
+		# Range: 0 ~ 1000
+		lastWordBossEffects = 1
+		#Mastery points The End gives. No Escape and each page give 1.
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		masteryTheEnd = 4.0
+		#Mastery points a Last Word that ends something gives.
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		masteryLastWord = 4.0
+
+	#The Unique Skill Alpha (trnightmare:lord_of_magewolves, Tensura Nightmares' Lord of Magewolves): a pack of wolves that lives in its Alpha's shadow, grows through four tiers (Direwolf, Fang, Mystic, Tempest Pack) and lends its Alpha each wolf's gift. Lists with four entries are per tier, in that order.
+	[modules.magewolves]
+		#Pack EP that reaches the Fang, Mystic and Tempest Pack. Pack EP is the EP of everything the pack's wolves kill, and their Alpha while fused; a creature that gives no EP gives the pack none.
+		tierPackEp = [50000, 400000, 2000000]
+		#Wolves in the pack per tier, the leader included. At most this many are out at once.
+		packSize = [3, 4, 5, 6]
+		#As packSize, once the skill is mastered.
+		packSizeMastered = [4, 5, 7, 8]
+		#A wolf's EP per tier, as a share of its Alpha's lasting maximum EP (0.1 = 10%).
+		wolfEpShare = [0.1, 0.15, 0.2, 0.25]
+		#Maximum health and maximum spiritual health the Alpha lends each wolf per tier, as a share of the Alpha's own (0.1 = 10%), on top of the wolf's own.
+		wolfHealthShare = [0.1, 0.2, 0.3, 0.4]
+		#Attack damage the Alpha lends each wolf per tier, as a share of the Alpha's own (0.05 = 5%), on top of the wolf's own attack.
+		wolfAttackShare = [0.05, 0.1, 0.15, 0.2]
+		#The leader (from the Fang Pack on) is lent this many times what the other wolves are.
+		# Default: 1.5
+		# Range: 0.0 ~ 100.0
+		leaderFactor = 1.5
+		#Pack Instinct: percent chance to dodge melee attacks and projectiles for each living wolf within bondRange.
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		dodgePerWolf = 2.0
+		#As dodgePerWolf, once the skill is mastered.
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		dodgePerWolfMastered = 3.0
+		#Magicules for each new wolf Call the Pack makes. Wolves waiting in the shadow return for free.
+		# Default: 2000.0
+		# Range: 0.0 ~ 1.0E12
+		wolfCost = 2000.0
+		#Seconds before a fallen wolf's place can be filled again.
+		# Default: 60
+		# Range: 0 ~ 86400
+		fallenWolfSeconds = 60
+		#Seconds Call the Pack rests.
+		# Default: 30
+		# Range: 0 ~ 86400
+		callCooldown = 30
+		#Seconds Call the Pack rests while a Purple wolf lends its Pack Bond.
+		# Default: 10
+		# Range: 0 ~ 86400
+		callCooldownSpace = 10
+		#Blocks from its Alpha beyond which a wolf goes back into the shadow after stowSeconds.
+		# Default: 64.0
+		# Range: 8.0 ~ 1024.0
+		stowDistance = 64.0
+		#Seconds a wolf stays beyond stowDistance before it goes back into the shadow. Checked every 5 seconds.
+		# Default: 10
+		# Range: 0 ~ 3600
+		stowSeconds = 10
+		#Blocks within which a living wolf counts for Pack Instinct, Pack Bond and the mastered pack's Ally Boost and Inspiration.
+		# Default: 32.0
+		# Range: 1.0 ~ 256.0
+		bondRange = 32.0
+		#Pack Bond, Green wolf: share of fall damage the Alpha does not take (0.5 = half).
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		bondFallDamageCut = 0.5
+		#Pack Bond, Green wolf: blocks the Alpha jumps higher.
+		# Default: 1.0
+		# Range: 0.0 ~ 16.0
+		bondJumpBlocks = 1.0
+		#Pack Bond, Brown wolf: knockback resistance the Alpha gains (1 = no knockback).
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		bondKnockbackResistance = 0.5
+		#Pack Bond, Purple wolf: a wolf farther than this many blocks blinks back to its Alpha, unless told to Stay. Checked every 5 seconds.
+		# Default: 24.0
+		# Range: 4.0 ~ 256.0
+		bondRecallDistance = 24.0
+		#Pack Bond, Black wolf: blocks added to the Alpha's Presence Sense radius.
+		# Default: 10.0
+		# Range: 0.0 ~ 256.0
+		bondSenseBlocks = 10.0
+		#Tribe Regeneration: percent of maximum health each wounded body heals a second.
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		regenPercent = 4.0
+		#As regenPercent, once the skill is mastered.
+		# Default: 6.0
+		# Range: 0.0 ~ 100.0
+		regenPercentMastered = 6.0
+		#Tribe Regeneration: Magicules for each body healed, each second.
+		# Default: 400.0
+		# Range: 0.0 ~ 1.0E12
+		regenCost = 400.0
+		#Tribe Regeneration: blocks within which wolves are healed.
+		# Default: 24.0
+		# Range: 1.0 ~ 256.0
+		regenRange = 24.0
+		#Seconds Tribe Regeneration rests after it is released.
+		# Default: 5
+		# Range: 0 ~ 86400
+		regenCooldown = 5
+		#Fuse: blocks within which the wolf you look at can be fused. With none in the crosshair the nearest wolf in sight is taken.
+		# Default: 8.0
+		# Range: 1.0 ~ 64.0
+		fuseRange = 8.0
+		#Fuse: share of the Alpha's melee hits dealt in the wolf's element (0.5 = half).
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		fuseElementShare = 0.5
+		#Seconds Fuse rests after fusing and after letting go.
+		# Default: 4
+		# Range: 0 ~ 86400
+		fuseCooldown = 4
+		#Hunt: blocks around the Alpha in which the pack picks its prey, once a second.
+		# Default: 24.0
+		# Range: 1.0 ~ 64.0
+		huntRange = 24.0
+		#Seconds between two mastery points from the wolves' kills.
+		# Default: 5
+		# Range: 0 ~ 3600
+		killMasterySeconds = 5
+		#Seconds between two mastery points from Fuse.
+		# Default: 60
+		# Range: 0 ~ 3600
+		fuseMasterySeconds = 60
+
+	#Tensura's Unique Skill Engorger without its dash: pressed on the ground while amplified it Spring Jumps, pressed in the air it Ground Pounds. Costs and the pound's damage bonus are Tensura's own (unique_config.toml, Engorger: magiculeCost, half of it for a jump or a pound; dashAttackBonus and dashAttackBonusMastered).
+	[modules.engorgerRework]
+		#Switches the rework on. false: Tensura's dash comes back.
+		enabled = true
+		#While Engorgement makes a player grow, they grow only as far as there is room (in steps of a quarter of their size), checked once a second. Only the size bends; the attack, armor and reach stay.
+		roomRule = true
+		#Ground Pound: damage added per block dropped past poundHeightFree, as a fraction (0.1 = +10% a block).
+		# Default: 0.1
+		# Range: 0.0 ~ 10.0
+		poundHeightPerBlock = 0.1
+		#Ground Pound: blocks of drop that add nothing.
+		# Default: 3.0
+		# Range: 0.0 ~ 64.0
+		poundHeightFree = 3.0
+		#Ground Pound: the most the height multiplies the damage by.
+		# Default: 2.0
+		# Range: 1.0 ~ 100.0
+		poundHeightCap = 2.0
+		#Ground Pound: damage multiplier on a creature right under the holder.
+		# Default: 1.5
+		# Range: 0.0 ~ 100.0
+		poundDirectMultiplier = 1.5
+		#Ground Pound: damage multiplier at the rim. It is 1 out to half the radius and falls evenly from there.
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		poundEdgeMultiplier = 0.5
+		#Ground Pound: radius in blocks while Engorge is on. It never depends on the race's body.
+		# Default: 4.0
+		# Range: 0.5 ~ 32.0
+		poundRadius = 4.0
+		#Ground Pound: radius in blocks while amplified.
+		# Default: 5.5
+		# Range: 0.5 ~ 32.0
+		poundRadiusAmplified = 5.5
+		#Ground Pound: blocks added to the radius when Engorger is mastered.
+		# Default: 0.5
+		# Range: 0.0 ~ 32.0
+		poundRadiusMastered = 0.5
+		#Ground Pound: ticks the holder hangs in the air before the drop, so others can see it coming.
+		# Default: 4
+		# Range: 0 ~ 40
+		poundWindupTicks = 4
+		#Ground Pound: drop speed in blocks a tick.
+		# Default: 2.5
+		# Range: 0.5 ~ 3.9
+		poundFallSpeed = 2.5
+		#Ground Pound: rest in seconds.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		poundRestSeconds = 4.0
+		#Ground Pound: rest in seconds when mastered.
+		# Default: 3.0
+		# Range: 0.0 ~ 600.0
+		poundRestSecondsMastered = 3.0
+		#Ground Pound: rest in seconds after it killed the creature it landed on.
+		# Default: 1.0
+		# Range: 0.0 ~ 600.0
+		poundRestSecondsAfterKill = 1.0
+		#Ground Pound: upward speed in blocks a tick after landing on a creature (0.9 = about 5 blocks).
+		# Default: 0.9
+		# Range: 0.0 ~ 3.9
+		poundBounce = 0.9
+		#Spring Jump: speed along the look, in blocks a tick.
+		# Default: 1.4
+		# Range: 0.0 ~ 3.9
+		springJumpSpeed = 1.4
+		#Spring Jump: upward speed added to it, and the least upward speed of any jump.
+		# Default: 0.55
+		# Range: 0.0 ~ 3.9
+		springJumpLift = 0.55
+		#Spring Jump: the most upward speed (1.25 = about 9 blocks).
+		# Default: 1.25
+		# Range: 0.0 ~ 3.9
+		springJumpMaxUp = 1.25
+		#Spring Jump in water: speed along the look.
+		# Default: 1.5
+		# Range: 0.0 ~ 3.9
+		springJumpWaterSpeed = 1.5
+		#Spring Jump: rest in seconds.
+		# Default: 2.0
+		# Range: 0.0 ~ 600.0
+		springJumpRestSeconds = 2.0
+
+	#The Ultimate Skill Jumpman, Lord of the Seven Stars (TCU's own), awakened from a mastered Engorger. Its Ground Pound and Spring Jump take their height bonus, direct-hit and rim multipliers, wind-up, speeds and bounce from [modules.engorgerRework].
+	[modules.jumpman]
+		#Maximum Magicules it costs to learn.
+		# Default: 500000.0
+		# Range: 0.0 ~ 1.0E12
+		acquireCost = 500000.0
+		#Mastery points to master it. A stomp, a pound or a form's action that hits gives 1, a Star Rush 10.
+		# Default: 2000
+		# Range: 1 ~ 1000000
+		maxMastery = 2000
+		#Head Stomp: damage on top of the holder's attack damage.
+		# Default: 150.0
+		# Range: 0.0 ~ 1000000.0
+		stompBonus = 150.0
+		#Head Stomp: the same when mastered.
+		# Default: 250.0
+		# Range: 0.0 ~ 1000000.0
+		stompBonusMastered = 250.0
+		#Head Stomp: blocks the holder must have fallen.
+		# Default: 1.5
+		# Range: 0.1 ~ 64.0
+		stompMinFall = 1.5
+		#Head Stomp: upward speed of the bounce while jump is held (poundBounce otherwise).
+		# Default: 1.2
+		# Range: 0.0 ~ 3.9
+		stompBounceHigh = 1.2
+		#Damage each stomp adds to stomps and pounds until the holder touches the ground, as a fraction.
+		# Default: 0.125
+		# Range: 0.0 ~ 10.0
+		comboStep = 0.125
+		#The most the stomp combo multiplies damage by.
+		# Default: 2.0
+		# Range: 1.0 ~ 100.0
+		comboCap = 2.0
+		#Ground Pound: damage on top of the holder's attack damage.
+		# Default: 200.0
+		# Range: 0.0 ~ 1000000.0
+		poundBonus = 200.0
+		#Ground Pound: the same when mastered.
+		# Default: 300.0
+		# Range: 0.0 ~ 1000000.0
+		poundBonusMastered = 300.0
+		#Ground Pound: radius in blocks.
+		# Default: 7.0
+		# Range: 0.5 ~ 32.0
+		poundRadius = 7.0
+		#Ground Pound: the most the height multiplies the damage by.
+		# Default: 2.5
+		# Range: 1.0 ~ 100.0
+		poundHeightCap = 2.5
+		#Ground Pound: Magicules.
+		# Default: 5000.0
+		# Range: 0.0 ~ 1.0E9
+		poundCost = 5000.0
+		#Ground Pound: rest in seconds.
+		# Default: 3.0
+		# Range: 0.0 ~ 600.0
+		poundRestSeconds = 3.0
+		#Ground Pound: rest in seconds when mastered.
+		# Default: 2.0
+		# Range: 0.0 ~ 600.0
+		poundRestSecondsMastered = 2.0
+		#Ground Pound: seconds of Movement Interference II on creatures in the inner half of the ring. Players get half.
+		# Default: 3.0
+		# Range: 0.0 ~ 600.0
+		poundDazeSeconds = 3.0
+		#Spring Jump: Magicules.
+		# Default: 2500.0
+		# Range: 0.0 ~ 1.0E9
+		springJumpCost = 2500.0
+		#Spring Jump: rest in seconds.
+		# Default: 1.0
+		# Range: 0.0 ~ 600.0
+		springJumpRestSeconds = 1.0
+		#Jumps in the air before touching the ground again.
+		# Default: 1
+		# Range: 0 ~ 100
+		airJumps = 1
+		#The same when mastered.
+		# Default: 2
+		# Range: 0 ~ 100
+		airJumpsMastered = 2
+		#Jumps in the air while Sky Feather lasts.
+		# Default: 3
+		# Range: 0 ~ 100
+		airJumpsFeather = 3
+		#The same when mastered.
+		# Default: 4
+		# Range: 0 ~ 100
+		airJumpsFeatherMastered = 4
+		#At most one Star is earned in this many seconds. Seven is the most a holder keeps.
+		# Default: 3.0
+		# Range: 0.0 ~ 3600.0
+		starSeconds = 3.0
+		#A creature gives Stars when it is a boss or its lasting maximum EP is at least this share of the holder's.
+		# Default: 0.1
+		# Range: 0.0 ~ 100.0
+		worthyEpRatio = 0.1
+		#Stars a form costs.
+		# Default: 1
+		# Range: 0 ~ 7
+		formStars = 1
+		#Seconds a form lasts.
+		# Default: 60
+		# Range: 1 ~ 3600
+		formSeconds = 60
+		#Sky Feather: fall speed in blocks a tick while jump is held.
+		# Default: 0.15
+		# Range: 0.0 ~ 3.9
+		featherGlideSpeed = 0.15
+		#Sky Feather: Spring Jump's speed along the look is multiplied by this.
+		# Default: 1.5
+		# Range: 1.0 ~ 10.0
+		featherSpring = 1.5
+		#Sky Feather's Updraft: upward speed in blocks a tick.
+		# Default: 1.2
+		# Range: 0.0 ~ 3.9
+		updraft = 1.2
+		#Updraft: Magicules.
+		# Default: 2000.0
+		# Range: 0.0 ~ 1.0E9
+		updraftCost = 2000.0
+		#Updraft: rest in seconds.
+		# Default: 4.0
+		# Range: 0.0 ~ 600.0
+		updraftRestSeconds = 4.0
+		#Ember Bloom: seconds stomps and pounds set creatures on fire.
+		# Default: 5
+		# Range: 0 ~ 600
+		emberBurnSeconds = 5
+		#Ember Bloom's ember: fire damage.
+		# Default: 250.0
+		# Range: 0.0 ~ 1000000.0
+		emberDamage = 250.0
+		#The same when mastered.
+		# Default: 400.0
+		# Range: 0.0 ~ 1000000.0
+		emberDamageMastered = 400.0
+		#The ember: how many times it skips off the ground.
+		# Default: 5
+		# Range: 0 ~ 100
+		emberSkips = 5
+		#The ember: blocks it travels at most.
+		# Default: 24.0
+		# Range: 1.0 ~ 64.0
+		emberRange = 24.0
+		#The ember: Magicules.
+		# Default: 2000.0
+		# Range: 0.0 ~ 1.0E9
+		emberCost = 2000.0
+		#The ember: rest in seconds.
+		# Default: 0.5
+		# Range: 0.0 ~ 600.0
+		emberRestSeconds = 0.5
+		#Iron Mallet: damage added to the holder's ordinary melee hits, as a fraction.
+		# Default: 0.25
+		# Range: 0.0 ~ 100.0
+		malletMelee = 0.25
+		#Iron Mallet's smash: the holder's attack damage is multiplied by this.
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		malletAttack = 2.0
+		#The smash: damage on top of that.
+		# Default: 400.0
+		# Range: 0.0 ~ 1000000.0
+		malletBonus = 400.0
+		#The same when mastered.
+		# Default: 600.0
+		# Range: 0.0 ~ 1000000.0
+		malletBonusMastered = 600.0
+		#The smash: seconds of Fragility II (+40% damage taken).
+		# Default: 6.0
+		# Range: 0.0 ~ 600.0
+		malletFragilitySeconds = 6.0
+		#The smash: Magicules.
+		# Default: 3000.0
+		# Range: 0.0 ~ 1.0E9
+		malletCost = 3000.0
+		#The smash: rest in seconds.
+		# Default: 2.0
+		# Range: 0.0 ~ 600.0
+		malletRestSeconds = 2.0
+		#Star Rush: seconds it lasts. It costs all seven Stars.
+		# Default: 10
+		# Range: 1 ~ 600
+		rushSeconds = 10
+		#The same when mastered.
+		# Default: 12
+		# Range: 1 ~ 600
+		rushSecondsMastered = 12
+		#Star Rush: damage on top of the holder's attack damage to a creature touched, once a second.
+		# Default: 300.0
+		# Range: 0.0 ~ 1000000.0
+		rushBonus = 300.0
+		#Star Rush: rest in seconds after it ends.
+		# Default: 60
+		# Range: 0 ~ 86400
+		rushRestSeconds = 60
+		#The same when mastered.
+		# Default: 45
+		# Range: 0 ~ 86400
+		rushRestSecondsMastered = 45
+		#Extra Life: percent of maximum health the holder stands up with.
+		# Default: 50.0
+		# Range: 1.0 ~ 100.0
+		extraLifeHealth = 50.0
+		#Extra Life: seconds no hit lands afterwards.
+		# Default: 3.0
+		# Range: 0.0 ~ 60.0
+		extraLifeSafeSeconds = 3.0
+		#Extra Life: seconds before it can happen again.
+		# Default: 600
+		# Range: 0 ~ 86400
+		extraLifeRestSeconds = 600
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
