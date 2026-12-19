@@ -2,6 +2,6 @@
   "type": "sophisticatedbackpacks:copper_backpack",
   "epGain": 0.0025,
   "evolution": "sophisticatedbackpacks:iron_backpack",
-  "maxEP": 2500,
-  "minEP": 1000
+  "maxEP": 5000,
+  "minEP": 2000
 }

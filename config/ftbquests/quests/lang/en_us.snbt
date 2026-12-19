@@ -1505,7 +1505,7 @@
 		"{@pagebreak}"
 		"&e&lIt grows with you&r"
 		"A backpack in your chestplate slot gains EP from your kills, as armor does, and evolves by itself:"
-		"Backpack (1,000 EP) > Copper (2,500) > Iron (4,000) > Gold (6,000) > Diamond (9,000) > Netherite (13,000) > Low Magisteel (16,000) > High Magisteel (20,000) > Pure Magisteel (25,000) > Adamantite (40,000) > &eHihiirokane Backpack&r"
+		"Backpack (2,000 EP) > Copper (5,000) > Iron (8,000) > Gold (12,000) > Diamond (18,000) > Netherite (26,000) > Low Magisteel (32,000) > High Magisteel (40,000) > Pure Magisteel (50,000) > Adamantite (80,000) > &eHihiirokane Backpack&r"
 		"&8Each number is the EP at which that backpack evolves.&r"
 		""
 		"&8Reward: a Stack Upgrade. Put it in one of the backpack's upgrade slots and every slot holds more.&r"

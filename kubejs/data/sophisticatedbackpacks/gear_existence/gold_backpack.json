@@ -2,6 +2,6 @@
   "type": "sophisticatedbackpacks:gold_backpack",
   "epGain": 0.0025,
   "evolution": "sophisticatedbackpacks:diamond_backpack",
-  "maxEP": 6000,
-  "minEP": 4000
+  "maxEP": 12000,
+  "minEP": 8000
 }

@@ -6018,6 +6018,10 @@
 		# Default: 0.05
 		# Range: 0.0 ~ 1.0
 		fastRetrievePerLevel = 0.05
+		#Whipcast: speed the hook leaves at, added per level (0.20 = +20% a level). A faster hook also flies farther, up to the line's length.
+		# Default: 0.2
+		# Range: 0.0 ~ 1.0
+		whipcastPerLevel = 0.2
 		#Undertow: drag distance added per level (0.15 = +15% a level).
 		# Default: 0.15
 		# Range: 0.0 ~ 10.0
