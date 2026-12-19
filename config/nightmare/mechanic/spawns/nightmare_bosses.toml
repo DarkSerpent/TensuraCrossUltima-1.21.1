@@ -28,7 +28,7 @@
 		#1 in X chance for a Primordial Daemon aspect to replace a daemon in hell. Set to 0 to disable the whole pool.
 		# Default: 20000
 		# Range: > 0
-		primordialDaemonAspectRarity = 800
+		primordialDaemonAspectRarity = 1200
 
 		[natural_replacements.hell_bosses.primordial_daemon_weights]
 			#Relative spawn weight for Vert in the Primordial Daemon aspect pool. Set to 0 to disable.

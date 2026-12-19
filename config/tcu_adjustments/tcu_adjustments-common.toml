@@ -1610,6 +1610,10 @@
 		heroGolemAwakeningCooldownSeconds = 300
 		#The metal Golem Awakening evolves golems to. Ids: low_magisteel, high_magisteel, mithril, orichalcum, pure_magisteel, adamantite, hihiirokane.
 		heroGolemAwakeningMetal = "high_magisteel"
+		#Most of the Village Hero's (the Guard Villager Hero's) maximum health that one hit can take, in percent, so no single attack kills him: at 10 he survives at least ten hits. Applies to every hit after armor and every other damage reduction (weapons, arrows, magic, skills, Severance) and to spiritual damage (as a share of his maximum spiritual health). /kill and the void are never capped. 100 turns the cap off.
+		# Default: 10.0
+		# Range: 1.0 ~ 100.0
+		heroMaxHitPercent = 10.0
 
 	[modules.pillagersTensura]
 		#Enable Tensura skills, EP targets 10% below Guard Villagers, Elite variants, and movement speed fixed to 5% above vanilla for Pillager-type enemies.
@@ -1680,6 +1684,8 @@
 		greatSageUniqueSkills = ["trevolved:quagmire", "trevolved:dragon_king", "trevolved:manipulator", "trevolved:originator", "trevolved:demonic_soul", "trevolved:trickster", "trevolved:fencer", "trevolved:undead", "trevolved:golden_shell", "trevolved:water_saint"]
 		#Rename Isekai Evolved's Flight Magic to Parabolic Flight.
 		renameFlightSkill = true
+		#Magic God, Laplace keeps the Laplace Factor of Originator, Technique God, Demonic Soul and Demon God: maximum Aura held at 0 with base and current Aura moved into Magicules, and every EP gain going to maximum Magicules at Isekai Evolved's laplaceFactorEpMultiplier (1.4). Off restores Isekai Evolved's fixed 10,000 Aura reserve for Magic God.
+		magicGodRedirectsAura = true
 
 	[modules.tensuraNightmares]
 		#Enable TCU's compatibility adjustments for Tensura Reincarnated Nightmares.
@@ -2584,7 +2590,7 @@
 		dealMaking = true
 		#Show TCU's transformation archive in place of Tensura Nightmares' Imitator screen: Imitator and Mimicry (the hand-mirror look), Universal Shapeshift and Artist's Actor and Gallery Fake (the Artist look), and Tenebrosum's Soul Mimicry (the soul look), with search, filters, sorting, favorites (saved on this computer), a variant picker and the skills a pick really lends. It sends the same picks to the server as Nightmares' screen; Gallery Fake asks to confirm its Magicule cost first. Read by each client; false brings back Nightmares' own screens.
 		imitator = true
-		#Show TCU's copy manager in place of Tensura Nightmares' copied-skill menus: Lucifer, Nodens and Ultimate Arroganz (copied skills and their modes, grouped by skill, with search, a type filter, sorting, the loadout, the copied Unique Skill count against your Prestige's cap, Forget and Release, both asking to confirm), Tempter and Azazel (solicited skills), and Killing Arts Style (known and locked arts with their requirements and costs). It sends the same actions to the server as Nightmares' menus. Read by each client; false brings back Nightmares' own menus.
+		#Show TCU's copy manager in place of Tensura Nightmares' copied-skill menus: Lucifer, Nodens and Ultimate Arroganz (copied skills and their modes, grouped by skill, with search, a type filter, sorting, the loadout, the copied Unique Skill count against your Prestige's cap, Forget and Release, both asking to confirm), Tempter and Azazel (solicited skills), and Killing Arts Style (known and locked arts with their requirements and costs); Lucifer's Alteration (targets with search, filters and sorting, each target's requirements as the server reads them for the player being altered, a hold-to-confirm seal, and the Lucifer / Raphael look switch); and Skill Storage (Nodens', the plain one in Tenebrosum's look, and Shub-Niggurath's Gift: tabs, search, filters, sorting, Multi-Selection, and a confirm before Store unlearns a skill). It sends the same actions to the server as Nightmares' menus. Read by each client; false brings back Nightmares' own menus.
 		lucifer = true
 
 	[modules.voidSerpentSummon]
@@ -2999,32 +3005,18 @@
 
 		#The four Unique Skills (auction_manas, spawn_manas, arena_manas, shadow_manas).
 		[modules.manasContracts.skills]
-			#Auction Manas, Remote Counter: magicules to open the Auction House from anywhere (free when mastered).
-			# Default: 1000.0
+			#Auction Manas, Remote Counter: magicules to open the Auction House from anywhere (0 = free; free when mastered in any case).
+			# Default: 0.0
 			# Range: 0.0 ~ 1.0E9
-			auctionRemoteCost = 1000.0
+			auctionRemoteCost = 0.0
 			#Auction Manas, Remote Counter: refused for this many seconds after taking damage.
 			# Default: 10
 			# Range: 0 ~ 600
 			auctionRemoteCombatSeconds = 10
-			#Auction Manas, Dividend: percent of carried coins paid once a day.
-			# Default: 1.0
-			# Range: 0.0 ~ 100.0
-			auctionDividendPercent = 1.0
-			# Default: 1.5
-			# Range: 0.0 ~ 100.0
-			auctionDividendMasteredPercent = 1.5
-			#Auction Manas, Dividend: the most it pays a day, in gold.
-			# Default: 20
+			#Auction Manas, Exact Change: gold added to the coin daily cap while you hold her skill (with the tier-5 boon's 12: 60 a day).
+			# Default: 48
 			# Range: 0 ~ 100000
-			auctionDividendCapGold = 20
-			# Default: 30
-			# Range: 0 ~ 100000
-			auctionDividendMasteredCapGold = 30
-			#Auction Manas, Golden Ledger: gold added to the coin-drop daily cap while she holds the skill.
-			# Default: 6
-			# Range: 0 ~ 100000
-			auctionCoinCapBonusGold = 6
+			auctionCoinCapBonusGold = 48
 			#Spawn Manas, Summon Gateway: real hours between Manas Trials (started when the gate opens).
 			# Default: 20
 			# Range: 0 ~ 720
@@ -3172,6 +3164,77 @@
 			# Default: 5
 			# Range: 0 ~ 3600
 			shadowSealRefusedCooldownSeconds = 5
+			#Auction Manas, Exact Change: the same once the skill is mastered (with the boon's 12: 100 a day).
+			# Default: 88
+			# Range: 0 ~ 100000
+			auctionCoinCapBonusMasteredGold = 88
+			#Auction Manas, Exact Change: while you hold her skill, every hostile mob your own blow kills pays its exact bounty into your purse (no chance roll), up to the daily cap. Off: her coin drops keep the tier's chance roll.
+			auctionExactChange = true
+			#Auction Manas, Appraise: how far away, in blocks, the creature you look at may be.
+			# Default: 24.0
+			# Range: 1.0 ~ 256.0
+			auctionAppraiseRange = 24.0
+			#Auction Manas, Appraise: seconds a creature stays Appraised.
+			# Default: 30
+			# Range: 1 ~ 3600
+			auctionAppraiseSeconds = 30
+			#Auction Manas, Appraise: Magicules to Appraise a creature (an item's price report is free).
+			# Default: 500.0
+			# Range: 0.0 ~ 1.0E9
+			auctionAppraiseCost = 500.0
+			#Auction Manas, Appraise: seconds of cooldown after Appraising a creature.
+			# Default: 5
+			# Range: 0 ~ 3600
+			auctionAppraiseCooldown = 5
+			#Auction Manas, Exact Blow: every Nth hit you land on your Appraised creature (at most one counted hit per half second) is an Exact Blow.
+			# Default: 3
+			# Range: 1 ~ 100
+			auctionExactBlowEvery = 3
+			# Default: 2
+			# Range: 1 ~ 100
+			auctionExactBlowEveryMastered = 2
+			#Auction Manas, Exact Blow: its damage multiplier. It cannot be dodged.
+			# Default: 1.5
+			# Range: 1.0 ~ 100.0
+			auctionExactBlowMultiplier = 1.5
+			#Auction Manas, Exact Blow: against bosses and players only this share of the bonus applies (0.5: x1.25 instead of x1.5).
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			auctionExactBlowHardTargetFactor = 0.5
+			#Auction Manas, Appraise: a creature killed while Appraised pays this many times its bounty (still within the daily cap).
+			# Default: 2.0
+			# Range: 1.0 ~ 100.0
+			auctionAppraisedBountyMultiplier = 2.0
+			#Auction Manas, No Waste: while her skill is in a skill slot of your active preset, your skills and magic cost this percent fewer Magicules and Aura.
+			# Default: 10.0
+			# Range: 0.0 ~ 100.0
+			auctionNoWastePercent = 10.0
+			# Default: 15.0
+			# Range: 0.0 ~ 100.0
+			auctionNoWasteMasteredPercent = 15.0
+			#Arena Manas, Conscription: Champions (bosses of the tag tcu_adjustments:contract/champions) conscripted at once, on top of the conscripts above. A Champion follows the same EP rule, loses its boss bar and pays no boss rewards when it dies.
+			# Default: 1
+			# Range: 0 ~ 100
+			arenaChampions = 1
+			#Arena Manas, Muster's Rally: Magicules per Rally (taken only when someone is called).
+			# Default: 5000.0
+			# Range: 0.0 ~ 1.0E9
+			arenaRallyCost = 5000.0
+			#Arena Manas, Muster's Rally: seconds between Rallies.
+			# Default: 300
+			# Range: 0 ~ 86400
+			arenaRallyCooldown = 300
+			# Default: 180
+			# Range: 0 ~ 86400
+			arenaRallyCooldownMastered = 180
+			#Arena Manas, Muster's Rally: conscripts (and subordinate players) in your dimension within this many blocks are called.
+			# Default: 256
+			# Range: 1 ~ 100000
+			arenaRallyRange = 256
+			#Arena Manas, Muster's Rally: a subordinate player is asked first and moved only if they accept within this many seconds.
+			# Default: 30
+			# Range: 5 ~ 600
+			arenaRallyRequestSeconds = 30
 
 		#The Extra Skill Manas Contract's Summon: your Manas rises out of a magic circle and talks with you.
 		[modules.manasContracts.summon]
