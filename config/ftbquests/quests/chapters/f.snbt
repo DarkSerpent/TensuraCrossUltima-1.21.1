@@ -2676,29 +2676,6 @@
 			y: 32.5d
 		}
 		{
-			id: "06994304855452A7"
-			tasks: [{
-				ability: "tensura:greed"
-				id: "03E4E58D041905A0"
-				status: "LEARNT"
-				type: "tensura_ftb:ability"
-			}]
-			x: -7.5d
-			y: 6.5d
-		}
-		{
-			dependencies: ["06994304855452A7"]
-			id: "755445890C3867E1"
-			tasks: [{
-				ability: "foxablazeultimate:mammon"
-				id: "6BB37DCF27BBE65F"
-				status: "LEARNT"
-				type: "tensura_ftb:ability"
-			}]
-			x: -7.5d
-			y: 7.5d
-		}
-		{
 			id: "1A698AC018A64F31"
 			tasks: [{
 				ability: "tensura:merciless"

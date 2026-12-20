@@ -10,10 +10,6 @@
       "required": false
     },
     {
-      "id": "trnightmare:yog_sothoth",
-      "required": false
-    },
-    {
       "id": "foxablazeultimate:uriel",
       "required": false
     },
@@ -35,10 +31,6 @@
     },
     {
       "id": "trnightmare:tenebrosum",
-      "required": false
-    },
-    {
-      "id": "trnightmare:yog-sotohort",
       "required": false
     }
   ]

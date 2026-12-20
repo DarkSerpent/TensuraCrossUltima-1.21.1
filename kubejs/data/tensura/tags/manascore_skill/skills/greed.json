@@ -4,10 +4,6 @@
     {
       "id": "trnightmare:mammon",
       "required": false
-    },
-    {
-      "id": "foxablazeultimate:mammon",
-      "required": false
     }
   ]
 }
