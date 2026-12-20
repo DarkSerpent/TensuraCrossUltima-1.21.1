@@ -7487,6 +7487,14 @@
 		# Range: 1 ~ 60
 		turnTicks = 15
 
+	[modules.spiritPrayer]
+		#A finished prayer at a Labyrinth Praying Path asks which element the player prays to before a spirit answers. Closing the question uses nothing up. The length of a prayer is prayingTime in config/tensura/race/race_config.toml. false: a spirit answers at once, as in Tensura.
+		askElement = true
+		#The chance, in percent, that a spirit of another element gives way to one of the named element and the same rank. The rank is rolled first and never changes, and only a spirit the player could get takes the place: not one they already hold, and a Spirit Lord only with that element's Medium Spirit or better. With 7 elements, 50 makes the named element about 57 percent of the answers (14 without a preference).
+		# Default: 50
+		# Range: 0 ~ 100
+		preferredElementPercent = 50
+
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
 	forceMobSkillPrivacy = true
