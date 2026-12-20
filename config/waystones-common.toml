@@ -52,7 +52,7 @@
 	#Set to false to simply disable all cooldowns. See warpRequirements for more fine-grained control.
 	enableCooldowns = true
 	#List of warp requirements with comma-separated parameters in parentheses. Conditions can be defined as comma-separated list in square brackets. Will be applied in order.
-	warpRequirements = ["scaled_add_level_cost(tcu_adjustments:warp_level_cost, 1)", "[source_is_warp_plate] multiply_level_cost(0)", "[target_is_global] multiply_level_cost(0)", "min_level_cost(0)", "[source_is_inventory_button] add_cooldown(inventory_button, 300)"]
+	warpRequirements = ["scaled_add_level_cost(tcu_adjustments:warp_level_cost, 1)", "[target_is_global] multiply_level_cost(0)", "min_level_cost(0)", "[source_is_inventory_button] add_cooldown(inventory_button, 300)"]
 	#Set to ENABLED to have nearby pets teleport with you. Set to SAME_DIMENSION to have nearby pets teleport with you only if you're not changing dimensions. Set to DISABLED to disable.
 	#Allowed Values: ENABLED, SAME_DIMENSION, DISABLED
 	transportPets = "DISABLED"

@@ -202,6 +202,8 @@
 		keepRespawnPointOnPrestige = true
 		#Keep a player's saved warp points and warp pads (the Spatial Movement menu of Spatial Motion, Warp Portal, Gate, Traveler, World Map and the other spatial skills) and Escape's escape mark through a prestige, the Race and Skill Reset Scrolls, the Reincarnation spell and an awakening that consumes a spatial skill. Points these would delete wait and come back, newest first, as the player gains new warp point slots (a Soul Locked spatial skill, the new race's, an awakened Ultimate's or one learned later), never more than the slots allow; a slot the player frees by deleting a point stays free. An operator's plain skill removal deletes them as in Tensura. false: everything deletes them as in Tensura. The Hardcore Mode reset always forgets them.
 		keepWarpPointsThroughResets = true
+		#Keep the True Dragons a player carries (Tensura Nightmares' Dragon Bond) through a prestige: the Dragon Bond skill, and the Inner World skill while it holds at least one dragon, with each dragon's bond and surname. No lock slot is used. Friendship, dislike and loyalty are kept either way. A reset that is not a prestige and the Hardcore Mode reset still take them.
+		keepBondedDragonsOnPrestige = true
 
 	[modules.tensuraMysticism]
 		#Allow players with Mysticism's Restricted skill to learn Unique Skills through TCU's Great Sage choice and Unique or Ultimate Skill Study Books.
@@ -4385,6 +4387,16 @@
 		emptyLevelSeconds = 30
 		#Architectury looks up the method of an event listener again by reflection for every listener at every event (each level tick, each block break ...). With this on the lookup is done once per event method and kept. The listeners run the same way. false: Architectury's own lookup every time.
 		architecturyEventHandleCache = true
+		#With musicTriggersSharedScans on, how often a player's surroundings are searched for a mob trigger that reaches 96 blocks or more (the far boss theme, 192 blocks), in ticks. Between two searches the mobs found last are used, each still checked for being alive, in range and fighting. Such a search reads every entity in a 384-block cube and was most of what Music Triggers cost the server. The far boss theme can start up to this much later for a boss that just appeared or came into range; triggers with a shorter reach are searched every time as before. 0 searches every time.
+		# Default: 20
+		# Range: 0 ~ 100
+		musicTriggersFarSearchTicks = 20
+		#Tensura TNO goes through every entity of the dimension at each hit a player takes, to send their spirit summons after the attacker. With this on TCU keeps a list of the spirit summons in each dimension and only looks at those. The summons react the same way. false: Tensura TNO's own search.
+		spiritSummonIndex = true
+		#Nightmare Utils goes through every mob of every dimension ten times a second, several times over, reading their skills by reflection, and once a second through each player's skill list once per skill in it. With this on the parts that cannot do anything are skipped (its test skills on mobs while its test game rule is off, an energy refill that always fails, item skills of a player who has none) and a skill is looked up directly. The results are the same. false: Nightmare Utils' own passes.
+		nightmareUtilsMobScans = true
+		#Isekai Evolved goes through all skills of every creature twice a tick, looking for its Death God and Undead skills. With this on they are looked up directly. The result is the same. false: Isekai Evolved's own search.
+		isekaiEvolvedSkillLookup = true
 
 	[modules.autoToggleSkills]
 		#The skills listed below switch themselves on once when a player gains them fully learned: a new skill, a half-learned skill that completes, or one gained by an evolution. After that the toggle is the player's: a skill they switch off stays off through a relog, a death, a dimension change and being stored and created again, until their next character or skill reset. A skill gained in Center of the World that does not work there switches on when the player leaves; one that cannot be switched on yet (asleep, silenced) is tried again for a minute, then left off. Resistances and Nullifications are switched on by their own mod (TensuraAutoResist), not by this list.
@@ -5508,8 +5520,8 @@
 		drownedPirateEnchantBookChance = 0.02
 
 	[modules.bannedEnchantments]
-		#Enchantment IDs banned from the pack, from any mod. A banned enchantment is never loaded into the game, so nothing can roll, trade, craft, show (EMI included) or apply it; enchantment tags drop it; and it is stripped from existing items (inventories, containers, item entities, storage skills and any other saved item) and from the enchantment data of Researcher, Godly Craftsman and every other Researcher-style skill when they load. An id that another data pack entry names directly (an enchantment provider, for example) cannot be removed without stopping worlds loading, so it is loaded anyway with a warning in the log. Was [modules.tcuEnchantmentsEncore] disabledEnchantments before 1.2.0.
-		enchantments = ["enchantencore:growth", "enchantencore:shrinkage", "enchantencore:pickpocket", "enchantencore:invisibility_cloak", "enchantencore:magma_walker", "enchantencore:path_speed", "enchantencore:poison_aspect", "enchantencore:swift_slash", "enchantencore:wither_aspect", "enchantencore:scholar_of_blocks", "enchantencore:yoink", "enchantencore:cherry_leaves_trail", "enchantencore:cosy_smoke_trail", "enchantencore:dolphin_trail", "enchantencore:dripping_honey_trail", "enchantencore:dripping_lava_trail", "enchantencore:dripping_obsidian_tear_trail", "enchantencore:dripping_water_trail", "enchantencore:enchant_trail", "enchantencore:end_rod_trail", "enchantencore:firework_trail", "enchantencore:flame_trail", "enchantencore:happy_villager_trail", "enchantencore:heart_trail", "enchantencore:note_trail", "enchantencore:ominous_spawning_trail", "enchantencore:portal_trail", "enchantencore:raid_omen_trail", "enchantencore:scrape_trail", "enchantencore:sculk_soul_trail", "enchantencore:snowflake_trail", "enchantencore:soul_fire_flame_trail", "enchantencore:totem_trail", "enchantencore:trial_omen_trail", "enchantencore:wax_off_trail", "enchantencore:wax_on_trail", "enchantencore:witch_trail", "enchantencore:cherry_leaves_arrow_trail", "enchantencore:cosy_smoke_arrow_trail", "enchantencore:dolphin_arrow_trail", "enchantencore:dripping_honey_arrow_trail", "enchantencore:dripping_lava_arrow_trail", "enchantencore:dripping_obsidian_tear_arrow_trail", "enchantencore:dripping_water_arrow_trail", "enchantencore:enchant_arrow_trail", "enchantencore:end_rod_arrow_trail", "enchantencore:firework_arrow_trail", "enchantencore:flame_arrow_trail", "enchantencore:happy_villager_arrow_trail", "enchantencore:heart_arrow_trail", "enchantencore:note_arrow_trail", "enchantencore:ominous_spawning_arrow_trail", "enchantencore:portal_arrow_trail", "enchantencore:raid_omen_arrow_trail", "enchantencore:scrape_arrow_trail", "enchantencore:sculk_soul_arrow_trail", "enchantencore:snowflake_arrow_trail", "enchantencore:soul_fire_flame_arrow_trail", "enchantencore:totem_arrow_trail", "enchantencore:trial_omen_arrow_trail", "enchantencore:wax_off_arrow_trail", "enchantencore:wax_on_arrow_trail", "enchantencore:witch_arrow_trail", "veinminer_enchantment:veinminer"]
+		#Enchantment IDs banned from the pack, from any mod. A banned enchantment is never loaded into the game, so nothing can roll, trade, craft, show (EMI included) or apply it; enchantment tags drop it; and it is stripped from existing items (inventories, containers, item entities, storage skills and any other saved item) and from the enchantment data of Researcher, Godly Craftsman and every other Researcher-style skill when they load. An id that another data pack entry names directly (an enchantment provider, for example) cannot be removed without stopping worlds loading, so it is loaded anyway with a warning in the log. Enchantments Expansion's Soulbound (soulbound_enchantment:soulbound) is not stripped but turned into You're in Grave Danger's (yigd:soulbound), the one Soulbound of the pack. Was [modules.tcuEnchantmentsEncore] disabledEnchantments before 1.2.0.
+		enchantments = ["enchantencore:growth", "enchantencore:shrinkage", "enchantencore:pickpocket", "enchantencore:invisibility_cloak", "enchantencore:magma_walker", "enchantencore:path_speed", "enchantencore:poison_aspect", "enchantencore:swift_slash", "enchantencore:wither_aspect", "enchantencore:scholar_of_blocks", "enchantencore:yoink", "enchantencore:cherry_leaves_trail", "enchantencore:cosy_smoke_trail", "enchantencore:dolphin_trail", "enchantencore:dripping_honey_trail", "enchantencore:dripping_lava_trail", "enchantencore:dripping_obsidian_tear_trail", "enchantencore:dripping_water_trail", "enchantencore:enchant_trail", "enchantencore:end_rod_trail", "enchantencore:firework_trail", "enchantencore:flame_trail", "enchantencore:happy_villager_trail", "enchantencore:heart_trail", "enchantencore:note_trail", "enchantencore:ominous_spawning_trail", "enchantencore:portal_trail", "enchantencore:raid_omen_trail", "enchantencore:scrape_trail", "enchantencore:sculk_soul_trail", "enchantencore:snowflake_trail", "enchantencore:soul_fire_flame_trail", "enchantencore:totem_trail", "enchantencore:trial_omen_trail", "enchantencore:wax_off_trail", "enchantencore:wax_on_trail", "enchantencore:witch_trail", "enchantencore:cherry_leaves_arrow_trail", "enchantencore:cosy_smoke_arrow_trail", "enchantencore:dolphin_arrow_trail", "enchantencore:dripping_honey_arrow_trail", "enchantencore:dripping_lava_arrow_trail", "enchantencore:dripping_obsidian_tear_arrow_trail", "enchantencore:dripping_water_arrow_trail", "enchantencore:enchant_arrow_trail", "enchantencore:end_rod_arrow_trail", "enchantencore:firework_arrow_trail", "enchantencore:flame_arrow_trail", "enchantencore:happy_villager_arrow_trail", "enchantencore:heart_arrow_trail", "enchantencore:note_arrow_trail", "enchantencore:ominous_spawning_arrow_trail", "enchantencore:portal_arrow_trail", "enchantencore:raid_omen_arrow_trail", "enchantencore:scrape_arrow_trail", "enchantencore:sculk_soul_arrow_trail", "enchantencore:snowflake_arrow_trail", "enchantencore:soul_fire_flame_arrow_trail", "enchantencore:totem_arrow_trail", "enchantencore:trial_omen_arrow_trail", "enchantencore:wax_off_arrow_trail", "enchantencore:wax_on_arrow_trail", "enchantencore:witch_arrow_trail", "veinminer_enchantment:veinminer", "soulbound_enchantment:soulbound"]
 
 	[modules.shadowManasLines]
 		#Shadow Manas stands on the north parapet of the cathedral's roof at Center of the World. A player who comes within this many blocks of him hears one of his mutters (the lines that do not address the player; never the same twice in a row), in chat that only they see and, once installed, as a voice take, as Auction Manas greets visitors. A line is said only once its text is written. His lines that address the player play on right-click.
@@ -6850,6 +6862,8 @@
 		defaultDimensionCost = 3
 		#Destination dimensions priced by distance even when the warp comes from another dimension (the distance is then measured to the destination's coordinates).
 		distanceDimensions = ["minecraft:overworld", "tcu_adjustments:tcu_spawn"]
+		#Warping or opening a portal to one of Tensura's Warp Pads (the Warp Pads tab of the Spatial Movement menu) costs the same levels as a Waystone warp, on top of its Magicules. Free for Named Pass holders, as Waystones are. Warp Points and pads that a structure or an operator set up stay free of levels.
+		chargeWarpPads = true
 
 	[modules.webExport]
 		#Write the official website's live files: status.json (server status and the players online, with their shown names, titles, pass and faction icons) and factions.json (the public Factions page: phase, seats, Balance, Edicts, World Motions, most renowned). Off: nothing is written. Only dedicated servers write them.
@@ -7448,6 +7462,30 @@
 		# Default: 600
 		# Range: 0 ~ 86400
 		extraLifeRestSeconds = 600
+
+	[modules.spawnerLimit]
+		#A mob spawner stops at its own Max Nearby Entities, but the game only counts mobs standing within a few blocks of the spawner block: once they walk off to chase a player it spawns more without end. With this on, a spawner also counts its own living mobs that walked away (see extraRange), against the same Max Nearby Entities, upgrades included. Mobs of the same kind are counted, as the game does. A mob that died, left the range, is in an unloaded area, changed dimension, or was tamed, named, taken as a subordinate, raised as a shadow or evolved no longer counts. Covers placed spawners (Apothic Spawners' upgrades included), minecart spawners and Twilight Forest's Sinister Spawner; Trial Spawners keep their own limit. Mobs that were already out when this was added are not counted. false: only the mobs beside the spawner count, as in the original game.
+		enabled = true
+		#How far from the spawner its own mobs still count: the spawner's Required Player Range plus this many blocks. A player may stand anywhere within the Player Range to keep the spawner running, and most mobs chase a player for up to 48 blocks, so 48 covers a mob that went after such a player. With the normal Player Range of 16 that is 64 blocks; with 40 it is 88.
+		# Default: 48
+		# Range: 0 ~ 256
+		extraRange = 48
+
+	[modules.crowdPathing]
+		#When a large crowd of mobs chases the same target, the mobs at its back take turns searching for a path: each of them waits at least turnTicks between two searches and keeps walking the path it has meanwhile. The frontMobs nearest to the target, smaller crowds, bosses, tamed, named or owned creatures, guards and the Manas NPCs are never slowed. A mob's first search for a target is never delayed, and attacks, damage and targets are unchanged. Covers Tensura's mobs (and other SmartBrainLib mobs) and every mob that uses the game's normal melee attack (Zombies and the like). false: every mob searches as often as it likes.
+		enabled = true
+		#A crowd is more than this many mobs chasing the same target at the same time.
+		# Default: 20
+		# Range: 1 ~ 1000
+		crowdSize = 20
+		#This many mobs of a crowd, the ones nearest to the target, keep searching at full speed.
+		# Default: 12
+		# Range: 0 ~ 1000
+		frontMobs = 12
+		#The shortest time between two path searches of a mob at the back of a crowd, in ticks (20 = 1 second). A mob there follows a target that moved this much later at most.
+		# Default: 15
+		# Range: 1 ~ 60
+		turnTicks = 15
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
