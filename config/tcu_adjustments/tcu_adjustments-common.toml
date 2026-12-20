@@ -204,6 +204,10 @@
 		keepWarpPointsThroughResets = true
 		#Keep the True Dragons a player carries (Tensura Nightmares' Dragon Bond) through a prestige: the Dragon Bond skill, and the Inner World skill while it holds at least one dragon, with each dragon's bond and surname. No lock slot is used. Friendship, dislike and loyalty are kept either way. A reset that is not a prestige and the Hardcore Mode reset still take them.
 		keepBondedDragonsOnPrestige = true
+		#The chance, in percent, that Veldora, Velzard or Velgrynd drops its Dragon Seed (Tensura Nightmares' Dragon Bond) when the boss dies. Nightmares' own chance is 25.
+		# Default: 100
+		# Range: 0 ~ 100
+		dragonSeedDropPercent = 100
 
 	[modules.tensuraMysticism]
 		#Allow players with Mysticism's Restricted skill to learn Unique Skills through TCU's Great Sage choice and Unique or Ultimate Skill Study Books.
