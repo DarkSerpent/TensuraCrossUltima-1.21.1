@@ -144,10 +144,10 @@
 		# Default: 5
 		# Range: -1 ~ 1000
 		grandGradeUltimateSlots = 5
-		#Ultimate Skill slots at Supreme Grade. Set to -1 for unlimited slots at this and all higher grades.
-		# Default: -1
+		#Ultimate Skill slots at Supreme Grade, which a player reaches at Prestige 6 (Soul Grade 120). Prestige 7 to 10 use ultimateSlotsPrestigeSevenToTen. Set to -1 for unlimited slots. 6 from pack 1.2.5 (unlimited before): a player who already holds more keeps them all, but learns or awakens no new Ultimate Skill until under the limit.
+		# Default: 6
 		# Range: -1 ~ 1000
-		supremeGradeUltimateSlots = -1
+		supremeGradeUltimateSlots = 6
 		#Use the configured number of skill lock slots for each Soul Grade.
 		progressiveSoulLocks = true
 		#Skill lock slots for No Grade.
@@ -174,7 +174,7 @@
 		# Default: 11
 		# Range: 0 ~ 1000
 		grandGradeSkillLocks = 11
-		#Skill lock slots for Supreme Grade.
+		#Skill lock slots for Supreme Grade, which a player reaches at Prestige 6 (Soul Grade 120). Prestige 7 to 10 use skillLocksPrestigeSevenToTen.
 		# Default: 15
 		# Range: 0 ~ 1000
 		supremeGradeSkillLocks = 15
@@ -210,6 +210,14 @@
 		dragonSeedDropPercent = 100
 		#Let a player release a True Dragon from their Dragon Bond (Release, the last entry of the Dragon Bond menu, after a confirmation). The dragon leaves the Inner World, so another Dragon Seed can be eaten, and everything its bond gave goes with it: the skills and Ultimate Skills it taught (a Lord Ultimate still waiting at the Awakening Altar too), its Inner World element and resistance bonuses, its blessing, its surname and the friendship, dislike and loyalty with it. A Soul Lock on a taken skill is given back without the unlock cost. Skills the player had from anywhere else stay. false: no Release.
 		dragonBondRelease = true
+		#Ultimate Skill slots at Prestige 7, 8, 9 and 10, for a player at Supreme Grade, in that order. Prestige 10 is the final Prestige, so its entry is the most any player gets. Counted by Prestige (Tensura's reset counter), not by Soul Grade.
+		ultimateSlotsPrestigeSevenToTen = [7, 8, 9, 10]
+		#Skill lock slots at Prestige 7, 8, 9 and 10, for a player at Supreme Grade, in that order. Prestige 10 is the final Prestige, so its entry is the most any player gets. Counted by Prestige (Tensura's reset counter), not by Soul Grade.
+		skillLocksPrestigeSevenToTen = [17, 19, 21, 23]
+		#The final Prestige. A Character Reset Scroll used at this Prestige (or above it) still resets the character, with every requirement, Soul Lock and quest reset of a Prestige, but the Prestige stays where it is: no Soul Grade is gained (a finished race prestige quest line included), no Unique Skill choice is offered, no Unique Skill Book Selector is given and the random Unique Skill Study Books of unlockedUniqueBonus are not given. Copied Unique Skills are still lost. The rebirth prompt says so before the player confirms. A player already above it keeps their Prestige. Set to -1 for no final Prestige.
+		# Default: 10
+		# Range: -1 ~ 100000
+		finalPrestige = 10
 
 	[modules.tensuraMysticism]
 		#Allow players with Mysticism's Restricted skill to learn Unique Skills through TCU's Great Sage choice and Unique or Ultimate Skill Study Books.
@@ -2396,14 +2404,18 @@
 			leashRange = 96
 
 	[modules.copiedUniqueSkills]
-		#Unique Skills copied, stolen or plundered by an Ultimate Skill are Temporary Skills below the permanent prestige: no Magicule or Soul Energy cost, no Mastery, no Skill Lock, limited in number by prestige, removable with Release in the skill menu, and lost when the Ultimate that copied them is lost or the player prestiges. Learning the same Unique Skill another way makes it permanent. Unique Skills Technique God and Magic God create with Technique Creation count as copies too. So do those Astarte, Astaroth, Hand of Creation and Akashic Records make with Skill Evolution (what the evolution used up comes back when one is released or lost with its maker) and those Astarte's and Astaroth's creation menu makes. Those gained through Designer are no copies, but they are lost when the player no longer has Designer or the Ultimate it grew into. When the Ultimate that made a copy is used up to awaken one that also copies or creates Unique Skills, such as Technique God for Magic God, the copy passes to that one. The Unique Skills Lucifer, Nodens and Ultimate Arroganz copy into themselves follow the same rule and count in the same cap; a Unique Skill the player holds for real is never copied into them, and their copies are released on the Status menu's Skills page or through their copy menu. When false, copies are permanent and unlimited as the skill mods make them.
+		#Unique Skills copied, stolen or plundered by an Ultimate Skill are Temporary Skills: no Magicule or Soul Energy cost, no Mastery (from masteredCopiesFromPrestige they can be Mastered), no Skill Lock at any prestige, limited in number by prestige, removable with Release in the skill menu, and lost when the Ultimate that copied them is lost or the player prestiges. Learning the same Unique Skill another way makes it permanent. Unique Skills Technique God and Magic God create with Technique Creation count as copies too. So do those Astarte, Astaroth, Hand of Creation and Akashic Records make with Skill Evolution (what the evolution used up comes back when one is released or lost with its maker) and those Astarte's and Astaroth's creation menu makes. Those gained through Designer are no copies, but they are lost when the player no longer has Designer or the Ultimate it grew into. When the Ultimate that made a copy is used up to awaken one that also copies or creates Unique Skills, such as Technique God for Magic God, the copy passes to that one. The Unique Skills Lucifer, Nodens and Ultimate Arroganz copy into themselves follow the same rule and count in the same cap; a Unique Skill the player holds for real is never copied into them, and their copies are released on the Status menu's Skills page or through their copy menu. When false, copies are permanent and unlimited as the skill mods make them.
 		enabled = true
 		#How many copied Unique Skills a player may hold at once, by number of prestiges: the first entry is for 0 prestiges, the second for 1, and so on. A prestige count past the end of the list uses the last entry.
-		copiesByPrestige = [0, 0, 2, 3, 4, 5, 6, 7, 8, 9]
-		#From this many prestiges on, copied Unique Skills are permanent and unlimited, with Mastery and Skill Lock as for any other skill. Set to -1 to never make copies permanent.
+		copiesByPrestige = [0, 0, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+		#From this many prestiges on, copied Unique Skills are permanent and unlimited, with Mastery and Skill Lock as for any other skill. Set to -1 to never make copies permanent (from pack 1.2.5: copies stay Temporary Skills at every prestige, Prestige 10 being the final one).
+		# Default: -1
+		# Range: -1 ~ 100000
+		permanentCopiesFromPrestige = -1
+		#From this many prestiges on, copied Unique Skills can be Mastered. They stay Temporary Skills: they cost no Magicules or Soul Energy, count toward copiesByPrestige, can never be Soul Locked and are lost with the skill that copied them or at the next reset. Set to -1 to never let copies be Mastered.
 		# Default: 10
 		# Range: -1 ~ 100000
-		permanentCopiesFromPrestige = 10
+		masteredCopiesFromPrestige = 10
 
 	[modules.auctionHouse]
 		#The Auction House, run by Auction Manas at her desk in the Shop hall of Center of the World. Players list items for Tensura coins, buy other players' listings and collect what they earned or got back. Prices are counted in bronze: a silver coin is 30 bronze, a gold coin 30 silver and a Stellar Gold coin 30 gold (the Trade chapter's rates). Prices, holdings and sales saved under the old 100:100:30 ladder are converted once at load, keeping every coin (a listing priced 1 Gold stays 1 Gold). When off, Auction Manas still stands at her desk and greets visitors, but right-clicking her does not open the Auction House; listings and holdings are kept.
@@ -7564,7 +7576,7 @@
 	[modules.materialManifestation]
 		#TCU's rules for Tensura Nightmares' Material Manifestation (the Manifestation codex of Material Creation, Alchemist's Manifest, Akashic Records and Astral Light, and every copy of those modes, such as one copied into Lucifer, Nodens or Ultimate Arroganz): the rarity rule, the cost multiplier and the delivery queue below. false brings back Nightmares' own instant manifestation at its own cost, for every rarity.
 		enabled = true
-		#Item rarities Material Manifestation works on (common, uncommon, rare, epic), read from the plain item as Trash Gamer's and Fortune Gamer's duplication reads it (those two refuse rare and epic). An item of any other rarity cannot be analyzed into the codex or manifested, and neither can an item that rule refuses whatever its rarity (the tcu_adjustments:not_duplicable item tag, Tensura Skill Books' and TCU's own items). Codex entries either rule refuses are removed from a player's codex when they log in (the server log lists what was removed).
+		#Item rarities Material Manifestation works on (common, uncommon, rare, epic), read from the plain item as Trash Gamer's and Fortune Gamer's duplication reads it (those two refuse rare and epic). An item of any other rarity cannot be analyzed into the codex or manifested, and neither can an item that rule refuses whatever its rarity (the tcu_adjustments:not_duplicable item tag, Tensura Skill Books' and Tensura Ascensions' items). Codex entries either rule refuses are removed from a player's codex when they log in (the server log lists what was removed).
 		allowedRarities = ["common", "uncommon"]
 		#Multiplier on Nightmares' Magicule cost for each manifested item (after its tier price, the skill's own multiplier and the mastered discount). Bound items record the multiplied price, so dissolving one refunds its share of what was paid.
 		# Default: 10.0
