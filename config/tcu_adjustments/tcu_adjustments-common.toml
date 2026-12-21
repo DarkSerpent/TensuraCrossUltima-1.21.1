@@ -202,12 +202,14 @@
 		keepRespawnPointOnPrestige = true
 		#Keep a player's saved warp points and warp pads (the Spatial Movement menu of Spatial Motion, Warp Portal, Gate, Traveler, World Map and the other spatial skills) and Escape's escape mark through a prestige, the Race and Skill Reset Scrolls, the Reincarnation spell and an awakening that consumes a spatial skill. Points these would delete wait and come back, newest first, as the player gains new warp point slots (a Soul Locked spatial skill, the new race's, an awakened Ultimate's or one learned later), never more than the slots allow; a slot the player frees by deleting a point stays free. An operator's plain skill removal deletes them as in Tensura. false: everything deletes them as in Tensura. The Hardcore Mode reset always forgets them.
 		keepWarpPointsThroughResets = true
-		#Keep the True Dragons a player carries (Tensura Nightmares' Dragon Bond) through a prestige: the Dragon Bond skill, and the Inner World skill while it holds at least one dragon, with each dragon's bond and surname. No lock slot is used. Friendship, dislike and loyalty are kept either way. A reset that is not a prestige and the Hardcore Mode reset still take them.
+		#Keep the True Dragons a player carries (Tensura Nightmares' Dragon Bond) through a prestige: the Dragon Bond skill, and the Inner World skill while it holds at least one dragon, with each dragon's bond and surname, and the skills a kept dragon's bond gave (its Unique Skill, its Lord Ultimate, the spells its bond and its Lord teach) with their mastery. A Lord Ultimate the bond gave that still waits at the Awakening Altar keeps waiting. No lock slot is used. Friendship, dislike and loyalty are kept either way. A reset that is not a prestige and the Hardcore Mode reset still take them.
 		keepBondedDragonsOnPrestige = true
 		#The chance, in percent, that Veldora, Velzard or Velgrynd drops its Dragon Seed (Tensura Nightmares' Dragon Bond) when the boss dies. Nightmares' own chance is 25.
 		# Default: 100
 		# Range: 0 ~ 100
 		dragonSeedDropPercent = 100
+		#Let a player release a True Dragon from their Dragon Bond (Release, the last entry of the Dragon Bond menu, after a confirmation). The dragon leaves the Inner World, so another Dragon Seed can be eaten, and everything its bond gave goes with it: the skills and Ultimate Skills it taught (a Lord Ultimate still waiting at the Awakening Altar too), its Inner World element and resistance bonuses, its blessing, its surname and the friendship, dislike and loyalty with it. A Soul Lock on a taken skill is given back without the unlock cost. Skills the player had from anywhere else stay. false: no Release.
+		dragonBondRelease = true
 
 	[modules.tensuraMysticism]
 		#Allow players with Mysticism's Restricted skill to learn Unique Skills through TCU's Great Sage choice and Unique or Ultimate Skill Study Books.
@@ -358,18 +360,18 @@
 		# Default: 0.25
 		# Range: 0.0 ~ 100.0
 		studyMultiplierPerStep = 0.25
-		#Study minigame: the highest multiplier a color can reach.
-		# Default: 2.0
+		#Study minigame: the highest multiplier a color can reach (TCU before 1.2.4 Hotfix 4: 2.0).
+		# Default: 5.0
 		# Range: 1.0 ~ 256.0
-		studyMultiplierMax = 2.0
+		studyMultiplierMax = 5.0
 		#Study minigame: share of the payout kept when a red orb is clicked (Nightmares: 0.5).
 		# Default: 0.25
 		# Range: 0.0 ~ 1.0
 		studyRedHitKeepShare = 0.25
-		#Study minigame: the server accepts at most this many mastery points per second since the host menu opened or the last Study paid, whatever the client sends (Nightmares trusts the client). 0 turns the cap off. Applies only while trnightmaresMasteryMinigameDifficulty is on (TCU before 1.1.9: 8, when every orb was worth 1).
-		# Default: 10.0
+		#Study minigame: the server accepts at most this many mastery points per second since the host menu opened or the last Study paid, whatever the client sends (Nightmares trusts the client). 0 turns the cap off. Applies only while trnightmaresMasteryMinigameDifficulty is on (TCU before 1.1.9: 8, when every orb was worth 1; before 1.2.4 Hotfix 4: 10, when the multiplier stopped at x2).
+		# Default: 16.0
 		# Range: 0.0 ~ 1000.0
-		studyServerMaxPointsPerSecond = 10.0
+		studyServerMaxPointsPerSecond = 16.0
 		#When a Manas (Divine Wisdom Core) or Body Double (Conceptual Existence) Study gives their host mastery in a skill, the player gains the same mastery in their own copy of that skill, if they hold it permanently (never a temporary, lent or copied one, nor one still being learned).
 		studyMasteryToOwnSkill = true
 		#Share of a player host's kill EP that a Manas inside that host (Divine Wisdom Core host view) also gains, through Tensura's own EP gain, as a Soul Pact Weapon does for its Meister. Nothing while the Manas is AFK. 0 turns it off.
@@ -392,6 +394,22 @@
 		# Default: 30
 		# Range: 5 ~ 300
 		unityRequestTimeoutSeconds = 30
+		#Study minigame (with trnightmaresMasteryMinigameDifficulty): chance that a new blue/silver/gold orb is silver or gold (half each), also while the board holds no other positive orb (Nightmares: 1 in 11, never while the board held only red orbs).
+		# Default: 0.125
+		# Range: 0.0 ~ 1.0
+		studySilverGoldChance = 0.125
+		#Study budget: the mastery points a player's Study (Divine Wisdom Core and Conceptual Existence host menus, one shared pool) can pay out every manasStudyBudgetHours. The budget is a pool per player that refills continuously and banks up to manasStudyBudgetBankedWindows refills; a new host or body gives no fresh pool. A Study pays at most what the pool holds, and points past it are not paid. Training the player's own copy of a skill never draws on it: that mastery (studyMasteryToOwnSkill, and a Study of a skill the host has mastered) never takes the copy above the host's mastery of the skill instead. 0 turns the budget off.
+		# Default: 2500.0
+		# Range: 0.0 ~ 1000000.0
+		manasStudyBudgetPoints = 2500.0
+		#Manas Study budget: hours (real time, also while offline) in which the pool refills manasStudyBudgetPoints.
+		# Default: 2.0
+		# Range: 0.1 ~ 720.0
+		manasStudyBudgetHours = 2.0
+		#Manas Study budget: the pool holds at most this many refills (2,500 x 3 = 7,500 by default, six hours of refill), so a player who studies once a session loses nothing against one who studies every hour. A new player starts full.
+		# Default: 3.0
+		# Range: 1.0 ~ 100.0
+		manasStudyBudgetBankedWindows = 3.0
 
 	[modules.realisticEPRegen]
 		#Regenerate Aura over time and while sleeping, replacing Tensura's passive Aura regeneration.
@@ -1982,6 +2000,50 @@
 			# Default: 6000
 			# Range: 0 ~ 1728000
 			deathReviveCooldownTicks = 6000
+
+		[modules.tensuraMoreSkills.ronova]
+			#Replace Ronova's True Death passive (every living thing within 50 blocks erased when the holder dies) with Death's Toll: when a holder with Ronova toggled on and no extra life left dies for good, only the one who killed them is struck, if within tollRange. When false, More Skills' own True Death runs unchanged. finalityBalanceTrueDeathEnabled in tensuramoreskills-grand.toml still switches the passive off entirely.
+			deathsToll = true
+			#Death's Toll strikes the slayer only within this many blocks of the dead holder, in the same dimension.
+			# Default: 50.0
+			# Range: 0.0 ~ 1024.0
+			tollRange = 50.0
+			#Share of the slayer's maximum health that Death's Toll takes. 0.30 = 30 percent. Lowered to three quarters by a matching Resistance and to half by a matching Nullification (judgmentResistanceFactor / judgmentNullificationFactor of [modules.feldwayFight]); nothing else lowers or raises it. It is real damage and can kill.
+			# Default: 0.3
+			# Range: 0.0 ~ 1.0
+			tollHealthShare = 0.3
+			#tollHealthShare once the holder's Ronova is mastered.
+			# Default: 0.4
+			# Range: 0.0 ~ 1.0
+			tollHealthShareMastered = 0.4
+			#Largest share of maximum health Death's Toll takes from a boss (the pack's one boss rule). 0.04 = 4 percent, the size of Tensura Nightmares' per-hit boss cap.
+			# Default: 0.04
+			# Range: 0.0 ~ 1.0
+			tollBossShare = 0.04
+			#Amplifier of the Fragility the slayer is Marked with (with Glowing). 1 = Fragility II, +40 percent damage taken.
+			# Default: 1
+			# Range: 0 ~ 9
+			markAmplifier = 1
+			#How long the Mark lasts, in seconds.
+			# Default: 20
+			# Range: 0 ~ 3600
+			markSeconds = 20
+			#markSeconds once the holder's Ronova is mastered.
+			# Default: 30
+			# Range: 0 ~ 3600
+			markSecondsMastered = 30
+			#After Death's Toll strikes, the holder's Toll rests this many seconds of game time before it can strike again. A Toll that finds no slayer uses no cooldown.
+			# Default: 300
+			# Range: 0 ~ 86400
+			tollCooldownSeconds = 300
+			#When the killing blow names no attacker (a fall, lava, an effect), the slayer is whoever dealt the most health damage to the holder in this many seconds before the death.
+			# Default: 10
+			# Range: 0 ~ 600
+			slayerWindowSeconds = 10
+			#That recent damage must add up to at least this share of the holder's maximum health, or there is no slayer. 0.20 = 20 percent.
+			# Default: 0.2
+			# Range: 0.0 ~ 1.0
+			slayerMinimumDamageShare = 0.2
 
 	[modules.unifiedXaerosFTB]
 		#Restrict Unified Xaero World Map sharing to members of the same FTB Teams party. Allies do not count as team members.
@@ -7498,6 +7560,24 @@
 		# Default: 50
 		# Range: 0 ~ 100
 		preferredElementPercent = 50
+
+	[modules.materialManifestation]
+		#TCU's rules for Tensura Nightmares' Material Manifestation (the Manifestation codex of Material Creation, Alchemist's Manifest, Akashic Records and Astral Light, and every copy of those modes, such as one copied into Lucifer, Nodens or Ultimate Arroganz): the rarity rule, the cost multiplier and the delivery queue below. false brings back Nightmares' own instant manifestation at its own cost, for every rarity.
+		enabled = true
+		#Item rarities Material Manifestation works on (common, uncommon, rare, epic), read from the plain item as Trash Gamer's and Fortune Gamer's duplication reads it (those two refuse rare and epic). An item of any other rarity cannot be analyzed into the codex or manifested, and neither can an item that rule refuses whatever its rarity (the tcu_adjustments:not_duplicable item tag, Tensura Skill Books' and TCU's own items). Codex entries either rule refuses are removed from a player's codex when they log in (the server log lists what was removed).
+		allowedRarities = ["common", "uncommon"]
+		#Multiplier on Nightmares' Magicule cost for each manifested item (after its tier price, the skill's own multiplier and the mastered discount). Bound items record the multiplied price, so dissolving one refunds its share of what was paid.
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		costMultiplier = 10.0
+		#Items each skill (Material Creation, Akashic Records, Astral Light) can hold in its manifestation queue. Manifesting pays at once and adds the items to the queue; a shift-click adds up to a stack, as much as fits in the queue.
+		# Default: 64
+		# Range: 1 ~ 10000
+		queueCapacity = 64
+		#Seconds between deliveries: each skill's queue gives one item every this many seconds, counted only while the player is online and alive. An item that does not fit in the inventory waits in the queue and is given as soon as there is room. The queue is kept through logout, death, Prestige and losing the skill; only the Hardcore Mode wipe clears it.
+		# Default: 30
+		# Range: 1 ~ 3600
+		deliverySeconds = 30
 
 [jade]
 	#Force connected clients to hide Tensura mob skill names in Jade, regardless of their client setting.
