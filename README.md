@@ -1,3 +1,5 @@
+> [!IMPORTANT]
+> This project no longer receives active updates on its Github page. To see versions starting from **2.0.0**, please visit the [Technic Pack](https://www.technicpack.net/modpack/tensura-cross-ultima.2019490) site.
 <p>
   <img src="https://i.imgur.com/5vlL4CM.png" alt="Tensura Cross Ultima" width="640"><br>
   <img src="https://i.imgur.com/SUgt5u6.png" alt="“Eternity was lost, but diversity grew in color.” — Fuse, Volume 16, Prologue" width="668">
